@@ -6,8 +6,34 @@
   ],
   "clips": [
     {
-      "archivo": "material/gancho-gris.mp4",
+      "archivo": "material/gancho-gris-sin-eco.mp4",
       "in_s": 0.61,
+      "out_s": 1.54,
+      "zoom": {
+        "tipo": "fijo",
+        "hacia": {
+          "x": 74,
+          "y": 40
+        },
+        "intensidad": 1.5
+      }
+    },
+    {
+      "archivo": "material/gancho-gris-sin-eco.mp4",
+      "in_s": 2.22,
+      "out_s": 5.08,
+      "zoom": {
+        "tipo": "fijo",
+        "hacia": {
+          "x": 74,
+          "y": 40
+        },
+        "intensidad": 1.65
+      }
+    },
+    {
+      "archivo": "material/gancho-gris-sin-eco.mp4",
+      "in_s": 5.33,
       "out_s": 8.6,
       "zoom": {
         "tipo": "in",
@@ -16,12 +42,11 @@
           "y": 40
         },
         "intensidad": 1.5
-      },
-      "volumen": 0
+      }
     },
     {
-      "archivo": "material/gancho-gris.mp4",
-      "in_s": 13.8,
+      "archivo": "material/gancho-gris-sin-eco.mp4",
+      "in_s": 14.55,
       "out_s": 16.79,
       "zoom": {
         "tipo": "fijo",
@@ -34,11 +59,10 @@
       "transicion": {
         "tipo": "fundido",
         "duracion_s": 0.4
-      },
-      "volumen": 0
+      }
     },
     {
-      "archivo": "material/full.mp4",
+      "archivo": "material/full-sin-eco.mp4",
       "in_s": 51.71,
       "out_s": 54.35,
       "zoom": {
@@ -55,8 +79,25 @@
       }
     },
     {
-      "archivo": "material/full.mp4",
+      "archivo": "material/full-sin-eco.mp4",
       "in_s": 54.75,
+      "out_s": 56.7,
+      "zoom": {
+        "tipo": "fijo",
+        "hacia": {
+          "x": 74,
+          "y": 40
+        },
+        "intensidad": 1.65
+      },
+      "transicion": {
+        "tipo": "fundido",
+        "duracion_s": 0.4
+      }
+    },
+    {
+      "archivo": "material/full-sin-eco.mp4",
+      "in_s": 57.33,
       "out_s": 63,
       "zoom": {
         "tipo": "out",
@@ -65,15 +106,11 @@
           "y": 40
         },
         "intensidad": 1.5
-      },
-      "transicion": {
-        "tipo": "fundido",
-        "duracion_s": 0.4
       }
     },
     {
-      "archivo": "material/full.mp4",
-      "in_s": 107,
+      "archivo": "material/full-sin-eco.mp4",
+      "in_s": 107.95,
       "out_s": 111.15,
       "zoom": {
         "tipo": "in",
@@ -89,9 +126,9 @@
       }
     },
     {
-      "archivo": "material/full.mp4",
+      "archivo": "material/full-sin-eco.mp4",
       "in_s": 117.45,
-      "out_s": 120.79,
+      "out_s": 119.2,
       "zoom": {
         "tipo": "fijo",
         "hacia": {
@@ -106,7 +143,20 @@
       }
     },
     {
-      "archivo": "material/full.mp4",
+      "archivo": "material/full-sin-eco.mp4",
+      "in_s": 119.4,
+      "out_s": 120.79,
+      "zoom": {
+        "tipo": "fijo",
+        "hacia": {
+          "x": 74,
+          "y": 40
+        },
+        "intensidad": 1.5
+      }
+    },
+    {
+      "archivo": "material/full-sin-eco.mp4",
       "in_s": 140.05,
       "out_s": 142.32,
       "zoom": {
@@ -123,9 +173,9 @@
       }
     },
     {
-      "archivo": "material/full.mp4",
+      "archivo": "material/full-sin-eco.mp4",
       "in_s": 143.33,
-      "out_s": 149.55,
+      "out_s": 145.66,
       "zoom": {
         "tipo": "fijo",
         "hacia": {
@@ -140,7 +190,20 @@
       }
     },
     {
-      "archivo": "material/full.mp4",
+      "archivo": "material/full-sin-eco.mp4",
+      "in_s": 146.66,
+      "out_s": 149.55,
+      "zoom": {
+        "tipo": "fijo",
+        "hacia": {
+          "x": 74,
+          "y": 40
+        },
+        "intensidad": 1.65
+      }
+    },
+    {
+      "archivo": "material/full-sin-eco.mp4",
       "in_s": 195.72,
       "out_s": 203.14,
       "zoom": {
@@ -157,9 +220,9 @@
       }
     },
     {
-      "archivo": "material/full.mp4",
+      "archivo": "material/full-sin-eco.mp4",
       "in_s": 220.5,
-      "out_s": 226.15,
+      "out_s": 221.36,
       "zoom": {
         "tipo": "fijo",
         "hacia": {
@@ -174,9 +237,22 @@
       }
     },
     {
-      "archivo": "material/toma-decision.mp4",
+      "archivo": "material/full-sin-eco.mp4",
+      "in_s": 221.76,
+      "out_s": 226.15,
+      "zoom": {
+        "tipo": "fijo",
+        "hacia": {
+          "x": 74,
+          "y": 40
+        },
+        "intensidad": 1.5
+      }
+    },
+    {
+      "archivo": "material/toma-decision-sin-eco.mp4",
       "in_s": 0.5,
-      "out_s": 7.96,
+      "out_s": 4.06,
       "zoom": {
         "tipo": "out",
         "hacia": {
@@ -191,7 +267,20 @@
       }
     },
     {
-      "archivo": "material/full.mp4",
+      "archivo": "material/toma-decision-sin-eco.mp4",
+      "in_s": 5.5,
+      "out_s": 7.5,
+      "zoom": {
+        "tipo": "fijo",
+        "hacia": {
+          "x": 74,
+          "y": 40
+        },
+        "intensidad": 1.65
+      }
+    },
+    {
+      "archivo": "material/full-sin-eco.mp4",
       "in_s": 250.44,
       "out_s": 252.34,
       "zoom": {
@@ -208,7 +297,7 @@
       }
     },
     {
-      "archivo": "material/full.mp4",
+      "archivo": "material/full-sin-eco.mp4",
       "in_s": 310.51,
       "out_s": 312.58,
       "zoom": {
@@ -225,7 +314,7 @@
       }
     },
     {
-      "archivo": "material/full.mp4",
+      "archivo": "material/full-sin-eco.mp4",
       "in_s": 319.29,
       "out_s": 321.87,
       "zoom": {
@@ -242,7 +331,7 @@
       }
     },
     {
-      "archivo": "material/full.mp4",
+      "archivo": "material/full-sin-eco.mp4",
       "in_s": 325.35,
       "out_s": 328.03,
       "zoom": {
@@ -259,7 +348,7 @@
       }
     },
     {
-      "archivo": "material/full.mp4",
+      "archivo": "material/full-sin-eco.mp4",
       "in_s": 328.68,
       "out_s": 331.13,
       "zoom": {
@@ -276,9 +365,9 @@
       }
     },
     {
-      "archivo": "material/full.mp4",
+      "archivo": "material/full-sin-eco.mp4",
       "in_s": 386.35,
-      "out_s": 393.1,
+      "out_s": 391.2,
       "zoom": {
         "tipo": "in",
         "hacia": {
@@ -293,7 +382,20 @@
       }
     },
     {
-      "archivo": "material/full.mp4",
+      "archivo": "material/full-sin-eco.mp4",
+      "in_s": 391.86,
+      "out_s": 393.1,
+      "zoom": {
+        "tipo": "fijo",
+        "hacia": {
+          "x": 33,
+          "y": 40
+        },
+        "intensidad": 1.65
+      }
+    },
+    {
+      "archivo": "material/full-sin-eco.mp4",
       "in_s": 422.85,
       "out_s": 426.64,
       "zoom": {
@@ -326,35 +428,14 @@
         "tipo": "fundido",
         "duracion_s": 0.5
       }
-    },
-    {
-      "archivo": "material/logo-animado-9x16.mp4",
-      "in_s": 0,
-      "out_s": 4.8,
-      "transicion": {
-        "tipo": "fundido",
-        "duracion_s": 0.5
-      }
     }
   ],
   "pistas": [
     {
-      "archivo": "material/gancho-megafono.wav",
-      "in_s": 0,
-      "out_s": 11.48,
-      "en_s": 0,
-      "limpiar": false,
-      "fundido_s": [
-        0.02,
-        0.3
-      ],
-      "ganancia_db": 8
-    },
-    {
-      "archivo": "material/full.mp4",
+      "archivo": "material/full-sin-eco.mp4",
       "in_s": 426.64,
       "out_s": 431.65,
-      "en_s": 80.6,
+      "en_s": 73.18,
       "limpiar": false,
       "ganancia_db": 0,
       "fundido_s": 0.02
@@ -364,11 +445,11 @@
     {
       "archivo": "material/vineta.png",
       "en_s": 0,
-      "duracion_s": 85.61
+      "duracion_s": 78.19
     },
     {
       "archivo": "material/banda-apoyo.png",
-      "en_s": 80.9,
+      "en_s": 73.48,
       "duracion_s": 4.75,
       "fundido_s": 0.4
     }
@@ -380,7 +461,7 @@
   },
   "destellos": [
     {
-      "en_s": 10.979999999999961,
+      "en_s": 9.3,
       "duracion_s": 0.3,
       "color": "white",
       "intensidad": 0.55
@@ -393,24 +474,25 @@
     "frases": [
       {
         "texto": "el médico / me dijo",
-        "palabras": 6,
+        "palabras": 4,
         "y": 56
       },
       {
         "texto": "que no había / nada que hacer",
-        "palabras": 9,
+        "palabras": 7,
         "y": 56
       },
       {
         "texto": "que era solamente / _tres meses_ / de vida",
         "palabras": 7,
-        "y": 56
+        "y": 56,
+        "hasta_s": 7.02
       },
       {
-        "texto": "entonces nos duró / *dos años*",
-        "palabras": 5,
+        "texto": "nos duró / *dos años*",
+        "palabras": 4,
         "y": 60,
-        "hasta_s": 7.95
+        "hasta_s": 9.26
       },
       {
         "texto": "¿y qué era lo que / él hacía",
@@ -421,7 +503,7 @@
         "texto": "cuando llegabas / a casa?",
         "palabras": 4,
         "y": 60,
-        "hasta_s": 13.58
+        "hasta_s": 11.9
       },
       {
         "texto": "cuando llegaba, / sabes que",
@@ -430,7 +512,7 @@
       },
       {
         "texto": "siempre que / escuchaba el _timbre_",
-        "palabras": 6,
+        "palabras": 5,
         "y": 56
       },
       {
@@ -442,21 +524,21 @@
         "texto": "él ya estaba / en la _puerta_",
         "palabras": 6,
         "y": 56,
-        "hasta_s": 21.83
+        "hasta_s": 19.52
       },
       {
-        "texto": "cuando nosotros / le hablábamos",
-        "palabras": 5,
+        "texto": "nosotros / le hablábamos",
+        "palabras": 2,
         "y": 56
       },
       {
         "texto": "él movía / sus _cejas_",
         "palabras": 4,
         "y": 56,
-        "hasta_s": 25.98
+        "hasta_s": 22.72
       },
       {
-        "texto": "y era como",
+        "texto": "era como",
         "palabras": 2,
         "y": 60
       },
@@ -466,8 +548,8 @@
         "y": 60
       },
       {
-        "texto": "o sea, ¿cómo me / *entiendes?*",
-        "palabras": 5,
+        "texto": "¿cómo me / *entiendes?*",
+        "palabras": 3,
         "y": 60
       },
       {
@@ -479,7 +561,7 @@
         "texto": "en tu día a día?",
         "palabras": 5,
         "y": 60,
-        "hasta_s": 31.59
+        "hasta_s": 28.13
       },
       {
         "texto": "creo que escuchar / sus _paticas_",
@@ -488,41 +570,41 @@
       },
       {
         "texto": "cuando se está / corriendo / de un lado a otro",
-        "palabras": 8,
+        "palabras": 9,
         "y": 60
       },
       {
         "texto": "en el apartamento",
         "palabras": 3,
         "y": 60,
-        "hasta_s": 37.81
+        "hasta_s": 33.35
       },
       {
         "texto": "estábamos solos",
-        "palabras": 3,
+        "palabras": 2,
         "y": 56
       },
       {
         "texto": "y él se acercó / a mí",
-        "palabras": 5,
+        "palabras": 6,
         "y": 56
       },
       {
         "texto": "y fue como algo / muy *íntimo*",
         "palabras": 6,
         "y": 56,
-        "hasta_s": 45.23
+        "hasta_s": 40.77
       },
       {
-        "texto": "ya no, no se volvió / a _parar_",
-        "palabras": 7,
+        "texto": "cuando él ya no / se volvió a _parar_",
+        "palabras": 8,
         "y": 60
       },
       {
         "texto": "yo ya *sabía*",
         "palabras": 3,
         "y": 60,
-        "hasta_s": 50.88
+        "hasta_s": 46.02
       },
       {
         "texto": "ya era / el _momento_",
@@ -536,21 +618,21 @@
       },
       {
         "texto": "por todos / y por ambos",
-        "palabras": 7,
+        "palabras": 5,
         "y": 56,
-        "hasta_s": 58.34
+        "hasta_s": 51.58
       },
       {
         "texto": "y su _mirada_ / lo decía",
         "palabras": 5,
         "y": 60,
-        "hasta_s": 60.24
+        "hasta_s": 53.48
       },
       {
         "texto": "es un *acto de amor* / lo que hacemos",
         "palabras": 8,
         "y": 60,
-        "hasta_s": 62.31
+        "hasta_s": 55.55
       },
       {
         "texto": "duele / _muy profundo_",
@@ -561,13 +643,13 @@
         "texto": "¿qué sentiste / cuando llegaste / aquí ese día?",
         "palabras": 7,
         "y": 60,
-        "hasta_s": 67.57
+        "hasta_s": 60.81
       },
       {
         "texto": "que le estaba dando / la despedida / que _merecía_",
         "palabras": 8,
         "y": 60,
-        "hasta_s": 70.02
+        "hasta_s": 63.26
       },
       {
         "texto": "y que Sam / se sintió _acompañado_",
@@ -586,9 +668,9 @@
       },
       {
         "texto": "y se sintió / *tan amado*",
-        "palabras": 6,
+        "palabras": 5,
         "y": 56,
-        "hasta_s": 76.77
+        "hasta_s": 69.35
       },
       {
         "texto": "Sam era / la razón",
@@ -597,7 +679,7 @@
       },
       {
         "texto": "porque nosotros / estuvimos *juntos*",
-        "palabras": 4,
+        "palabras": 5,
         "y": 56
       },
       {
@@ -609,7 +691,7 @@
         "texto": "para su *despedida*",
         "palabras": 3,
         "y": 56,
-        "hasta_s": 85.51
+        "hasta_s": 78.09
       }
     ],
     "cursiva_oro": true,
@@ -626,44 +708,34 @@
       "volumen": 0.55
     },
     {
-      "archivo": "material/sfx/megafono.wav",
-      "en_s": 0.05,
-      "volumen": 0.3
-    },
-    {
       "archivo": "material/sfx/subida.wav",
-      "en_s": 9.38,
+      "en_s": 7.7,
       "volumen": 0.35
     },
     {
       "archivo": "material/sfx/brillo.wav",
-      "en_s": 10.98,
+      "en_s": 9.3,
       "volumen": 0.35
     },
     {
       "archivo": "material/sfx/soplo.wav",
-      "en_s": 37.4,
+      "en_s": 32.94,
       "volumen": 0.3
     },
     {
       "archivo": "material/sfx/soplo.wav",
-      "en_s": 59.83,
+      "en_s": 51.17,
       "volumen": 0.3
     },
     {
       "archivo": "material/sfx/soplo.wav",
-      "en_s": 76.36,
+      "en_s": 67.7,
       "volumen": 0.3
     },
     {
       "archivo": "material/sfx/soplo.wav",
-      "en_s": 80.15,
+      "en_s": 72.73,
       "volumen": 0.3
-    },
-    {
-      "archivo": "material/sfx/brillo.wav",
-      "en_s": 85.81,
-      "volumen": 0.4
     }
   ]
 }

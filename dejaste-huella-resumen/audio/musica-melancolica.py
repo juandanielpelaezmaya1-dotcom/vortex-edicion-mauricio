@@ -35,16 +35,26 @@ T = float(INI[-1]) + 0.1
 N = int(T * SR)
 rng = np.random.default_rng(31)
 
-HISTORIA = float(INI[2])  # el gancho son los clips 1-2
-MELODIA_DESDE = float(INI[8])  # clip 9: "estabamos solos"
-SUBEN = float(INI[12])  # clip 13: "es un acto de amor"
-APOYO = float(INI[-2]) if M["clips"][-2].get("volumen") == 0 else None
-LOGO = float(INI[len(DUR) - 1])  # entra el logo (ultimo clip)
+# Las tomas se ubican por su material, no por su numero (el borrador 7 partio varias).
+def ini_de(cond):
+    return float(INI[next(i for i, c in enumerate(M["clips"]) if cond(c))])
+
+
+HISTORIA = ini_de(lambda c: "gancho" not in c["archivo"])  # el gancho: las tomas en gris
+MELODIA_DESDE = ini_de(lambda c: c.get("in_s") == 195.72)  # "estabamos solos"
+SUBEN = ini_de(lambda c: c.get("in_s") == 310.51)  # "es un acto de amor"
+HAY_LOGO = "logo" in M["clips"][-1]["archivo"]
+VOZ = M["clips"][:-1] if HAY_LOGO else M["clips"]
+APOYO = float(INI[len(VOZ) - 1]) if VOZ[-1].get("volumen") == 0 else None
+LOGO = float(INI[len(DUR) - 1]) if HAY_LOGO else None
 
 BPM = 68.0
 PULSO = 60.0 / BPM
 COMPAS = 4 * PULSO
 T0 = HISTORIA - 3 * COMPAS  # tres compases de gancho; el 4 cae en el paso a color
+if LOGO is None:
+    # Sin logo (borrador 7): el cierre en La menor es el ultimo compas que alcanza a sonar 1,5 s
+    LOGO = HISTORIA + np.floor((T - 1.5 - HISTORIA) / COMPAS) * COMPAS
 
 
 def ff(*args):
@@ -150,7 +160,7 @@ ocho = PULSO / 2
 # Gancho: bordon de La (A1 + E2 en cuerdas oscuras) y notas sueltas de piano con mucha sala
 poner(pads, cuerdas([33, 40, 45], HISTORIA + 1.5, ataque=2.0, brillo=700), 0.0, vol=1.4)
 for k, (cuando, m) in enumerate([(0.0, 69), (1.5, 76), (3.4, 72), (5.0, 71), (6.9, 69), (8.6, 64), (9.8, 72)]):
-    poner(pianos, piano(m, 3.5), T0 + cuando * PULSO * 1.0 + 0.4, pan=-0.2 + 0.1 * (k % 4), vol=0.5)
+    poner(pianos, piano(m, 3.5), 0.4 + cuando * PULSO * (HISTORIA - 1.0) / (9.8 * PULSO), pan=-0.2 + 0.1 * (k % 4), vol=0.5)
 
 c = 0
 while True:
@@ -196,7 +206,7 @@ mezcla = mezcla / (np.abs(mezcla).max() + 1e-9) * 0.7 * 10 ** ((-16 - lufs(tmp))
 t = np.arange(N) / SR
 db = np.where(t < HISTORIA, -7.0, -10.0)
 db = np.where(t < 0.3, db - 25 * (0.3 - t) / 0.3, db)
-sube = np.clip((t - (LOGO + 0.1)) / 0.8, 0, 1)
+sube = np.clip((t - (LOGO + 0.1)) / 0.8, 0, 1) * HAY_LOGO
 db = db * (1 - sube) - 2.0 * sube
 db -= np.clip((t - (T - 1.6)) / 1.5, 0, 1) * 30
 
@@ -213,7 +223,7 @@ def env_de(archivo, a, b):
 
 
 v = np.zeros(int(T * 1000) + 1)
-for i, cl in enumerate(M["clips"][:-1]):
+for i, cl in enumerate(VOZ):
     ini, d = float(INI[i]), DUR[i]
     if cl.get("volumen") == 0:
         p = next((p for p in M.get("pistas", []) if p["en_s"] - 0.05 <= ini < p["en_s"] + p["out_s"] - p["in_s"]), None)
