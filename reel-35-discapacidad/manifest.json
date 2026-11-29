@@ -1,0 +1,292 @@
+{
+  "slug": "reel-35-discapacidad",
+  "fps": 59.94,
+  "formatos": [
+    "9x16"
+  ],
+  "_nota": "Reel 35 ya montado por Mauricio (Descargas). Subtitulos, efectos de sonido y titulo de cierre.",
+  "clips": [
+    {
+      "archivo": "material/reel35.mp4",
+      "in_s": 0,
+      "out_s": 65.4
+    }
+  ],
+  "progreso": false,
+  "subtitulos": {
+    "activo": true,
+    "estilo": "editorial",
+    "marca": "secretaria-salud",
+    "sombra": true,
+    "pos": {
+      "y": 58
+    },
+    "frases": [
+      {
+        "texto": "¿y si por un momento"
+      },
+      {
+        "texto": "dejáramos de mirar / las *diferencias*"
+      },
+      {
+        "texto": "y empezáramos / a reconocer"
+      },
+      {
+        "texto": "a las *personas*?"
+      },
+      {
+        "texto": "la discapacidad / no está por encima"
+      },
+      {
+        "texto": "de las *capacidades*"
+      },
+      {
+        "texto": "los sueños ni / los proyectos de vida"
+      },
+      {
+        "texto": "de *nadie*",
+        "hasta_s": 11.05
+      },
+      {
+        "texto": "toda persona tiene / una *historia*"
+      },
+      {
+        "texto": "una voz y una / manera de vivir"
+      },
+      {
+        "texto": "todas merecen / ser *escuchadas*"
+      },
+      {
+        "texto": "respetadas / y *reconocidas*",
+        "hasta_s": 18.13
+      },
+      {
+        "texto": "como sociedad / todavía tenemos"
+      },
+      {
+        "texto": "*barreras* / por derribar"
+      },
+      {
+        "texto": "aquellas que / *discriminan*"
+      },
+      {
+        "texto": "dificultan el acceso / a los servicios"
+      },
+      {
+        "texto": "y limitan la / *participación*",
+        "hasta_s": 26.95
+      },
+      {
+        "texto": "desde Poblaciones / Especiales"
+      },
+      {
+        "texto": "de la Secretaría / de Salud"
+      },
+      {
+        "texto": "reconocemos que / la *inclusión*"
+      },
+      {
+        "texto": "va más allá / de un discurso",
+        "hasta_s": 32.89
+      },
+      {
+        "texto": "implica garantizar / *derechos*"
+      },
+      {
+        "texto": "promover una / *atención digna*"
+      },
+      {
+        "texto": "y construir espacios"
+      },
+      {
+        "texto": "donde todas / las personas"
+      },
+      {
+        "texto": "tengan las mismas / *oportunidades*",
+        "hasta_s": 40.13
+      },
+      {
+        "texto": "porque una sociedad"
+      },
+      {
+        "texto": "verdaderamente / *incluyente*"
+      },
+      {
+        "texto": "no es aquella que"
+      },
+      {
+        "texto": "simplemente reconoce / las diferencias"
+      },
+      {
+        "texto": "es aquella que / las acepta"
+      },
+      {
+        "texto": "las garantiza / y promueve"
+      },
+      {
+        "texto": "que *nadie* / quede atrás",
+        "hasta_s": 51.26
+      },
+      {
+        "texto": "este 3 de diciembre",
+        "y": 72
+      },
+      {
+        "texto": "hagamos de la / *inclusión*",
+        "y": 70
+      },
+      {
+        "texto": "un *compromiso* / de todos",
+        "y": 70
+      }
+    ],
+    "cursiva_oro": true
+  },
+  "efectos": [
+    {
+      "archivo": "material/sfx/pop.wav",
+      "en_s": 2.9,
+      "volumen": 0.45
+    },
+    {
+      "archivo": "material/sfx/whoosh.wav",
+      "en_s": 4.83,
+      "volumen": 0.4
+    },
+    {
+      "archivo": "material/sfx/pop.wav",
+      "en_s": 5.18,
+      "volumen": 0.45
+    },
+    {
+      "archivo": "material/sfx/pop.wav",
+      "en_s": 8.22,
+      "volumen": 0.45
+    },
+    {
+      "archivo": "material/sfx/pop.wav",
+      "en_s": 10.72,
+      "volumen": 0.45
+    },
+    {
+      "archivo": "material/sfx/whoosh.wav",
+      "en_s": 10.88,
+      "volumen": 0.4
+    },
+    {
+      "archivo": "material/sfx/pop.wav",
+      "en_s": 13.12,
+      "volumen": 0.45
+    },
+    {
+      "archivo": "material/sfx/pop.wav",
+      "en_s": 16.4,
+      "volumen": 0.45
+    },
+    {
+      "archivo": "material/sfx/pop.wav",
+      "en_s": 17.9,
+      "volumen": 0.45
+    },
+    {
+      "archivo": "material/sfx/whoosh.wav",
+      "en_s": 17.96,
+      "volumen": 0.4
+    },
+    {
+      "archivo": "material/sfx/pop.wav",
+      "en_s": 20.42,
+      "volumen": 0.45
+    },
+    {
+      "archivo": "material/sfx/pop.wav",
+      "en_s": 22.8,
+      "volumen": 0.45
+    },
+    {
+      "archivo": "material/sfx/pop.wav",
+      "en_s": 26.42,
+      "volumen": 0.45
+    },
+    {
+      "archivo": "material/sfx/whoosh.wav",
+      "en_s": 26.78,
+      "volumen": 0.4
+    },
+    {
+      "archivo": "material/sfx/pop.wav",
+      "en_s": 30.76,
+      "volumen": 0.45
+    },
+    {
+      "archivo": "material/sfx/whoosh.wav",
+      "en_s": 32.72,
+      "volumen": 0.4
+    },
+    {
+      "archivo": "material/sfx/pop.wav",
+      "en_s": 34.42,
+      "volumen": 0.45
+    },
+    {
+      "archivo": "material/sfx/pop.wav",
+      "en_s": 35.6,
+      "volumen": 0.45
+    },
+    {
+      "archivo": "material/sfx/pop.wav",
+      "en_s": 39.48,
+      "volumen": 0.45
+    },
+    {
+      "archivo": "material/sfx/whoosh.wav",
+      "en_s": 39.96,
+      "volumen": 0.4
+    },
+    {
+      "archivo": "material/sfx/pop.wav",
+      "en_s": 42.5,
+      "volumen": 0.45
+    },
+    {
+      "archivo": "material/sfx/pop.wav",
+      "en_s": 50.06,
+      "volumen": 0.45
+    },
+    {
+      "archivo": "material/sfx/whoosh.wav",
+      "en_s": 51.09,
+      "volumen": 0.4
+    },
+    {
+      "archivo": "material/sfx/brillo.wav",
+      "en_s": 51.45,
+      "volumen": 0.55
+    },
+    {
+      "archivo": "material/sfx/pop.wav",
+      "en_s": 54.44,
+      "volumen": 0.45
+    },
+    {
+      "archivo": "material/sfx/pop.wav",
+      "en_s": 55.4,
+      "volumen": 0.45
+    }
+  ],
+  "textos": [
+    {
+      "texto": "Día internacional / de las *personas* / con *discapacidad*",
+      "estilo": "editorial",
+      "marca": "secretaria-salud",
+      "cursiva_oro": true,
+      "sombra": true,
+      "desde_s": 51.45,
+      "hasta_s": 58.38,
+      "pos": {
+        "y": 49
+      },
+      "escala": 1.45
+    }
+  ]
+}
