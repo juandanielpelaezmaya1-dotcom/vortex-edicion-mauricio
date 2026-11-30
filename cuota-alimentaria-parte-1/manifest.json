@@ -34,7 +34,7 @@
      "x": 60,
      "y": 37
     },
-    "intensidad": 1.16
+    "intensidad": 1.22
    },
    "_dice": "Las cuotas alimentarias nacen desde el momento en que se fijan,",
    "transicion": {
@@ -45,7 +45,7 @@
   {
    "archivo": "material/C20261124_5779.MP4",
    "in_s": 6.14,
-   "out_s": 13.81,
+   "out_s": 11.81,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "out",
@@ -55,7 +55,7 @@
     },
     "intensidad": 1.1
    },
-   "_dice": "no en el momento en que el padre o madre o el responsable de una menor de edad",
+   "_dice": "no en el momento en que el padre o madre o el responsable de una menor de edad, de un discapaz, de una persona de la tercera edad, no ha cumplido con sus deberes.",
    "transicion": {
     "tipo": "desenfoque",
     "duracion_s": 0.13
@@ -63,8 +63,8 @@
   },
   {
    "archivo": "material/C20261124_5779.MP4",
-   "in_s": 18.04,
-   "out_s": 21.62,
+   "in_s": 11.81,
+   "out_s": 18.07,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "fijo",
@@ -72,9 +72,39 @@
      "x": 60,
      "y": 37
     },
-    "intensidad": 1.26
+    "intensidad": 1.16
    },
-   "_dice": "no ha cumplido con sus deberes.",
+   "_dice": "(sigue b2, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5779.MP4",
+   "in_s": 18.07,
+   "out_s": 21.62,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "in",
+    "hacia": {
+     "x": 60,
+     "y": 37
+    },
+    "intensidad": 1.08
+   },
+   "_dice": "(sigue b2, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5780.MP4",
+   "in_s": 71.38,
+   "out_s": 73.85,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "fijo",
+    "hacia": {
+     "x": 48,
+     "y": 40
+    },
+    "intensidad": 1.28
+   },
+   "_dice": "La inasistencia alimentaria nace una vez se ha configurado la obligación alimentaria en un elemento jurídico, que sea una conciliación o que sea una sentencia, un acuerdo previo que establezca esta deuda alimentaria. No nace únicamente con el vínculo.",
    "transicion": {
     "tipo": "desenfoque",
     "duracion_s": 0.13
@@ -82,8 +112,8 @@
   },
   {
    "archivo": "material/C20261124_5780.MP4",
-   "in_s": 86.46,
-   "out_s": 89.69,
+   "in_s": 73.85,
+   "out_s": 80.75,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "in",
@@ -93,7 +123,52 @@
     },
     "intensidad": 1.12
    },
-   "_dice": "No nace únicamente con el vínculo.",
+   "_dice": "(sigue d, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5780.MP4",
+   "in_s": 80.75,
+   "out_s": 86.6,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "fijo",
+    "hacia": {
+     "x": 48,
+     "y": 40
+    },
+    "intensidad": 1.22
+   },
+   "_dice": "(sigue d, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5780.MP4",
+   "in_s": 86.6,
+   "out_s": 89.69,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "out",
+    "hacia": {
+     "x": 48,
+     "y": 40
+    },
+    "intensidad": 1.1
+   },
+   "_dice": "(sigue d, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5779.MP4",
+   "in_s": 21.54,
+   "out_s": 26.98,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "fijo",
+    "hacia": {
+     "x": 60,
+     "y": 37
+    },
+    "intensidad": 1.16
+   },
+   "_dice": "Es muy importante que iniciemos con la fijación de la cuota alimentaria, porque con esto nace el derecho para que posteriormente se pueda exigir.",
    "transicion": {
     "tipo": "desenfoque",
     "duracion_s": 0.13
@@ -101,8 +176,76 @@
   },
   {
    "archivo": "material/C20261124_5779.MP4",
-   "in_s": 21.54,
+   "in_s": 26.98,
    "out_s": 32.18,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "in",
+    "hacia": {
+     "x": 60,
+     "y": 37
+    },
+    "intensidad": 1.08
+   },
+   "_dice": "(sigue f, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5781.MP4",
+   "in_s": 26.12,
+   "out_s": 30.7,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "fijo",
+    "hacia": {
+     "x": 50,
+     "y": 37
+    },
+    "intensidad": 1.28
+   },
+   "_dice": "Ya cuando se adquiere esa responsabilidad y esa obligación de deber alimentos, realmente surgen responsabilidades.",
+   "transicion": {
+    "tipo": "desenfoque",
+    "duracion_s": 0.13
+   }
+  },
+  {
+   "archivo": "material/C20261124_5781.MP4",
+   "in_s": 30.7,
+   "out_s": 35.16,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "in",
+    "hacia": {
+     "x": 50,
+     "y": 37
+    },
+    "intensidad": 1.12
+   },
+   "_dice": "(sigue e, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5779.MP4",
+   "in_s": 56.09,
+   "out_s": 63.54,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "fijo",
+    "hacia": {
+     "x": 60,
+     "y": 37
+    },
+    "intensidad": 1.22
+   },
+   "_dice": "Ponemos por ejemplo a una madre que tenga a su hijo menor de edad con la necesidad de una cuota alimentaria y el padre sea el que no responde.",
+   "transicion": {
+    "tipo": "desenfoque",
+    "duracion_s": 0.13
+   }
+  },
+  {
+   "archivo": "material/C20261124_5779.MP4",
+   "in_s": 63.54,
+   "out_s": 67.83,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "out",
@@ -112,35 +255,12 @@
     },
     "intensidad": 1.1
    },
-   "_dice": "Es muy importante que iniciemos con la fijación de la cuota alimentaria, porque con esto nace el derecho para que posteriormente se pueda exigir.",
-   "transicion": {
-    "tipo": "desenfoque",
-    "duracion_s": 0.13
-   }
-  },
-  {
-   "archivo": "material/C20261124_5781.MP4",
-   "in_s": 26.12,
-   "out_s": 35.16,
-   "velocidad": 1.1,
-   "zoom": {
-    "tipo": "in",
-    "hacia": {
-     "x": 50,
-     "y": 37
-    },
-    "intensidad": 1.1
-   },
-   "_dice": "Ya cuando se adquiere esa responsabilidad y esa obligación de deber alimentos, realmente surgen responsabilidades.",
-   "transicion": {
-    "tipo": "desenfoque",
-    "duracion_s": 0.13
-   }
+   "_dice": "(sigue ej, corte interno)"
   },
   {
    "archivo": "material/C20261124_5779.MP4",
    "in_s": 67.83,
-   "out_s": 75.7,
+   "out_s": 69.3,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "fijo",
@@ -158,8 +278,8 @@
   },
   {
    "archivo": "material/C20261124_5779.MP4",
-   "in_s": 89.34,
-   "out_s": 93.84,
+   "in_s": 69.3,
+   "out_s": 75.7,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "in",
@@ -169,7 +289,22 @@
     },
     "intensidad": 1.08
    },
-   "_dice": "o podemos acudir al Instituto Colombiano de Bienestar Familiar.",
+   "_dice": "(sigue g, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5779.MP4",
+   "in_s": 77.91,
+   "out_s": 82.32,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "fijo",
+    "hacia": {
+     "x": 60,
+     "y": 37
+    },
+    "intensidad": 1.28
+   },
+   "_dice": "Acudimos a centros de conciliación privados o públicos,",
    "transicion": {
     "tipo": "desenfoque",
     "duracion_s": 0.13
@@ -177,8 +312,27 @@
   },
   {
    "archivo": "material/C20261124_5779.MP4",
-   "in_s": 197.05,
-   "out_s": 204.51,
+   "in_s": 89.34,
+   "out_s": 94.52,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "in",
+    "hacia": {
+     "x": 60,
+     "y": 37
+    },
+    "intensidad": 1.12
+   },
+   "_dice": "o podemos acudir al Instituto Colombiano de Bienestar Familiar para poder llegar a ese evento que es una audiencia donde se podrá fijar una cuota alimentaria.",
+   "transicion": {
+    "tipo": "desenfoque",
+    "duracion_s": 0.13
+   }
+  },
+  {
+   "archivo": "material/C20261124_5779.MP4",
+   "in_s": 94.52,
+   "out_s": 101.77,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "fijo",
@@ -188,6 +342,21 @@
     },
     "intensidad": 1.22
    },
+   "_dice": "(sigue h2, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5779.MP4",
+   "in_s": 197.05,
+   "out_s": 202.12,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "out",
+    "hacia": {
+     "x": 60,
+     "y": 37
+    },
+    "intensidad": 1.1
+   },
    "_dice": "Si ya tenemos fijada una cuota alimentaria, la parte obligada no cumple...",
    "transicion": {
     "tipo": "desenfoque",
@@ -195,17 +364,32 @@
    }
   },
   {
+   "archivo": "material/C20261124_5779.MP4",
+   "in_s": 202.12,
+   "out_s": 204.51,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "fijo",
+    "hacia": {
+     "x": 60,
+     "y": 37
+    },
+    "intensidad": 1.16
+   },
+   "_dice": "(sigue i, corte interno)"
+  },
+  {
    "archivo": "material/C20261124_5781.MP4",
    "in_s": 41.26,
    "out_s": 43.66,
    "velocidad": 1.1,
    "zoom": {
-    "tipo": "fijo",
+    "tipo": "in",
     "hacia": {
      "x": 50,
      "y": 37
     },
-    "intensidad": 1.2
+    "intensidad": 1.08
    },
    "_dice": "ahí es donde entramos a hablar de embargos",
    "transicion": {
@@ -215,7 +399,26 @@
   },
   {
    "archivo": "material/C20261124_5779.MP4",
-   "in_s": 262.78,
+   "in_s": 257.8,
+   "out_s": 262.94,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "fijo",
+    "hacia": {
+     "x": 60,
+     "y": 37
+    },
+    "intensidad": 1.28
+   },
+   "_dice": "Si no se puede acceder en la parte civil al pago de la cuota alimentaria, tenemos una consecuencia ya no sólo civil, sino penal.",
+   "transicion": {
+    "tipo": "desenfoque",
+    "duracion_s": 0.13
+   }
+  },
+  {
+   "archivo": "material/C20261124_5779.MP4",
+   "in_s": 262.94,
    "out_s": 267.94,
    "velocidad": 1.1,
    "zoom": {
@@ -224,13 +427,9 @@
      "x": 60,
      "y": 37
     },
-    "intensidad": 1.16
+    "intensidad": 1.12
    },
-   "_dice": "tenemos una consecuencia ya no sólo civil, sino penal.",
-   "transicion": {
-    "tipo": "desenfoque",
-    "duracion_s": 0.13
-   }
+   "_dice": "(sigue j, corte interno)"
   },
   {
    "archivo": "material/C20261124_5779.MP4",
@@ -257,17 +456,17 @@
  "efectos": [
   {
    "archivo": "audio/whoosh.wav",
-   "en_s": 40.96,
+   "en_s": 58.51,
    "volumen": 0.35
   },
   {
    "archivo": "audio/whoosh.wav",
-   "en_s": 52.2,
+   "en_s": 91.64,
    "volumen": 0.35
   },
   {
    "archivo": "audio/whoosh-largo.wav",
-   "en_s": 65.9,
+   "en_s": 109.84,
    "volumen": 0.4
   }
  ],
@@ -315,19 +514,57 @@
     "y": 73
    },
    {
-    "texto": "o el responsable / de un menor / de edad",
-    "y": 73,
-    "hasta_s": 17.07
+    "texto": "o el responsable / de un menor / de edad,",
+    "y": 73
+   },
+   {
+    "texto": "de un discapaz,",
+    "y": 73
+   },
+   {
+    "texto": "de una persona / de la _tercera edad,_",
+    "palabras": 6,
+    "y": 73
    },
    {
     "texto": "no ha cumplido / con sus deberes.",
+    "palabras": 6,
     "y": 73,
-    "hasta_s": 20.34
+    "hasta_s": 24.17
+   },
+   {
+    "texto": "La _inasistencia_ / alimentaria / nace",
+    "palabras": 5,
+    "y": 74
+   },
+   {
+    "texto": "una vez se ha / configurado / la obligación",
+    "y": 74
+   },
+   {
+    "texto": "alimentaria / en un elemento / jurídico",
+    "y": 74
+   },
+   {
+    "texto": "que sea una / _conciliación_",
+    "y": 74
+   },
+   {
+    "texto": "o que sea / una _sentencia,_",
+    "y": 74
+   },
+   {
+    "texto": "un acuerdo previo / que establezca",
+    "y": 74
+   },
+   {
+    "texto": "esta deuda / alimentaria.",
+    "y": 74
    },
    {
     "texto": "No nace / _únicamente_ / con el vínculo.",
     "y": 74,
-    "hasta_s": 23.27
+    "hasta_s": 40.79
    },
    {
     "texto": "Es muy / importante / que iniciemos",
@@ -344,7 +581,7 @@
    {
     "texto": "para que / posteriormente / se pueda exigir.",
     "y": 73,
-    "hasta_s": 32.95
+    "hasta_s": 50.47
    },
    {
     "texto": "Ya cuando se adquiere / esa responsabilidad",
@@ -357,7 +594,26 @@
    {
     "texto": "realmente surgen / _responsabilidades._",
     "y": 20,
-    "hasta_s": 41.16
+    "hasta_s": 58.71
+   },
+   {
+    "texto": "Ponemos por ejemplo / a una madre",
+    "palabras": 7,
+    "y": 73
+   },
+   {
+    "texto": "que tenga / a su hijo / menor de edad",
+    "palabras": 7,
+    "y": 73
+   },
+   {
+    "texto": "con la necesidad / de una cuota / alimentaria",
+    "y": 73
+   },
+   {
+    "texto": "y el padre / sea el que / *no responde.*",
+    "y": 73,
+    "hasta_s": 69.39
    },
    {
     "texto": "¿Qué va a hacer / esta madre?",
@@ -374,16 +630,37 @@
    {
     "texto": "para fijar / esta cuota / alimentaria.",
     "y": 73,
-    "hasta_s": 48.3
+    "hasta_s": 76.53
    },
    {
-    "texto": "O podemos / acudir al / Instituto",
+    "texto": "Acudimos a centros / de conciliación",
     "y": 73
    },
    {
-    "texto": "Colombiano / de Bienestar / Familiar.",
+    "texto": "privados / o públicos,",
     "y": 73,
-    "hasta_s": 52.4
+    "hasta_s": 80.53
+   },
+   {
+    "texto": "o podemos / acudir al / Instituto",
+    "y": 73
+   },
+   {
+    "texto": "Colombiano / de Bienestar / Familiar",
+    "y": 73
+   },
+   {
+    "texto": "para poder llegar / a ese evento",
+    "y": 73
+   },
+   {
+    "texto": "que es una / _audiencia_",
+    "y": 73
+   },
+   {
+    "texto": "donde se podrá fijar / una cuota alimentaria.",
+    "y": 73,
+    "hasta_s": 91.84
    },
    {
     "texto": "Si ya tenemos / fijada una cuota / alimentaria,",
@@ -392,23 +669,32 @@
    {
     "texto": "la parte / obligada / *no cumple...*",
     "y": 73,
-    "hasta_s": 59.18
+    "hasta_s": 98.62
    },
    {
     "texto": "ahí es donde entramos / a hablar de _embargos_",
     "palabras": 9,
     "y": 20,
-    "hasta_s": 61.34
+    "hasta_s": 100.78
+   },
+   {
+    "texto": "Si no se puede / acceder en la / parte civil",
+    "palabras": 10,
+    "y": 73
+   },
+   {
+    "texto": "al pago / de la cuota / alimentaria,",
+    "y": 73
    },
    {
     "texto": "tenemos una / consecuencia",
-    "palabras": 4,
     "y": 73
    },
    {
     "texto": "ya no solo civil, / sino *penal.*",
+    "palabras": 7,
     "y": 73,
-    "hasta_s": 66.05
+    "hasta_s": 109.99
    }
   ]
  },
@@ -417,13 +703,13 @@
   "vinetas": [],
   "luces": [
    {
-    "en_s": 41.21,
+    "en_s": 58.76,
     "duracion_s": 0.85,
     "intensidad": 0.55,
     "desde": "der"
    },
    {
-    "en_s": 52.45,
+    "en_s": 91.89,
     "duracion_s": 0.85,
     "intensidad": 0.55,
     "desde": "izq"
@@ -438,8 +724,8 @@
  },
  "velos": [
   {
-   "desde_s": 66.1,
-   "hasta_s": 69.3,
+   "desde_s": 110.04,
+   "hasta_s": 113.24,
    "opacidad": 0.6,
    "desenfoque": 14,
    "color": "#131937"
@@ -453,8 +739,8 @@
     "x": 50,
     "y": 38
    },
-   "desde_s": 66.35,
-   "hasta_s": 69.2
+   "desde_s": 110.29,
+   "hasta_s": 113.14
   },
   {
    "texto": "¿Qué le pasa / a quien *no paga?*",
@@ -464,8 +750,8 @@
     "x": 50,
     "y": 48
    },
-   "desde_s": 66.55,
-   "hasta_s": 69.2
+   "desde_s": 110.49,
+   "hasta_s": 113.14
   }
  ],
  "acento": "#7FB6E6"

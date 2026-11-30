@@ -11,7 +11,7 @@
   {
    "archivo": "material/C20261124_5780.MP4",
    "in_s": 6.2,
-   "out_s": 13.63,
+   "out_s": 9.48,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "in",
@@ -25,8 +25,23 @@
   },
   {
    "archivo": "material/C20261124_5780.MP4",
+   "in_s": 9.48,
+   "out_s": 13.63,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "fijo",
+    "hacia": {
+     "x": 48,
+     "y": 40
+    },
+    "intensidad": 1.22
+   },
+   "_dice": "(sigue a, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5780.MP4",
    "in_s": 15.58,
-   "out_s": 27.62,
+   "out_s": 19.65,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "out",
@@ -34,7 +49,7 @@
      "x": 48,
      "y": 40
     },
-    "intensidad": 1.12
+    "intensidad": 1.1
    },
    "_dice": "se constituya en un delito. No solo se trata de una deuda en la materia civil, sino que trascienda el ámbito de afectar por ese incumplimiento la libertad de las personas.",
    "transicion": {
@@ -43,17 +58,111 @@
    }
   },
   {
-   "archivo": "material/C20261124_5779.MP4",
-   "in_s": 229.56,
-   "out_s": 240.79,
+   "archivo": "material/C20261124_5780.MP4",
+   "in_s": 19.65,
+   "out_s": 24.5,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "fijo",
+    "hacia": {
+     "x": 48,
+     "y": 40
+    },
+    "intensidad": 1.16
+   },
+   "_dice": "(sigue a2, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5780.MP4",
+   "in_s": 24.5,
+   "out_s": 27.62,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "in",
     "hacia": {
+     "x": 48,
+     "y": 40
+    },
+    "intensidad": 1.08
+   },
+   "_dice": "(sigue a2, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5780.MP4",
+   "in_s": 35.13,
+   "out_s": 43.1,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "fijo",
+    "hacia": {
+     "x": 48,
+     "y": 40
+    },
+    "intensidad": 1.28
+   },
+   "_dice": "Pensar que con el pago que se realice de la obligación alimentaria se extingue tanto el carácter civil de esta obligación como el carácter penal es un error, dado que la inasistencia alimentaria transita por un ámbito civil y también trasciende por un ámbito diferente: el ámbito penal.",
+   "transicion": {
+    "tipo": "desenfoque",
+    "duracion_s": 0.13
+   }
+  },
+  {
+   "archivo": "material/C20261124_5780.MP4",
+   "in_s": 43.1,
+   "out_s": 47.75,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "in",
+    "hacia": {
+     "x": 48,
+     "y": 40
+    },
+    "intensidad": 1.12
+   },
+   "_dice": "(sigue mito, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5780.MP4",
+   "in_s": 47.75,
+   "out_s": 52.9,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "fijo",
+    "hacia": {
+     "x": 48,
+     "y": 40
+    },
+    "intensidad": 1.22
+   },
+   "_dice": "(sigue mito, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5780.MP4",
+   "in_s": 52.9,
+   "out_s": 56.59,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "out",
+    "hacia": {
+     "x": 48,
+     "y": 40
+    },
+    "intensidad": 1.1
+   },
+   "_dice": "(sigue mito, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5779.MP4",
+   "in_s": 229.56,
+   "out_s": 231.8,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "fijo",
+    "hacia": {
      "x": 60,
      "y": 37
     },
-    "intensidad": 1.1
+    "intensidad": 1.16
    },
    "_dice": "El éxito del proceso ejecutivo son los embargos que se pueda realizar: ya sea salarios, ya sea bienes inmuebles, vehículos automotores, establecimientos de comercio.",
    "transicion": {
@@ -62,17 +171,47 @@
    }
   },
   {
+   "archivo": "material/C20261124_5779.MP4",
+   "in_s": 231.8,
+   "out_s": 237.1,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "in",
+    "hacia": {
+     "x": 60,
+     "y": 37
+    },
+    "intensidad": 1.08
+   },
+   "_dice": "(sigue c, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5779.MP4",
+   "in_s": 237.1,
+   "out_s": 240.79,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "fijo",
+    "hacia": {
+     "x": 60,
+     "y": 37
+    },
+    "intensidad": 1.28
+   },
+   "_dice": "(sigue c, corte interno)"
+  },
+  {
    "archivo": "material/C20261124_5781.MP4",
    "in_s": 61.56,
    "out_s": 64.03,
    "velocidad": 1.1,
    "zoom": {
-    "tipo": "fijo",
+    "tipo": "in",
     "hacia": {
      "x": 50,
      "y": 37
     },
-    "intensidad": 1.18
+    "intensidad": 1.12
    },
    "_dice": "Se permite el embargo del salario",
    "transicion": {
@@ -91,7 +230,7 @@
      "x": 50,
      "y": 37
     },
-    "intensidad": 1.3
+    "intensidad": 1.22
    },
    "_dice": "y en este caso es hasta el 50 %.",
    "transicion": {
@@ -101,8 +240,8 @@
   },
   {
    "archivo": "material/C20261124_5781.MP4",
-   "in_s": 87.5,
-   "out_s": 98.29,
+   "in_s": 73.1,
+   "out_s": 77.81,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "out",
@@ -112,11 +251,60 @@
     },
     "intensidad": 1.1
    },
+   "_dice": "Eso no quiere decir que de entrada se va a embargar un 50 %, sino que esa medición que se hace va a responder un poco a esa necesidad que tiene el alimentario.",
+   "transicion": {
+    "tipo": "desenfoque",
+    "duracion_s": 0.13
+   }
+  },
+  {
+   "archivo": "material/C20261124_5781.MP4",
+   "in_s": 77.81,
+   "out_s": 85.35,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "fijo",
+    "hacia": {
+     "x": 50,
+     "y": 37
+    },
+    "intensidad": 1.16
+   },
+   "_dice": "(sigue med, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5781.MP4",
+   "in_s": 87.5,
+   "out_s": 93.87,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "in",
+    "hacia": {
+     "x": 50,
+     "y": 37
+    },
+    "intensidad": 1.08
+   },
    "_dice": "Es importante también recordar que la ley del código de infancia y adolescencia permite también el embargo de las prestaciones sociales:",
    "transicion": {
     "tipo": "desenfoque",
     "duracion_s": 0.13
    }
+  },
+  {
+   "archivo": "material/C20261124_5781.MP4",
+   "in_s": 93.87,
+   "out_s": 98.29,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "fijo",
+    "hacia": {
+     "x": 50,
+     "y": 37
+    },
+    "intensidad": 1.28
+   },
+   "_dice": "(sigue e, corte interno)"
   },
   {
    "archivo": "material/C20261124_5781.MP4",
@@ -129,7 +317,7 @@
      "x": 50,
      "y": 37
     },
-    "intensidad": 1.1
+    "intensidad": 1.12
    },
    "_dice": "Los empleadores también cumplan cuando les llega una orden.",
    "transicion": {
@@ -148,7 +336,7 @@
      "x": 50,
      "y": 37
     },
-    "intensidad": 1.2
+    "intensidad": 1.22
    },
    "_dice": "Puede implicar responsabilidad disciplinaria, inclusive para la persona que no lo aplique.",
    "transicion": {
@@ -159,10 +347,10 @@
   {
    "archivo": "material/C20261124_5780.MP4",
    "in_s": 164.11,
-   "out_s": 175.28,
+   "out_s": 166.45,
    "velocidad": 1.1,
    "zoom": {
-    "tipo": "in",
+    "tipo": "out",
     "hacia": {
      "x": 48,
      "y": 40
@@ -177,8 +365,8 @@
   },
   {
    "archivo": "material/C20261124_5780.MP4",
-   "in_s": 351.5,
-   "out_s": 356.45,
+   "in_s": 166.45,
+   "out_s": 171.85,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "fijo",
@@ -187,6 +375,123 @@
      "y": 40
     },
     "intensidad": 1.16
+   },
+   "_dice": "(sigue g, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5780.MP4",
+   "in_s": 171.85,
+   "out_s": 175.28,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "in",
+    "hacia": {
+     "x": 48,
+     "y": 40
+    },
+    "intensidad": 1.08
+   },
+   "_dice": "(sigue g, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5780.MP4",
+   "in_s": 181.73,
+   "out_s": 186.74,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "fijo",
+    "hacia": {
+     "x": 48,
+     "y": 40
+    },
+    "intensidad": 1.28
+   },
+   "_dice": "Una persona que se encuentre en incapacidad total también tiene una justificación.",
+   "transicion": {
+    "tipo": "desenfoque",
+    "duracion_s": 0.13
+   }
+  },
+  {
+   "archivo": "material/C20261124_5780.MP4",
+   "in_s": 267.01,
+   "out_s": 270.65,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "in",
+    "hacia": {
+     "x": 48,
+     "y": 40
+    },
+    "intensidad": 1.12
+   },
+   "_dice": "Este delito de inasistencia alimentaria puede verse resuelto en los escenarios de la conciliación,",
+   "transicion": {
+    "tipo": "desenfoque",
+    "duracion_s": 0.13
+   }
+  },
+  {
+   "archivo": "material/C20261124_5780.MP4",
+   "in_s": 270.65,
+   "out_s": 275.96,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "fijo",
+    "hacia": {
+     "x": 48,
+     "y": 40
+    },
+    "intensidad": 1.22
+   },
+   "_dice": "(sigue con, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5780.MP4",
+   "in_s": 289.37,
+   "out_s": 291.73,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "out",
+    "hacia": {
+     "x": 48,
+     "y": 40
+    },
+    "intensidad": 1.1
+   },
+   "_dice": "no todos los casos tienen que irse a juicio, sino que también podemos llegar a preacuerdos y acuerdos entre las partes.",
+   "transicion": {
+    "tipo": "desenfoque",
+    "duracion_s": 0.13
+   }
+  },
+  {
+   "archivo": "material/C20261124_5780.MP4",
+   "in_s": 291.73,
+   "out_s": 296.59,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "fijo",
+    "hacia": {
+     "x": 48,
+     "y": 40
+    },
+    "intensidad": 1.16
+   },
+   "_dice": "(sigue con2, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5780.MP4",
+   "in_s": 351.5,
+   "out_s": 356.45,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "in",
+    "hacia": {
+     "x": 48,
+     "y": 40
+    },
+    "intensidad": 1.08
    },
    "_dice": "Entonces los invitamos a nuestros oyentes pues a que nos consulten",
    "transicion": {
@@ -200,12 +505,12 @@
    "out_s": 365.78,
    "velocidad": 1.1,
    "zoom": {
-    "tipo": "out",
+    "tipo": "fijo",
     "hacia": {
      "x": 48,
      "y": 40
     },
-    "intensidad": 1.1
+    "intensidad": 1.28
    },
    "_dice": "a través de los canales de Acción Jurídica.",
    "transicion": {
@@ -222,12 +527,12 @@
  "efectos": [
   {
    "archivo": "audio/whoosh.wav",
-   "en_s": 17.43,
+   "en_s": 36.95,
    "volumen": 0.35
   },
   {
    "archivo": "audio/whoosh.wav",
-   "en_s": 52.4,
+   "en_s": 83.03,
    "volumen": 0.35
   }
  ],
@@ -279,6 +584,49 @@
     "hasta_s": 17.63
    },
    {
+    "texto": "Pensar que / con el pago",
+    "palabras": 6,
+    "y": 74
+   },
+   {
+    "texto": "que se realice / de la obligación / alimentaria",
+    "y": 74
+   },
+   {
+    "texto": "se extingue / tanto el / carácter civil",
+    "palabras": 7,
+    "y": 74
+   },
+   {
+    "texto": "de esta obligación / como el / carácter penal",
+    "y": 74
+   },
+   {
+    "texto": "*es un error,*",
+    "y": 74
+   },
+   {
+    "texto": "dado que la / _inasistencia alimentaria_",
+    "y": 74
+   },
+   {
+    "texto": "transita por un / ámbito civil",
+    "y": 74
+   },
+   {
+    "texto": "y también / trasciende",
+    "y": 74
+   },
+   {
+    "texto": "por un ámbito / diferente:",
+    "y": 74
+   },
+   {
+    "texto": "en el ámbito *penal.*",
+    "y": 74,
+    "hasta_s": 37.15
+   },
+   {
     "texto": "El éxito / del proceso / ejecutivo",
     "y": 73
    },
@@ -305,19 +653,46 @@
    {
     "texto": "establecimientos / de comercio.",
     "y": 73,
-    "hasta_s": 27.84
+    "hasta_s": 47.36
    },
    {
     "texto": "Se permite el embargo / del salario",
     "palabras": 7,
     "y": 20,
-    "hasta_s": 30.08
+    "hasta_s": 49.6
    },
    {
     "texto": "y en este caso / es hasta el *50 %.*",
     "palabras": 8,
     "y": 20,
-    "hasta_s": 32.72
+    "hasta_s": 52.24
+   },
+   {
+    "texto": "Eso no quiere decir / que de entrada",
+    "y": 20
+   },
+   {
+    "texto": "se va a embargar / *un 50 %,*",
+    "palabras": 6,
+    "y": 20
+   },
+   {
+    "texto": "sino que esa medición / que se hace",
+    "palabras": 8,
+    "y": 20
+   },
+   {
+    "texto": "pues va a responder / un poco",
+    "y": 20
+   },
+   {
+    "texto": "a esa necesidad / también que tiene",
+    "y": 20
+   },
+   {
+    "texto": "el _alimentario._",
+    "y": 20,
+    "hasta_s": 63.35
    },
    {
     "texto": "Es importante también / recordar que la ley",
@@ -334,7 +709,7 @@
    {
     "texto": "_prestaciones sociales._",
     "y": 20,
-    "hasta_s": 42.53
+    "hasta_s": 73.16
    },
    {
     "texto": "Que los empleadores / también cumplan",
@@ -343,7 +718,7 @@
    {
     "texto": "cuando les llega / una orden.",
     "y": 20,
-    "hasta_s": 47.4
+    "hasta_s": 78.03
    },
    {
     "texto": "Puede implicar / responsabilidad / disciplinaria,",
@@ -352,7 +727,7 @@
    {
     "texto": "inclusive para la persona / que _no lo aplique._",
     "y": 20,
-    "hasta_s": 52.6
+    "hasta_s": 83.23
    },
    {
     "texto": "Hay / circunstancias / en las que",
@@ -381,7 +756,53 @@
    {
     "texto": "que está / buscando / un empleo.",
     "y": 74,
-    "hasta_s": 62.75
+    "hasta_s": 93.38
+   },
+   {
+    "texto": "Una persona / que se encuentre",
+    "y": 74
+   },
+   {
+    "texto": "en _incapacidad total_",
+    "y": 74
+   },
+   {
+    "texto": "también tiene / una *justificación.*",
+    "y": 74,
+    "hasta_s": 97.91
+   },
+   {
+    "texto": "Este *delito* / de inasistencia / alimentaria",
+    "palabras": 4,
+    "y": 74
+   },
+   {
+    "texto": "puede verse / resuelto",
+    "y": 74
+   },
+   {
+    "texto": "en los escenarios / de la _conciliación._",
+    "y": 74,
+    "hasta_s": 106.06
+   },
+   {
+    "texto": "No todos los casos / tienen que / irse a juicio,",
+    "palabras": 10,
+    "y": 74
+   },
+   {
+    "texto": "sino que también / podemos llegar",
+    "y": 74
+   },
+   {
+    "texto": "a _preacuerdos_ / y acuerdos",
+    "y": 74
+   },
+   {
+    "texto": "entre las partes.",
+    "palabras": 4,
+    "y": 74,
+    "hasta_s": 112.6
    },
    {
     "texto": "Entonces / los invitamos",
@@ -394,12 +815,12 @@
    {
     "texto": "a que nos / *consulten*",
     "y": 74,
-    "hasta_s": 67.25
+    "hasta_s": 117.1
    },
    {
     "texto": "a través de los canales / de **Acción Jurídica.**",
     "y": 74,
-    "hasta_s": 69.25
+    "hasta_s": 119.1
    }
   ]
  },
@@ -408,13 +829,13 @@
   "vinetas": [],
   "luces": [
    {
-    "en_s": 17.68,
+    "en_s": 37.2,
     "duracion_s": 0.85,
     "intensidad": 0.55,
     "desde": "der"
    },
    {
-    "en_s": 52.65,
+    "en_s": 83.28,
     "duracion_s": 0.85,
     "intensidad": 0.55,
     "desde": "izq"
