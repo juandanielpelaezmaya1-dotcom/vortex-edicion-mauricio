@@ -443,6 +443,16 @@
   ],
   "overlays": [
     {
+      "archivo": "material/apoyo-9343.mp4",
+      "en_s": 55.6,
+      "fundido_s": 0.5
+    },
+    {
+      "archivo": "material/apoyo-9356.mp4",
+      "en_s": 60.9,
+      "fundido_s": 0.5
+    },
+    {
       "archivo": "material/vineta.png",
       "en_s": 0,
       "duracion_s": 78.19
@@ -452,6 +462,12 @@
       "en_s": 73.48,
       "duracion_s": 4.75,
       "fundido_s": 0.4
+    },
+    {
+      "archivo": "material/banda-apoyo.png",
+      "en_s": 55.6,
+      "duracion_s": 10.4,
+      "fundido_s": 0.5
     }
   ],
   "color": {
