@@ -8,7 +8,8 @@
     {
       "archivo": "material/dejaste-huella-03-vivo.mp4",
       "in_s": 0,
-      "out_s": 20.02,
+      "out_s": 17.35,
+      "velocidad": 1.5,
       "zoom": {
         "tipo": "in",
         "hacia": {
@@ -22,6 +23,7 @@
       "archivo": "material/dejaste-huella-03-vivo.mp4",
       "in_s": 20.02,
       "out_s": 29.86,
+      "velocidad": 1.5,
       "zoom": {
         "tipo": "out",
         "hacia": {
@@ -39,6 +41,7 @@
       "archivo": "material/dejaste-huella-03-vivo.mp4",
       "in_s": 29.86,
       "out_s": 33.88,
+      "velocidad": 1.5,
       "zoom": {
         "tipo": "fijo",
         "hacia": {
@@ -54,25 +57,9 @@
     },
     {
       "archivo": "material/dejaste-huella-03-vivo.mp4",
-      "in_s": 50.53,
-      "out_s": 53.69,
-      "zoom": {
-        "tipo": "in",
-        "hacia": {
-          "x": 50,
-          "y": 32
-        },
-        "intensidad": 1.1
-      },
-      "transicion": {
-        "tipo": "desenfoque",
-        "duracion_s": 0.3
-      }
-    },
-    {
-      "archivo": "material/dejaste-huella-03-vivo.mp4",
       "in_s": 56,
       "out_s": 67.52,
+      "velocidad": 1.5,
       "zoom": {
         "tipo": "in",
         "hacia": {
@@ -90,6 +77,7 @@
       "archivo": "material/dejaste-huella-03-vivo.mp4",
       "in_s": 67.52,
       "out_s": 75.3,
+      "velocidad": 1.5,
       "zoom": {
         "tipo": "in",
         "hacia": {
@@ -107,6 +95,7 @@
       "archivo": "material/dejaste-huella-03-vivo.mp4",
       "in_s": 75.3,
       "out_s": 82.86,
+      "velocidad": 1.5,
       "zoom": {
         "tipo": "out",
         "hacia": {
@@ -125,52 +114,45 @@
     {
       "archivo": "material/vineta.png",
       "en_s": 0,
-      "duracion_s": 63.9
+      "duracion_s": 38.713
     },
     {
       "archivo": "material/banda-oscura.png",
-      "en_s": 37.04,
-      "duracion_s": 26.86
+      "en_s": 20.81,
+      "duracion_s": 17.9
     },
     {
       "archivo": "material/mg/beneficios.webm",
-      "en_s": 24.3,
+      "en_s": 14.42,
       "encima": true
     },
     {
       "archivo": "material/mg/precio.webm",
-      "en_s": 52.94,
+      "en_s": 31.407,
       "encima": true
     },
     {
       "archivo": "material/mg/whatsapp.webm",
-      "en_s": 59.95,
+      "en_s": 36.08,
       "encima": true
     },
     {
       "archivo": "material/destello-oro.mp4",
-      "en_s": 19.67,
+      "en_s": 11.22,
       "mezcla": "screen",
       "opacidad": 0.45,
       "encima": true
     },
     {
       "archivo": "material/destello-oro.mp4",
-      "en_s": 33.53,
+      "en_s": 20.46,
       "mezcla": "screen",
       "opacidad": 0.45,
       "encima": true
     },
     {
       "archivo": "material/destello-oro.mp4",
-      "en_s": 36.69,
-      "mezcla": "screen",
-      "opacidad": 0.45,
-      "encima": true
-    },
-    {
-      "archivo": "material/destello-oro.mp4",
-      "en_s": 48.21,
+      "en_s": 28.14,
       "mezcla": "screen",
       "opacidad": 0.45,
       "encima": true
@@ -239,14 +221,6 @@
       },
       {
         "y": 66,
-        "texto": "por eso creamos"
-      },
-      {
-        "y": 66,
-        "texto": "nuestro plan de / _previsión exequial_"
-      },
-      {
-        "y": 66,
         "texto": "porque además / de prever / ese momento"
       },
       {
@@ -269,16 +243,7 @@
       {
         "y": 66,
         "texto": "hasta que ese / momento llegue",
-        "hasta_s": 33.85
-      },
-      {
-        "y": 66,
-        "texto": "así puedes / *ahorrar*"
-      },
-      {
-        "y": 66,
-        "texto": "mientras / lo _cuidas_",
-        "hasta_s": 37.01
+        "hasta_s": 20.79
       },
       {
         "y": 66,
@@ -353,7 +318,7 @@
       {
         "y": 70,
         "texto": "¿qué / **esperas?**",
-        "hasta_s": 63.9
+        "hasta_s": 38.713
       }
     ]
   },

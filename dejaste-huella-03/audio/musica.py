@@ -23,13 +23,20 @@ from scipy.signal import butter, fftconvolve, sosfilt
 AQUI = os.path.dirname(os.path.abspath(__file__))
 PROY = os.path.dirname(AQUI)
 M = json.load(open(os.path.join(PROY, "manifest.json"), encoding="utf-8"))
-CLIPS = [(c["archivo"], c.get("in_s", 0), c["out_s"]) for c in M["clips"]]
+# Borrador 7: los clips llevan `velocidad` (1,5x); la duracion en la linea es (out-in)/vel.
+CLIPS = [(c["archivo"], c.get("in_s", 0), c["out_s"], c.get("velocidad", 1)) for c in M["clips"]]
 SR = 48000
-T = sum(b - a for _, a, b in CLIPS) + 0.1
+T = sum((b - a) / v for _, a, b, v in CLIPS) + 0.1
 N = int(T * SR)
 rng = np.random.default_rng(23)
 
-CORTES = [20.02, 33.88, 37.04, 48.56]  # borrador 3: sin la toma repetida ni la cuenta regresiva
+# Cortes reales = clips con desenfoque de 0,3 s (los de 0,15 eran punch-ins), en la linea final
+CORTES, _acc = [], 0.0
+for c in M["clips"]:
+    if c.get("transicion", {}).get("duracion_s") == 0.3:
+        CORTES.append(round(_acc, 2))
+    _acc += (c["out_s"] - c.get("in_s", 0)) / c.get("velocidad", 1)
+CORTES += [CORTES[-1]] * max(0, 2 - len(CORTES))
 BPM = 100.0
 PULSO = 60.0 / BPM
 COMPAS = 4 * PULSO
@@ -40,7 +47,7 @@ CAMPANA = CORTES[1]
 # y la musica solo baja en el ultimo 1,5 s (sin barrido, sin subida ni acorde sobre el logo).
 CON_LOGO = "logo" in CLIPS[-1][0]
 VOZ = CLIPS[:-1] if CON_LOGO else CLIPS
-ULTIMA_PALABRA = sum(b - a for _, a, b in VOZ)
+ULTIMA_PALABRA = sum((b - a) / v for _, a, b, v in VOZ)
 
 
 def ff(*args):
@@ -228,12 +235,12 @@ db -= np.clip((tt - (T - 1.5)) / 1.5, 0, 1) * 30
 # Ducking: -3 dB mientras ella habla (envolvente del audio de las tomas en la linea de tiempo)
 vozw = os.path.join(PROY, "cache", "_voz_env.wav")
 trozos = []
-for archivo, a, b in VOZ:
-    ff("-ss", f"{a}", "-to", f"{b}", "-i", os.path.join(PROY, archivo), "-vn", "-ac", "1", "-ar", "1000",
-       "-c:a", "pcm_s16le", vozw)
+for archivo, a, b, vel in VOZ:
+    ff("-ss", f"{a}", "-to", f"{b}", "-i", os.path.join(PROY, archivo), "-vn", "-af", f"atempo={vel}",
+       "-ac", "1", "-ar", "1000", "-c:a", "pcm_s16le", vozw)
     with wave.open(vozw) as w:
         x = np.frombuffer(w.readframes(w.getnframes()), dtype="<i2").astype(float) / 32768
-    n = int(round((b - a) * 1000))
+    n = int(round((b - a) / vel * 1000))
     trozos.append(np.pad(x, (0, max(0, n - len(x))))[:n])
 v = np.concatenate(trozos)
 rms = np.sqrt(np.convolve(v ** 2, np.ones(150) / 150, mode="same"))

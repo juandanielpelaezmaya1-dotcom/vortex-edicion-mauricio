@@ -21,27 +21,31 @@ const z = (tipo, hacia, intensidad) => ({ tipo, hacia, intensidad });
 // una toma (punch-ins) llevan un desenfoque corto; los reales, desenfoque + fuga de luz.
 const TOMAS = [
   // Borrador 4: sin los punch-ins de 6,2 / 10,3 / 17,45 (Mauricio): un acercamiento lento entero.
-  [0, 20.02, z("in", DE_PIE, 1.1)],
+  // Borrador 7 (Mauricio): fuera "por eso creamos nuestro plan de prevision exequial" (17,35-20,02)
+  [0, 17.35, z("in", DE_PIE, 1.1)],
   [20.02, 29.86, z("out", DE_PIE, 1.1), true], // sale del 1,1 de la toma anterior: el salto se nota menos
   [29.86, 33.88, z("fijo", DE_PIE, 1.15)], // la mejor calidad de vida
-  [50.53, 53.69, z("in", DE_PIE, 1.1), true], // asi puedes ahorrar mientras lo cuidas
+  // Borrador 7: fuera 50,53-53,69 ("asi puedes ahorrar mientras lo cuidas")
   [56.0, 67.52, z("in", SOFA1, 1.12), true], // sin la cuenta regresiva (53,7-55,3) ni el punch-in de 61,66
   [67.52, 75.3, z("in", SOFA2, 1.1), true],
   [75.3, 82.86, z("out", SOFA2, 1.12)],
 ];
 
+// Borrador 7: todo el video a 1,5x (Mauricio). La voz va con atempo (sin cambiar el tono).
+const VEL = 1.5;
+
 // Linea de tiempo nueva
 let acc = 0;
 const LINEA = TOMAS.map(([a, b, zoom, real]) => {
   const t = { a, b, zoom, real: !!real, en: acc };
-  acc += b - a;
+  acc += (b - a) / VEL;
   return t;
 });
 const VIDEO = +acc.toFixed(3);
 const CORTES = LINEA.filter((t) => t.real).map((t) => +t.en.toFixed(2)); // borrador 6: sin la cortina del logo al final
 const aLinea = (s) => {
   const t = LINEA.find((t) => s >= t.a && s < t.b);
-  return t ? t.en + (s - t.a) : null;
+  return t ? t.en + (s - t.a) / VEL : null;
 };
 const SOFA_DESDE = +aLinea(56.0).toFixed(2);
 
@@ -74,16 +78,12 @@ const F = [
   "cuentas y un / _montón_ de cosas",
   "para poderle dar",
   "la despedida / que se **merece**",
-  "por eso creamos",
-  "nuestro plan de / _previsión exequial_",
   "porque además / de prever / ese momento",
   "lo que haces / es **ahorrar**",
   OCULTA(14), // en veterinarias, en peluquerias, en guarderias y en todo lo que tu mascotica necesite -> tarjetas
   "para darle la / _mejor atención_",
   "y la mejor / calidad de _vida_",
   { texto: "hasta que ese / momento llegue", hasta_s: +aLinea(33.85).toFixed(2) },
-  "así puedes / *ahorrar*",
-  { texto: "mientras / lo _cuidas_", hasta_s: SOFA_DESDE - 0.03 },
   "y cuando ese / momento llegue",
   "que esperamos / que sea",
   "dentro de / _mucho tiempo_",
@@ -106,7 +106,9 @@ const F = [
 const frases = F.map((f) => ({ y: Y, ...(typeof f === "string" ? { texto: f } : f) }));
 
 // Motion a la medida (_render/src/DH03Motion.tsx), WebM con alfa en material/mg/.
-const MG = [["beneficios", 24.3], ["precio", 52.94], ["whatsapp", 59.95]];
+// Tiempos en segundos de la FUENTE (borrador 7): se pasan a la linea con aLinea. Los WebM se
+// renderizan ya a la velocidad del video (VEL_DH03 en DH03Motion.tsx).
+const MG = [["beneficios", 24.3], ["precio", 71.9], ["whatsapp", 78.91]].map(([id, s]) => [id, +aLinea(s).toFixed(3)]);
 
 const m = {
   slug: "dejaste-huella-03",
@@ -114,7 +116,7 @@ const m = {
   formatos: ["9x16"],
   clips: [
     ...LINEA.map((t, i) => ({
-      archivo: FUENTE, in_s: t.a, out_s: t.b, zoom: t.zoom,
+      archivo: FUENTE, in_s: t.a, out_s: t.b, velocidad: VEL, zoom: t.zoom,
       ...(i ? { transicion: { tipo: "desenfoque", duracion_s: t.real ? 0.3 : 0.15 } } : {}),
     })),
   ],
