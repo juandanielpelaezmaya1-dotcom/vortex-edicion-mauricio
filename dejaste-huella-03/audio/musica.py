@@ -36,7 +36,11 @@ COMPAS = 4 * PULSO
 GROOVE = CORTES[0]
 T0 = GROOVE - 8 * COMPAS  # el compas 8 cae en el primer corte
 CAMPANA = CORTES[1]
-ULTIMA_PALABRA = sum(b - a for _, a, b in CLIPS[:-1])
+# Borrador 6: sin la cortina del logo. Si el ultimo clip no es el logo, la voz llega al final
+# y la musica solo baja en el ultimo 1,5 s (sin barrido, sin subida ni acorde sobre el logo).
+CON_LOGO = "logo" in CLIPS[-1][0]
+VOZ = CLIPS[:-1] if CON_LOGO else CLIPS
+ULTIMA_PALABRA = sum(b - a for _, a, b in VOZ)
 
 
 def ff(*args):
@@ -183,7 +187,7 @@ while True:
     c += 1
 
 # Barrido de aire que llega a cada corte: acompana el destello
-for corte in CORTES + [ULTIMA_PALABRA]:
+for corte in CORTES + ([ULTIMA_PALABRA] if CON_LOGO else []):
     n = int(0.6 * SR)
     t = np.arange(n) / SR
     poner(ritmo, ruido(0.6, 2000, 12000, 10.0) * (t / 0.6) ** 2.5, corte - 0.55, vol=0.12)
@@ -224,7 +228,7 @@ db -= np.clip((tt - (T - 1.5)) / 1.5, 0, 1) * 30
 # Ducking: -3 dB mientras ella habla (envolvente del audio de las tomas en la linea de tiempo)
 vozw = os.path.join(PROY, "cache", "_voz_env.wav")
 trozos = []
-for archivo, a, b in CLIPS[:-1]:
+for archivo, a, b in VOZ:
     ff("-ss", f"{a}", "-to", f"{b}", "-i", os.path.join(PROY, archivo), "-vn", "-ac", "1", "-ar", "1000",
        "-c:a", "pcm_s16le", vozw)
     with wave.open(vozw) as w:

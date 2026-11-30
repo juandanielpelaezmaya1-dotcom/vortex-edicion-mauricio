@@ -12,7 +12,8 @@
 // de tiempo nueva -> subtitulos/captions.json. Asi no hay que volver a correr whisper.
 import fs from "node:fs";
 
-const FUENTE = "material/dejaste-huella-03.mp4";
+// Borrador 6: la fuente es la version con color horneado toma por toma (color/vivo.py).
+const FUENTE = "material/dejaste-huella-03-vivo.mp4";
 const DE_PIE = { x: 50, y: 32 }, SOFA1 = { x: 40, y: 38 }, SOFA2 = { x: 50, y: 36 };
 const z = (tipo, hacia, intensidad) => ({ tipo, hacia, intensidad });
 
@@ -37,7 +38,7 @@ const LINEA = TOMAS.map(([a, b, zoom, real]) => {
   return t;
 });
 const VIDEO = +acc.toFixed(3);
-const CORTES = LINEA.filter((t) => t.real).map((t) => +t.en.toFixed(2)).concat(VIDEO); // + entrada del logo
+const CORTES = LINEA.filter((t) => t.real).map((t) => +t.en.toFixed(2)); // borrador 6: sin la cortina del logo al final
 const aLinea = (s) => {
   const t = LINEA.find((t) => s >= t.a && s < t.b);
   return t ? t.en + (s - t.a) : null;
@@ -116,7 +117,6 @@ const m = {
       archivo: FUENTE, in_s: t.a, out_s: t.b, zoom: t.zoom,
       ...(i ? { transicion: { tipo: "desenfoque", duracion_s: t.real ? 0.3 : 0.15 } } : {}),
     })),
-    { archivo: "material/logo-contactos-9x16.mp4", in_s: 0, out_s: 7.04, transicion: { tipo: "disolver", duracion_s: 0.5 } },
   ],
   overlays: [
     // Debajo de los subtitulos: vineta y, en el sofa (tapizado claro), una banda oscura suave (T6).
@@ -127,11 +127,10 @@ const m = {
     // destello blanco: a 0,85 quemaba el cuadro (segundo 20 del borrador 2).
     ...CORTES.map((c) => ({ archivo: "material/destello-oro.mp4", en_s: +(c - 0.35).toFixed(2), mezcla: "screen", opacidad: 0.45, encima: true })),
   ],
-  // Se veia gris: contraste y color (probado contra 1,15 y 1,32 sobre las dos locaciones).
-  color: { contraste: 1.22, saturacion: 1.15, brillo: 0.98 },
+  // Borrador 6: sin color global; va horneado toma por toma en la fuente (color/vivo.py).
   subtitulos: { activo: true, estilo: "editorial", sombra: true, frases },
   musica: { archivo: "material/musica-ambiental.wav", volumen: 1 },
 };
 fs.writeFileSync("manifest.json", JSON.stringify(m, null, 2) + "\n");
-console.log(`${frases.length} frases · video ${VIDEO} s + logo 7,04 s · cortes reales ${CORTES.join(", ")}`);
+console.log(`${frases.length} frases · video ${VIDEO} s, sin logo · cortes reales ${CORTES.join(", ")}`);
 console.log(LINEA.map((t) => `${t.en.toFixed(2)}  ${t.a}-${t.b}`).join("\n"));

@@ -6,7 +6,7 @@
   ],
   "clips": [
     {
-      "archivo": "material/dejaste-huella-03.mp4",
+      "archivo": "material/dejaste-huella-03-vivo.mp4",
       "in_s": 0,
       "out_s": 20.02,
       "zoom": {
@@ -19,7 +19,7 @@
       }
     },
     {
-      "archivo": "material/dejaste-huella-03.mp4",
+      "archivo": "material/dejaste-huella-03-vivo.mp4",
       "in_s": 20.02,
       "out_s": 29.86,
       "zoom": {
@@ -36,7 +36,7 @@
       }
     },
     {
-      "archivo": "material/dejaste-huella-03.mp4",
+      "archivo": "material/dejaste-huella-03-vivo.mp4",
       "in_s": 29.86,
       "out_s": 33.88,
       "zoom": {
@@ -53,7 +53,7 @@
       }
     },
     {
-      "archivo": "material/dejaste-huella-03.mp4",
+      "archivo": "material/dejaste-huella-03-vivo.mp4",
       "in_s": 50.53,
       "out_s": 53.69,
       "zoom": {
@@ -70,7 +70,7 @@
       }
     },
     {
-      "archivo": "material/dejaste-huella-03.mp4",
+      "archivo": "material/dejaste-huella-03-vivo.mp4",
       "in_s": 56,
       "out_s": 67.52,
       "zoom": {
@@ -87,7 +87,7 @@
       }
     },
     {
-      "archivo": "material/dejaste-huella-03.mp4",
+      "archivo": "material/dejaste-huella-03-vivo.mp4",
       "in_s": 67.52,
       "out_s": 75.3,
       "zoom": {
@@ -104,7 +104,7 @@
       }
     },
     {
-      "archivo": "material/dejaste-huella-03.mp4",
+      "archivo": "material/dejaste-huella-03-vivo.mp4",
       "in_s": 75.3,
       "out_s": 82.86,
       "zoom": {
@@ -118,15 +118,6 @@
       "transicion": {
         "tipo": "desenfoque",
         "duracion_s": 0.15
-      }
-    },
-    {
-      "archivo": "material/logo-contactos-9x16.mp4",
-      "in_s": 0,
-      "out_s": 7.04,
-      "transicion": {
-        "tipo": "disolver",
-        "duracion_s": 0.5
       }
     }
   ],
@@ -183,20 +174,8 @@
       "mezcla": "screen",
       "opacidad": 0.45,
       "encima": true
-    },
-    {
-      "archivo": "material/destello-oro.mp4",
-      "en_s": 63.55,
-      "mezcla": "screen",
-      "opacidad": 0.45,
-      "encima": true
     }
   ],
-  "color": {
-    "contraste": 1.22,
-    "saturacion": 1.15,
-    "brillo": 0.98
-  },
   "subtitulos": {
     "activo": true,
     "estilo": "editorial",
