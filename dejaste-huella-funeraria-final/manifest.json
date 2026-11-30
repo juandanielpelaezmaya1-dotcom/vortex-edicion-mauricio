@@ -1,0 +1,117 @@
+{
+  "slug": "dejaste-huella-funeraria-final",
+  "fps": 59.94,
+  "formatos": [
+    "9x16"
+  ],
+  "clips": [
+    {
+      "archivo": "material/final-vivo.mp4",
+      "in_s": 0,
+      "out_s": 14.965,
+      "volumen": 0
+    },
+    {
+      "archivo": "material/apoyo-5546-vivo.mp4",
+      "in_s": 1,
+      "out_s": 7,
+      "volumen": 0
+    },
+    {
+      "archivo": "material/apoyo-5448-vivo.mp4",
+      "in_s": 1,
+      "out_s": 6,
+      "volumen": 0
+    },
+    {
+      "archivo": "material/final-vivo.mp4",
+      "in_s": 17.968,
+      "out_s": 48.031,
+      "volumen": 0
+    },
+    {
+      "archivo": "material/dron-vivo.mp4",
+      "in_s": 0,
+      "out_s": 5.355,
+      "volumen": 0
+    }
+  ],
+  "subtitulos": {
+    "activo": true,
+    "estilo": "editorial",
+    "sombra": true,
+    "frases": [
+      {
+        "texto": "hoy *Dejaste* / *Huella*",
+        "desde_s": 2,
+        "hasta_s": 3.95,
+        "y": 52
+      },
+      {
+        "texto": "se va de _viaje_",
+        "desde_s": 4.1,
+        "hasta_s": 6.35,
+        "y": 64
+      },
+      {
+        "texto": "empezamos / en _Pasto_",
+        "desde_s": 9.9,
+        "hasta_s": 12.53,
+        "y": 64
+      },
+      {
+        "texto": "y hoy llegamos / a *Ipiales*",
+        "desde_s": 26.277,
+        "hasta_s": 28.157,
+        "y": 60
+      },
+      {
+        "texto": "nunca _imaginamos_",
+        "y": 52
+      },
+      {
+        "texto": "que esto iba a ser / tan *grande*",
+        "y": 52
+      },
+      {
+        "texto": "en menos / de dos meses",
+        "y": 52
+      },
+      {
+        "texto": "esto fue una _realidad_",
+        "y": 52
+      },
+      {
+        "texto": "nuestra segunda sede",
+        "y": 52
+      },
+      {
+        "texto": "aquí en _Ipiales_",
+        "y": 52
+      },
+      {
+        "texto": "con el mismo / _cariño_ de siempre",
+        "y": 45
+      },
+      {
+        "texto": "ahora más cerca",
+        "y": 45
+      },
+      {
+        "texto": "de las familias / _del sur_",
+        "hasta_s": 53.717,
+        "y": 45
+      }
+    ]
+  },
+  "pistas": [
+    {
+      "archivo": "material/mezcla.wav",
+      "in_s": 0,
+      "out_s": 61.38,
+      "en_s": 0,
+      "limpiar": false,
+      "nivel_lufs": -14
+    }
+  ]
+}
