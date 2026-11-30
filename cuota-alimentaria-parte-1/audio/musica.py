@@ -9,6 +9,8 @@ Re menor, 92 BPM, hecha de los mismos instrumentos sinteticos del Video 04 de Ac
   - Parte 2 (la consecuencia): mismo arranque; en "los embargos" entra el ritmo (bombo, palmas,
     arpegio): ahora hay salida. Resuelve en un acorde al final de la voz.
 La musica se nivela a -14 LUFS: con `volumen` 0,22 en el manifest queda ~13 dB bajo la voz.
+2026-11-30: colchon (pad) y hi-hats en todo el video, latido desde el principio, riser bajo el titulo
+inicial y golpe al entrar la voz; volumen 0,3 en el manifest. Antes solo se oia a ratos.
 Los tiempos (en el video final) salen de los manifests: correr despues de armar.py.
 """
 import json
@@ -120,6 +122,26 @@ def pluck(m, dur=0.9):
     return x * np.exp(-t / 0.28) * np.minimum(t / 0.002, 1)
 
 
+def pad(notas, dur):
+    """Colchon de registro medio (sierra filtrada, ataque lento): lo que se oye en el celular."""
+    t = np.arange(int(dur * SR)) / SR
+    x = np.zeros((len(t), 2))
+    for m in notas:
+        for det, lado in ((-0.12, 0), (0.12, 1)):
+            x[:, lado] += sierra(hz(m) * 2 ** (det / 12 / 4), t)
+    x = np.stack([lp(x[:, 0], 1600), lp(x[:, 1], 1600)], axis=1)
+    trem = 1 + 0.12 * np.sin(2 * np.pi * (PULSO ** -1 / 2) * t)
+    env = np.minimum(t / 0.8, 1) * np.minimum((dur - t) / 0.8, 1)
+    return x * (np.clip(env, 0, 1) * trem)[:, None] / len(notas)
+
+
+def hat(abierto=False):
+    d = 0.18 if abierto else 0.05
+    x = ruido(d, 7000, 16000)
+    t = np.arange(len(x)) / SR
+    return x * np.exp(-t / (0.06 if abierto else 0.012))
+
+
 def impacto(dur=2.4):
     t = np.arange(int(dur * SR)) / SR
     f = 32 + 70 * np.exp(-t * 9)
@@ -153,11 +175,11 @@ def duracion_clips(m):
     return t
 
 
-def componer(T, ritmo_desde, fin_voz, tarjeta=None):
+def componer(T, ritmo_desde, fin_voz, tarjeta=None, inicio_voz=0.0):
     """T: duracion de la musica. ritmo_desde: segundo en que entra el ritmo (None = nunca).
     fin_voz: ultima palabra. tarjeta: segundo de la tarjeta final (riser + golpe) o None."""
     N = int(T * SR)
-    buf = {k: np.zeros((N, 2)) for k in ("pulso", "dron", "tic", "ritmo", "arp", "fx")}
+    buf = {k: np.zeros((N, 2)) for k in ("pulso", "dron", "tic", "ritmo", "arp", "fx", "pad")}
 
     def poner(b, x, en_s, pan=0.0, vol=1.0):
         i = int(round(en_s * SR))
@@ -183,11 +205,15 @@ def componer(T, ritmo_desde, fin_voz, tarjeta=None):
             tk = tc + k * OCHO
             if tk >= fin_mus:
                 break
-            brillo = min(1.0, 0.25 + 0.6 * tk / fin_mus) * (1.0 if not con_ritmo else 0.8)
+            brillo = min(1.0, 0.55 + 0.4 * tk / fin_mus) * (1.0 if not con_ritmo else 0.8)
             poner(buf["pulso"], pulso_grave(raiz + OSTI[k] - 12, OCHO * 0.95, brillo), tk,
                   pan=0.15 * np.sin(k), vol=0.55 if k % 2 == 0 else 0.4)
             poner(buf["tic"], tic(k % 2 == 0), tk, pan=0.45, vol=(0.2 if k % 2 == 0 else 0.12) * (0.6 if con_ritmo else 1))
         poner(buf["dron"], dron([raiz + 12, *acorde[:3]], COMPAS + 1.0), tc - 0.3, vol=0.5)
+        # colchon y hi-hats en todo el video (en el celular el pulso grave solo no se oye)
+        poner(buf["pad"], pad(acorde, COMPAS + 0.8), tc - 0.2)
+        for k in range(8):
+            poner(buf["tic"], hat(k == 7), tc + k * OCHO + 0.5 * OCHO, pan=-0.35, vol=0.16 if k % 2 else 0.1)
         if con_ritmo:
             for p in range(4):
                 poner(buf["ritmo"], bombo(), tc + p * PULSO, vol=0.65)
@@ -196,7 +222,7 @@ def componer(T, ritmo_desde, fin_voz, tarjeta=None):
             for k in range(8):
                 poner(buf["arp"], pluck(acorde[ARP[k]] + 12), tc + k * OCHO, pan=0.4 * np.sin(k * 1.3),
                       vol=0.17 if k % 2 == 0 else 0.11)
-        elif tc >= 2 * COMPAS:
+        else:
             # latido: bombo grave en 1 y en el "y" del 1
             poner(buf["ritmo"], bombo(0.14, 40), tc, vol=0.5)
             poner(buf["ritmo"], bombo(0.12, 40), tc + 0.75 * PULSO, vol=0.32)
@@ -204,6 +230,11 @@ def componer(T, ritmo_desde, fin_voz, tarjeta=None):
 
     if ritmo_desde is not None:
         poner(buf["fx"], impacto(), ritmo_desde, vol=0.5)
+    if inicio_voz > 1:
+        # titulo inicial: sube con un riser y golpea cuando entra la voz del gancho
+        r = riser(inicio_voz)
+        poner(buf["fx"], np.stack([r, np.roll(r, 300)], axis=1) * 0.4, 0)
+        poner(buf["fx"], impacto(2.4), inicio_voz, vol=0.6)
     if tarjeta:
         r = riser(3.2)
         poner(buf["fx"], np.stack([r, np.roll(r, 300)], axis=1) * 0.45, tarjeta - 3.2)
@@ -215,7 +246,7 @@ def componer(T, ritmo_desde, fin_voz, tarjeta=None):
             poner(buf["arp"], pluck(m, 3.5), fin_mus + j * 0.025, pan=-0.3 + 0.1 * j, vol=0.2)
         poner(buf["dron"], dron([50, 57, 62, 65], 3.8), fin_mus - 0.1, vol=0.55)
 
-    mus = buf["pulso"] * 0.9 + buf["dron"] * 0.55 + buf["tic"] + buf["ritmo"] + buf["arp"] + buf["fx"]
+    mus = buf["pulso"] * 0.8 + buf["dron"] * 0.55 + buf["pad"] * 0.5 + buf["tic"] + buf["ritmo"] + buf["arp"] + buf["fx"]
     # entra con fundido corto; la voz del gancho manda
     tt = np.arange(N) / SR
     mus *= np.clip(tt / 0.6, 0, 1)[:, None]
@@ -228,16 +259,18 @@ def hacer(carpeta, ritmo_id=None, tarjeta=False):
     total = duracion_clips(m)
     fps = m.get("fps", 30)
     # fin de la voz = suma de los clips con voz (la cola muda de la Parte 1 no cuenta)
-    t, ritmo_desde, fin_voz = 0.0, None, 0.0
+    t, ritmo_desde, fin_voz, inicio_voz = 0.0, None, 0.0, None
     for c in m["clips"]:
         d = round((c["out_s"] - c["in_s"]) / c.get("velocidad", 1) * fps) / fps
         if ritmo_id and ritmo_id in c.get("_dice", "") and ritmo_desde is None:
             ritmo_desde = t
         if c.get("volumen", 1) != 0:
             fin_voz = t + d
+            if inicio_voz is None:
+                inicio_voz = t
         t += d
     T = total + 0.2
-    mus = componer(T, ritmo_desde, fin_voz, tarjeta=fin_voz if tarjeta else None)
+    mus = componer(T, ritmo_desde, fin_voz, tarjeta=fin_voz if tarjeta else None, inicio_voz=inicio_voz or 0.0)
     tmp = os.path.join(proy, "cache", "_mus.wav")
     os.makedirs(os.path.dirname(tmp), exist_ok=True)
     escribir(tmp, mus / (np.abs(mus).max() + 1e-9) * 0.8)

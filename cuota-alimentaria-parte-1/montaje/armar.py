@@ -29,6 +29,12 @@ VINETA = {
 # Zoom: ciclo sobre todos los planos (tramos y sus cortes internos "partes"); dos planos seguidos
 # nunca quedan a la misma escala, asi el corte dentro de la misma toma se lee como jump cut
 CICLO = [("in", 1.12), ("fijo", 1.22), ("out", 1.1), ("fijo", 1.16), ("in", 1.08), ("fijo", 1.28)]
+# Titulo inicial (pedido del 2026-11-30): de que trata cada parte. La Parte 2 abre con la misma
+# pregunta con que cierra la Parte 1, para que se lean como serie.
+TITULO = {
+    "p1": {"toma": "80", "in_s": 201.6, "ante": "CUOTA ALIMENTARIA · PARTE 1", "texto": "¿Cuándo nace / la *cuota alimentaria?*"},
+    "p2": {"toma": "80", "in_s": 4.4, "ante": "CUOTA ALIMENTARIA · PARTE 2", "texto": "¿Qué le pasa / a quien *no paga?*"},
+}
 # Donde va la viñeta de cada abogado (id del tramo, segundos dentro del tramo)
 # Vacias a proposito: hablan sin pausa y la viñeta chocaba con los subtitulos (T1). Los nombres
 # van en el texto del post. Para volver a ponerlas: {"80": ("a2", 0.6), "79": ("c", 0.4), ...}
@@ -100,7 +106,7 @@ FRASES = {
   ("a2", "la *libertad* / de las personas."),
   ("mito", {"texto": "Pensar que / con el pago", "palabras": 6}),
   ("mito", "que se realice / de la obligación / alimentaria"),
-  ("mito", {"texto": "se extingue / tanto el / carácter civil", "palabras": 7}),
+  ("mito", "se extingue / tanto el / carácter civil"),
   ("mito", "de esta obligación / como el / carácter penal"),
   ("mito", "*es un error,*"),
   ("mito", "dado que la / _inasistencia alimentaria_"),
@@ -119,8 +125,8 @@ FRASES = {
   ("d2", {"texto": "y en este caso / es hasta el *50 %.*", "palabras": 8}),
   ("med", "Eso no quiere decir / que de entrada"),
   ("med", {"texto": "se va a embargar / *un 50 %,*", "palabras": 6}),
-  ("med", {"texto": "sino que esa medición / que se hace", "palabras": 8}),
-  ("med", "pues va a responder / un poco"),
+  ("med", "sino que esa medición / que se hace"),
+  ("med", "va a responder / un poco"),
   ("med", "a esa necesidad / también que tiene"),
   ("med", "el _alimentario._"),
   ("e", "Es importante también / recordar que la ley"),
@@ -147,7 +153,7 @@ FRASES = {
   ("con2", {"texto": "No todos los casos / tienen que / irse a juicio,", "palabras": 10}),
   ("con2", "sino que también / podemos llegar"),
   ("con2", "a _preacuerdos_ / y acuerdos"),
-  ("con2", {"texto": "entre las partes.", "palabras": 4}),
+  ("con2", "entre las partes."),
   ("h", "Entonces / los invitamos"),
   ("h", "a nuestros / oyentes"),
   ("h", "a que nos / *consulten*"),
@@ -158,12 +164,27 @@ FRASES = {
 def armar(p, carpeta):
     tramos = C[p]
     clips, inicio, t = [], {}, 0.0
-    anterior = None
     n_plano = 0
+    # Titulo inicial: la toma del gancho, muda y en camara lenta bajo el velo (espejo de la tarjeta final)
+    tit = TITULO[p]
+    clips.append({"archivo": f"material/C20261124_57{tit['toma']}.MP4", "in_s": tit["in_s"], "out_s": round(tit["in_s"] + 1.4, 2),
+                  "velocidad": 0.5, "volumen": 0, "zoom": {"tipo": "in", "hacia": FOCO[tit["toma"]], "intensidad": 1.12},
+                  "_dice": "(titulo inicial, sin voz)"})
+    t = round(round(1.4 / 0.5 * FPS) / FPS, 3)
+    t_titulo = t
+    anterior = "titulo"
     for s in tramos:
-        bordes = [s["in_s"]] + s.get("partes", []) + [s["out_s"]]
+        # tramos que suenan: [in, out] menos lo que se quita (muletillas, pausas); cortes internos en "partes"
+        trozos, x = [], s["in_s"]
+        for a, b in s.get("quitar", []):
+            trozos.append((x, a)); x = b
+        trozos.append((x, s["out_s"]))
+        bordes = []
+        for x0, x1 in trozos:
+            pts = [x0] + [c for c in s.get("partes", []) if x0 < c < x1] + [x1]
+            bordes += list(zip(pts, pts[1:]))
         inicio[s["id"]] = (round(t, 2), s)
-        for k, (x0, x1) in enumerate(zip(bordes, bordes[1:])):
+        for k, (x0, x1) in enumerate(bordes):
             tipo, z = CICLO[n_plano % len(CICLO)]; n_plano += 1
             clip = {"archivo": f"material/C20261124_57{s['toma']}.MP4", "in_s": x0, "out_s": x1,
                     "velocidad": V, "zoom": {"tipo": tipo, "hacia": FOCO[s["toma"]], "intensidad": z},
@@ -177,8 +198,15 @@ def armar(p, carpeta):
     fin_voz = round(t, 2)
 
     frases = []
+    # cuantas palabras de whisper cubre cada frase: lo calcula alinear.py despues de subtitular
+    rp = os.path.join(RAIZ, "cuota-alimentaria-parte-1", "montaje", f"palabras-{p}.json")
+    PAL = json.load(open(rp, encoding="utf-8")) if os.path.exists(rp) else {}
     for (i, txt) in FRASES[p]:
         f = dict(txt) if isinstance(txt, dict) else {"texto": txt}
+        if f["texto"] in PAL:
+            f.pop("palabras", None)
+            if PAL[f["texto"]] != len(f["texto"].replace("/", " ").split()):
+                f["palabras"] = PAL[f["texto"]]
         f["y"] = YSUB[inicio[i][1]["toma"]]
         frases.append(f)
     # La ultima frase de cada tramo se cierra en el corte (no cruza a la toma siguiente)
@@ -216,7 +244,7 @@ def armar(p, carpeta):
                  "Cortes en valles de energia sobre tiempos DTW; todo a 1,1x.",
         "progreso": True,
         "clips": clips,
-        "musica": {"archivo": "material/musica.wav", "volumen": 0.22,
+        "musica": {"archivo": "material/musica.wav", "volumen": 0.3,
                    "_nota": "original, la genera cuota-alimentaria-parte-1/audio/musica.py (correr despues de armar.py)"},
         "efectos": efectos,
         "subtitulos": {"activo": True, "estilo": "editorial", "marca": "accion-juridica", "sombra": True,
@@ -225,6 +253,13 @@ def armar(p, carpeta):
                  "cierre": {"archivo": "material/cortinilla-aj.mp4", "in_s": 0, "out_s": 5.4, "volumen": 0.8}},
     }
 
+    m["velos"] = [{"desde_s": 0, "hasta_s": t_titulo, "opacidad": 0.6, "desenfoque": 14, "color": "#131937"}]
+    m["textos"] = [
+        {"texto": tit["ante"], "estilo": "antetitulo", "pos": {"x": 50, "y": 38}, "desde_s": 0.15, "hasta_s": round(t_titulo - 0.1, 2)},
+        {"texto": tit["texto"], "estilo": "editorial", "sombra": True, "pos": {"x": 50, "y": 48},
+         "desde_s": 0.35, "hasta_s": round(t_titulo - 0.1, 2)},
+    ]
+    m["efectos"].append({"archivo": "audio/whoosh-largo.wav", "en_s": round(t_titulo - 0.45, 2), "volumen": 0.4})
     if p == "p1":
         # Cola: Mauricio sigue en camara lenta bajo un velo, y la pregunta que abre la Parte 2.
         ult = tramos[-1]
@@ -234,9 +269,9 @@ def armar(p, carpeta):
                       "zoom": {"tipo": "in", "hacia": FOCO["79"], "intensidad": 1.12},
                       "_dice": "(cola sin voz, camara lenta)"})
         cola = round(1.6 / 0.5, 2)
-        m["velos"] = [{"desde_s": fin_voz, "hasta_s": round(fin_voz + cola, 2), "opacidad": 0.6, "desenfoque": 14,
+        m["velos"] += [{"desde_s": fin_voz, "hasta_s": round(fin_voz + cola, 2), "opacidad": 0.6, "desenfoque": 14,
                        "color": "#131937"}]
-        m["textos"] = [
+        m["textos"] += [
             {"texto": "CUOTA ALIMENTARIA · PARTE 2", "estilo": "antetitulo", "pos": {"x": 50, "y": 38},
              "desde_s": round(fin_voz + 0.25, 2), "hasta_s": round(fin_voz + cola - 0.1, 2)},
             {"texto": "¿Qué le pasa / a quien *no paga?*", "estilo": "editorial", "sombra": True,

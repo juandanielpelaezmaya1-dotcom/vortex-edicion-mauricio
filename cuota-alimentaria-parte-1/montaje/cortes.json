@@ -50,6 +50,16 @@
    "partes": [
     11.81,
     18.07
+   ],
+   "quitar": [
+    [
+     7.85,
+     8.25
+    ],
+    [
+     19.68,
+     20.0
+    ]
    ]
   },
   {
@@ -109,6 +119,12 @@
    "x": 36,
    "partes": [
     30.7
+   ],
+   "quitar": [
+    [
+     32.65,
+     33.85
+    ]
    ]
   },
   {
@@ -118,8 +134,12 @@
    "texto": "Ponemos por ejemplo a una madre que tenga a su hijo menor de edad con la necesidad de una cuota alimentaria y el padre sea el que no responde.",
    "x": 45,
    "id": "ej",
-   "partes": [
-    63.54
+   "partes": [],
+   "quitar": [
+    [
+     63.39,
+     63.61
+    ]
    ]
   },
   {
@@ -147,7 +167,14 @@
    "out_s": 82.32,
    "texto": "Acudimos a centros de conciliación privados o públicos,",
    "x": 45,
-   "id": "h"
+   "id": "h",
+   "quitar": [
+    [
+     79.2,
+     79.65
+    ]
+   ],
+   "partes": []
   },
   {
    "id": "h2",
@@ -185,6 +212,12 @@
    "x": 43,
    "partes": [
     202.12
+   ],
+   "quitar": [
+    [
+     197.6,
+     199.45
+    ]
    ]
   },
   {
@@ -239,8 +272,12 @@
    "in_s": 6.2,
    "out_s": 13.63,
    "x": 37,
-   "partes": [
-    9.48
+   "partes": [],
+   "quitar": [
+    [
+     9.28,
+     9.9
+    ]
    ]
   },
   {
@@ -271,9 +308,14 @@
    "x": 45,
    "id": "mito",
    "partes": [
-    43.1,
     47.75,
     52.9
+   ],
+   "quitar": [
+    [
+     42.3,
+     43.28
+    ]
    ]
   },
   {
@@ -337,6 +379,16 @@
    "id": "med",
    "partes": [
     77.81
+   ],
+   "quitar": [
+    [
+     79.1,
+     79.62
+    ],
+    [
+     80.69,
+     81.01
+    ]
    ]
   },
   {
@@ -372,7 +424,14 @@
    "texto": "Los empleadores también cumplan cuando les llega una orden.",
    "in_s": 129.98,
    "out_s": 135.33,
-   "x": 35
+   "x": 35,
+   "quitar": [
+    [
+     132.65,
+     132.86
+    ]
+   ],
+   "partes": []
   },
   {
    "id": "f2",
@@ -427,6 +486,12 @@
    "id": "con",
    "partes": [
     270.65
+   ],
+   "quitar": [
+    [
+     267.65,
+     268.05
+    ]
    ]
   },
   {
@@ -438,6 +503,12 @@
    "id": "con2",
    "partes": [
     291.73
+   ],
+   "quitar": [
+    [
+     294.8,
+     295.1
+    ]
    ]
   },
   {
@@ -454,7 +525,14 @@
    "texto": "Entonces los invitamos a nuestros oyentes pues a que nos consulten",
    "in_s": 351.5,
    "out_s": 356.45,
-   "x": 43
+   "x": 43,
+   "quitar": [
+    [
+     354.21,
+     354.56
+    ]
+   ],
+   "partes": []
   },
   {
    "id": "h2",
