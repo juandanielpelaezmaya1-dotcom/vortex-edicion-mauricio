@@ -483,7 +483,7 @@
         "y": 56
       },
       {
-        "texto": "que era solamente / _tres meses_ / de vida",
+        "texto": "que era solamente / _tres meses_ de vida",
         "palabras": 7,
         "y": 56,
         "hasta_s": 7.02
@@ -569,13 +569,13 @@
         "y": 60
       },
       {
-        "texto": "cuando se está / corriendo / de un lado a otro",
-        "palabras": 9,
+        "texto": "cuando se está / corriendo",
+        "palabras": 4,
         "y": 60
       },
       {
-        "texto": "en el apartamento",
-        "palabras": 3,
+        "texto": "de un lado a otro / en el apartamento",
+        "palabras": 8,
         "y": 60,
         "hasta_s": 33.35
       },
@@ -640,14 +640,24 @@
         "y": 60
       },
       {
-        "texto": "¿qué sentiste / cuando llegaste / aquí ese día?",
-        "palabras": 7,
+        "texto": "¿qué sentiste / cuando llegaste",
+        "palabras": 4,
+        "y": 60
+      },
+      {
+        "texto": "aquí ese día?",
+        "palabras": 3,
         "y": 60,
         "hasta_s": 60.81
       },
       {
-        "texto": "que le estaba dando / la despedida / que _merecía_",
-        "palabras": 8,
+        "texto": "que le estaba dando / la despedida",
+        "palabras": 6,
+        "y": 60
+      },
+      {
+        "texto": "que _merecía_",
+        "palabras": 2,
         "y": 60,
         "hasta_s": 63.26
       },
