@@ -23,7 +23,8 @@ const TOMAS = [
   // Borrador 4: sin los punch-ins de 6,2 / 10,3 / 17,45 (Mauricio): un acercamiento lento entero.
   // Borrador 7 (Mauricio): fuera "por eso creamos nuestro plan de prevision exequial" (17,35-20,02)
   [0, 17.35, z("in", DE_PIE, 1.1)],
-  [20.02, 29.86, z("out", DE_PIE, 1.1), true], // sale del 1,1 de la toma anterior: el salto se nota menos
+  // borrador 8: entra en 20,09, no en el corte de camara (20,02): ahi aun suena "...al" de "exequial"
+  [20.09, 29.86, z("out", DE_PIE, 1.1), true], // sale del 1,1 de la toma anterior: el salto se nota menos
   [29.86, 33.88, z("fijo", DE_PIE, 1.15)], // la mejor calidad de vida
   // Borrador 7: fuera 50,53-53,69 ("asi puedes ahorrar mientras lo cuidas")
   [56.0, 67.52, z("in", SOFA1, 1.12), true], // sin la cuenta regresiva (53,7-55,3) ni el punch-in de 61,66
@@ -31,8 +32,8 @@ const TOMAS = [
   [75.3, 82.86, z("out", SOFA2, 1.12)],
 ];
 
-// Borrador 7: todo el video a 1,5x (Mauricio). La voz va con atempo (sin cambiar el tono).
-const VEL = 1.5;
+// Borrador 7: todo el video a 1,5x (Mauricio); borrador 8: 1,15x. La voz va con atempo (sin cambiar el tono).
+const VEL = 1.15; // borrador 8: 1,5x se sentia muy acelerado (Mauricio)
 
 // Linea de tiempo nueva
 let acc = 0;
