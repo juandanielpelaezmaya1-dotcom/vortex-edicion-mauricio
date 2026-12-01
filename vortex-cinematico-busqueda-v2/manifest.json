@@ -39,35 +39,61 @@
   "pistas": [
     {
       "archivo": "material/montaje-mauricio-9x16.mp4",
-      "in_s": 0,
-      "out_s": 5.005,
-      "en_s": 0,
+      "in_s": 0.0,
+      "out_s": 5.02,
+      "en_s": 0.0,
       "limpiar": false,
       "ganancia_db": 0,
       "fundido_s": [
         0.01,
-        0.02
+        0.03
       ],
       "volumen": 0.4
     },
     {
       "archivo": "material/montaje-mauricio-9x16.mp4",
       "in_s": 5.005,
-      "out_s": 8.442,
+      "out_s": 8.3,
       "en_s": 5.005,
       "limpiar": false,
       "ganancia_db": 0,
       "fundido_s": [
-        0.02,
+        0.03,
         0.06
       ],
       "volumen": 1
     },
     {
       "archivo": "material/montaje-mauricio-9x16.mp4",
-      "in_s": 12.312,
-      "out_s": 26.627,
-      "en_s": 8.442,
+      "in_s": 12.2416,
+      "out_s": 18.5166,
+      "en_s": 8.2416,
+      "limpiar": false,
+      "ganancia_db": 0,
+      "fundido_s": [
+        0.06,
+        0.3
+      ],
+      "volumen": 1
+    },
+    {
+      "archivo": "material/montaje-mauricio-9x16.mp4",
+      "in_s": 18.2844,
+      "out_s": 26.5244,
+      "en_s": 14.4144,
+      "limpiar": false,
+      "ganancia_db": 0,
+      "fundido_s": [
+        0.05,
+        0.06
+      ],
+      "volumen": 1
+    },
+    {
+      "archivo": "material/montaje-mauricio-9x16.mp4",
+      "in_s": 28.4926,
+      "out_s": 35.7926,
+      "en_s": 22.6226,
       "limpiar": false,
       "ganancia_db": 0,
       "fundido_s": [
@@ -78,27 +104,14 @@
     },
     {
       "archivo": "material/montaje-mauricio-9x16.mp4",
-      "in_s": 28.595,
-      "out_s": 35.702,
-      "en_s": 22.757,
+      "in_s": 36.7332,
+      "out_s": 48.4592,
+      "en_s": 29.8632,
       "limpiar": false,
       "ganancia_db": 0,
       "fundido_s": [
         0.06,
-        0.06
-      ],
-      "volumen": 1
-    },
-    {
-      "archivo": "material/montaje-mauricio-9x16.mp4",
-      "in_s": 36.703,
-      "out_s": 48.415,
-      "en_s": 29.864,
-      "limpiar": false,
-      "ganancia_db": 0,
-      "fundido_s": [
-        0.06,
-        0.4
+        0.6
       ],
       "volumen": 1
     },
