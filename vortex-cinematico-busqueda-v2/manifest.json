@@ -105,25 +105,25 @@
     {
       "archivo": "material/montaje-mauricio-9x16.mp4",
       "in_s": 36.7332,
-      "out_s": 48.4592,
+      "out_s": 49.3,
       "en_s": 29.8632,
       "limpiar": false,
       "ganancia_db": 0,
       "fundido_s": [
         0.06,
-        0.6
+        0.85
       ],
       "volumen": 1
     },
     {
       "archivo": "material/montaje-mauricio-9x16.mp4",
-      "in_s": 60.294,
+      "in_s": 60.2929,
       "out_s": 67.901,
-      "en_s": 41.576,
+      "en_s": 41.5749,
       "limpiar": false,
       "ganancia_db": 0,
       "fundido_s": [
-        0.3,
+        0.05,
         0.06
       ],
       "volumen": 1
