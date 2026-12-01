@@ -1,0 +1,589 @@
+{
+  "slug": "vortex-intro-02",
+  "composicion": "VortexIntro",
+  "nota": "Borrador 2 (2026-11-30). color/armar.py corta los tramos y etaloniza -> cache/base.mp4; la composicion _render/src/VortexIntro.tsx le suma chats del gancho, look frio, subtitulos, pantalla de la tablet y cortina; audio/construir-audio.py arma la mezcla con los mismos tramos. Todo el tiempo de aqui abajo es el de la linea final.",
+  "material": "material/vortex-02.mp4",
+  "tramos": [
+    {
+      "desde_cuadro": 0,
+      "hasta_cuadro": 417,
+      "nota": "gancho, sin cambio de color"
+    },
+    {
+      "desde_cuadro": 834,
+      "hasta_cuadro": 2172,
+      "color": "frio",
+      "nota": "fuera 417-833: primer plano con el celular + 'te entiendo, si no contestas tu...'"
+    }
+  ],
+  "color": {
+    "frio": "colortemperature=temperature=7600:mix=0.8:pl=1,colorbalance=rs=-0.06:gs=-0.02:bs=0.08:rm=-0.03:bm=0.03:rh=-0.02:bh=0.01:pl=1,eq=contrast=1.14:brightness=-0.045:saturation=0.86:gamma=0.94,curves=all='0/0 0.1/0.06 0.5/0.47 0.9/0.92 1/1'"
+  },
+  "look": {
+    "desde_s": 6.957,
+    "tinte": 0.22,
+    "vineta": 0.42,
+    "grano": 0.05
+  },
+  "video": "cache/base.mp4",
+  "fps": 59.94,
+  "fuente_cuadros": 1755,
+  "total_s": 33.5,
+  "audio": "audio/mezcla.wav",
+  "chats_gancho": {
+    "celular": [
+      {
+        "t": 0,
+        "x": 77,
+        "y": 41.5
+      },
+      {
+        "t": 0.5,
+        "x": 64,
+        "y": 40
+      },
+      {
+        "t": 1,
+        "x": 55,
+        "y": 41.5
+      },
+      {
+        "t": 1.5,
+        "x": 42,
+        "y": 42.5
+      },
+      {
+        "t": 2,
+        "x": 37,
+        "y": 42.5
+      },
+      {
+        "t": 2.5,
+        "x": 32,
+        "y": 42.5
+      },
+      {
+        "t": 3,
+        "x": 23,
+        "y": 47
+      },
+      {
+        "t": 3.5,
+        "x": 31,
+        "y": 46
+      }
+    ],
+    "x": 65.5,
+    "slots_y": [
+      10.3,
+      15.6,
+      20.9
+    ],
+    "viaje_s": 1.3,
+    "salen_s": 3.25,
+    "mensajes": [
+      {
+        "texto": "Hola, ¿tienen disponibilidad?",
+        "en_s": 0.3
+      },
+      {
+        "texto": "¿Todavía tienen el producto?",
+        "en_s": 0.95
+      },
+      {
+        "texto": "¿Hay cupo para mañana?",
+        "en_s": 1.6
+      },
+      {
+        "texto": "¿Me confirmas si hay disponible?",
+        "en_s": 2.25
+      }
+    ]
+  },
+  "paneo": {
+    "corte": 787,
+    "desde": 772,
+    "hasta": 802,
+    "direccion": "derecha"
+  },
+  "subtitulos": {
+    "frases": [
+      {
+        "texto": "Tu",
+        "desde_s": 0.06,
+        "hasta_s": 0.48,
+        "y": 68
+      },
+      {
+        "texto": "competencia",
+        "desde_s": 0.48,
+        "hasta_s": 0.84,
+        "y": 68
+      },
+      {
+        "texto": "te",
+        "desde_s": 0.84,
+        "hasta_s": 0.98,
+        "y": 68
+      },
+      {
+        "texto": "está",
+        "desde_s": 0.98,
+        "hasta_s": 1.2,
+        "y": 68
+      },
+      {
+        "texto": "quitando",
+        "desde_s": 1.2,
+        "hasta_s": 1.74,
+        "y": 68
+      },
+      {
+        "texto": "clientes",
+        "desde_s": 1.74,
+        "hasta_s": 2.44,
+        "y": 68
+      },
+      {
+        "texto": "mientras",
+        "desde_s": 2.44,
+        "hasta_s": 2.7,
+        "y": 68
+      },
+      {
+        "texto": "duermes.",
+        "desde_s": 2.7,
+        "hasta_s": 3.58,
+        "y": 68
+      },
+      {
+        "texto": "Y no",
+        "desde_s": 4.18,
+        "hasta_s": 4.4,
+        "y": 68
+      },
+      {
+        "texto": "es",
+        "desde_s": 4.4,
+        "hasta_s": 4.62,
+        "y": 68
+      },
+      {
+        "texto": "mejor",
+        "desde_s": 4.62,
+        "hasta_s": 4.82,
+        "y": 68
+      },
+      {
+        "texto": "que",
+        "desde_s": 4.82,
+        "hasta_s": 5.06,
+        "y": 68
+      },
+      {
+        "texto": "tú,",
+        "desde_s": 5.06,
+        "hasta_s": 5.46,
+        "y": 68
+      },
+      {
+        "texto": "solo",
+        "desde_s": 5.46,
+        "hasta_s": 5.74,
+        "y": 68
+      },
+      {
+        "texto": "contesta",
+        "desde_s": 5.74,
+        "hasta_s": 6.38,
+        "y": 68
+      },
+      {
+        "texto": "primero.",
+        "desde_s": 6.38,
+        "hasta_s": 6.937,
+        "y": 68
+      },
+      {
+        "texto": "Y cada",
+        "desde_s": 7.323,
+        "hasta_s": 7.783,
+        "y": 55
+      },
+      {
+        "texto": "mensaje",
+        "desde_s": 7.783,
+        "hasta_s": 8.103,
+        "y": 55
+      },
+      {
+        "texto": "que",
+        "desde_s": 8.103,
+        "hasta_s": 8.543,
+        "y": 55
+      },
+      {
+        "texto": "tú",
+        "desde_s": 8.543,
+        "hasta_s": 8.883,
+        "y": 55
+      },
+      {
+        "texto": "contestas",
+        "desde_s": 8.883,
+        "hasta_s": 9.343,
+        "y": 55
+      },
+      {
+        "texto": "tarde",
+        "desde_s": 9.343,
+        "hasta_s": 9.663,
+        "y": 55
+      },
+      {
+        "texto": "es",
+        "desde_s": 9.663,
+        "hasta_s": 9.863,
+        "y": 55
+      },
+      {
+        "texto": "un",
+        "desde_s": 9.863,
+        "hasta_s": 10.143,
+        "y": 55
+      },
+      {
+        "texto": "cliente",
+        "desde_s": 10.143,
+        "hasta_s": 10.443,
+        "y": 55
+      },
+      {
+        "texto": "que",
+        "desde_s": 10.443,
+        "hasta_s": 10.583,
+        "y": 55
+      },
+      {
+        "texto": "sí",
+        "desde_s": 10.583,
+        "hasta_s": 10.683,
+        "y": 55
+      },
+      {
+        "texto": "o sí",
+        "desde_s": 10.683,
+        "hasta_s": 10.943,
+        "y": 55
+      },
+      {
+        "texto": "se",
+        "desde_s": 10.943,
+        "hasta_s": 11.023,
+        "y": 55
+      },
+      {
+        "texto": "va",
+        "desde_s": 11.023,
+        "hasta_s": 11.123,
+        "y": 55
+      },
+      {
+        "texto": "a ir",
+        "desde_s": 11.123,
+        "hasta_s": 11.223,
+        "y": 55
+      },
+      {
+        "texto": "al",
+        "desde_s": 11.223,
+        "hasta_s": 11.543,
+        "y": 55
+      },
+      {
+        "texto": "negocio",
+        "desde_s": 11.543,
+        "hasta_s": 12.083,
+        "y": 55
+      },
+      {
+        "texto": "de",
+        "desde_s": 12.083,
+        "hasta_s": 12.183,
+        "y": 55
+      },
+      {
+        "texto": "la",
+        "desde_s": 12.183,
+        "hasta_s": 12.363,
+        "y": 55
+      },
+      {
+        "texto": "otra",
+        "desde_s": 12.363,
+        "hasta_s": 12.503,
+        "y": 55
+      },
+      {
+        "texto": "cuadra.",
+        "desde_s": 12.503,
+        "hasta_s": 13.11,
+        "y": 55
+      },
+      {
+        "texto": "Ya",
+        "desde_s": 13.883,
+        "hasta_s": 14.083,
+        "y": 50
+      },
+      {
+        "texto": "se",
+        "desde_s": 14.083,
+        "hasta_s": 14.283,
+        "y": 50
+      },
+      {
+        "texto": "viene",
+        "desde_s": 14.283,
+        "hasta_s": 14.563,
+        "y": 50
+      },
+      {
+        "texto": "diciembre,",
+        "desde_s": 14.563,
+        "hasta_s": 15.043,
+        "y": 50
+      },
+      {
+        "texto": "lo",
+        "desde_s": 15.043,
+        "hasta_s": 15.143,
+        "y": 50
+      },
+      {
+        "texto": "cual",
+        "desde_s": 15.143,
+        "hasta_s": 15.703,
+        "y": 50
+      },
+      {
+        "texto": "significa",
+        "desde_s": 15.703,
+        "hasta_s": 16.103,
+        "y": 50
+      },
+      {
+        "texto": "más",
+        "desde_s": 16.103,
+        "hasta_s": 16.563,
+        "y": 50
+      },
+      {
+        "texto": "clientes",
+        "desde_s": 16.563,
+        "hasta_s": 16.903,
+        "y": 50
+      },
+      {
+        "texto": "y más",
+        "desde_s": 16.903,
+        "hasta_s": 17.483,
+        "y": 50
+      },
+      {
+        "texto": "mensajes",
+        "desde_s": 17.483,
+        "hasta_s": 17.763,
+        "y": 50
+      },
+      {
+        "texto": "en",
+        "desde_s": 17.763,
+        "hasta_s": 17.863,
+        "y": 50
+      },
+      {
+        "texto": "tu",
+        "desde_s": 17.863,
+        "hasta_s": 18.243,
+        "y": 50
+      },
+      {
+        "texto": "celular.",
+        "desde_s": 18.243,
+        "hasta_s": 18.95,
+        "y": 50
+      },
+      {
+        "texto": "En",
+        "desde_s": 19.223,
+        "hasta_s": 19.443,
+        "y": 50
+      },
+      {
+        "texto": "Vortex",
+        "desde_s": 19.443,
+        "hasta_s": 19.903,
+        "y": 50
+      },
+      {
+        "texto": "montamos",
+        "desde_s": 19.903,
+        "hasta_s": 20.283,
+        "y": 50
+      },
+      {
+        "texto": "un",
+        "desde_s": 20.283,
+        "hasta_s": 20.483,
+        "y": 50
+      },
+      {
+        "texto": "agente",
+        "desde_s": 20.483,
+        "hasta_s": 20.723,
+        "y": 50
+      },
+      {
+        "texto": "de",
+        "desde_s": 20.723,
+        "hasta_s": 21.023,
+        "y": 50
+      },
+      {
+        "texto": "inteligencia",
+        "desde_s": 21.023,
+        "hasta_s": 21.703,
+        "y": 50
+      },
+      {
+        "texto": "artificial",
+        "desde_s": 21.703,
+        "hasta_s": 21.963,
+        "y": 50
+      },
+      {
+        "texto": "en",
+        "desde_s": 21.963,
+        "hasta_s": 22.163,
+        "y": 50
+      },
+      {
+        "texto": "el",
+        "desde_s": 22.163,
+        "hasta_s": 22.483,
+        "y": 50
+      },
+      {
+        "texto": "WhatsApp",
+        "desde_s": 22.483,
+        "hasta_s": 22.843,
+        "y": 50
+      },
+      {
+        "texto": "de",
+        "desde_s": 22.843,
+        "hasta_s": 22.943,
+        "y": 50
+      },
+      {
+        "texto": "tu",
+        "desde_s": 22.943,
+        "hasta_s": 23.183,
+        "y": 50
+      },
+      {
+        "texto": "negocio.",
+        "desde_s": 23.183,
+        "hasta_s": 23.937,
+        "y": 50
+      },
+      {
+        "texto": "Pero",
+        "desde_s": 24.163,
+        "hasta_s": 24.383,
+        "y": 47
+      },
+      {
+        "texto": "bueno,",
+        "desde_s": 24.383,
+        "hasta_s": 24.543,
+        "y": 47
+      },
+      {
+        "texto": "no",
+        "desde_s": 24.543,
+        "hasta_s": 24.803,
+        "y": 47
+      },
+      {
+        "texto": "nos",
+        "desde_s": 24.803,
+        "hasta_s": 24.943,
+        "y": 47
+      },
+      {
+        "texto": "creas",
+        "desde_s": 24.943,
+        "hasta_s": 25.143,
+        "y": 47
+      },
+      {
+        "texto": "a nosotros.",
+        "desde_s": 25.143,
+        "hasta_s": 25.963,
+        "y": 47
+      },
+      {
+        "texto": "Escríbele",
+        "desde_s": 25.963,
+        "hasta_s": 26.363,
+        "y": 47
+      },
+      {
+        "texto": "a nuestro",
+        "desde_s": 26.363,
+        "hasta_s": 27.023,
+        "y": 47
+      },
+      {
+        "texto": "agente",
+        "desde_s": 27.023,
+        "hasta_s": 27.283,
+        "y": 47
+      },
+      {
+        "texto": "y te",
+        "desde_s": 27.283,
+        "hasta_s": 27.803,
+        "y": 47
+      },
+      {
+        "texto": "contestará",
+        "desde_s": 27.803,
+        "hasta_s": 28.083,
+        "y": 47
+      },
+      {
+        "texto": "por",
+        "desde_s": 28.083,
+        "hasta_s": 28.423,
+        "y": 47
+      },
+      {
+        "texto": "nosotros.",
+        "desde_s": 28.423,
+        "hasta_s": 28.75,
+        "y": 47
+      }
+    ]
+  },
+  "cierre": {
+    "toma_desde_s": 23.957,
+    "pantalla_desde_s": 25.9,
+    "despega_s": 28.75,
+    "cortina_s": 29.45,
+    "tagline": "Un giro hacia el éxito.",
+    "pista": "motion/tablet.json"
+  }
+}

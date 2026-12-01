@@ -35,3 +35,7 @@ _assets/
 
 .DS_Store
 Thumbs.db
+
+# Helvetica Now: licencia comercial (Monotype). La copia de este PC es de uso personal:
+# no viaja por git hasta que Vortex tenga la licencia.
+_render/src/fuentes/helvetica-now*
