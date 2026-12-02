@@ -391,19 +391,19 @@
    "_dice": "(sigue f, corte interno)"
   },
   {
-   "archivo": "material/C20261124_5781.MP4",
-   "in_s": 146.15,
-   "out_s": 151.88,
+   "archivo": "material/C20261124_5780.MP4",
+   "in_s": 90.1,
+   "out_s": 92.93,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "in",
     "hacia": {
-     "x": 50,
-     "y": 37
+     "x": 48,
+     "y": 40
     },
     "intensidad": 1.08
    },
-   "_dice": "Puede implicar responsabilidad disciplinaria, inclusive para la persona que no lo aplique.",
+   "_dice": "Una connotación muy importante en el derecho penal es que la sustracción de cumplir con la obligación alimentaria se haga sin justa causa.",
    "transicion": {
     "tipo": "desenfoque",
     "duracion_s": 0.13
@@ -411,8 +411,8 @@
   },
   {
    "archivo": "material/C20261124_5780.MP4",
-   "in_s": 164.11,
-   "out_s": 166.45,
+   "in_s": 96.58,
+   "out_s": 98.62,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "fijo",
@@ -422,11 +422,71 @@
     },
     "intensidad": 1.28
    },
-   "_dice": "Hay circunstancias en las que no se constituye, como por ejemplo cuando el deudor alimentario acredita que está desempleado y puede demostrar que está buscando un empleo.",
+   "_dice": "(sigue jc, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5780.MP4",
+   "in_s": 99.5,
+   "out_s": 104.17,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "in",
+    "hacia": {
+     "x": 48,
+     "y": 40
+    },
+    "intensidad": 1.12
+   },
+   "_dice": "(sigue jc, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5780.MP4",
+   "in_s": 154.68,
+   "out_s": 155.56,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "fijo",
+    "hacia": {
+     "x": 48,
+     "y": 40
+    },
+    "intensidad": 1.22
+   },
+   "_dice": "No es siempre en todos los casos que la inasistencia alimentaria se constituye en un delito. Hay circunstancias en las que no se constituye, como por ejemplo cuando el deudor alimentario acredita que está desempleado y puede demostrar que está buscando un empleo.",
    "transicion": {
     "tipo": "desenfoque",
     "duracion_s": 0.13
    }
+  },
+  {
+   "archivo": "material/C20261124_5780.MP4",
+   "in_s": 158.68,
+   "out_s": 164.13,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "out",
+    "hacia": {
+     "x": 48,
+     "y": 40
+    },
+    "intensidad": 1.1
+   },
+   "_dice": "(sigue g, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5780.MP4",
+   "in_s": 164.13,
+   "out_s": 166.45,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "fijo",
+    "hacia": {
+     "x": 48,
+     "y": 40
+    },
+    "intensidad": 1.16
+   },
+   "_dice": "(sigue g, corte interno)"
   },
   {
    "archivo": "material/C20261124_5780.MP4",
@@ -439,7 +499,7 @@
      "x": 48,
      "y": 40
     },
-    "intensidad": 1.12
+    "intensidad": 1.08
    },
    "_dice": "(sigue g, corte interno)"
   },
@@ -454,7 +514,7 @@
      "x": 48,
      "y": 40
     },
-    "intensidad": 1.22
+    "intensidad": 1.28
    },
    "_dice": "(sigue g, corte interno)"
   },
@@ -464,12 +524,12 @@
    "out_s": 186.74,
    "velocidad": 1.1,
    "zoom": {
-    "tipo": "out",
+    "tipo": "in",
     "hacia": {
      "x": 48,
      "y": 40
     },
-    "intensidad": 1.1
+    "intensidad": 1.12
    },
    "_dice": "Una persona que se encuentre en incapacidad total también tiene una justificación.",
    "transicion": {
@@ -488,7 +548,7 @@
      "x": 48,
      "y": 40
     },
-    "intensidad": 1.16
+    "intensidad": 1.22
    },
    "_dice": "Este delito de inasistencia alimentaria puede verse resuelto en los escenarios de la conciliación,",
    "transicion": {
@@ -502,12 +562,12 @@
    "out_s": 270.65,
    "velocidad": 1.1,
    "zoom": {
-    "tipo": "in",
+    "tipo": "out",
     "hacia": {
      "x": 48,
      "y": 40
     },
-    "intensidad": 1.08
+    "intensidad": 1.1
    },
    "_dice": "(sigue con, corte interno)"
   },
@@ -522,7 +582,7 @@
      "x": 48,
      "y": 40
     },
-    "intensidad": 1.28
+    "intensidad": 1.16
    },
    "_dice": "(sigue con, corte interno)"
   },
@@ -537,7 +597,7 @@
      "x": 48,
      "y": 40
     },
-    "intensidad": 1.12
+    "intensidad": 1.08
    },
    "_dice": "no todos los casos tienen que irse a juicio, sino que también podemos llegar a preacuerdos y acuerdos entre las partes.",
    "transicion": {
@@ -556,7 +616,7 @@
      "x": 48,
      "y": 40
     },
-    "intensidad": 1.22
+    "intensidad": 1.28
    },
    "_dice": "(sigue con2, corte interno)"
   },
@@ -566,12 +626,12 @@
    "out_s": 296.59,
    "velocidad": 1.1,
    "zoom": {
-    "tipo": "out",
+    "tipo": "in",
     "hacia": {
      "x": 48,
      "y": 40
     },
-    "intensidad": 1.1
+    "intensidad": 1.12
    },
    "_dice": "(sigue con2, corte interno)"
   },
@@ -586,7 +646,7 @@
      "x": 48,
      "y": 40
     },
-    "intensidad": 1.16
+    "intensidad": 1.22
    },
    "_dice": "Entonces los invitamos a nuestros oyentes pues a que nos consulten",
    "transicion": {
@@ -600,12 +660,12 @@
    "out_s": 356.45,
    "velocidad": 1.1,
    "zoom": {
-    "tipo": "in",
+    "tipo": "out",
     "hacia": {
      "x": 48,
      "y": 40
     },
-    "intensidad": 1.08
+    "intensidad": 1.1
    },
    "_dice": "(sigue h, corte interno)"
   },
@@ -620,7 +680,7 @@
      "x": 48,
      "y": 40
     },
-    "intensidad": 1.28
+    "intensidad": 1.16
    },
    "_dice": "a través de los canales de Acción Jurídica.",
    "transicion": {
@@ -642,7 +702,7 @@
   },
   {
    "archivo": "audio/whoosh.wav",
-   "en_s": 83.43,
+   "en_s": 78.23,
    "volumen": 0.35
   },
   {
@@ -810,7 +870,6 @@
    },
    {
     "texto": "Es importante también / recordar que la ley",
-    "palabras": 9,
     "y": 20
    },
    {
@@ -836,13 +895,37 @@
     "hasta_s": 78.43
    },
    {
-    "texto": "Puede implicar / responsabilidad / disciplinaria,",
-    "y": 20
+    "texto": "Una connotación / muy importante",
+    "y": 74
    },
    {
-    "texto": "inclusive para la persona / que _no lo aplique._",
-    "y": 20,
-    "hasta_s": 83.63
+    "texto": "en el _derecho penal_ / es que",
+    "y": 74
+   },
+   {
+    "texto": "la sustracción / de cumplir",
+    "y": 74
+   },
+   {
+    "texto": "con la obligación / alimentaria",
+    "y": 74
+   },
+   {
+    "texto": "se haga / *sin justa causa.*",
+    "y": 74,
+    "hasta_s": 87.1
+   },
+   {
+    "texto": "No es siempre / en todos los casos",
+    "y": 74
+   },
+   {
+    "texto": "que la inasistencia / alimentaria",
+    "y": 74
+   },
+   {
+    "texto": "se constituye / en un *delito.*",
+    "y": 74
    },
    {
     "texto": "Hay / circunstancias / en las que",
@@ -850,7 +933,6 @@
    },
    {
     "texto": "*no* / se constituye,",
-    "palabras": 4,
     "y": 74
    },
    {
@@ -872,7 +954,7 @@
    {
     "texto": "que está / buscando / un empleo.",
     "y": 74,
-    "hasta_s": 93.78
+    "hasta_s": 102.95
    },
    {
     "texto": "Una persona / que se encuentre",
@@ -885,7 +967,7 @@
    {
     "texto": "también tiene / una *justificación.*",
     "y": 74,
-    "hasta_s": 98.32
+    "hasta_s": 107.49
    },
    {
     "texto": "Este *delito* / de inasistencia / alimentaria",
@@ -897,9 +979,9 @@
    },
    {
     "texto": "en los escenarios / de la _conciliación._",
-    "palabras": 7,
+    "palabras": 8,
     "y": 74,
-    "hasta_s": 106.09
+    "hasta_s": 115.27
    },
    {
     "texto": "No todos los casos / tienen que / irse a juicio,",
@@ -916,7 +998,7 @@
    {
     "texto": "entre las partes.",
     "y": 74,
-    "hasta_s": 112.4
+    "hasta_s": 121.57
    },
    {
     "texto": "Entonces / los invitamos",
@@ -929,12 +1011,13 @@
    {
     "texto": "a que nos / *consulten*",
     "y": 74,
-    "hasta_s": 116.57
+    "hasta_s": 125.74
    },
    {
     "texto": "a través de los canales / de **Acción Jurídica.**",
+    "palabras": 6,
     "y": 74,
-    "hasta_s": 118.57
+    "hasta_s": 127.74
    }
   ]
  },
@@ -949,7 +1032,7 @@
     "desde": "der"
    },
    {
-    "en_s": 83.68,
+    "en_s": 78.48,
     "duracion_s": 0.85,
     "intensidad": 0.55,
     "desde": "izq"

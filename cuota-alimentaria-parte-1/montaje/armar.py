@@ -40,7 +40,7 @@ TITULO = {
 # van en el texto del post. Para volver a ponerlas: {"80": ("a2", 0.6), "79": ("c", 0.4), ...}
 VIN_EN = {"p1": {}, "p2": {}}
 # Fuga de luz (con whoosh) al entrar estos tramos: cambio de capitulo
-LUZ = {"p1": ["ej", "i"], "p2": ["c", "g"]}
+LUZ = {"p1": ["ej", "i"], "p2": ["c", "jc"]}
 
 FRASES = {
  "p1": [
@@ -135,8 +135,14 @@ FRASES = {
   ("e", "_prestaciones sociales._"),
   ("f", "Que los empleadores / también cumplan"),
   ("f", "cuando les llega / una orden."),
-  ("f2", "Puede implicar / responsabilidad / disciplinaria,"),
-  ("f2", "inclusive para la persona / que _no lo aplique._"),
+  ("jc", "Una connotación / muy importante"),
+  ("jc", "en el _derecho penal_ / es que"),
+  ("jc", "la sustracción / de cumplir"),
+  ("jc", "con la obligación / alimentaria"),
+  ("jc", "se haga / *sin justa causa.*"),
+  ("g", "No es siempre / en todos los casos"),
+  ("g", "que la inasistencia / alimentaria"),
+  ("g", "se constituye / en un *delito.*"),
   ("g", "Hay / circunstancias / en las que"),
   ("g", "*no* / se constituye,"),
   ("g", "como, por / ejemplo,"),

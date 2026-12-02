@@ -13,6 +13,8 @@ Q = {
  ("p2", "mito"): [[42.3, 43.28]],              # "tanto pues el caracter"
  ("p2", "med"): [[79.10, 79.62], [80.69, 81.01]],  # "esa la medicion", "se hace pues va"
  ("p2", "f"):  [[132.65, 132.86]],             # pausa "tambien | cumplan"
+ ("p2", "jc"): [[92.93, 96.58], [98.62, 99.50]],  # "que se tiene en cuenta ... esta conducta"; "de la obligacion de" repetido
+ ("p2", "g"):  [[155.56, 158.68]],             # "no es digamos ... siempre"
  ("p2", "con"): [[267.65, 268.05]],            # "este | delito"
  ("p2", "con2"): [[294.80, 295.10]],           # "acuerdos pues entre"
  ("p2", "h"):  [[354.21, 354.56]],             # "oyentes pues a que"

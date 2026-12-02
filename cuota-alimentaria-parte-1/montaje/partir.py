@@ -24,7 +24,7 @@ for p in C:
         s["partes"] = cortes
 # Revisados a mano: donde el automatico partia a mitad de frase o sin hueco
 MANUAL = {"p1": {"g": [69.3], "d": [73.85, 80.75, 86.6]},
-          "p2": {"c": [231.8, 237.1], "a2": [19.65, 24.5], "g": [166.45, 171.85], "mito": [43.1, 47.75, 52.9]}}
+          "p2": {"c": [231.8, 237.1], "a2": [19.65, 24.5], "g": [164.13, 166.45, 171.85], "mito": [43.1, 47.75, 52.9]}}
 for p, M in MANUAL.items():
     for s in C[p]:
         if s["id"] in M: s["partes"] = M[s["id"]]

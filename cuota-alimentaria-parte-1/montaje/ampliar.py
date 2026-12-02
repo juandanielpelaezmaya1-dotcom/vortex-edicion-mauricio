@@ -31,6 +31,7 @@ NUEVO = {
  "p2": [
   ("mito", tramo("80", ("pensar", 35.1), ("penal", 55.9), "Pensar que con el pago que se realice de la obligación alimentaria se extingue tanto el carácter civil de esta obligación como el carácter penal es un error, dado que la inasistencia alimentaria transita por un ámbito civil y también trasciende por un ámbito diferente: el ámbito penal.")),
   ("med", tramo("81", ("eso", 73.2), ("alimentario", 84.7), "Eso no quiere decir que de entrada se va a embargar un 50 %, sino que esa medición que se hace va a responder un poco a esa necesidad que tiene el alimentario.")),
+  ("jc", tramo("80", None, None, "Una connotación muy importante en el derecho penal es que la sustracción de cumplir con la obligación alimentaria se haga sin justa causa.", i=90.10, o=104.17)),
   ("g2", tramo("80", ("una", 181.8), None, "Una persona que se encuentre en incapacidad total también tiene una justificación.", o=186.74)),
   ("con", tramo("80", ("este", 267.0), ("conciliacion", 274.8), "Este delito de inasistencia alimentaria puede verse resuelto en los escenarios de la conciliación,")),
   ("con2", tramo("80", ("no", 289.4), ("partes", 295.8), "no todos los casos tienen que irse a juicio, sino que también podemos llegar a preacuerdos y acuerdos entre las partes.")),
@@ -57,10 +58,16 @@ if j["in_s"] > 260:
     j["in_s"] = round(corte_in("79", palabra("79", "si", 257.9, "ini"))[0] - 0.02, 2)
     j["texto"] = "Si no se puede acceder en la parte civil al pago de la cuota alimentaria, tenemos una consecuencia ya no sólo civil, sino penal."
 
+# Borrador 4 (2026-12-01, "no es clara la respuesta del abogado"): la excepcion arranca con la premisa
+g = get("p2", "g")
+if g["in_s"] > 160:
+    g["in_s"] = 154.68
+    g["texto"] = "No es siempre en todos los casos que la inasistencia alimentaria se constituye en un delito. " + g["texto"]
+
 # q, juz y apo (que pasa si no hay acuerdo -> juzgado -> apoderado) se midieron pero no entran: con ellos la
 # Parte 1 pasaba de 2:15. Para volver a ponerlos, agregalos al orden despues de "h2".
 ORDEN = {"p1": ["a", "b", "b2", "d", "f", "e", "ej", "g", "h", "h2", "i", "k", "j"],
-         "p2": ["a", "a2", "mito", "c", "d", "d2", "med", "e", "f", "f2", "g", "g2", "con", "con2", "h", "h2"]}
+         "p2": ["a", "a2", "mito", "c", "d", "d2", "med", "e", "f", "jc", "g", "g2", "con", "con2", "h", "h2"]}
 for p in C:
     C[p] = [get(p, i) for i in ORDEN[p]]
     t = 0

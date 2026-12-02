@@ -434,20 +434,23 @@
    "partes": []
   },
   {
-   "id": "f2",
-   "toma": "81",
-   "de": [
-    "puede",
-    146.4
-   ],
-   "a": [
-    "aplique",
-    150.9
-   ],
-   "texto": "Puede implicar responsabilidad disciplinaria, inclusive para la persona que no lo aplique.",
-   "in_s": 146.15,
-   "out_s": 151.88,
-   "x": 40
+   "toma": "80",
+   "in_s": 90.1,
+   "out_s": 104.17,
+   "texto": "Una connotación muy importante en el derecho penal es que la sustracción de cumplir con la obligación alimentaria se haga sin justa causa.",
+   "x": 45,
+   "id": "jc",
+   "partes": [],
+   "quitar": [
+    [
+     92.93,
+     96.58
+    ],
+    [
+     98.62,
+     99.5
+    ]
+   ]
   },
   {
    "id": "g",
@@ -460,13 +463,20 @@
     "empleo",
     174.8
    ],
-   "texto": "Hay circunstancias en las que no se constituye, como por ejemplo cuando el deudor alimentario acredita que está desempleado y puede demostrar que está buscando un empleo.",
-   "in_s": 164.11,
+   "texto": "No es siempre en todos los casos que la inasistencia alimentaria se constituye en un delito. Hay circunstancias en las que no se constituye, como por ejemplo cuando el deudor alimentario acredita que está desempleado y puede demostrar que está buscando un empleo.",
+   "in_s": 154.68,
    "out_s": 175.28,
    "x": 43,
    "partes": [
+    164.13,
     166.45,
     171.85
+   ],
+   "quitar": [
+    [
+     155.56,
+     158.68
+    ]
    ]
   },
   {
