@@ -1,0 +1,18 @@
+vortex-cinematico-busqueda — paquete de After Effects
+
+1. Instala las fuentes de fuentes/ (Inter Regular, Medium y SemiBold). Montserrat no hace falta:
+   el logo va como imagen.
+2. Abre vortex-cinematico-busqueda.aep. Si no existe o lo quieres rehacer: After Effects > Archivo > Scripts >
+   Ejecutar archivo de script... > construir-proyecto.jsx. Lo arma y lo guarda aqui mismo.
+3. Todo esta en (Footage)/: los 20 videos originales en 4K, los 3 tramos de musica
+   (ya cortados, nivelados y con sus fundidos) y el wordmark de Vortex.
+
+Composiciones:
+  - "vortex-cinematico-busqueda 9x16" — la principal, 75.6 s a 29.97 fps, 1080x1920.
+  - "Cierre - marca Vortex" — la cortinilla (isotipo -360° que frena como la O + tagline).
+
+El color (Brillo y contraste + Balance de color HLS), el tinte frio, la vineta y el grano son
+capas encima de las tomas: se ajustan ahi. La musica es la de la referencia: NO tiene licencia
+para publicar; se reemplaza en las capas "Musica - tramo N".
+
+Generado por herramientas/exportar-after-effects.mjs desde manifest.json.

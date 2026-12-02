@@ -10,6 +10,8 @@ import marker from "./fuentes/permanent-marker.ttf";
 // Inter y Montserrat (OFL): la sans de Team Leon y los titulos neon.
 import inter from "./fuentes/inter.ttf";
 import montserrat from "./fuentes/montserrat.ttf";
+// Montserrat Italic (OFL, la misma licencia de fuentes/OFL-montserrat.txt): la cursiva de Accion Juridica.
+import montserratItalica from "./fuentes/montserrat-italic.ttf";
 
 /**
  * Subtitulos "editorial": frases cortas escritas por el editor, con dos familias. La sans
@@ -73,6 +75,27 @@ const MARCAS: Record<string, Marca> = {
     oro: "texto", acento: "#E8772E", inclinar: 0, escalon: 1.3,
     sombra: "0 0.03em 0.1em rgba(0,0,0,0.9), 0 0 0.3em rgba(0,0,0,0.7), 0 0 0.8em rgba(0,0,0,0.45)",
   },
+  // Accion Juridica (bufete): Montserrat del manual. Base SemiBold; la segunda familia es la
+  // misma Montserrat en cursiva real (ExtraBold); `**...**` va en azul claro, solo en lo importante.
+  // El azul claro es el #397EBF del manual aclarado para que se lea sobre la imagen.
+  "accion-juridica": {
+    sans: '"Montserrat", sans-serif', serif: '"Montserrat", sans-serif',
+    pesoSans: 600, pesoSerif: 800, italica: true, mayusculas: false,
+    base: 0.058, grande: 1.55, chica: 1.0, cinta: 1.55,
+    anchoEm: { sans: 0.6, serif: 0.63 }, espaciado: { sans: "-0.01em", serif: "-0.01em" },
+    oro: "texto", acento: "#7FB6E6", inclinar: 0,
+  },
+  // Secretaria de Salud de Pasto (Reel 34, nov-2026): minimalista y sutil. Montserrat Medium
+  // chica de base; la palabra clave cambia de familia (Playfair italica) y de color (el rojo
+  // #C8102E de la Secretaria aclarado a rosa para que se lea). Usar con `cursivaOro: true`.
+  "secretaria-salud": {
+    sans: '"Montserrat", sans-serif', serif: '"Playfair Display", Georgia, serif',
+    pesoSans: 500, pesoSerif: 600, italica: true, mayusculas: false,
+    base: 0.044, grande: 1.5, chica: 1.22, cinta: 1.5,
+    anchoEm: { sans: 0.6, serif: 0.47 }, espaciado: { sans: "0.005em", serif: "0em" },
+    oro: "texto", acento: "#F4A3B4", inclinar: 0,
+    sombra: "0 0.02em 0.12em rgba(0,0,0,0.55), 0 0 0.5em rgba(0,0,0,0.25)",
+  },
 };
 const marcaDe = (nombre?: string) => {
   if (nombre && !MARCAS[nombre]) throw new Error(`subtitulos.marca "${nombre}" no existe. Hay: ${Object.keys(MARCAS).join(", ")}`);
@@ -90,6 +113,7 @@ export const useFuentes = () => {
       new FontFace("Permanent Marker", `url(${marker}) format("truetype")`),
       new FontFace("Inter", `url(${inter}) format("truetype")`, { weight: "100 900" }),
       new FontFace("Montserrat", `url(${montserrat}) format("truetype")`, { weight: "100 900" }),
+      new FontFace("Montserrat", `url(${montserratItalica}) format("truetype")`, { style: "italic", weight: "100 900" }),
     ];
     Promise.all(fuentes.map((f) => f.load()))
       .then(() => {
@@ -99,6 +123,9 @@ export const useFuentes = () => {
       .catch((e: unknown) => cancelRender(e));
   }, [espera]);
 };
+
+/** Cuanto suben las chicas de una linea mezclada, en fraccion de lo que la grande le saca a la base. */
+const ALZAR = 0.5;
 
 const entra = (ms: number, desde: number, dur: number) =>
   interpolate(ms, [desde, desde + dur], [0, 1], {
@@ -112,13 +139,13 @@ const entra = (ms: number, desde: number, dur: number) =>
  * pantalla). `ms` es el tiempo actual en la misma escala que `Pieza.ms`; `y` la altura del
  * centro en %; `oro` el color de las piezas `oro` (el acento de la marca).
  */
-export const BloqueEditorial: React.FC<{ lineas: Pieza[][]; ms: number; y: number; opacity: number; oro?: string; sombra?: boolean; marca?: string }> = ({
-  lineas, ms, y, opacity, oro, sombra, marca,
+export const BloqueEditorial: React.FC<{ lineas: Pieza[][]; ms: number; y: number; opacity: number; oro?: string; sombra?: boolean; marca?: string; cursivaOro?: boolean; compacto?: boolean; escala?: number }> = ({
+  lineas, ms, y, opacity, oro, sombra, marca, cursivaOro, compacto, escala = 1,
 }) => {
   const { width, height } = useVideoConfig();
   const m = marcaDe(marca);
   const acento = oro ?? m.acento;
-  const base = width * m.base;
+  const base = width * m.base * escala;
   const enCinta = (p: Pieza) => p.tipo === "oro" && m.oro === "cinta";
   // TODO centrado: nada corrido a los lados. Cuando el bloque baja hasta los
   // botones de Instagram (62,5 % del alto) se acota el ancho a lo que queda libre (54 %,
@@ -157,6 +184,11 @@ export const BloqueEditorial: React.FC<{ lineas: Pieza[][]; ms: number; y: numbe
         const cabe = Math.min(1, maximo / estimado);
         // Una linea sans justo debajo de una serif grande quedaba pegada a sus descendentes.
         const trasSerif = i > 0 && !tieneSerif && lineas[i - 1].some(esGrande);
+        // Linea mezclada ("muy *intimo*") debajo de otra: las palabras chicas apoyadas en la base
+        // de la grande dejaban un hueco alto entre ellas y la linea de arriba. Se suben hasta la
+        // altura de la x de la grande, para que la estructura se lea pegada.
+        const alzar = compacto && i > 0 && tieneSerif && linea.some((p) => !esGrande(p) && !enCinta(p))
+          ? base * cabe * ALZAR * (m.grande - 1) : 0;
         return (
           <div
             key={i}
@@ -195,10 +227,11 @@ export const BloqueEditorial: React.FC<{ lineas: Pieza[][]; ms: number; y: numbe
                     fontSize: tam(p) * cabe,
                     letterSpacing: m.espaciado[serif ? "serif" : "sans"],
                     textTransform: m.mayusculas ? "uppercase" : undefined,
-                    color: p.tipo === "oro" && !cinta ? acento : "#FFFFFF",
+                    // `cursivaOro`: toda la segunda familia (chica y grande) en el acento, no solo `**marca**`.
+                    color: (p.tipo === "oro" || (cursivaOro && serif)) && !cinta ? acento : "#FFFFFF",
                     ...(cinta ? { background: acento, padding: "0.02em 0.15em 0.06em" } : {}),
                     opacity: a,
-                    transform: `translateY(${(1 - a) * base * 0.35}px)${torcida}`,
+                    transform: `translateY(${(1 - a) * base * 0.35 - (esGrande(p) ? 0 : alzar)}px)${torcida}`,
                     filter: a < 1 ? `blur(${(1 - a) * 6}px)` : undefined,
                     // Opcional: sin ella el blanco se pierde en paredes y ventanas claras (Ray-Ban).
                     // La cinta no la necesita: el fondo ya le da el contraste.
@@ -216,7 +249,7 @@ export const BloqueEditorial: React.FC<{ lineas: Pieza[][]; ms: number; y: numbe
   );
 };
 
-export const SubtitulosEditorial: React.FC<{ paginas: Pagina[]; pos?: { y: number }; oro?: string; sombra?: boolean; marca?: string }> = ({ paginas, pos, oro, sombra, marca }) => {
+export const SubtitulosEditorial: React.FC<{ paginas: Pagina[]; pos?: { y: number }; oro?: string; sombra?: boolean; marca?: string; cursivaOro?: boolean; compacto?: boolean }> = ({ paginas, pos, oro, sombra, marca, cursivaOro, compacto }) => {
   useFuentes();
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -227,5 +260,5 @@ export const SubtitulosEditorial: React.FC<{ paginas: Pagina[]; pos?: { y: numbe
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
-  return <BloqueEditorial lineas={pagina.lineas} ms={ms} y={pagina.y ?? pos?.y ?? 63} opacity={sale} oro={oro} sombra={sombra} marca={marca} />;
+  return <BloqueEditorial lineas={pagina.lineas} ms={ms} y={pagina.y ?? pos?.y ?? 63} opacity={sale} oro={oro} sombra={sombra} marca={marca} cursivaOro={cursivaOro} compacto={compacto} />;
 };

@@ -1,0 +1,227 @@
+{
+  "slug": "jornada-salud-udenar",
+  "fps": 29.97,
+  "formatos": [
+    "9x16"
+  ],
+  "progreso": true,
+  "clips": [
+    {
+      "archivo": "material/C20261109_5151.MP4",
+      "in_s": 3.25,
+      "out_s": 6.05,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      }
+    },
+    {
+      "archivo": "material/C20261109_5151.MP4",
+      "in_s": 6.45,
+      "out_s": 9.85,
+      "zoom": {
+        "tipo": "fijo",
+        "intensidad": 1.15,
+        "hacia": {
+          "x": 50,
+          "y": 30
+        }
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261109_5151.MP4",
+      "in_s": 16.6,
+      "out_s": 19.95,
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261109_5151.MP4",
+      "in_s": 20.25,
+      "out_s": 23.3,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261109_5151.MP4",
+      "in_s": 23.55,
+      "out_s": 25.3,
+      "zoom": {
+        "tipo": "fijo",
+        "intensidad": 1.15,
+        "hacia": {
+          "x": 50,
+          "y": 30
+        }
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261109_5166.MP4",
+      "in_s": 0.95,
+      "out_s": 3.8,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      }
+    },
+    {
+      "archivo": "material/C20261109_5166.MP4",
+      "in_s": 4.15,
+      "out_s": 8.65,
+      "zoom": {
+        "tipo": "fijo",
+        "intensidad": 1.15,
+        "hacia": {
+          "x": 50,
+          "y": 30
+        }
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261109_5165.MP4",
+      "in_s": 2.12,
+      "out_s": 4.32,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261109_5165.MP4",
+      "in_s": 4.42,
+      "out_s": 7.9,
+      "zoom": {
+        "tipo": "fijo",
+        "intensidad": 1.15,
+        "hacia": {
+          "x": 50,
+          "y": 30
+        }
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261109_5165.MP4",
+      "in_s": 8.1,
+      "out_s": 10.4,
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261109_5166.MP4",
+      "in_s": 9.05,
+      "out_s": 12.62,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261109_5167.MP4",
+      "in_s": 22.05,
+      "out_s": 23.72,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261109_5167.MP4",
+      "in_s": 23.84,
+      "out_s": 27.38,
+      "zoom": {
+        "tipo": "fijo",
+        "intensidad": 1.15,
+        "hacia": {
+          "x": 50,
+          "y": 30
+        }
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261109_5167.MP4",
+      "in_s": 27.6,
+      "out_s": 32.3,
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261109_5167.MP4",
+      "in_s": 32.5,
+      "out_s": 38.3,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.12
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    }
+  ],
+  "destellos": [
+    {
+      "en_s": 14.35,
+      "duracion_s": 0.25,
+      "color": "white",
+      "intensidad": 0.55
+    }
+  ],
+  "subtitulos": {
+    "activo": true,
+    "pos": {
+      "y": 58
+    }
+  }
+}

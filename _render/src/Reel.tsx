@@ -31,15 +31,19 @@ export type Zoom = { tipo?: "in" | "out" | "fijo"; hacia?: Punto; intensidad?: n
  * Como ENTRA un clip. Es una animacion del clip entrante, no un solape entre dos: la
  * linea de tiempo no se mueve ni un cuadro, que es lo que mantiene los subtitulos y los
  * iconos donde estan. Un solape de verdad acortaria el video y desincronizaria todo.
+ * `fundido` es el cruzado sin mover la linea de tiempo: la toma que sale sigue corriendo
+ * debajo (muda, desde su `out_s` en el material) mientras la nueva aparece encima.
  */
 export type Transicion = {
-  tipo?: "disolver" | "desenfoque" | "deslizar" | "escala";
+  tipo?: "disolver" | "desenfoque" | "deslizar" | "escala" | "fundido";
   duracion_s?: number;
   desde?: "izq" | "der" | "arriba" | "abajo";
 };
 
 /** `volumen` 0 silencia la toma: cuando la voz va aparte (`pistas`), el sonido de las tomas estorba. */
-export type Clip = { src: string; duracion_s: number; zoom?: Zoom; transicion?: Transicion; volumen?: number };
+export type Clip = { src: string; duracion_s: number; zoom?: Zoom; transicion?: Transicion; volumen?: number;
+  /** Para `fundido`: la toma anterior, en su archivo de material y desde donde termino. */
+  previo?: { src: string; desde_s: number; zoom?: Zoom } };
 
 /** Correccion de color global (1 = sin cambio). Para material nublado y plano. */
 export type Color = { contraste?: number; saturacion?: number; brillo?: number };
@@ -51,7 +55,7 @@ export type Texto = {
   posicion?: "arriba" | "centro" | "abajo";
   pos?: Punto;
   /** Como entra. Por defecto `fundido`, que es como se comportaba siempre. */
-  animacion?: "fundido" | "subir" | "resorte";
+  animacion?: "fundido" | "subir" | "resorte" | "neon";
   /** `credencial` lo pinta como rotulo de TV: caja, barra de acento y alineado a la
    *  izquierda. Con "|" en el texto, lo de antes es el nombre y lo de despues el cargo.
    *  `editorial` usa el lenguaje de los subtitulos editoriales (Poppins + Playfair, las
@@ -62,6 +66,14 @@ export type Texto = {
   lineas?: Pieza[][];
   /** `editorial` con sombra suave en las letras, como `subtitulos.sombra`. */
   sombra?: boolean;
+  /** `editorial` con el perfil de una marca (como `subtitulos.marca`); con `cursiva_oro`, la
+   *  segunda familia va en el acento del perfil. */
+  marca?: string;
+  cursiva_oro?: boolean;
+  /** Texto simple: color de la letra (por defecto blanco) y escala sobre el tamano base.
+   *  En `editorial`, `escala` agranda el bloque entero sobre el tamano del perfil. */
+  color?: string;
+  escala?: number;
 };
 
 export type Efecto = { src: string; en_s: number; volumen?: number };
@@ -84,6 +96,8 @@ export type Overlay = {
   escala?: number;
   opacidad?: number;
   encima?: boolean;
+  /** Entra y sale con un fundido de este largo (una banda oscura no debe aparecer de golpe). */
+  fundido_s?: number;
 };
 export type Destello = { en_s: number; color?: string; duracion_s?: number; intensidad?: number };
 
@@ -111,7 +125,7 @@ export type ReelProps = {
   /** Barra fina de avance arriba. En un reel es retencion: se ve cuanto falta. */
   progreso?: boolean;
   /** Palabra por palabra (`captions`) o, con estilo "editorial", paginas ya armadas. */
-  subtitulos?: { captions?: Caption[]; paginas?: Pagina[]; acento?: string; pos?: { y: number }; sombra?: boolean; marca?: string };
+  subtitulos?: { captions?: Caption[]; paginas?: Pagina[]; acento?: string; pos?: { y: number }; sombra?: boolean; marca?: string; cursivaOro?: boolean; compacto?: boolean };
   pistas?: Pista[];
   velos?: Velo[];
   desenfoques?: Desenfoque[];
@@ -158,7 +172,9 @@ const ClipVideo: React.FC<{ clip: Clip; frames: number; color?: Color }> = ({ cl
 
   const tr = clip.transicion;
   const dur = Math.max(1, Math.round((tr?.duracion_s ?? 0.13) * fps));
-  const p = tr ? suave(frame, dur) : 1;
+  const p = !tr ? 1 : tr.tipo === "fundido"
+    ? interpolate(frame, [0, dur], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.inOut(Easing.sin) })
+    : suave(frame, dur);
   const fuera = 1 - p;
 
   const entrada: React.CSSProperties = !tr
@@ -169,14 +185,44 @@ const ClipVideo: React.FC<{ clip: Clip; frames: number; color?: Color }> = ({ cl
             tr.desde === "izq" ? -fuera * 100 : tr.desde === "der" ? fuera * 100 : 0
           }%, ${tr.desde === "arriba" ? -fuera * 100 : tr.desde === "abajo" ? fuera * 100 : 0}%)`,
         }
-      : tr.tipo === "escala"
-        ? { opacity: Math.min(1, p * 1.8), transform: `scale(${1 + fuera * 0.09})` }
+      : // escala y desenfoque entran con la imagen entera: con opacidad desde 0 sobre el fondo
+        // negro, el primer cuadro de cada corte salia negro (un parpadeo en cada corte).
+        tr.tipo === "fundido"
+        ? { opacity: p }
+        : tr.tipo === "escala"
+        ? { transform: `scale(${1 + fuera * 0.09})` }
         : tr.tipo === "desenfoque"
-          ? { opacity: Math.min(1, p * 1.6), filter: `blur(${fuera * 16}px)` }
+          ? { filter: `blur(${fuera * 16}px)` }
           : { opacity: p };
+
+  const filtro = color
+    ? { filter: `contrast(${color.contraste ?? 1}) saturate(${color.saturacion ?? 1}) brightness(${color.brillo ?? 1})` }
+    : {};
+  // La toma anterior sigue debajo durante el fundido, con el encuadre con que termino.
+  const prev = tr?.tipo === "fundido" && frame < dur ? clip.previo : undefined;
+  const zp = prev?.zoom;
+  const escalaPrev = !zp ? 1 : zp.tipo === "out" ? 1 : Math.max(1, zp.intensidad ?? 1.15);
+  const focoPrev = zp?.hacia ?? { x: 50, y: 50 };
 
   return (
     <AbsoluteFill style={{ overflow: "hidden", backgroundColor: "black" }}>
+      {prev ? (
+        <AbsoluteFill>
+          <OffthreadVideo
+            src={staticFile(prev.src)}
+            startFrom={Math.round(prev.desde_s * fps)}
+            muted
+            style={{
+              width: "100%",
+              height: "100%",
+              objectFit: "cover",
+              transform: `scale(${escalaPrev})`,
+              transformOrigin: `${focoPrev.x}% ${focoPrev.y}%`,
+              ...filtro,
+            }}
+          />
+        </AbsoluteFill>
+      ) : null}
       <AbsoluteFill style={entrada}>
         <OffthreadVideo
           src={staticFile(clip.src)}
@@ -209,10 +255,13 @@ const TextoEnPantalla: React.FC<{ t: Texto; acento: string }> = ({ t, acento }) 
   });
 
   if (t.estilo === "editorial" && t.lineas) {
-    return <TituloEditorial lineas={t.lineas} y={t.pos?.y ?? 50} opacity={salida} acento={acento} sombra={t.sombra} />;
+    return <TituloEditorial lineas={t.lineas} y={t.pos?.y ?? 50} opacity={salida} acento={acento} sombra={t.sombra} marca={t.marca} cursivaOro={t.cursiva_oro} escala={t.escala} />;
   }
   if (t.estilo === "antetitulo") {
     return <Antetitulo texto={t.texto} y={t.pos?.y ?? 20} opacity={salida} acento={acento} />;
+  }
+  if (t.animacion === "neon") {
+    return <TituloNeon t={t} acento={acento} opacity={salida} />;
   }
 
   // La entrada cambia con `animacion`; la salida siempre se funde.
@@ -234,10 +283,10 @@ const TextoEnPantalla: React.FC<{ t: Texto; acento: string }> = ({ t, acento }) 
     // descentra el texto en vez de acotarlo.
     maxWidth: t.pos ? "100%" : "84%",
     textAlign: credencial ? "left" : "center",
-    color: "white",
+    color: t.color ?? "white",
     fontFamily: FUENTE,
     fontWeight: 800,
-    fontSize: height * 0.045,
+    fontSize: height * 0.045 * (t.escala ?? 1),
     lineHeight: 1.15,
     letterSpacing: "-0.02em",
     textShadow: credencial ? "none" : "0 2px 12px rgba(0,0,0,0.55), 0 1px 3px rgba(0,0,0,0.8)",
@@ -306,13 +355,67 @@ const TextoEnPantalla: React.FC<{ t: Texto; acento: string }> = ({ t, acento }) 
   );
 };
 
+/**
+ * Titulo neon (Team Leon, zonas GENERAL / VIP / PALCOS): el contorno se dibuja como un trazo de
+ * luz blanca, el tubo "prende" con un par de parpadeos, se llena del color y queda con un
+ * resplandor exterior que respira. Montserrat 800 (OFL), cargada por useFuentes.
+ */
+const TituloNeon: React.FC<{ t: Texto; acento: string; opacity: number }> = ({ t, acento, opacity }) => {
+  useFuentes();
+  const frame = useCurrentFrame();
+  const { fps, width, height } = useVideoConfig();
+  const s = frame / fps;
+  const color = t.color ?? acento;
+  const size = height * 0.045 * (t.escala ?? 1);
+  const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+  const traza = interpolate(s, [0, 0.75], [0, 1], { ...clamp, easing: Easing.inOut(Easing.cubic) });
+  const relleno = interpolate(s, [0.7, 1.0], [0, 1], clamp);
+  // El encendido del tubo: dos bajones cortos justo cuando cierra el trazo.
+  const parpadeo = s < 0.75 ? 0.6 : s < 0.8 ? 0.2 : s < 0.86 ? 1 : s < 0.9 ? 0.35 : 1;
+  const respira = s < 1 ? 1 : 0.82 + 0.18 * Math.sin((s - 1) * Math.PI * 1.6);
+  const brillo = parpadeo * respira;
+  // Largo del trazo: sobra para el contorno completo del texto (Chrome lo corre seguido).
+  const largo = size * 4 * t.texto.length;
+  const x = ((t.pos?.x ?? 50) / 100) * width;
+  const y = ((t.pos?.y ?? 16) / 100) * height;
+  const glow = (r: number, a: number) => `drop-shadow(0 0 ${r}px ${color}${Math.round(a * 255).toString(16).padStart(2, "0")})`;
+  return (
+    <AbsoluteFill style={{ opacity }}>
+      <svg width={width} height={height} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
+        <text
+          x={x}
+          y={y}
+          textAnchor="middle"
+          dominantBaseline="central"
+          fontFamily='"Montserrat", sans-serif'
+          fontWeight={800}
+          fontSize={size}
+          letterSpacing={size * 0.06}
+          fill={color}
+          fillOpacity={relleno * (0.55 + 0.45 * parpadeo)}
+          stroke="#FFF4EA"
+          strokeWidth={size * 0.028}
+          strokeLinejoin="round"
+          strokeDasharray={`${largo * traza} ${largo}`}
+          style={{
+            filter: [glow(size * 0.05, 1), glow(size * 0.18 * brillo, 0.9), glow(size * 0.45 * brillo, 0.6)].join(" "),
+          }}
+        >
+          {t.texto}
+        </text>
+      </svg>
+    </AbsoluteFill>
+  );
+};
+
 /** El bloque de los subtitulos editoriales con su propio reloj: las palabras entran escalonadas
  *  desde que empieza el texto. Es un componente aparte porque carga las fuentes (hook). */
-const TituloEditorial: React.FC<{ lineas: Pieza[][]; y: number; opacity: number; acento: string; sombra?: boolean }> = ({ lineas, y, opacity, acento, sombra }) => {
+const TituloEditorial: React.FC<{ lineas: Pieza[][]; y: number; opacity: number; acento: string; sombra?: boolean; marca?: string; cursivaOro?: boolean; escala?: number }> = ({ lineas, y, opacity, acento, sombra, marca, cursivaOro, escala }) => {
   useFuentes();
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  return <BloqueEditorial lineas={lineas} ms={(frame / fps) * 1000} y={y} opacity={opacity} oro={acento} sombra={sombra} />;
+  // Con `marca`, el acento es el del perfil (como en los subtitulos), no el de la pieza.
+  return <BloqueEditorial lineas={lineas} ms={(frame / fps) * 1000} y={y} opacity={opacity} oro={marca ? undefined : acento} sombra={sombra} marca={marca} cursivaOro={cursivaOro} escala={escala} />;
 };
 
 /** Rotulo chico como los del informe ("EL TERRITORIO"): una raya que se dibuja y el texto que
@@ -395,8 +498,13 @@ const UnDestello: React.FC<{ d: Destello; total: number }> = ({ d, total }) => {
   return <AbsoluteFill style={{ backgroundColor: d.color ?? "white", opacity }} />;
 };
 
-const UnOverlay: React.FC<{ o: Overlay }> = ({ o }) => {
-  const { width } = useVideoConfig();
+const UnOverlay: React.FC<{ o: Overlay; frames: number }> = ({ o, frames }) => {
+  const { width, fps } = useVideoConfig();
+  const frame = useCurrentFrame();
+  const f = Math.round((o.fundido_s ?? 0) * fps);
+  const aparece = f > 0
+    ? interpolate(frame, [0, f, frames - f, frames], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })
+    : 1;
   // `transparent` es lo que hace que Remotion respete el canal alfa del WebM. En un
   // overlay de mezcla screen no hace falta: el negro lo quita la mezcla.
   const ajuste: React.CSSProperties = { width: "100%", height: "100%", objectFit: o.pos ? "contain" : "cover" };
@@ -407,7 +515,7 @@ const UnOverlay: React.FC<{ o: Overlay }> = ({ o }) => {
   );
   const capa: React.CSSProperties = {
     mixBlendMode: o.mezcla ?? "normal",
-    opacity: o.opacidad ?? 1,
+    opacity: (o.opacidad ?? 1) * aparece,
   };
   if (!o.pos) return <AbsoluteFill style={capa}>{video}</AbsoluteFill>;
   const lado = width * (o.escala ?? 0.5);
@@ -439,7 +547,7 @@ const Overlays: React.FC<{ overlays: Overlay[] }> = ({ overlays }) => {
           from={Math.round(o.en_s * fps)}
           durationInFrames={Math.max(1, Math.round(o.duracion_s * fps))}
         >
-          <UnOverlay o={o} />
+          <UnOverlay o={o} frames={Math.max(1, Math.round(o.duracion_s * fps))} />
         </Sequence>
       ))}
     </>
@@ -535,7 +643,7 @@ export const Reel: React.FC<ReelProps> = ({
       {elementos?.length ? <Elementos elementos={elementos} acento={acento} /> : null}
 
       {subtitulos?.paginas?.length ? (
-        <SubtitulosEditorial paginas={subtitulos.paginas} pos={subtitulos.pos} oro={marca} sombra={subtitulos.sombra} marca={subtitulos.marca} />
+        <SubtitulosEditorial paginas={subtitulos.paginas} pos={subtitulos.pos} oro={marca} sombra={subtitulos.sombra} marca={subtitulos.marca} cursivaOro={subtitulos.cursivaOro} compacto={subtitulos.compacto} />
       ) : subtitulos?.captions?.length ? (
         <Subtitulos
           captions={subtitulos.captions}

@@ -1,6 +1,22 @@
 import React from "react";
 import { CalculateMetadataFunction, Composition } from "remotion";
 import { FPS, Reel, ReelProps, duracionTotal } from "./Reel";
+import { Cinematico, CineProps, framesCine } from "./Cinematico";
+import { LogoVortex } from "./LogoVortex";
+import { DejasteHuellaLogo, FRAMES_DH } from "./DejasteHuellaLogo";
+import { DHCierre, framesCierre } from "./DHCierre";
+import { DH03Motion, EVENTOS_DH03, framesDH03 } from "./DH03Motion";
+import { DH02Fotos, DURACION_DH02_FOTOS } from "./DH02Fotos";
+import { AJ04Motion, EVENTOS_AJ04, framesAJ04 } from "./AJTipsMotion";
+import { GestanteMotion, EVENTOS_GESTANTE, framesGestante } from "./GestanteMotion";
+import { Abogados, AbogadosProps, framesAbogados } from "./Abogados";
+import { VortexIntro, VortexIntroProps, framesVortexIntro } from "./VortexIntro";
+
+// Vortex intro 02: la duracion y los fps salen del manifest del proyecto (--props).
+const calcularVxi: CalculateMetadataFunction<VortexIntroProps> = ({ props }) => ({
+  fps: props.fps ?? 59.94,
+  durationInFrames: Math.max(1, framesVortexIntro(props)),
+});
 
 // La duracion sale de los clips del manifest (estudio.mjs pasa los props).
 const calcular: CalculateMetadataFunction<ReelProps> = ({ props }) => ({
@@ -8,15 +24,61 @@ const calcular: CalculateMetadataFunction<ReelProps> = ({ props }) => ({
   durationInFrames: duracionTotal(props.clips ?? [], props.fps ?? FPS),
 });
 
+// Cinematico suma el negro de la frase y la cortinilla de marca a los clips.
+const calcularCine: CalculateMetadataFunction<CineProps> = ({ props }) => ({
+  fps: props.fps ?? FPS,
+  durationInFrames: framesCine(props),
+});
+
+const calcularAbg: CalculateMetadataFunction<AbogadosProps> = ({ props }) => ({
+  fps: props.fps ?? FPS,
+  durationInFrames: framesAbogados(props),
+});
+
 const vacio: ReelProps = { clips: [] };
 
 // Las dos composiciones del estudio. Una pieza con motion a la medida va en su propio
 // archivo de src/ y se registra aqui abajo con su id (ver docs/manual-estudio.md, 4f).
+// `"composicion": "Cinematico"` en el manifest hace que `render` use las Cinematico*.
 export const RemotionRoot: React.FC = () => (
   <>
     <Composition id="Reel9x16" component={Reel} defaultProps={vacio} calculateMetadata={calcular}
       durationInFrames={FPS} fps={FPS} width={1080} height={1920} />
     <Composition id="Reel16x9" component={Reel} defaultProps={vacio} calculateMetadata={calcular}
       durationInFrames={FPS} fps={FPS} width={1920} height={1080} />
+    <Composition id="Cinematico9x16" component={Cinematico} defaultProps={vacio} calculateMetadata={calcularCine}
+      durationInFrames={FPS} fps={FPS} width={1080} height={1920} />
+    <Composition id="Cinematico16x9" component={Cinematico} defaultProps={vacio} calculateMetadata={calcularCine}
+      durationInFrames={FPS} fps={FPS} width={1920} height={1080} />
+    {/* Entrevista con el look de la referencia de abogados: vineta, luces y cortinilla del cliente. */}
+    <Composition id="Abogados9x16" component={Abogados} defaultProps={vacio} calculateMetadata={calcularAbg}
+      durationInFrames={FPS} fps={FPS} width={1080} height={1920} />
+    <Composition id="Abogados16x9" component={Abogados} defaultProps={vacio} calculateMetadata={calcularAbg}
+      durationInFrames={FPS} fps={FPS} width={1920} height={1080} />
+    {/* Pieza ya montada + motion a la medida (vortex-intro-02). Render directo con --props=../vortex-intro-02/manifest.json */}
+    <Composition id="VortexIntro9x16" component={VortexIntro} defaultProps={{ fps: 59.94, total_s: 1 } as VortexIntroProps}
+      calculateMetadata={calcularVxi} durationInFrames={60} fps={59.94} width={1080} height={1920} />
+    {/* Animacion del logo de Vortex, 8 s. Se renderiza directo (manual, 4f). */}
+    <Composition id="LogoVortex9x16" component={LogoVortex} durationInFrames={240} fps={30} width={1080} height={1920} />
+    <Composition id="LogoVortex16x9" component={LogoVortex} durationInFrames={240} fps={30} width={1920} height={1080} />
+    {/* Animacion del logo de Dejaste Huella (DURACION_S en el archivo). Render con --public-dir=../dejaste-huella-logo */}
+    <Composition id="DejasteHuellaLogo9x16" component={DejasteHuellaLogo} durationInFrames={FRAMES_DH(59.94)} fps={59.94} width={1080} height={1920} />
+    <Composition id="DejasteHuellaLogo9x16Apilado" component={DejasteHuellaLogo} defaultProps={{ apilado: true }} durationInFrames={FRAMES_DH(59.94)} fps={59.94} width={1080} height={1920} />
+    <Composition id="DejasteHuellaLogo9x16Contactos" component={DejasteHuellaLogo} defaultProps={{ apilado: true, contactos: ["318 414 1020", "302 674 6545"] }} durationInFrames={FRAMES_DH(59.94) + 60} fps={59.94} width={1080} height={1920} />
+    <Composition id="DHCierreFuneraria" component={DHCierre} defaultProps={{ contactos: ["318 414 1020", "302 674 6545"] }} durationInFrames={framesCierre(59.94)} fps={59.94} width={1080} height={1920} />
+    {/* Gancho de fotos del resumen Dejaste Huella 02. Render con --public-dir=../dejaste-huella-resumen */}
+    <Composition id="DH02Fotos" component={DH02Fotos} durationInFrames={Math.round(DURACION_DH02_FOTOS * 59.94)} fps={59.94} width={1080} height={1920} />
+    {EVENTOS_DH03.map((e) => (
+      <Composition key={e.id} id={`DH03-${e.id}`} component={DH03Motion} defaultProps={{ evento: e.id }} durationInFrames={framesDH03(e.id, 59.94)} fps={59.94} width={1080} height={1920} />
+    ))}
+    {/* Motion del Video 04 de tips de Accion Juridica (video-04-tips-abogados), WebM con alfa */}
+    {EVENTOS_AJ04.map((e) => (
+      <Composition key={e.id} id={`AJ04-${e.id}`} component={AJ04Motion} defaultProps={{ evento: e.id }} durationInFrames={framesAJ04(e.id, 25)} fps={25} width={1080} height={1920} />
+    ))}
+    {/* Motion del recap Dia de la Escucha a la Gestante (madres-lactantes-recap), WebM con alfa */}
+    {EVENTOS_GESTANTE.map((e) => (
+      <Composition key={e.id} id={`GEST-${e.id}`} component={GestanteMotion} defaultProps={{ evento: e.id }} durationInFrames={framesGestante(e.id, 29.97)} fps={29.97} width={1080} height={1920} />
+    ))}
+    <Composition id="DejasteHuellaLogo16x9" component={DejasteHuellaLogo} durationInFrames={FRAMES_DH(59.94)} fps={59.94} width={1920} height={1080} />
   </>
 );

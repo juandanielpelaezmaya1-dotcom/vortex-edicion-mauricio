@@ -24,7 +24,7 @@ const morir = (msg) => {
   process.exit(1);
 };
 
-const ffprobe = (archivo) => {
+const ffprobe = (archivo, soloAudio = false) => {
   const json = JSON.parse(
     execFileSync("ffprobe", [
       "-v", "error", "-print_format", "json",
@@ -32,6 +32,10 @@ const ffprobe = (archivo) => {
     ], { encoding: "utf8" }),
   );
   const v = json.streams.find((s) => s.codec_type === "video");
+  // Una pista (voz, cancion en tramos) puede ser solo audio: un MP3 no trae video.
+  if (!v && soloAudio && json.streams.some((s) => s.codec_type === "audio")) {
+    return { duracion_s: Number(json.format.duration), ancho: 0, alto: 0, fps: 0, codec: "", audio: true };
+  }
   if (!v) morir(`${archivo} no tiene pista de video.`);
   const [num, den] = (v.r_frame_rate ?? "0/1").split("/").map(Number);
   // Las camaras graban 3840x2160 y marcan rotacion +-90 en el display matrix: la imagen
@@ -76,7 +80,7 @@ const rutaCache = (clip, i, fps, prefijo = "c", ext = "mp4", extra = "") => {
 const tramo = (x, n, que) => {
   if (!x.archivo) morir(`${que} ${n}: falta "archivo".`);
   if (!fs.existsSync(x.archivo)) morir(`${que} ${n}: no existe ${x.archivo}`);
-  const info = ffprobe(x.archivo);
+  const info = ffprobe(x.archivo, que === "Pista");
   const in_s = x.in_s ?? 0;
   const out_s = x.out_s ?? info.duracion_s;
   if (out_s <= in_s) morir(`${que} ${n}: out_s (${out_s}) tiene que ser mayor que in_s (${in_s}).`);
@@ -344,11 +348,15 @@ const comandos = {
 
     const props = {
       fps: manifest.fps,
-      clips: plan.map((c) => ({
+      clips: plan.map((c, i) => ({
         src: c.cache.replace(/\\/g, "/"),
         duracion_s: c.duracion_s,
         ...(c.zoom ? { zoom: c.zoom } : {}),
         ...(c.transicion ? { transicion: c.transicion } : {}),
+        // `fundido`: la toma anterior sigue debajo desde su out_s (del material, no de cache/).
+        ...(c.transicion?.tipo === "fundido" && i > 0
+          ? { previo: { src: plan[i - 1].archivo.replace(/\\/g, "/"), desde_s: plan[i - 1].out_s, ...(plan[i - 1].zoom ? { zoom: plan[i - 1].zoom } : {}) } }
+          : {}),
         ...(c.volumen != null ? { volumen: c.volumen } : {}),
       })),
       // `editorial` usa las marcas de los subtitulos; las palabras entran escalonadas.
@@ -370,22 +378,26 @@ const comandos = {
       progreso: manifest.progreso ?? false,
       ...(subsOn
         ? manifest.subtitulos.estilo === "editorial"
-          ? { subtitulos: { paginas: armarPaginas(captions(), manifest.subtitulos.frases ?? []), pos: manifest.subtitulos.pos, sombra: manifest.subtitulos.sombra, marca: manifest.subtitulos.marca } }
+          ? { subtitulos: { paginas: armarPaginas(captions(), manifest.subtitulos.frases ?? []), pos: manifest.subtitulos.pos, sombra: manifest.subtitulos.sombra, marca: manifest.subtitulos.marca, cursivaOro: manifest.subtitulos.cursiva_oro, compacto: manifest.subtitulos.compacto } }
           : { subtitulos: { captions: captions(), acento: manifest.subtitulos.acento, pos: manifest.subtitulos.pos } }
         : {}),
       ...(manifest.musica?.archivo
         ? { musica: { src: manifest.musica.archivo.replace(/\\/g, "/"), volumen: manifest.musica.volumen ?? 0.25 } }
         : {}),
+      // Lo propio de una composicion a la medida (manual, 4f) viaja tal cual en `cine`.
+      ...(manifest.cine ? { cine: manifest.cine } : {}),
     };
     fs.mkdirSync("cache", { recursive: true });
     const propsPath = path.resolve("cache", "props.json");
     fs.writeFileSync(propsPath, JSON.stringify(props, null, 2));
 
+    // `composicion: "Cinematico"` renderiza Cinematico9x16 / Cinematico16x9 en vez de Reel.
+    const base = manifest.composicion ?? "Reel";
     const fecha = new Date().toISOString().slice(0, 10).replace(/-/g, "");
     const salidas = borrador
-      ? [["Reel9x16", path.resolve("cache", "borrador.mp4")]]
+      ? [[`${base}9x16`, path.resolve("cache", "borrador.mp4")]]
       // `formatos: ["9x16"]` para un reel que no tiene version horizontal.
-      : (manifest.formatos ?? ["9x16", "16x9"]).map((f) => [`Reel${f}`, path.resolve("salida", `${manifest.slug}_${f}_${fecha}.mp4`)]);
+      : (manifest.formatos ?? ["9x16", "16x9"]).map((f) => [`${base}${f}`, path.resolve("salida", `${manifest.slug}_${f}_${fecha}.mp4`)]);
     if (!borrador) fs.mkdirSync("salida", { recursive: true });
 
     for (const [comp, out] of salidas) {
@@ -394,6 +406,8 @@ const comandos = {
         "render", "src/index.ts", comp, out,
         `--props=${propsPath}`,
         `--public-dir=${process.cwd()}`,
+        // Un `fundido` lee cuadros sueltos del material largo (7 min): con 30 s de espera se colgaba.
+        "--timeout=180000",
         ...(borrador && !hd ? ["--scale=0.5"] : []),
       ]);
       console.log(`  ${out}`);

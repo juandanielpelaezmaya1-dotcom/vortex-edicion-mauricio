@@ -1,0 +1,305 @@
+{
+  "slug": "vortex-cinematico-busqueda",
+  "fps": 29.97,
+  "formatos": [
+    "9x16"
+  ],
+  "composicion": "Cinematico",
+  "clips": [
+    {
+      "archivo": "material/01.MP4",
+      "in_s": 3,
+      "out_s": 7.3,
+      "volumen": 0.35,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08,
+        "hacia": {
+          "x": 50,
+          "y": 45
+        }
+      }
+    },
+    {
+      "archivo": "material/02.MP4",
+      "in_s": 0.5,
+      "out_s": 3.5,
+      "volumen": 0.35
+    },
+    {
+      "archivo": "material/05.MP4",
+      "in_s": 0.3,
+      "out_s": 3.3,
+      "volumen": 0.35,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.1,
+        "hacia": {
+          "x": 50,
+          "y": 40
+        }
+      }
+    },
+    {
+      "archivo": "material/03.MP4",
+      "in_s": 3,
+      "out_s": 5.4,
+      "volumen": 0.35
+    },
+    {
+      "archivo": "material/06.MP4",
+      "in_s": 3.5,
+      "out_s": 7.5,
+      "volumen": 0.35,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.06,
+        "hacia": {
+          "x": 50,
+          "y": 35
+        }
+      }
+    },
+    {
+      "archivo": "material/04.MP4",
+      "in_s": 0.3,
+      "out_s": 3.8,
+      "volumen": 0.35,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.12,
+        "hacia": {
+          "x": 35,
+          "y": 40
+        }
+      }
+    },
+    {
+      "archivo": "material/10.MP4",
+      "in_s": 3,
+      "out_s": 6.5,
+      "volumen": 0.35
+    },
+    {
+      "archivo": "material/11.MP4",
+      "in_s": 4,
+      "out_s": 8.5,
+      "volumen": 0.4,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08,
+        "hacia": {
+          "x": 55,
+          "y": 40
+        }
+      }
+    },
+    {
+      "archivo": "material/07.MP4",
+      "in_s": 2,
+      "out_s": 4.5,
+      "volumen": 0.35,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.1,
+        "hacia": {
+          "x": 40,
+          "y": 45
+        }
+      }
+    },
+    {
+      "archivo": "material/08.MP4",
+      "in_s": 5,
+      "out_s": 6.2,
+      "volumen": 0.4
+    },
+    {
+      "archivo": "material/09.MP4",
+      "in_s": 1,
+      "out_s": 4.5,
+      "volumen": 0.35,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08,
+        "hacia": {
+          "x": 40,
+          "y": 45
+        }
+      }
+    },
+    {
+      "archivo": "material/12.MP4",
+      "in_s": 1.5,
+      "out_s": 2.4,
+      "volumen": 0.4
+    },
+    {
+      "archivo": "material/13.MP4",
+      "in_s": 0.5,
+      "out_s": 1.3,
+      "volumen": 0.4
+    },
+    {
+      "archivo": "material/20.MP4",
+      "in_s": 0.5,
+      "out_s": 1.3,
+      "volumen": 0.4
+    },
+    {
+      "archivo": "material/14.MP4",
+      "in_s": 0.5,
+      "out_s": 1.2,
+      "volumen": 0.4
+    },
+    {
+      "archivo": "material/02.MP4",
+      "in_s": 6,
+      "out_s": 6.8,
+      "volumen": 0.4
+    },
+    {
+      "archivo": "material/13.MP4",
+      "in_s": 3,
+      "out_s": 3.8,
+      "volumen": 0.4
+    },
+    {
+      "archivo": "material/14.MP4",
+      "in_s": 4,
+      "out_s": 4.8,
+      "volumen": 0.4
+    },
+    {
+      "archivo": "material/18.MP4",
+      "in_s": 1,
+      "out_s": 1.8,
+      "volumen": 0.4
+    },
+    {
+      "archivo": "material/14.MP4",
+      "in_s": 9,
+      "out_s": 10,
+      "volumen": 0.4
+    },
+    {
+      "archivo": "material/15.MP4",
+      "in_s": 0.8,
+      "out_s": 5.5,
+      "volumen": 0.4,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08,
+        "hacia": {
+          "x": 45,
+          "y": 45
+        }
+      }
+    },
+    {
+      "archivo": "material/16.MP4",
+      "in_s": 9.5,
+      "out_s": 12.5,
+      "volumen": 0.35
+    },
+    {
+      "archivo": "material/17.MP4",
+      "in_s": 6,
+      "out_s": 9,
+      "volumen": 0.35
+    },
+    {
+      "archivo": "material/19.MP4",
+      "in_s": 4,
+      "out_s": 7.5,
+      "volumen": 0.4
+    },
+    {
+      "archivo": "material/20.MP4",
+      "in_s": 9,
+      "out_s": 13,
+      "volumen": 0.4
+    },
+    {
+      "archivo": "material/18.MP4",
+      "in_s": 11.5,
+      "out_s": 17.5,
+      "volumen": 0.4
+    }
+  ],
+  "color": {
+    "contraste": 1.08,
+    "saturacion": 0.88,
+    "brillo": 0.97
+  },
+  "pistas": [
+    {
+      "archivo": "material/audio/referencia-a-bad-idea.mp4",
+      "in_s": 2.5,
+      "out_s": 36.5,
+      "en_s": 0,
+      "limpiar": false,
+      "ganancia_db": 1.5,
+      "fundido_s": [
+        0.06,
+        1.2
+      ],
+      "volumen": 1
+    },
+    {
+      "archivo": "material/audio/referencia-a-bad-idea.mp4",
+      "in_s": 72.8,
+      "out_s": 90.4,
+      "en_s": 34.94,
+      "limpiar": false,
+      "ganancia_db": 1.5,
+      "fundido_s": [
+        0.06,
+        0.8
+      ],
+      "volumen": 1
+    },
+    {
+      "archivo": "material/audio/referencia-a-bad-idea.mp4",
+      "in_s": 112,
+      "out_s": 135,
+      "en_s": 52,
+      "limpiar": false,
+      "ganancia_db": 1.5,
+      "fundido_s": [
+        0.8,
+        2.5
+      ],
+      "volumen": 1
+    }
+  ],
+  "cine": {
+    "intro_s": 5,
+    "frase": [
+      {
+        "texto": "Todos buscan cómo conseguir\nmás clientes.",
+        "en_s": 0.4
+      },
+      {
+        "texto": "Pocos saben a quién llamar.",
+        "en_s": 2.2
+      }
+    ],
+    "cierre_s": 3.5,
+    "wordmark": {
+      "archivo": "material/logo/vortex-wordmark-blanco.png",
+      "ancho_px": 1624,
+      "alto_px": 298,
+      "o": [
+        269,
+        560
+      ]
+    },
+    "tagline": "Un giro hacia el éxito.",
+    "look": {
+      "tinte": 0.35,
+      "vineta": 0.55,
+      "grano": 0.07
+    }
+  }
+}

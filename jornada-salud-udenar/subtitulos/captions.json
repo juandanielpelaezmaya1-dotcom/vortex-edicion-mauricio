@@ -1,0 +1,940 @@
+[
+  {
+    "text": " Estamos",
+    "startMs": 240,
+    "endMs": 740,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " invitando",
+    "startMs": 740,
+    "endMs": 1200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 1200,
+    "endMs": 1360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " toda",
+    "startMs": 1360,
+    "endMs": 1640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 1640,
+    "endMs": 1900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " comunidad",
+    "startMs": 2200,
+    "endMs": 2540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " NARP,",
+    "startMs": 2540,
+    "endMs": 3010,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " negros,",
+    "startMs": 3200,
+    "endMs": 3700,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " afrocolombianos,",
+    "startMs": 3700,
+    "endMs": 4870,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " raizales",
+    "startMs": 4880,
+    "endMs": 5340,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 5340,
+    "endMs": 5530,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " palenqueros.",
+    "startMs": 5540,
+    "endMs": 6480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Consulta",
+    "startMs": 6480,
+    "endMs": 6740,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 6740,
+    "endMs": 7000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " medicina,",
+    "startMs": 7060,
+    "endMs": 7810,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " consulta",
+    "startMs": 7940,
+    "endMs": 8280,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 8280,
+    "endMs": 8500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " odontología,",
+    "startMs": 8500,
+    "endMs": 9460,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " psicología,",
+    "startMs": 9920,
+    "endMs": 10810,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " medicina",
+    "startMs": 11080,
+    "endMs": 11760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ancestral,",
+    "startMs": 12140,
+    "endMs": 12880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " pruebas",
+    "startMs": 12880,
+    "endMs": 13490,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " rápidas.",
+    "startMs": 13680,
+    "endMs": 14360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Hoy",
+    "startMs": 14540,
+    "endMs": 14780,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " es",
+    "startMs": 14780,
+    "endMs": 14900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 14900,
+    "endMs": 15160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " día",
+    "startMs": 15160,
+    "endMs": 15440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " muy",
+    "startMs": 15440,
+    "endMs": 15770,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " especial",
+    "startMs": 15840,
+    "endMs": 16080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 16080,
+    "endMs": 16160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 16160,
+    "endMs": 16420,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " comunidad",
+    "startMs": 16640,
+    "endMs": 17000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " NARP,",
+    "startMs": 17000,
+    "endMs": 17380,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ya",
+    "startMs": 17380,
+    "endMs": 17640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 17880,
+    "endMs": 18160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " nos",
+    "startMs": 18160,
+    "endMs": 18320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " trae",
+    "startMs": 18320,
+    "endMs": 18720,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 18800,
+    "endMs": 19060,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " servicio",
+    "startMs": 19100,
+    "endMs": 19300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 19300,
+    "endMs": 19560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " salud",
+    "startMs": 19560,
+    "endMs": 20030,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hasta",
+    "startMs": 20140,
+    "endMs": 20610,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " nuestra",
+    "startMs": 20620,
+    "endMs": 21230,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " comodidad.",
+    "startMs": 21240,
+    "endMs": 21780,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " nos",
+    "startMs": 22020,
+    "endMs": 22320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " encontramos",
+    "startMs": 22320,
+    "endMs": 22580,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hoy",
+    "startMs": 22580,
+    "endMs": 22640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 22640,
+    "endMs": 22740,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 22740,
+    "endMs": 22960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Universidad",
+    "startMs": 22960,
+    "endMs": 23180,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 23180,
+    "endMs": 23320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Nariño,",
+    "startMs": 23320,
+    "endMs": 23930,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " dando",
+    "startMs": 24080,
+    "endMs": 24400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " cumplimiento",
+    "startMs": 24400,
+    "endMs": 25200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 25200,
+    "endMs": 25320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 25320,
+    "endMs": 25460,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Mesa",
+    "startMs": 25460,
+    "endMs": 25680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Poblacional",
+    "startMs": 25680,
+    "endMs": 26360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Territorial",
+    "startMs": 26360,
+    "endMs": 26900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 26900,
+    "endMs": 27120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Salud,",
+    "startMs": 27120,
+    "endMs": 27560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 27560,
+    "endMs": 27820,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " articulación",
+    "startMs": 27840,
+    "endMs": 28260,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 28260,
+    "endMs": 28440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Alcaldía",
+    "startMs": 28440,
+    "endMs": 28780,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 28780,
+    "endMs": 28900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Pasto",
+    "startMs": 28900,
+    "endMs": 29200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Salud,",
+    "startMs": 29200,
+    "endMs": 29740,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " es",
+    "startMs": 29740,
+    "endMs": 29960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " algo",
+    "startMs": 29960,
+    "endMs": 30080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 30080,
+    "endMs": 30220,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 30220,
+    "endMs": 30300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ha",
+    "startMs": 30300,
+    "endMs": 30480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " venido",
+    "startMs": 30480,
+    "endMs": 30820,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " pidiendo",
+    "startMs": 30820,
+    "endMs": 31040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " desde",
+    "startMs": 31040,
+    "endMs": 31240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hace",
+    "startMs": 31240,
+    "endMs": 31480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " mucho",
+    "startMs": 31480,
+    "endMs": 31880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tiempo",
+    "startMs": 31880,
+    "endMs": 32060,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 32060,
+    "endMs": 32180,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hoy",
+    "startMs": 32180,
+    "endMs": 32340,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 32340,
+    "endMs": 32500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " está",
+    "startMs": 32500,
+    "endMs": 32820,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " cumpliendo.",
+    "startMs": 32820,
+    "endMs": 33260,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Es",
+    "startMs": 33260,
+    "endMs": 33420,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 33420,
+    "endMs": 33440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 33440,
+    "endMs": 33700,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 33720,
+    "endMs": 33980,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " problemáticas",
+    "startMs": 33980,
+    "endMs": 34340,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " más",
+    "startMs": 34340,
+    "endMs": 34400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " grandes",
+    "startMs": 34400,
+    "endMs": 34540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 34540,
+    "endMs": 34870,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tenemos",
+    "startMs": 35100,
+    "endMs": 35320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 35320,
+    "endMs": 35600,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " estudiantes",
+    "startMs": 35600,
+    "endMs": 36320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 36320,
+    "endMs": 36650,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " somos",
+    "startMs": 36700,
+    "endMs": 37080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " transitorios",
+    "startMs": 37080,
+    "endMs": 37820,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 37820,
+    "endMs": 38060,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 38060,
+    "endMs": 38320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " salud,",
+    "startMs": 38320,
+    "endMs": 38780,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ya",
+    "startMs": 38780,
+    "endMs": 38940,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 38940,
+    "endMs": 39140,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hay",
+    "startMs": 39140,
+    "endMs": 39400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " dificultades",
+    "startMs": 39400,
+    "endMs": 39980,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 39980,
+    "endMs": 40100,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " acceder",
+    "startMs": 40100,
+    "endMs": 40360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 40360,
+    "endMs": 40500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ella",
+    "startMs": 40500,
+    "endMs": 40740,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 40740,
+    "endMs": 40930,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 41040,
+    "endMs": 41140,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " esta",
+    "startMs": 41140,
+    "endMs": 41360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " jornada",
+    "startMs": 41360,
+    "endMs": 41580,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 41580,
+    "endMs": 41720,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " salud",
+    "startMs": 41720,
+    "endMs": 41820,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 41820,
+    "endMs": 41960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 41960,
+    "endMs": 42080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " está",
+    "startMs": 42080,
+    "endMs": 42300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " llevando",
+    "startMs": 42300,
+    "endMs": 42560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 42560,
+    "endMs": 42700,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " cabo",
+    "startMs": 42700,
+    "endMs": 43020,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hoy,",
+    "startMs": 43020,
+    "endMs": 43420,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " nos",
+    "startMs": 43440,
+    "endMs": 43770,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " facilitaría",
+    "startMs": 43780,
+    "endMs": 44670,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " esa",
+    "startMs": 45080,
+    "endMs": 45410,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " problemática",
+    "startMs": 45440,
+    "endMs": 46240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 46240,
+    "endMs": 46360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tiene",
+    "startMs": 46360,
+    "endMs": 46500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 46500,
+    "endMs": 46760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " población",
+    "startMs": 46940,
+    "endMs": 47640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " universitaria",
+    "startMs": 47640,
+    "endMs": 48200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " afro",
+    "startMs": 48200,
+    "endMs": 48500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 48500,
+    "endMs": 48700,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Pasto.",
+    "startMs": 48700,
+    "endMs": 49240,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

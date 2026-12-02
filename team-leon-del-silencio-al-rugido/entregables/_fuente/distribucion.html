@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Distribución del espacio · Fight Night</title>
+<style>
+@font-face{font-family:Montserrat;src:url(../../../_render/src/fuentes/montserrat.ttf);font-weight:100 900}
+@font-face{font-family:Inter;src:url(../../../_render/src/fuentes/inter.ttf);font-weight:100 900}
+html,body{margin:0;width:1920px;height:1440px;background:#111214;overflow:hidden}
+body{font-family:Inter,sans-serif;color:#eee;position:relative}
+.cab{position:absolute;left:70px;top:46px}
+.cab h1{font-family:Montserrat;font-weight:800;font-size:46px;margin:0;letter-spacing:-.01em}
+.cab p{margin:6px 0 0;color:#E8772E;font-weight:600;font-size:20px}
+svg{position:absolute;left:40px;top:150px}
+.ley{position:absolute;left:1340px;top:190px;width:520px}
+.ley h2{font-family:Montserrat;font-size:22px;margin:0 0 18px;color:#E8772E;letter-spacing:.04em}
+.it{display:flex;gap:16px;align-items:flex-start;margin-bottom:22px}
+.sw{width:34px;height:34px;border-radius:6px;flex:none}
+.it b{font-family:Montserrat;font-size:20px;display:block}
+.it span{font-size:15.5px;color:#b9b9b9;line-height:1.4}
+.nota{position:absolute;left:1340px;top:820px;width:500px;font-size:14px;color:#9a9a9a;line-height:1.45;border-left:3px solid #E8772E;padding-left:14px}
+.tira{position:absolute;left:70px;top:1160px;width:1780px}
+.tira img{width:100%;border-radius:8px;display:block;opacity:.95}
+.tira p{margin:0 0 8px;font-size:15px;color:#9a9a9a}
+.tira p b{color:#eee}
+</style></head><body>
+<div class="cab"><h1>Distribución del espacio</h1><p>Team León Fight Night · Boulevard Plaza · 12 de diciembre</p></div>
+
+<svg width="1260" height="990" viewBox="0 0 1260 990" font-family="Inter">
+  <defs>
+    <pattern id="piso" width="22" height="22" patternUnits="userSpaceOnUse"><rect width="22" height="22" fill="#1c1e22"/><path d="M22 0H0V22" fill="none" stroke="#24272c" stroke-width="1"/></pattern>
+    <radialGradient id="luz" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#E8772E" stop-opacity=".28"/><stop offset="1" stop-color="#E8772E" stop-opacity="0"/></radialGradient>
+  </defs>
+  <!-- salon -->
+  <rect x="40" y="30" width="1180" height="900" rx="10" fill="url(#piso)" stroke="#555a62" stroke-width="3"/>
+  <!-- cerchas de la cubierta -->
+  <g stroke="#2e3238" stroke-width="2" stroke-dasharray="10 8">
+    <line x1="40" y1="480" x2="1220" y2="480"/>
+    <line x1="230" y1="30" x2="230" y2="930"/><line x1="430" y1="30" x2="430" y2="930"/><line x1="630" y1="30" x2="630" y2="930"/><line x1="830" y1="30" x2="830" y2="930"/><line x1="1030" y1="30" x2="1030" y2="930"/>
+  </g>
+
+  <!-- carros de comida alrededor -->
+  <g font-size="14" font-weight="600" fill="#1b1308">
+    <!-- izquierda -->
+    <rect x="52" y="120" width="96" height="150" rx="8" fill="#F2B544"/><text x="100" y="190" text-anchor="middle">Coctel</text><text x="100" y="208" text-anchor="middle">House</text>
+    <rect x="52" y="300" width="96" height="190" rx="8" fill="#F2B544"/><text x="100" y="392" text-anchor="middle">Parrilleros</text><text x="100" y="410" text-anchor="middle" font-size="12" font-weight="500">(carros)</text>
+    <rect x="52" y="520" width="96" height="150" rx="8" fill="#F2B544"/><text x="100" y="592" text-anchor="middle">Burger</text>
+    <rect x="52" y="700" width="96" height="140" rx="8" fill="#F2B544"/><text x="100" y="767" text-anchor="middle">Galeras</text><text x="100" y="785" text-anchor="middle">R&amp;W</text>
+    <!-- fondo -->
+    <rect x="200" y="42" width="170" height="82" rx="8" fill="#F2B544"/><text x="285" y="88" text-anchor="middle">Fusioon</text>
+    <rect x="390" y="42" width="160" height="82" rx="8" fill="#F2B544"/><text x="470" y="80" text-anchor="middle">Carros de</text><text x="470" y="98" text-anchor="middle">dulces / bebidas</text>
+    <rect x="570" y="42" width="300" height="34" rx="6" fill="#3a3f47"/><text x="720" y="64" text-anchor="middle" fill="#c9c9c9" font-weight="500">mural de grafiti (pared del fondo)</text>
+    <rect x="890" y="42" width="170" height="82" rx="8" fill="#F2B544"/><text x="975" y="88" text-anchor="middle">Local</text>
+    <!-- derecha -->
+    <rect x="1112" y="150" width="96" height="170" rx="8" fill="#F2B544"/><text x="1160" y="232" text-anchor="middle">La</text><text x="1160" y="250" text-anchor="middle">Bandejuna</text>
+    <rect x="1112" y="350" width="96" height="170" rx="8" fill="#F2B544"/><text x="1160" y="440" text-anchor="middle">Divino</text>
+    <rect x="1112" y="550" width="96" height="170" rx="8" fill="#F2B544"/><text x="1160" y="640" text-anchor="middle">Paperos</text>
+    <rect x="1112" y="750" width="96" height="120" rx="8" fill="#F2B544"/><text x="1160" y="815" text-anchor="middle">Local</text>
+  </g>
+
+  <!-- GENERAL: anillo exterior de pie -->
+  <ellipse cx="630" cy="490" rx="420" ry="330" fill="#3b4a5e" fill-opacity=".55" stroke="#7d93b2" stroke-width="2" stroke-dasharray="8 6"/>
+  <g fill="#7d93b2" opacity=".55">
+    <circle cx="300" cy="380" r="5"/><circle cx="320" cy="560" r="5"/><circle cx="290" cy="470" r="5"/><circle cx="360" cy="690" r="5"/><circle cx="345" cy="290" r="5"/>
+    <circle cx="960" cy="380" r="5"/><circle cx="940" cy="560" r="5"/><circle cx="970" cy="470" r="5"/><circle cx="900" cy="690" r="5"/><circle cx="915" cy="290" r="5"/>
+    <circle cx="520" cy="200" r="5"/><circle cx="630" cy="190" r="5"/><circle cx="740" cy="200" r="5"/><circle cx="520" cy="785" r="5"/><circle cx="630" cy="795" r="5"/><circle cx="740" cy="785" r="5"/>
+  </g>
+  <text x="630" y="232" text-anchor="middle" fill="#cfe0f5" font-family="Montserrat" font-weight="800" font-size="26" letter-spacing="3">GENERAL</text>
+  <text x="630" y="766" text-anchor="middle" fill="#cfe0f5" font-family="Montserrat" font-weight="800" font-size="26" letter-spacing="3">GENERAL</text>
+
+  <!-- VIP: anillo de sillas -->
+  <ellipse cx="630" cy="490" rx="250" ry="200" fill="#2a2320" stroke="#E8772E" stroke-width="2.5"/>
+  <g id="sillas" fill="#E8772E">
+    <!-- generado abajo por script -->
+  </g>
+  <text x="630" y="335" text-anchor="middle" fill="#ffb27a" font-family="Montserrat" font-weight="800" font-size="24" letter-spacing="3">VIP</text>
+  <text x="630" y="665" text-anchor="middle" fill="#ffb27a" font-family="Montserrat" font-weight="800" font-size="24" letter-spacing="3">VIP</text>
+
+  <!-- OCTAGONO -->
+  <ellipse cx="630" cy="490" rx="170" ry="150" fill="url(#luz)"/>
+  <polygon id="octa" fill="#E8772E" stroke="#fff" stroke-width="4"/>
+  <polygon id="octa2" fill="none" stroke="#1b1308" stroke-width="2" stroke-opacity=".5"/>
+  <text x="630" y="487" text-anchor="middle" fill="#1b1308" font-family="Montserrat" font-weight="800" font-size="25">OCTÁGONO</text>
+  <text x="630" y="512" text-anchor="middle" fill="#1b1308" font-size="14" font-weight="600">12 peleas · Muay Thai y MMA</text>
+
+  <!-- entrada y camara -->
+  <rect x="560" y="922" width="140" height="16" rx="3" fill="#E8772E"/>
+  <text x="630" y="964" text-anchor="middle" fill="#E8772E" font-weight="700" font-size="16">ENTRADA</text>
+  <g transform="translate(630 885)"><path d="M0 0 L-150 -120 A190 190 0 0 1 150 -120 Z" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".25" stroke-dasharray="4 4"/><circle r="9" fill="#fff"/><text x="16" y="5" fill="#bbb" font-size="13">cámara del plano general</text></g>
+</svg>
+
+<div class="ley">
+  <h2>CÓMO SE ORGANIZA</h2>
+  <div class="it"><div class="sw" style="background:#E8772E"></div><div><b>Octágono</b><span>En el centro del salón, bajo la cumbrera, donde la cubierta es más alta. Ahí van las 12 peleas.</span></div></div>
+  <div class="it"><div class="sw" style="background:#2a2320;border:2.5px solid #E8772E"></div><div><b>VIP</b><span>Justo detrás del octágono, alrededor de él. Silla propia y la cercanía para oír los golpes.</span></div></div>
+  <div class="it"><div class="sw" style="background:#3b4a5e;border:2px dashed #7d93b2"></div><div><b>General</b><span>Detrás del VIP, rodeándolo. Zona para andar con el parche y vivir la pelea de pie.</span></div></div>
+  <div class="it"><div class="sw" style="background:#F2B544"></div><div><b>Carros de comida</b><span>Alrededor de todo, contra los muros: los carros y locales que ya están en el salón.</span></div></div>
+</div>
+<div class="nota">Plano esquemático, no a escala. Los locales salen del plano general; su lugar exacto en el muro es aproximado. Los palcos no entran en esta distribución: falta definir dónde van. Las mesas y bancas del salón se retiran para el evento.</div>
+
+<div class="tira"><p><b>Referencia: plano general del espacio</b> · el recorrido de la cámara, de izquierda a derecha</p><img src="pg_tira.jpg"></div>
+
+<script>
+const cx=630,cy=490;
+const oct=(r,ry)=>Array.from({length:8},(_,i)=>{const a=Math.PI/8+i*Math.PI/4;return `${cx+r*Math.cos(a)},${cy+ry*Math.sin(a)}`}).join(" ");
+document.getElementById("octa").setAttribute("points",oct(118,108));
+document.getElementById("octa2").setAttribute("points",oct(104,95));
+const g=document.getElementById("sillas");
+for(const [rx,ry,n] of [[178,145,34],[214,173,40]]){
+  for(let i=0;i<n;i++){const a=i/n*2*Math.PI;const x=cx+rx*Math.cos(a),y=cy+ry*Math.sin(a);
+    if(Math.abs(y-328)<26&&Math.abs(x-cx)<52||Math.abs(y-658)<26&&Math.abs(x-cx)<52)continue;
+    const r=document.createElementNS("http://www.w3.org/2000/svg","rect");
+    r.setAttribute("x",x-6);r.setAttribute("y",y-6);r.setAttribute("width",12);r.setAttribute("height",12);r.setAttribute("rx",2);
+    r.setAttribute("transform",`rotate(${a*180/Math.PI} ${x} ${y})`);g.appendChild(r);}
+}
+</script>
+</body></html>

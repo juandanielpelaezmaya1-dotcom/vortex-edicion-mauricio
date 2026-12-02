@@ -1,0 +1,669 @@
+{
+  "slug": "reel-recap-inarino",
+  "fps": 23.976,
+  "formatos": [
+    "9x16"
+  ],
+  "clips": [
+    {
+      "archivo": "material/C20261106_4797.MP4",
+      "in_s": 0.5,
+      "out_s": 1.001,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      }
+    },
+    {
+      "archivo": "material/C20261106_4781.MP4",
+      "in_s": 3.0,
+      "out_s": 3.501,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4779.MP4",
+      "in_s": 3.0,
+      "out_s": 3.501,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4780.MP4",
+      "in_s": 5.0,
+      "out_s": 5.501,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "fijo",
+        "intensidad": 1.1
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4748.MP4",
+      "in_s": 1.0,
+      "out_s": 1.501,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4750.MP4",
+      "in_s": 0.0,
+      "out_s": 0.501,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.06
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4782.MP4",
+      "in_s": 4.0,
+      "out_s": 5.001,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4796.MP4",
+      "in_s": 7.0,
+      "out_s": 8.001,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "escala",
+        "duracion_s": 0.2
+      }
+    },
+    {
+      "archivo": "material/C20261106_4744.MP4",
+      "in_s": 1.5,
+      "out_s": 2.001,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4732.MP4",
+      "in_s": 1.0,
+      "out_s": 1.501,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "fijo",
+        "intensidad": 1.1
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4736.MP4",
+      "in_s": 0.5,
+      "out_s": 1.501,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4735.MP4",
+      "in_s": 4.5,
+      "out_s": 5.501,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.06
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4740.MP4",
+      "in_s": 4.0,
+      "out_s": 4.501,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4737.MP4",
+      "in_s": 4.0,
+      "out_s": 5.001,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4739.MP4",
+      "in_s": 7.5,
+      "out_s": 8.501,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4733.MP4",
+      "in_s": 2.5,
+      "out_s": 3.501,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "fijo",
+        "intensidad": 1.1
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4769.MP4",
+      "in_s": 0.0,
+      "out_s": 1.001,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4802.MP4",
+      "in_s": 0.5,
+      "out_s": 1.501,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.06
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4803.MP4",
+      "in_s": 8.0,
+      "out_s": 9.001,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4804.MP4",
+      "in_s": 1.0,
+      "out_s": 1.501,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4805.MP4",
+      "in_s": 4.5,
+      "out_s": 5.501,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4772.MP4",
+      "in_s": 2.0,
+      "out_s": 3.502,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "fijo",
+        "intensidad": 1.1
+      },
+      "transicion": {
+        "tipo": "escala",
+        "duracion_s": 0.2
+      }
+    },
+    {
+      "archivo": "material/C20261106_4776.MP4",
+      "in_s": 2.4,
+      "out_s": 3.902,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4809.MP4",
+      "in_s": 1.0,
+      "out_s": 1.801,
+      "volumen": 0,
+      "velocidad": 0.8,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.06
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4773.MP4",
+      "in_s": 6.0,
+      "out_s": 7.001,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4746.MP4",
+      "in_s": 4.0,
+      "out_s": 5.001,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4764.MP4",
+      "in_s": 0.0,
+      "out_s": 1.001,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "escala",
+        "duracion_s": 0.2
+      }
+    },
+    {
+      "archivo": "material/C20261106_4751.MP4",
+      "in_s": 0.5,
+      "out_s": 1.001,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "fijo",
+        "intensidad": 1.1
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4752.MP4",
+      "in_s": 2.0,
+      "out_s": 2.501,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4806.MP4",
+      "in_s": 1.5,
+      "out_s": 2.501,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.06
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4811.MP4",
+      "in_s": 0.0,
+      "out_s": 1.001,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4747.MP4",
+      "in_s": 2.5,
+      "out_s": 3.501,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4749.MP4",
+      "in_s": 3.0,
+      "out_s": 4.001,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4810.MP4",
+      "in_s": 4.0,
+      "out_s": 4.501,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "fijo",
+        "intensidad": 1.1
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4777.MP4",
+      "in_s": 3.5,
+      "out_s": 4.501,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4778.MP4",
+      "in_s": 1.5,
+      "out_s": 2.001,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.06
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4775.MP4",
+      "in_s": 1.0,
+      "out_s": 1.501,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4755.MP4",
+      "in_s": 0.5,
+      "out_s": 1.001,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4757.MP4",
+      "in_s": 1.0,
+      "out_s": 1.501,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4745.MP4",
+      "in_s": 6.0,
+      "out_s": 6.501,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "fijo",
+        "intensidad": 1.1
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4766.MP4",
+      "in_s": 0.5,
+      "out_s": 1.001,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4768.MP4",
+      "in_s": 0.0,
+      "out_s": 0.501,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.06
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4818.MP4",
+      "in_s": 3.0,
+      "out_s": 3.501,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4820.MP4",
+      "in_s": 1.0,
+      "out_s": 2.001,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4817.MP4",
+      "in_s": 7.0,
+      "out_s": 8.502,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261106_4770.MP4",
+      "in_s": 1.0,
+      "out_s": 2.502,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "fijo",
+        "intensidad": 1.1
+      },
+      "transicion": {
+        "tipo": "escala",
+        "duracion_s": 0.2
+      }
+    },
+    {
+      "archivo": "material/C20261106_4738.MP4",
+      "in_s": 1.0,
+      "out_s": 3.002,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    }
+  ],
+  "musica": {
+    "archivo": "audio/musica-temporal.wav",
+    "volumen": 0.7
+  },
+  "efectos": [
+    {
+      "archivo": "audio/impacto.wav",
+      "en_s": 4.004,
+      "volumen": 0.4
+    },
+    {
+      "archivo": "audio/impacto.wav",
+      "en_s": 22.022,
+      "volumen": 0.4
+    },
+    {
+      "archivo": "audio/whoosh.wav",
+      "en_s": 2.703,
+      "volumen": 0.3
+    },
+    {
+      "archivo": "audio/whoosh.wav",
+      "en_s": 10.211,
+      "volumen": 0.3
+    },
+    {
+      "archivo": "audio/whoosh.wav",
+      "en_s": 13.214,
+      "volumen": 0.3
+    },
+    {
+      "archivo": "audio/whoosh.wav",
+      "en_s": 15.716,
+      "volumen": 0.3
+    },
+    {
+      "archivo": "audio/whoosh.wav",
+      "en_s": 19.72,
+      "volumen": 0.3
+    },
+    {
+      "archivo": "audio/whoosh.wav",
+      "en_s": 24.725,
+      "volumen": 0.3
+    },
+    {
+      "archivo": "audio/whoosh.wav",
+      "en_s": 35.736,
+      "volumen": 0.3
+    }
+  ],
+  "destellos": [
+    {
+      "en_s": 4.004,
+      "duracion_s": 0.25,
+      "color": "white",
+      "intensidad": 0.55
+    },
+    {
+      "en_s": 22.022,
+      "duracion_s": 0.25,
+      "color": "white",
+      "intensidad": 0.55
+    }
+  ],
+  "color": {
+    "contraste": 1.05,
+    "saturacion": 1.06
+  }
+}

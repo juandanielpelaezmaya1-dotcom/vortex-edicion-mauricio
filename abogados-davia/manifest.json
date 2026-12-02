@@ -1,0 +1,46 @@
+{
+  "slug": "abogados-davia",
+  "fps": 29.97,
+  "formatos": ["9x16"],
+  "composicion": "Abogados",
+  "color": { "contraste": 1.28, "saturacion": 1.15, "brillo": 1.2 },
+  "clips": [
+    { "archivo": "material/C20261104_4489.MP4", "in_s": 12.62, "out_s": 18.84,
+      "zoom": { "tipo": "in", "hacia": { "x": 50, "y": 30 }, "intensidad": 1.12 } },
+
+    { "archivo": "material/C20261104_4487.MP4", "in_s": 6.30, "out_s": 15.40,
+      "zoom": { "tipo": "in", "hacia": { "x": 50, "y": 30 }, "intensidad": 1.08 } },
+    { "archivo": "material/C20261104_4488.MP4", "in_s": 1.40, "out_s": 7.30,
+      "zoom": { "tipo": "out", "hacia": { "x": 50, "y": 30 }, "intensidad": 1.1 } },
+    { "archivo": "material/C20261104_4488.MP4", "in_s": 12.45, "out_s": 15.62,
+      "zoom": { "tipo": "fijo", "hacia": { "x": 50, "y": 28 }, "intensidad": 1.18 },
+      "transicion": { "tipo": "desenfoque", "duracion_s": 0.13 } },
+    { "archivo": "material/C20261104_4488.MP4", "in_s": 16.12, "out_s": 20.35,
+      "zoom": { "tipo": "in", "hacia": { "x": 50, "y": 30 }, "intensidad": 1.08 },
+      "transicion": { "tipo": "desenfoque", "duracion_s": 0.13 } },
+    { "archivo": "material/C20261104_4489.MP4", "in_s": 2.66, "out_s": 9.75,
+      "zoom": { "tipo": "out", "hacia": { "x": 50, "y": 30 }, "intensidad": 1.1 } },
+    { "archivo": "material/C20261104_4489.MP4", "in_s": 19.70, "out_s": 25.08,
+      "zoom": { "tipo": "fijo", "hacia": { "x": 50, "y": 28 }, "intensidad": 1.16 },
+      "transicion": { "tipo": "desenfoque", "duracion_s": 0.13 } },
+    { "archivo": "material/C20261104_4489.MP4", "in_s": 31.70, "out_s": 36.70,
+      "zoom": { "tipo": "in", "hacia": { "x": 50, "y": 30 }, "intensidad": 1.08 },
+      "transicion": { "tipo": "desenfoque", "duracion_s": 0.13 } },
+    { "archivo": "material/C20261104_4489.MP4", "in_s": 36.70, "out_s": 39.40,
+      "zoom": { "tipo": "fijo", "hacia": { "x": 50, "y": 28 }, "intensidad": 1.2 },
+      "transicion": { "tipo": "desenfoque", "duracion_s": 0.13 } }
+  ],
+  "efectos": [
+    { "archivo": "audio/whoosh-largo.wav", "en_s": 5.56, "volumen": 0.4 },
+    { "archivo": "audio/whoosh.wav", "en_s": 14.88, "volumen": 0.35 },
+    { "archivo": "audio/whoosh.wav", "en_s": 28.22, "volumen": 0.35 }
+  ],
+  "cine": {
+    "degradado": 0,
+    "luces": [
+      { "en_s": 6.24, "duracion_s": 0.9, "desde": "der" },
+      { "en_s": 15.35, "duracion_s": 0.8, "desde": "izq" },
+      { "en_s": 28.69, "duracion_s": 0.8, "desde": "der" }
+    ]
+  }
+}

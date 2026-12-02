@@ -1,0 +1,32 @@
+proyecto nuevo
+toma 1 01.MP4 2160x3840
+toma 2 02.MP4 2160x3840
+toma 3 05.MP4 2160x3840
+toma 4 03.MP4 2160x3840
+toma 5 06.MP4 2160x3840
+toma 6 04.MP4 2160x3840
+toma 7 10.MP4 2160x3840
+toma 8 11.MP4 2160x3840
+toma 9 07.MP4 2160x3840
+toma 10 08.MP4 2160x3840
+toma 11 09.MP4 2160x3840
+toma 12 12.MP4 2160x3840
+toma 13 13.MP4 2160x3840
+toma 14 20.MP4 2160x3840
+toma 15 14.MP4 2160x3840
+toma 16 02.MP4 2160x3840
+toma 17 13.MP4 2160x3840
+toma 18 14.MP4 2160x3840
+toma 19 18.MP4 2160x3840
+toma 20 14.MP4 2160x3840
+toma 21 15.MP4 2160x3840
+toma 22 16.MP4 2160x3840
+toma 23 17.MP4 2160x3840
+toma 24 19.MP4 2160x3840
+toma 25 20.MP4 2160x3840
+toma 26 18.MP4 2160x3840
+tomas listas
+look listo
+intro lista
+cierre listo
+ERROR linea 216: ReferenceError: La función comp.property no está definida
