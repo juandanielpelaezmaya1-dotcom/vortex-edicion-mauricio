@@ -26,7 +26,7 @@
   },
   {
    "archivo": "material/C20261124_5780.MP4",
-   "in_s": 6.2,
+   "in_s": 6.46,
    "out_s": 9.28,
    "velocidad": 1.1,
    "zoom": {
@@ -61,7 +61,7 @@
   {
    "archivo": "material/C20261124_5780.MP4",
    "in_s": 15.58,
-   "out_s": 19.65,
+   "out_s": 19.77,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "out",
@@ -79,8 +79,8 @@
   },
   {
    "archivo": "material/C20261124_5780.MP4",
-   "in_s": 19.65,
-   "out_s": 24.5,
+   "in_s": 19.77,
+   "out_s": 24.64,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "fijo",
@@ -94,7 +94,7 @@
   },
   {
    "archivo": "material/C20261124_5780.MP4",
-   "in_s": 24.5,
+   "in_s": 24.64,
    "out_s": 27.62,
    "velocidad": 1.1,
    "zoom": {
@@ -109,8 +109,8 @@
   },
   {
    "archivo": "material/C20261124_5780.MP4",
-   "in_s": 35.13,
-   "out_s": 42.3,
+   "in_s": 35.11,
+   "out_s": 42.29,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "fijo",
@@ -128,8 +128,8 @@
   },
   {
    "archivo": "material/C20261124_5780.MP4",
-   "in_s": 43.28,
-   "out_s": 47.75,
+   "in_s": 42.78,
+   "out_s": 47.67,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "in",
@@ -143,8 +143,8 @@
   },
   {
    "archivo": "material/C20261124_5780.MP4",
-   "in_s": 47.75,
-   "out_s": 52.9,
+   "in_s": 47.67,
+   "out_s": 52.83,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "fijo",
@@ -158,7 +158,7 @@
   },
   {
    "archivo": "material/C20261124_5780.MP4",
-   "in_s": 52.9,
+   "in_s": 52.83,
    "out_s": 56.59,
    "velocidad": 1.1,
    "zoom": {
@@ -173,8 +173,8 @@
   },
   {
    "archivo": "material/C20261124_5779.MP4",
-   "in_s": 229.56,
-   "out_s": 231.8,
+   "in_s": 229.53,
+   "out_s": 231.91,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "fijo",
@@ -192,8 +192,8 @@
   },
   {
    "archivo": "material/C20261124_5779.MP4",
-   "in_s": 231.8,
-   "out_s": 237.1,
+   "in_s": 231.91,
+   "out_s": 237.2,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "in",
@@ -207,7 +207,7 @@
   },
   {
    "archivo": "material/C20261124_5779.MP4",
-   "in_s": 237.1,
+   "in_s": 237.2,
    "out_s": 240.79,
    "velocidad": 1.1,
    "zoom": {
@@ -222,7 +222,7 @@
   },
   {
    "archivo": "material/C20261124_5781.MP4",
-   "in_s": 61.56,
+   "in_s": 61.66,
    "out_s": 64.03,
    "velocidad": 1.1,
    "zoom": {
@@ -242,7 +242,7 @@
   {
    "archivo": "material/C20261124_5781.MP4",
    "in_s": 69.71,
-   "out_s": 72.6,
+   "out_s": 72.65,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "fijo",
@@ -261,7 +261,7 @@
   {
    "archivo": "material/C20261124_5781.MP4",
    "in_s": 73.1,
-   "out_s": 77.81,
+   "out_s": 78.03,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "out",
@@ -279,7 +279,7 @@
   },
   {
    "archivo": "material/C20261124_5781.MP4",
-   "in_s": 77.81,
+   "in_s": 78.03,
    "out_s": 79.1,
    "velocidad": 1.1,
    "zoom": {
@@ -324,8 +324,8 @@
   },
   {
    "archivo": "material/C20261124_5781.MP4",
-   "in_s": 87.5,
-   "out_s": 93.87,
+   "in_s": 87.45,
+   "out_s": 90.36,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "in",
@@ -343,8 +343,8 @@
   },
   {
    "archivo": "material/C20261124_5781.MP4",
-   "in_s": 93.87,
-   "out_s": 98.29,
+   "in_s": 91.52,
+   "out_s": 93.78,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "fijo",
@@ -358,8 +358,8 @@
   },
   {
    "archivo": "material/C20261124_5781.MP4",
-   "in_s": 129.98,
-   "out_s": 132.65,
+   "in_s": 93.78,
+   "out_s": 98.29,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "out",
@@ -368,6 +368,21 @@
      "y": 37
     },
     "intensidad": 1.1
+   },
+   "_dice": "(sigue e, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5781.MP4",
+   "in_s": 129.98,
+   "out_s": 132.65,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "fijo",
+    "hacia": {
+     "x": 50,
+     "y": 37
+    },
+    "intensidad": 1.16
    },
    "_dice": "Los empleadores también cumplan cuando les llega una orden.",
    "transicion": {
@@ -381,12 +396,12 @@
    "out_s": 135.33,
    "velocidad": 1.1,
    "zoom": {
-    "tipo": "fijo",
+    "tipo": "in",
     "hacia": {
      "x": 50,
      "y": 37
     },
-    "intensidad": 1.16
+    "intensidad": 1.08
    },
    "_dice": "(sigue f, corte interno)"
   },
@@ -396,12 +411,12 @@
    "out_s": 92.93,
    "velocidad": 1.1,
    "zoom": {
-    "tipo": "in",
+    "tipo": "fijo",
     "hacia": {
      "x": 48,
      "y": 40
     },
-    "intensidad": 1.08
+    "intensidad": 1.28
    },
    "_dice": "Una connotación muy importante en el derecho penal es que la sustracción de cumplir con la obligación alimentaria se haga sin justa causa.",
    "transicion": {
@@ -415,21 +430,6 @@
    "out_s": 98.62,
    "velocidad": 1.1,
    "zoom": {
-    "tipo": "fijo",
-    "hacia": {
-     "x": 48,
-     "y": 40
-    },
-    "intensidad": 1.28
-   },
-   "_dice": "(sigue jc, corte interno)"
-  },
-  {
-   "archivo": "material/C20261124_5780.MP4",
-   "in_s": 99.5,
-   "out_s": 104.17,
-   "velocidad": 1.1,
-   "zoom": {
     "tipo": "in",
     "hacia": {
      "x": 48,
@@ -441,8 +441,8 @@
   },
   {
    "archivo": "material/C20261124_5780.MP4",
-   "in_s": 154.68,
-   "out_s": 155.56,
+   "in_s": 99.5,
+   "out_s": 104.17,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "fijo",
@@ -451,6 +451,21 @@
      "y": 40
     },
     "intensidad": 1.22
+   },
+   "_dice": "(sigue jc, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5780.MP4",
+   "in_s": 154.68,
+   "out_s": 155.56,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "out",
+    "hacia": {
+     "x": 48,
+     "y": 40
+    },
+    "intensidad": 1.1
    },
    "_dice": "No es siempre en todos los casos que la inasistencia alimentaria se constituye en un delito. Hay circunstancias en las que no se constituye, como por ejemplo cuando el deudor alimentario acredita que está desempleado y puede demostrar que está buscando un empleo.",
    "transicion": {
@@ -461,22 +476,7 @@
   {
    "archivo": "material/C20261124_5780.MP4",
    "in_s": 158.68,
-   "out_s": 164.13,
-   "velocidad": 1.1,
-   "zoom": {
-    "tipo": "out",
-    "hacia": {
-     "x": 48,
-     "y": 40
-    },
-    "intensidad": 1.1
-   },
-   "_dice": "(sigue g, corte interno)"
-  },
-  {
-   "archivo": "material/C20261124_5780.MP4",
-   "in_s": 164.13,
-   "out_s": 166.45,
+   "out_s": 163.87,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "fijo",
@@ -490,8 +490,8 @@
   },
   {
    "archivo": "material/C20261124_5780.MP4",
-   "in_s": 166.45,
-   "out_s": 171.85,
+   "in_s": 163.87,
+   "out_s": 166.54,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "in",
@@ -505,8 +505,8 @@
   },
   {
    "archivo": "material/C20261124_5780.MP4",
-   "in_s": 171.85,
-   "out_s": 175.28,
+   "in_s": 166.54,
+   "out_s": 171.88,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "fijo",
@@ -520,8 +520,8 @@
   },
   {
    "archivo": "material/C20261124_5780.MP4",
-   "in_s": 181.73,
-   "out_s": 186.74,
+   "in_s": 171.88,
+   "out_s": 175.28,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "in",
@@ -530,6 +530,21 @@
      "y": 40
     },
     "intensidad": 1.12
+   },
+   "_dice": "(sigue g, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5780.MP4",
+   "in_s": 181.7,
+   "out_s": 186.74,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "fijo",
+    "hacia": {
+     "x": 48,
+     "y": 40
+    },
+    "intensidad": 1.22
    },
    "_dice": "Una persona que se encuentre en incapacidad total también tiene una justificación.",
    "transicion": {
@@ -543,12 +558,12 @@
    "out_s": 267.65,
    "velocidad": 1.1,
    "zoom": {
-    "tipo": "fijo",
+    "tipo": "out",
     "hacia": {
      "x": 48,
      "y": 40
     },
-    "intensidad": 1.22
+    "intensidad": 1.1
    },
    "_dice": "Este delito de inasistencia alimentaria puede verse resuelto en los escenarios de la conciliación,",
    "transicion": {
@@ -559,22 +574,7 @@
   {
    "archivo": "material/C20261124_5780.MP4",
    "in_s": 268.05,
-   "out_s": 270.65,
-   "velocidad": 1.1,
-   "zoom": {
-    "tipo": "out",
-    "hacia": {
-     "x": 48,
-     "y": 40
-    },
-    "intensidad": 1.1
-   },
-   "_dice": "(sigue con, corte interno)"
-  },
-  {
-   "archivo": "material/C20261124_5780.MP4",
-   "in_s": 270.65,
-   "out_s": 275.96,
+   "out_s": 270.43,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "fijo",
@@ -588,8 +588,8 @@
   },
   {
    "archivo": "material/C20261124_5780.MP4",
-   "in_s": 289.37,
-   "out_s": 291.73,
+   "in_s": 270.43,
+   "out_s": 275.84,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "in",
@@ -599,16 +599,12 @@
     },
     "intensidad": 1.08
    },
-   "_dice": "no todos los casos tienen que irse a juicio, sino que también podemos llegar a preacuerdos y acuerdos entre las partes.",
-   "transicion": {
-    "tipo": "desenfoque",
-    "duracion_s": 0.13
-   }
+   "_dice": "(sigue con, corte interno)"
   },
   {
    "archivo": "material/C20261124_5780.MP4",
-   "in_s": 291.73,
-   "out_s": 294.8,
+   "in_s": 289.5,
+   "out_s": 291.83,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "fijo",
@@ -618,12 +614,16 @@
     },
     "intensidad": 1.28
    },
-   "_dice": "(sigue con2, corte interno)"
+   "_dice": "no todos los casos tienen que irse a juicio, sino que también podemos llegar a preacuerdos y acuerdos entre las partes.",
+   "transicion": {
+    "tipo": "desenfoque",
+    "duracion_s": 0.13
+   }
   },
   {
    "archivo": "material/C20261124_5780.MP4",
-   "in_s": 295.1,
-   "out_s": 296.59,
+   "in_s": 291.83,
+   "out_s": 294.8,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "in",
@@ -637,8 +637,8 @@
   },
   {
    "archivo": "material/C20261124_5780.MP4",
-   "in_s": 351.5,
-   "out_s": 354.21,
+   "in_s": 295.1,
+   "out_s": 296.59,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "fijo",
@@ -647,6 +647,21 @@
      "y": 40
     },
     "intensidad": 1.22
+   },
+   "_dice": "(sigue con2, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5780.MP4",
+   "in_s": 351.5,
+   "out_s": 354.21,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "out",
+    "hacia": {
+     "x": 48,
+     "y": 40
+    },
+    "intensidad": 1.1
    },
    "_dice": "Entonces los invitamos a nuestros oyentes pues a que nos consulten",
    "transicion": {
@@ -660,27 +675,27 @@
    "out_s": 356.45,
    "velocidad": 1.1,
    "zoom": {
-    "tipo": "out",
-    "hacia": {
-     "x": 48,
-     "y": 40
-    },
-    "intensidad": 1.1
-   },
-   "_dice": "(sigue h, corte interno)"
-  },
-  {
-   "archivo": "material/C20261124_5780.MP4",
-   "in_s": 363.56,
-   "out_s": 365.78,
-   "velocidad": 1.1,
-   "zoom": {
     "tipo": "fijo",
     "hacia": {
      "x": 48,
      "y": 40
     },
     "intensidad": 1.16
+   },
+   "_dice": "(sigue h, corte interno)"
+  },
+  {
+   "archivo": "material/C20261124_5780.MP4",
+   "in_s": 363.56,
+   "out_s": 365.62,
+   "velocidad": 1.1,
+   "zoom": {
+    "tipo": "in",
+    "hacia": {
+     "x": 48,
+     "y": 40
+    },
+    "intensidad": 1.08
    },
    "_dice": "a través de los canales de Acción Jurídica.",
    "transicion": {
@@ -697,12 +712,12 @@
  "efectos": [
   {
    "archivo": "audio/whoosh.wav",
-   "en_s": 38.32,
+   "en_s": 38.56,
    "volumen": 0.35
   },
   {
    "archivo": "audio/whoosh.wav",
-   "en_s": 78.23,
+   "en_s": 77.46,
    "volumen": 0.35
   },
   {
@@ -731,7 +746,7 @@
    {
     "texto": "o la _inasistencia_ / _alimentaria_",
     "y": 74,
-    "hasta_s": 8.96
+    "hasta_s": 8.73
    },
    {
     "texto": "se constituya / en un *delito.*",
@@ -757,7 +772,7 @@
     "texto": "la *libertad* / de las personas.",
     "palabras": 6,
     "y": 74,
-    "hasta_s": 19.9
+    "hasta_s": 19.67
    },
    {
     "texto": "Pensar que / con el pago",
@@ -798,7 +813,7 @@
    {
     "texto": "en el ámbito *penal.*",
     "y": 74,
-    "hasta_s": 38.52
+    "hasta_s": 38.76
    },
    {
     "texto": "El éxito / del proceso / ejecutivo",
@@ -826,20 +841,19 @@
    },
    {
     "texto": "establecimientos / de comercio.",
-    "palabras": 4,
     "y": 73,
-    "hasta_s": 48.73
+    "hasta_s": 49.0
    },
    {
     "texto": "Se permite el embargo / del salario",
     "y": 20,
-    "hasta_s": 50.97
+    "hasta_s": 51.17
    },
    {
     "texto": "y en este caso / es hasta el *50 %.*",
-    "palabras": 8,
+    "palabras": 10,
     "y": 20,
-    "hasta_s": 53.6
+    "hasta_s": 53.84
    },
    {
     "texto": "Eso no quiere decir / que de entrada",
@@ -847,7 +861,7 @@
    },
    {
     "texto": "se va a embargar / *un 50 %,*",
-    "palabras": 6,
+    "palabras": 8,
     "y": 20
    },
    {
@@ -866,14 +880,14 @@
    {
     "texto": "el _alimentario._",
     "y": 20,
-    "hasta_s": 63.95
+    "hasta_s": 64.18
    },
    {
-    "texto": "Es importante también / recordar que la ley",
+    "texto": "Es importante también / recordar que",
     "y": 20
    },
    {
-    "texto": "del _código de infancia_ / _y adolescencia_",
+    "texto": "el _código de infancia_ / _y adolescencia_",
     "y": 20
    },
    {
@@ -883,7 +897,7 @@
    {
     "texto": "_prestaciones sociales._",
     "y": 20,
-    "hasta_s": 73.76
+    "hasta_s": 72.99
    },
    {
     "texto": "Que los empleadores / también cumplan",
@@ -892,7 +906,7 @@
    {
     "texto": "cuando les llega / una orden.",
     "y": 20,
-    "hasta_s": 78.43
+    "hasta_s": 77.66
    },
    {
     "texto": "Una connotación / muy importante",
@@ -913,7 +927,7 @@
    {
     "texto": "se haga / *sin justa causa.*",
     "y": 74,
-    "hasta_s": 87.1
+    "hasta_s": 86.34
    },
    {
     "texto": "No es siempre / en todos los casos",
@@ -933,6 +947,7 @@
    },
    {
     "texto": "*no* / se constituye,",
+    "palabras": 4,
     "y": 74
    },
    {
@@ -954,7 +969,7 @@
    {
     "texto": "que está / buscando / un empleo.",
     "y": 74,
-    "hasta_s": 102.95
+    "hasta_s": 102.22
    },
    {
     "texto": "Una persona / que se encuentre",
@@ -967,10 +982,11 @@
    {
     "texto": "también tiene / una *justificación.*",
     "y": 74,
-    "hasta_s": 107.49
+    "hasta_s": 106.79
    },
    {
     "texto": "Este *delito* / de inasistencia / alimentaria",
+    "palabras": 6,
     "y": 74
    },
    {
@@ -979,9 +995,8 @@
    },
    {
     "texto": "en los escenarios / de la _conciliación._",
-    "palabras": 8,
     "y": 74,
-    "hasta_s": 115.27
+    "hasta_s": 114.43
    },
    {
     "texto": "No todos los casos / tienen que / irse a juicio,",
@@ -998,7 +1013,7 @@
    {
     "texto": "entre las partes.",
     "y": 74,
-    "hasta_s": 121.57
+    "hasta_s": 120.6
    },
    {
     "texto": "Entonces / los invitamos",
@@ -1011,13 +1026,12 @@
    {
     "texto": "a que nos / *consulten*",
     "y": 74,
-    "hasta_s": 125.74
+    "hasta_s": 124.78
    },
    {
     "texto": "a través de los canales / de **Acción Jurídica.**",
-    "palabras": 6,
     "y": 74,
-    "hasta_s": 127.74
+    "hasta_s": 126.64
    }
   ]
  },
@@ -1026,13 +1040,13 @@
   "vinetas": [],
   "luces": [
    {
-    "en_s": 38.57,
+    "en_s": 38.81,
     "duracion_s": 0.85,
     "intensidad": 0.55,
     "desde": "der"
    },
    {
-    "en_s": 78.48,
+    "en_s": 77.71,
     "duracion_s": 0.85,
     "intensidad": 0.55,
     "desde": "izq"

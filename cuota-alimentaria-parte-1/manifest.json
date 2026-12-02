@@ -26,7 +26,7 @@
   },
   {
    "archivo": "material/C20261124_5780.MP4",
-   "in_s": 203.56,
+   "in_s": 203.64,
    "out_s": 209.49,
    "velocidad": 1.1,
    "zoom": {
@@ -83,8 +83,8 @@
   },
   {
    "archivo": "material/C20261124_5779.MP4",
-   "in_s": 8.25,
-   "out_s": 11.81,
+   "in_s": 8.28,
+   "out_s": 11.78,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "fijo",
@@ -98,8 +98,8 @@
   },
   {
    "archivo": "material/C20261124_5779.MP4",
-   "in_s": 11.81,
-   "out_s": 18.07,
+   "in_s": 11.78,
+   "out_s": 18.05,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "in",
@@ -113,7 +113,7 @@
   },
   {
    "archivo": "material/C20261124_5779.MP4",
-   "in_s": 18.07,
+   "in_s": 18.05,
    "out_s": 19.68,
    "velocidad": 1.1,
    "zoom": {
@@ -144,7 +144,7 @@
   {
    "archivo": "material/C20261124_5780.MP4",
    "in_s": 71.38,
-   "out_s": 73.85,
+   "out_s": 73.89,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "fijo",
@@ -162,8 +162,8 @@
   },
   {
    "archivo": "material/C20261124_5780.MP4",
-   "in_s": 73.85,
-   "out_s": 80.75,
+   "in_s": 73.89,
+   "out_s": 80.95,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "out",
@@ -177,8 +177,8 @@
   },
   {
    "archivo": "material/C20261124_5780.MP4",
-   "in_s": 80.75,
-   "out_s": 86.6,
+   "in_s": 80.95,
+   "out_s": 85.68,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "fijo",
@@ -192,7 +192,7 @@
   },
   {
    "archivo": "material/C20261124_5780.MP4",
-   "in_s": 86.6,
+   "in_s": 85.68,
    "out_s": 89.69,
    "velocidad": 1.1,
    "zoom": {
@@ -208,7 +208,7 @@
   {
    "archivo": "material/C20261124_5779.MP4",
    "in_s": 21.54,
-   "out_s": 26.98,
+   "out_s": 26.94,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "fijo",
@@ -226,7 +226,7 @@
   },
   {
    "archivo": "material/C20261124_5779.MP4",
-   "in_s": 26.98,
+   "in_s": 26.94,
    "out_s": 32.18,
    "velocidad": 1.1,
    "zoom": {
@@ -242,7 +242,7 @@
   {
    "archivo": "material/C20261124_5781.MP4",
    "in_s": 26.12,
-   "out_s": 30.7,
+   "out_s": 29.91,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "fijo",
@@ -260,7 +260,7 @@
   },
   {
    "archivo": "material/C20261124_5781.MP4",
-   "in_s": 30.7,
+   "in_s": 29.91,
    "out_s": 32.65,
    "velocidad": 1.1,
    "zoom": {
@@ -310,7 +310,7 @@
   {
    "archivo": "material/C20261124_5779.MP4",
    "in_s": 63.61,
-   "out_s": 67.83,
+   "out_s": 67.9,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "fijo",
@@ -325,7 +325,7 @@
   {
    "archivo": "material/C20261124_5779.MP4",
    "in_s": 67.83,
-   "out_s": 69.3,
+   "out_s": 69.43,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "in",
@@ -343,7 +343,7 @@
   },
   {
    "archivo": "material/C20261124_5779.MP4",
-   "in_s": 69.3,
+   "in_s": 69.43,
    "out_s": 75.7,
    "velocidad": 1.1,
    "zoom": {
@@ -393,7 +393,7 @@
   {
    "archivo": "material/C20261124_5779.MP4",
    "in_s": 89.34,
-   "out_s": 94.52,
+   "out_s": 94.55,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "in",
@@ -411,7 +411,7 @@
   },
   {
    "archivo": "material/C20261124_5779.MP4",
-   "in_s": 94.52,
+   "in_s": 94.55,
    "out_s": 101.77,
    "velocidad": 1.1,
    "zoom": {
@@ -446,7 +446,7 @@
   {
    "archivo": "material/C20261124_5779.MP4",
    "in_s": 199.45,
-   "out_s": 202.12,
+   "out_s": 202.14,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "fijo",
@@ -460,7 +460,7 @@
   },
   {
    "archivo": "material/C20261124_5779.MP4",
-   "in_s": 202.12,
+   "in_s": 202.14,
    "out_s": 204.51,
    "velocidad": 1.1,
    "zoom": {
@@ -495,7 +495,7 @@
   {
    "archivo": "material/C20261124_5779.MP4",
    "in_s": 257.8,
-   "out_s": 262.94,
+   "out_s": 263.87,
    "velocidad": 1.1,
    "zoom": {
     "tipo": "in",
@@ -513,7 +513,7 @@
   },
   {
    "archivo": "material/C20261124_5779.MP4",
-   "in_s": 262.94,
+   "in_s": 263.87,
    "out_s": 267.94,
    "velocidad": 1.1,
    "zoom": {
@@ -551,12 +551,12 @@
  "efectos": [
   {
    "archivo": "audio/whoosh.wav",
-   "en_s": 59.58,
+   "en_s": 59.41,
    "volumen": 0.35
   },
   {
    "archivo": "audio/whoosh.wav",
-   "en_s": 92.11,
+   "en_s": 92.04,
    "volumen": 0.35
   },
   {
@@ -566,7 +566,7 @@
   },
   {
    "archivo": "audio/whoosh-largo.wav",
-   "en_s": 108.64,
+   "en_s": 108.58,
    "volumen": 0.4
   }
  ],
@@ -591,7 +591,7 @@
    {
     "texto": "una _fijación_ / de una cuota / alimentaria.",
     "y": 74,
-    "hasta_s": 8.16
+    "hasta_s": 8.06
    },
    {
     "texto": "Las cuotas / alimentarias",
@@ -604,7 +604,7 @@
    {
     "texto": "en que / *se fijan,*",
     "y": 73,
-    "hasta_s": 12.9
+    "hasta_s": 12.8
    },
    {
     "texto": "no en el / momento en que",
@@ -629,7 +629,7 @@
    {
     "texto": "no ha cumplido / con sus deberes.",
     "y": 73,
-    "hasta_s": 26.34
+    "hasta_s": 26.18
    },
    {
     "texto": "La _inasistencia_ / alimentaria / nace",
@@ -662,7 +662,7 @@
    {
     "texto": "No nace / _únicamente_ / con el vínculo.",
     "y": 74,
-    "hasta_s": 42.96
+    "hasta_s": 42.79
    },
    {
     "texto": "Es muy / importante / que iniciemos",
@@ -679,7 +679,7 @@
    {
     "texto": "para que / posteriormente / se pueda exigir.",
     "y": 73,
-    "hasta_s": 52.64
+    "hasta_s": 52.47
    },
    {
     "texto": "Ya cuando se adquiere / esa responsabilidad",
@@ -692,10 +692,11 @@
    {
     "texto": "realmente surgen / _responsabilidades._",
     "y": 20,
-    "hasta_s": 59.78
+    "hasta_s": 59.61
    },
    {
     "texto": "Ponemos por ejemplo / a una madre",
+    "palabras": 5,
     "y": 73
    },
    {
@@ -709,7 +710,7 @@
    {
     "texto": "y el padre / sea el que / *no responde.*",
     "y": 73,
-    "hasta_s": 70.25
+    "hasta_s": 70.15
    },
    {
     "texto": "¿Qué va a hacer / esta madre?",
@@ -726,7 +727,7 @@
    {
     "texto": "para fijar / esta cuota / alimentaria.",
     "y": 73,
-    "hasta_s": 77.39
+    "hasta_s": 77.33
    },
    {
     "texto": "Acudimos a centros / de conciliación",
@@ -735,7 +736,7 @@
    {
     "texto": "privados / o públicos,",
     "y": 73,
-    "hasta_s": 81.0
+    "hasta_s": 80.93
    },
    {
     "texto": "o podemos / acudir al / Instituto",
@@ -756,7 +757,7 @@
    {
     "texto": "donde se podrá fijar / una cuota alimentaria.",
     "y": 73,
-    "hasta_s": 92.31
+    "hasta_s": 92.24
    },
    {
     "texto": "Si ya tenemos / fijada una cuota / alimentaria,",
@@ -766,12 +767,12 @@
     "texto": "la parte / obligada / *no cumple...*",
     "palabras": 6,
     "y": 73,
-    "hasta_s": 97.41
+    "hasta_s": 97.35
    },
    {
     "texto": "ahí es donde entramos / a hablar de _embargos_",
     "y": 20,
-    "hasta_s": 99.58
+    "hasta_s": 99.52
    },
    {
     "texto": "Si no se puede / acceder en la / parte civil",
@@ -788,7 +789,7 @@
    {
     "texto": "ya no solo civil, / sino *penal.*",
     "y": 73,
-    "hasta_s": 108.79
+    "hasta_s": 108.73
    }
   ]
  },
@@ -797,13 +798,13 @@
   "vinetas": [],
   "luces": [
    {
-    "en_s": 59.83,
+    "en_s": 59.66,
     "duracion_s": 0.85,
     "intensidad": 0.55,
     "desde": "der"
    },
    {
-    "en_s": 92.36,
+    "en_s": 92.29,
     "duracion_s": 0.85,
     "intensidad": 0.55,
     "desde": "izq"
@@ -825,8 +826,8 @@
    "color": "#131937"
   },
   {
-   "desde_s": 108.84,
-   "hasta_s": 112.04,
+   "desde_s": 108.78,
+   "hasta_s": 111.98,
    "opacidad": 0.6,
    "desenfoque": 14,
    "color": "#131937"
@@ -861,8 +862,8 @@
     "x": 50,
     "y": 38
    },
-   "desde_s": 109.09,
-   "hasta_s": 111.94
+   "desde_s": 109.03,
+   "hasta_s": 111.88
   },
   {
    "texto": "¿Qué le pasa / a quien *no paga?*",
@@ -872,8 +873,8 @@
     "x": 50,
     "y": 48
    },
-   "desde_s": 109.29,
-   "hasta_s": 111.94
+   "desde_s": 109.23,
+   "hasta_s": 111.88
   }
  ],
  "acento": "#7FB6E6"

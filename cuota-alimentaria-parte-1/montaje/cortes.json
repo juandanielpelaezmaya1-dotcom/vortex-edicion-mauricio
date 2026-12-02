@@ -12,9 +12,13 @@
     208.6
    ],
    "texto": "No puede existir delitos si previamente no existió una fijación de una cuota alimentaria.",
-   "in_s": 203.56,
+   "in_s": 203.64,
    "out_s": 209.49,
-   "x": 34
+   "x": 34,
+   "fijo": [
+    "in_s"
+   ],
+   "partes": []
   },
   {
    "id": "b",
@@ -30,7 +34,9 @@
    "texto": "Las cuotas alimentarias nacen desde el momento en que se fijan,",
    "in_s": 0.65,
    "out_s": 5.87,
-   "x": 35
+   "x": 35,
+   "fijo": [],
+   "partes": []
   },
   {
    "id": "b2",
@@ -48,13 +54,14 @@
    "out_s": 21.62,
    "x": 40,
    "partes": [
-    11.81,
-    18.07
+    11.78,
+    18.05
    ],
+   "fijo": [],
    "quitar": [
     [
      7.85,
-     8.25
+     8.28
     ],
     [
      19.68,
@@ -78,10 +85,11 @@
    "out_s": 89.69,
    "x": 36,
    "partes": [
-    73.85,
-    80.75,
-    86.6
-   ]
+    73.89,
+    80.95,
+    85.68
+   ],
+   "fijo": []
   },
   {
    "id": "f",
@@ -99,8 +107,9 @@
    "out_s": 32.18,
    "x": 39,
    "partes": [
-    26.98
-   ]
+    26.94
+   ],
+   "fijo": []
   },
   {
    "id": "e",
@@ -118,8 +127,9 @@
    "out_s": 35.16,
    "x": 36,
    "partes": [
-    30.7
+    29.91
    ],
+   "fijo": [],
    "quitar": [
     [
      32.65,
@@ -130,11 +140,12 @@
   {
    "toma": "79",
    "in_s": 56.09,
-   "out_s": 67.83,
+   "out_s": 67.9,
    "texto": "Ponemos por ejemplo a una madre que tenga a su hijo menor de edad con la necesidad de una cuota alimentaria y el padre sea el que no responde.",
    "x": 45,
    "id": "ej",
    "partes": [],
+   "fijo": [],
    "quitar": [
     [
      63.39,
@@ -158,8 +169,9 @@
    "out_s": 75.7,
    "x": 41,
    "partes": [
-    69.3
-   ]
+    69.43
+   ],
+   "fijo": []
   },
   {
    "toma": "79",
@@ -168,13 +180,14 @@
    "texto": "Acudimos a centros de conciliación privados o públicos,",
    "x": 45,
    "id": "h",
+   "partes": [],
+   "fijo": [],
    "quitar": [
     [
      79.2,
      79.65
     ]
-   ],
-   "partes": []
+   ]
   },
   {
    "id": "h2",
@@ -192,8 +205,9 @@
    "out_s": 101.77,
    "x": 40,
    "partes": [
-    94.52
-   ]
+    94.55
+   ],
+   "fijo": []
   },
   {
    "id": "i",
@@ -211,8 +225,9 @@
    "out_s": 204.51,
    "x": 43,
    "partes": [
-    202.12
+    202.14
    ],
+   "fijo": [],
    "quitar": [
     [
      197.6,
@@ -234,7 +249,9 @@
    "texto": "ahí es donde entramos a hablar de embargos",
    "in_s": 41.26,
    "out_s": 43.66,
-   "x": 37
+   "x": 37,
+   "fijo": [],
+   "partes": []
   },
   {
    "id": "j",
@@ -252,8 +269,9 @@
    "out_s": 267.94,
    "x": 43,
    "partes": [
-    262.94
-   ]
+    263.87
+   ],
+   "fijo": []
   }
  ],
  "p2": [
@@ -269,10 +287,13 @@
     12.0
    ],
    "texto": "El legislador ha decidido que la falta de pago o la inasistencia alimentaria",
-   "in_s": 6.2,
+   "in_s": 6.46,
    "out_s": 13.63,
    "x": 37,
    "partes": [],
+   "fijo": [
+    "in_s"
+   ],
    "quitar": [
     [
      9.28,
@@ -296,25 +317,27 @@
    "out_s": 27.62,
    "x": 47,
    "partes": [
-    19.65,
-    24.5
-   ]
+    19.77,
+    24.64
+   ],
+   "fijo": []
   },
   {
    "toma": "80",
-   "in_s": 35.13,
+   "in_s": 35.11,
    "out_s": 56.59,
    "texto": "Pensar que con el pago que se realice de la obligación alimentaria se extingue tanto el carácter civil de esta obligación como el carácter penal es un error, dado que la inasistencia alimentaria transita por un ámbito civil y también trasciende por un ámbito diferente: el ámbito penal.",
    "x": 45,
    "id": "mito",
    "partes": [
-    47.75,
-    52.9
+    47.67,
+    52.83
    ],
+   "fijo": [],
    "quitar": [
     [
-     42.3,
-     43.28
+     42.29,
+     42.78
     ]
    ]
   },
@@ -330,13 +353,14 @@
     240.3
    ],
    "texto": "El éxito del proceso ejecutivo son los embargos que se pueda realizar: ya sea salarios, ya sea bienes inmuebles, vehículos automotores, establecimientos de comercio.",
-   "in_s": 229.56,
+   "in_s": 229.53,
    "out_s": 240.79,
    "x": 37,
    "partes": [
-    231.8,
-    237.1
-   ]
+    231.91,
+    237.2
+   ],
+   "fijo": []
   },
   {
    "id": "d",
@@ -350,9 +374,13 @@
     63.3
    ],
    "texto": "Se permite el embargo del salario",
-   "in_s": 61.56,
+   "in_s": 61.66,
    "out_s": 64.03,
-   "x": 43
+   "x": 43,
+   "fijo": [
+    "in_s"
+   ],
+   "partes": []
   },
   {
    "id": "d2",
@@ -367,8 +395,10 @@
    ],
    "texto": "y en este caso es hasta el 50 %.",
    "in_s": 69.71,
-   "out_s": 72.6,
-   "x": 36
+   "out_s": 72.65,
+   "x": 36,
+   "fijo": [],
+   "partes": []
   },
   {
    "toma": "81",
@@ -378,8 +408,9 @@
    "x": 45,
    "id": "med",
    "partes": [
-    77.81
+    78.03
    ],
+   "fijo": [],
    "quitar": [
     [
      79.1,
@@ -403,11 +434,18 @@
     97.4
    ],
    "texto": "Es importante también recordar que la ley del código de infancia y adolescencia permite también el embargo de las prestaciones sociales:",
-   "in_s": 87.5,
+   "in_s": 87.45,
    "out_s": 98.29,
    "x": 40,
    "partes": [
-    93.87
+    93.78
+   ],
+   "fijo": [],
+   "quitar": [
+    [
+     90.36,
+     91.52
+    ]
    ]
   },
   {
@@ -425,13 +463,14 @@
    "in_s": 129.98,
    "out_s": 135.33,
    "x": 35,
+   "partes": [],
+   "fijo": [],
    "quitar": [
     [
      132.65,
      132.86
     ]
-   ],
-   "partes": []
+   ]
   },
   {
    "toma": "80",
@@ -441,6 +480,7 @@
    "x": 45,
    "id": "jc",
    "partes": [],
+   "fijo": [],
    "quitar": [
     [
      92.93,
@@ -468,10 +508,11 @@
    "out_s": 175.28,
    "x": 43,
    "partes": [
-    164.13,
-    166.45,
-    171.85
+    163.87,
+    166.54,
+    171.88
    ],
+   "fijo": [],
    "quitar": [
     [
      155.56,
@@ -481,21 +522,26 @@
   },
   {
    "toma": "80",
-   "in_s": 181.73,
+   "in_s": 181.7,
    "out_s": 186.74,
    "texto": "Una persona que se encuentre en incapacidad total también tiene una justificación.",
    "x": 45,
-   "id": "g2"
+   "id": "g2",
+   "fijo": [],
+   "partes": []
   },
   {
    "toma": "80",
    "in_s": 267.01,
-   "out_s": 275.96,
+   "out_s": 275.84,
    "texto": "Este delito de inasistencia alimentaria puede verse resuelto en los escenarios de la conciliación,",
    "x": 45,
    "id": "con",
    "partes": [
-    270.65
+    270.43
+   ],
+   "fijo": [
+    "out_s"
    ],
    "quitar": [
     [
@@ -506,13 +552,16 @@
   },
   {
    "toma": "80",
-   "in_s": 289.37,
+   "in_s": 289.5,
    "out_s": 296.59,
    "texto": "no todos los casos tienen que irse a juicio, sino que también podemos llegar a preacuerdos y acuerdos entre las partes.",
    "x": 45,
    "id": "con2",
    "partes": [
-    291.73
+    291.83
+   ],
+   "fijo": [
+    "in_s"
    ],
    "quitar": [
     [
@@ -536,13 +585,14 @@
    "in_s": 351.5,
    "out_s": 356.45,
    "x": 43,
+   "partes": [],
+   "fijo": [],
    "quitar": [
     [
      354.21,
      354.56
     ]
-   ],
-   "partes": []
+   ]
   },
   {
    "id": "h2",
@@ -557,8 +607,12 @@
    ],
    "texto": "a través de los canales de Acción Jurídica.",
    "in_s": 363.56,
-   "out_s": 365.78,
-   "x": 40
+   "out_s": 365.62,
+   "x": 40,
+   "fijo": [
+    "out_s"
+   ],
+   "partes": []
   }
  ]
 }

@@ -1,994 +1,1001 @@
 [
  {
   "text": " El",
-  "startMs": 3060,
-  "endMs": 3300,
+  "startMs": 2820,
+  "endMs": 3060,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " legislador",
-  "startMs": 3300,
-  "endMs": 3800,
+  "startMs": 3060,
+  "endMs": 3540,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " ha",
-  "startMs": 3800,
-  "endMs": 4060,
+  "startMs": 3540,
+  "endMs": 3800,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " decidido",
-  "startMs": 4100,
-  "endMs": 4780,
+  "startMs": 3880,
+  "endMs": 4560,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " que",
-  "startMs": 5020,
-  "endMs": 5350,
+  "startMs": 4780,
+  "endMs": 5110,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " la",
-  "startMs": 5640,
-  "endMs": 5900,
+  "startMs": 5400,
+  "endMs": 5660,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " falta",
-  "startMs": 6360,
-  "endMs": 6560,
+  "startMs": 6120,
+  "endMs": 6320,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " de",
-  "startMs": 6560,
-  "endMs": 6760,
+  "startMs": 6320,
+  "endMs": 6520,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " pago",
-  "startMs": 6760,
-  "endMs": 7160,
+  "startMs": 6520,
+  "endMs": 6920,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " o",
-  "startMs": 7260,
-  "endMs": 7340,
+  "startMs": 7020,
+  "endMs": 7100,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " la",
-  "startMs": 7340,
-  "endMs": 7540,
+  "startMs": 7100,
+  "endMs": 7300,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " inacistencia",
-  "startMs": 7540,
-  "endMs": 8200,
+  "startMs": 7300,
+  "endMs": 7960,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " alimentaria",
-  "startMs": 8200,
-  "endMs": 8940,
+  "startMs": 7960,
+  "endMs": 8720,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " se",
-  "startMs": 8940,
-  "endMs": 9200,
+  "startMs": 8720,
+  "endMs": 8980,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " constituya",
-  "startMs": 9340,
-  "endMs": 9820,
+  "startMs": 9100,
+  "endMs": 9580,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " en",
-  "startMs": 9820,
-  "endMs": 9920,
+  "startMs": 9580,
+  "endMs": 9680,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " un",
-  "startMs": 9920,
-  "endMs": 10100,
+  "startMs": 9680,
+  "endMs": 9860,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " delito,",
-  "startMs": 10100,
-  "endMs": 10460,
+  "startMs": 9860,
+  "endMs": 10220,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " no",
-  "startMs": 10460,
-  "endMs": 10640,
+  "startMs": 10220,
+  "endMs": 10400,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " sólo",
-  "startMs": 10640,
-  "endMs": 10800,
+  "startMs": 10400,
+  "endMs": 10560,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " se",
-  "startMs": 10800,
-  "endMs": 11060,
+  "startMs": 10560,
+  "endMs": 10820,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " trata",
-  "startMs": 11080,
-  "endMs": 11550,
+  "startMs": 10840,
+  "endMs": 11310,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " de",
-  "startMs": 11640,
-  "endMs": 11860,
+  "startMs": 11420,
+  "endMs": 11620,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " una",
-  "startMs": 11860,
-  "endMs": 12120,
+  "startMs": 11620,
+  "endMs": 11880,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " deuda",
-  "startMs": 12120,
-  "endMs": 12590,
+  "startMs": 11880,
+  "endMs": 12350,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " en",
-  "startMs": 12840,
-  "endMs": 12960,
+  "startMs": 12600,
+  "endMs": 12720,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " la",
-  "startMs": 12960,
-  "endMs": 13220,
+  "startMs": 12720,
+  "endMs": 12980,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " materia",
-  "startMs": 13380,
-  "endMs": 13990,
+  "startMs": 13140,
+  "endMs": 13750,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " civil,",
-  "startMs": 14040,
-  "endMs": 14360,
+  "text": " civil",
+  "startMs": 13800,
+  "endMs": 14080,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " sino",
-  "startMs": 14360,
-  "endMs": 14560,
+  "startMs": 14080,
+  "endMs": 14320,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " que",
-  "startMs": 14560,
-  "endMs": 14890,
+  "startMs": 14320,
+  "endMs": 14650,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " trasciende",
-  "startMs": 15000,
-  "endMs": 15400,
+  "startMs": 14760,
+  "endMs": 15140,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " al",
-  "startMs": 15400,
-  "endMs": 15480,
+  "startMs": 15140,
+  "endMs": 15240,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " ámbito",
-  "startMs": 15480,
-  "endMs": 15900,
+  "startMs": 15240,
+  "endMs": 15660,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " de",
-  "startMs": 15900,
-  "endMs": 16160,
+  "startMs": 15660,
+  "endMs": 15920,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " afectar",
-  "startMs": 16360,
-  "endMs": 16970,
+  "startMs": 16100,
+  "endMs": 16710,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " por",
-  "startMs": 17280,
-  "endMs": 17440,
+  "startMs": 17060,
+  "endMs": 17220,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " ese",
-  "startMs": 17440,
-  "endMs": 17620,
+  "startMs": 17220,
+  "endMs": 17400,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " incumplimiento",
-  "startMs": 17620,
-  "endMs": 18520,
+  "startMs": 17400,
+  "endMs": 18300,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " la",
-  "startMs": 18520,
-  "endMs": 18720,
+  "startMs": 18300,
+  "endMs": 18500,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " libertad",
-  "startMs": 18720,
-  "endMs": 19080,
+  "startMs": 18500,
+  "endMs": 18860,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " de",
-  "startMs": 19080,
-  "endMs": 19220,
+  "startMs": 18860,
+  "endMs": 18980,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " las",
-  "startMs": 19220,
-  "endMs": 19460,
+  "startMs": 18980,
+  "endMs": 19240,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " personas",
-  "startMs": 19460,
-  "endMs": 19680,
+  "startMs": 19240,
+  "endMs": 19460,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " y",
-  "startMs": 19680,
-  "endMs": 19870,
+  "startMs": 19460,
+  "endMs": 19650,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " pensar",
-  "startMs": 20160,
-  "endMs": 20640,
+  "startMs": 19980,
+  "endMs": 20440,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " que",
-  "startMs": 20640,
-  "endMs": 20860,
+  "startMs": 20440,
+  "endMs": 20660,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " con",
-  "startMs": 20860,
-  "endMs": 21060,
+  "startMs": 20660,
+  "endMs": 20880,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " el",
-  "startMs": 21060,
-  "endMs": 21320,
+  "startMs": 20880,
+  "endMs": 21140,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " pago",
-  "startMs": 21400,
-  "endMs": 21800,
+  "startMs": 21220,
+  "endMs": 21600,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " que",
-  "startMs": 21800,
-  "endMs": 21980,
+  "startMs": 21600,
+  "endMs": 21780,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " se",
-  "startMs": 21980,
-  "endMs": 22240,
+  "startMs": 21780,
+  "endMs": 22040,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " realice",
-  "startMs": 22300,
-  "endMs": 22910,
+  "startMs": 22100,
+  "endMs": 22710,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " de",
-  "startMs": 23380,
-  "endMs": 23640,
+  "startMs": 23200,
+  "endMs": 23460,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " la",
-  "startMs": 23700,
-  "endMs": 23960,
+  "startMs": 23500,
+  "endMs": 23760,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " obligación",
-  "startMs": 24300,
-  "endMs": 24720,
+  "startMs": 24100,
+  "endMs": 24520,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " alimentaria",
-  "startMs": 24720,
-  "endMs": 25300,
+  "startMs": 24520,
+  "endMs": 25100,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " se",
-  "startMs": 25300,
-  "endMs": 25560,
+  "startMs": 25100,
+  "endMs": 25360,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " extingue",
-  "startMs": 25660,
-  "endMs": 26040,
+  "startMs": 25460,
+  "endMs": 25840,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " tanto",
-  "startMs": 26040,
-  "endMs": 26440,
+  "startMs": 25840,
+  "endMs": 26310,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " el",
-  "startMs": 26440,
-  "endMs": 26700,
+  "startMs": 26480,
+  "endMs": 26740,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " carácter",
-  "startMs": 26860,
-  "endMs": 27420,
+  "startMs": 27100,
+  "endMs": 27620,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " civil",
-  "startMs": 27420,
-  "endMs": 27560,
+  "startMs": 27620,
+  "endMs": 27780,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " de",
-  "startMs": 27560,
-  "endMs": 27700,
+  "startMs": 27780,
+  "endMs": 27940,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " esta",
-  "startMs": 27700,
-  "endMs": 27860,
+  "startMs": 27940,
+  "endMs": 28100,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " obligación",
-  "startMs": 27860,
-  "endMs": 28640,
+  "startMs": 28100,
+  "endMs": 28880,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " como",
-  "startMs": 28640,
-  "endMs": 28760,
+  "startMs": 28880,
+  "endMs": 28980,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " el",
-  "startMs": 28760,
-  "endMs": 28900,
+  "startMs": 28980,
+  "endMs": 29140,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " carácter",
-  "startMs": 28900,
-  "endMs": 29440,
+  "startMs": 29140,
+  "endMs": 29660,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " penal",
-  "startMs": 29440,
-  "endMs": 29680,
+  "startMs": 29660,
+  "endMs": 29900,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " es",
-  "startMs": 29680,
-  "endMs": 29800,
+  "startMs": 29900,
+  "endMs": 30020,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " un",
-  "startMs": 29800,
-  "endMs": 30000,
+  "startMs": 30020,
+  "endMs": 30220,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " error",
-  "startMs": 30000,
-  "endMs": 30470,
+  "startMs": 30220,
+  "endMs": 30690,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " dado",
-  "startMs": 30580,
-  "endMs": 30880,
+  "startMs": 30800,
+  "endMs": 31080,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " que",
-  "startMs": 30880,
-  "endMs": 31210,
+  "startMs": 31080,
+  "endMs": 31410,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " la",
-  "startMs": 31240,
-  "endMs": 31380,
+  "startMs": 31460,
+  "endMs": 31580,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " inacistencia",
-  "startMs": 31380,
-  "endMs": 31940,
+  "startMs": 31580,
+  "endMs": 32160,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " alimentaria",
-  "startMs": 31940,
-  "endMs": 32520,
+  "startMs": 32160,
+  "endMs": 32740,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " transita",
-  "startMs": 32520,
-  "endMs": 33080,
+  "startMs": 32740,
+  "endMs": 33280,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " por",
-  "startMs": 33080,
-  "endMs": 33410,
+  "startMs": 33280,
+  "endMs": 33610,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " un",
-  "startMs": 33500,
-  "endMs": 33760,
+  "startMs": 33720,
+  "endMs": 33980,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " ámbito",
-  "startMs": 34320,
-  "endMs": 34800,
+  "startMs": 34500,
+  "endMs": 35000,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " civil",
-  "startMs": 34800,
-  "endMs": 35180,
+  "startMs": 35000,
+  "endMs": 35380,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " y",
-  "startMs": 35180,
-  "endMs": 35370,
+  "startMs": 35380,
+  "endMs": 35570,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " también",
-  "startMs": 35460,
-  "endMs": 35700,
+  "startMs": 35680,
+  "endMs": 35920,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " trasciende",
-  "startMs": 35700,
-  "endMs": 36260,
+  "startMs": 35920,
+  "endMs": 36480,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " por",
-  "startMs": 36260,
-  "endMs": 36400,
+  "startMs": 36480,
+  "endMs": 36600,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " un",
-  "startMs": 36400,
-  "endMs": 36520,
+  "startMs": 36600,
+  "endMs": 36740,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " ámbito",
-  "startMs": 36520,
-  "endMs": 36920,
+  "startMs": 36740,
+  "endMs": 37160,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " diferente",
-  "startMs": 36920,
-  "endMs": 37280,
+  "startMs": 37160,
+  "endMs": 37480,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " en",
-  "startMs": 37280,
-  "endMs": 37400,
+  "startMs": 37480,
+  "endMs": 37600,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " el",
-  "startMs": 37400,
-  "endMs": 37500,
+  "startMs": 37600,
+  "endMs": 37700,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " ámbito",
-  "startMs": 37500,
-  "endMs": 38020,
+  "startMs": 37700,
+  "endMs": 38240,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " penal.",
-  "startMs": 38020,
-  "endMs": 38560,
+  "startMs": 38240,
+  "endMs": 38780,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " El",
-  "startMs": 38560,
-  "endMs": 38740,
+  "startMs": 38840,
+  "endMs": 39020,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " éxito",
-  "startMs": 38740,
-  "endMs": 39210,
+  "startMs": 39020,
+  "endMs": 39480,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " del",
-  "startMs": 39220,
-  "endMs": 39500,
+  "startMs": 39480,
+  "endMs": 39760,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " proceso",
-  "startMs": 39500,
-  "endMs": 39780,
+  "startMs": 39760,
+  "endMs": 40040,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " ejecutivo",
-  "startMs": 39780,
-  "endMs": 40530,
+  "startMs": 40040,
+  "endMs": 40790,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " son",
-  "startMs": 40780,
-  "endMs": 40960,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " los",
-  "startMs": 40960,
+  "startMs": 41040,
   "endMs": 41220,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " embargos",
+  "text": " los",
   "startMs": 41220,
-  "endMs": 41500,
+  "endMs": 41480,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " embargos",
+  "startMs": 41480,
+  "endMs": 41760,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " que",
-  "startMs": 41500,
-  "endMs": 41600,
+  "startMs": 41760,
+  "endMs": 41880,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " se",
-  "startMs": 41600,
-  "endMs": 41800,
+  "startMs": 41880,
+  "endMs": 42080,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " pueda",
-  "startMs": 41800,
-  "endMs": 42220,
+  "startMs": 42080,
+  "endMs": 42480,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " realizar,",
-  "startMs": 42220,
-  "endMs": 42680,
+  "startMs": 42480,
+  "endMs": 42960,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " ya",
-  "startMs": 42680,
-  "endMs": 42940,
+  "startMs": 42960,
+  "endMs": 43220,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " sea",
-  "startMs": 42960,
-  "endMs": 43290,
+  "startMs": 43220,
+  "endMs": 43550,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " salarios,",
-  "startMs": 43360,
-  "endMs": 44000,
+  "startMs": 43620,
+  "endMs": 44260,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " ya",
-  "startMs": 44000,
-  "endMs": 44160,
+  "startMs": 44260,
+  "endMs": 44420,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " sea",
-  "startMs": 44160,
-  "endMs": 44360,
+  "startMs": 44420,
+  "endMs": 44620,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " bienes",
-  "startMs": 44360,
-  "endMs": 44660,
+  "startMs": 44620,
+  "endMs": 44920,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " inmuebles,",
-  "startMs": 44660,
-  "endMs": 45480,
+  "startMs": 44920,
+  "endMs": 45740,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " vehículos,",
-  "startMs": 45580,
-  "endMs": 46240,
+  "startMs": 45820,
+  "endMs": 46480,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " automotores,",
-  "startMs": 46240,
-  "endMs": 47200,
+  "startMs": 46480,
+  "endMs": 47440,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " establecimientos",
-  "startMs": 47200,
-  "endMs": 47820,
+  "startMs": 47440,
+  "endMs": 48060,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " de",
-  "startMs": 47820,
-  "endMs": 48040,
+  "startMs": 48060,
+  "endMs": 48280,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " comercio.",
-  "startMs": 48040,
-  "endMs": 48720,
+  "startMs": 48280,
+  "endMs": 48980,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " Que",
-  "startMs": 48720,
-  "endMs": 48840,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " se",
-  "startMs": 48840,
-  "endMs": 49100,
+  "text": " Se",
+  "startMs": 48980,
+  "endMs": 49240,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " permite",
-  "startMs": 49340,
-  "endMs": 49620,
+  "startMs": 49460,
+  "endMs": 49760,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " el",
-  "startMs": 49620,
-  "endMs": 49880,
+  "startMs": 49760,
+  "endMs": 50020,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " embargo",
-  "startMs": 49880,
-  "endMs": 50180,
+  "startMs": 50100,
+  "endMs": 50320,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " del",
-  "startMs": 50180,
-  "endMs": 50360,
+  "startMs": 50320,
+  "endMs": 50500,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " salario",
-  "startMs": 50360,
-  "endMs": 50970,
+  "startMs": 50500,
+  "endMs": 51110,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " y",
-  "startMs": 51040,
-  "endMs": 51160,
+  "startMs": 51180,
+  "endMs": 51300,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " en",
-  "startMs": 51160,
-  "endMs": 51320,
+  "startMs": 51300,
+  "endMs": 51460,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " este",
-  "startMs": 51320,
-  "endMs": 51580,
+  "startMs": 51460,
+  "endMs": 51740,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " caso",
-  "startMs": 51580,
-  "endMs": 51760,
+  "startMs": 51740,
+  "endMs": 51900,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " es",
-  "startMs": 51760,
-  "endMs": 52020,
+  "startMs": 51900,
+  "endMs": 52160,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " hasta",
-  "startMs": 52300,
-  "endMs": 52520,
+  "startMs": 52440,
+  "endMs": 52660,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " el",
-  "startMs": 52520,
-  "endMs": 52780,
+  "startMs": 52660,
+  "endMs": 52920,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " 50%",
-  "startMs": 52920,
-  "endMs": 53250,
+  "text": " 50",
+  "startMs": 53040,
+  "endMs": 53300,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " eso",
-  "startMs": 53780,
+  "text": " por",
+  "startMs": 53460,
+  "endMs": 53620,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " ciento.",
+  "startMs": 53620,
   "endMs": 53980,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " no",
+  "text": " Eso",
   "startMs": 53980,
-  "endMs": 54140,
+  "endMs": 54160,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " no",
+  "startMs": 54160,
+  "endMs": 54320,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " quiere",
-  "startMs": 54140,
-  "endMs": 54500,
+  "startMs": 54320,
+  "endMs": 54680,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " decir",
-  "startMs": 54500,
-  "endMs": 54700,
+  "startMs": 54680,
+  "endMs": 54880,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " que",
-  "startMs": 54700,
-  "endMs": 54860,
+  "startMs": 54880,
+  "endMs": 55040,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " de",
-  "startMs": 54860,
-  "endMs": 55120,
+  "startMs": 55040,
+  "endMs": 55300,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " entrada",
-  "startMs": 55400,
-  "endMs": 56010,
+  "startMs": 55580,
+  "endMs": 56190,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " se",
-  "startMs": 56360,
-  "endMs": 56420,
+  "startMs": 56540,
+  "endMs": 56660,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " va",
-  "startMs": 56420,
+  "startMs": 56660,
   "endMs": 56660,
   "timestampMs": null,
   "confidence": null
@@ -996,693 +1003,700 @@
  {
   "text": " a",
   "startMs": 56660,
-  "endMs": 56660,
+  "endMs": 56840,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " embargar",
-  "startMs": 56660,
-  "endMs": 56980,
+  "startMs": 56840,
+  "endMs": 57180,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " un",
-  "startMs": 56980,
-  "endMs": 57240,
+  "startMs": 57180,
+  "endMs": 57440,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " 50%,",
-  "startMs": 57400,
-  "endMs": 57800,
+  "text": " 50",
+  "startMs": 57580,
+  "endMs": 57820,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " por",
+  "startMs": 57820,
+  "endMs": 58060,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " ciento",
+  "startMs": 58060,
+  "endMs": 58440,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " sino",
-  "startMs": 58280,
-  "endMs": 58540,
+  "startMs": 58440,
+  "endMs": 58720,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " que",
-  "startMs": 58540,
-  "endMs": 58860,
+  "startMs": 58720,
+  "endMs": 59050,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " esa",
-  "startMs": 58860,
-  "endMs": 59190,
+  "startMs": 59080,
+  "endMs": 59380,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " visión",
-  "startMs": 59200,
-  "endMs": 59620,
+  "text": " misión",
+  "startMs": 59380,
+  "endMs": 59800,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " que",
-  "startMs": 59620,
-  "endMs": 59760,
+  "startMs": 59800,
+  "endMs": 59960,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " se",
-  "startMs": 59760,
-  "endMs": 59980,
+  "startMs": 59960,
+  "endMs": 60160,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " va",
-  "startMs": 59980,
-  "endMs": 60140,
+  "startMs": 60160,
+  "endMs": 60340,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " a",
-  "startMs": 60140,
-  "endMs": 60330,
+  "startMs": 60340,
+  "endMs": 60530,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " responder",
-  "startMs": 60560,
-  "endMs": 61140,
+  "startMs": 60760,
+  "endMs": 61340,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " un",
-  "startMs": 61140,
-  "endMs": 61360,
+  "startMs": 61340,
+  "endMs": 61560,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " poco",
-  "startMs": 61360,
-  "endMs": 61540,
+  "startMs": 61560,
+  "endMs": 61740,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " a",
-  "startMs": 61540,
-  "endMs": 61680,
+  "startMs": 61740,
+  "endMs": 61880,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " esa",
-  "startMs": 61680,
-  "endMs": 61900,
+  "startMs": 61880,
+  "endMs": 62120,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " necesidad",
-  "startMs": 61900,
-  "endMs": 62580,
+  "startMs": 62120,
+  "endMs": 62780,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " también",
-  "startMs": 62580,
-  "endMs": 62720,
+  "startMs": 62780,
+  "endMs": 62920,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " que",
-  "startMs": 62720,
-  "endMs": 63020,
+  "startMs": 62920,
+  "endMs": 63220,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " tiene",
-  "startMs": 63020,
-  "endMs": 63280,
+  "startMs": 63220,
+  "endMs": 63480,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " el",
-  "startMs": 63280,
-  "endMs": 63540,
+  "startMs": 63480,
+  "endMs": 63740,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " alimentario.",
-  "startMs": 63540,
-  "endMs": 64500,
+  "startMs": 63760,
+  "endMs": 64720,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " Es",
-  "startMs": 64680,
-  "endMs": 64940,
+  "startMs": 64900,
+  "endMs": 65160,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " importante",
-  "startMs": 65140,
-  "endMs": 65540,
+  "startMs": 65360,
+  "endMs": 65780,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " también",
-  "startMs": 65540,
-  "endMs": 66040,
+  "startMs": 65780,
+  "endMs": 66280,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " recordar",
-  "startMs": 66040,
-  "endMs": 66500,
+  "startMs": 66280,
+  "endMs": 66720,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " que",
-  "startMs": 66500,
-  "endMs": 66760,
+  "startMs": 66720,
+  "endMs": 66800,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " la",
-  "startMs": 66760,
-  "endMs": 67020,
+  "text": " el",
+  "startMs": 66800,
+  "endMs": 67060,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " ley",
-  "startMs": 67180,
-  "endMs": 67400,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " del",
-  "startMs": 67400,
-  "endMs": 67730,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " Código",
-  "startMs": 68100,
-  "endMs": 68300,
+  "text": " código",
+  "startMs": 67300,
+  "endMs": 67460,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " de",
-  "startMs": 68300,
-  "endMs": 68420,
+  "startMs": 67460,
+  "endMs": 67580,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " Infancia",
-  "startMs": 68420,
-  "endMs": 68680,
+  "text": " infancia",
+  "startMs": 67580,
+  "endMs": 67860,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " y",
-  "startMs": 68680,
-  "endMs": 68800,
+  "startMs": 67860,
+  "endMs": 68040,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " Adolescencia",
-  "startMs": 68800,
-  "endMs": 69760,
+  "text": " adolescencia",
+  "startMs": 68040,
+  "endMs": 69000,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " permite",
-  "startMs": 70060,
-  "endMs": 70670,
+  "startMs": 69360,
+  "endMs": 69860,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " también",
-  "startMs": 70680,
-  "endMs": 71080,
+  "startMs": 69860,
+  "endMs": 70260,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " el",
-  "startMs": 71080,
-  "endMs": 71340,
+  "startMs": 70260,
+  "endMs": 70520,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " embargo",
-  "startMs": 71480,
-  "endMs": 71840,
+  "startMs": 70780,
+  "endMs": 71020,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " de",
-  "startMs": 71840,
-  "endMs": 72020,
+  "startMs": 71020,
+  "endMs": 71200,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " las",
-  "startMs": 72020,
-  "endMs": 72260,
+  "startMs": 71200,
+  "endMs": 71440,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " prestaciones",
-  "startMs": 72260,
-  "endMs": 73160,
+  "startMs": 71440,
+  "endMs": 72320,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " sociales,",
-  "startMs": 73160,
-  "endMs": 73840,
+  "text": " sociales",
+  "startMs": 72320,
+  "endMs": 73000,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " que",
-  "startMs": 73840,
-  "endMs": 73980,
+  "startMs": 73040,
+  "endMs": 73180,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " los",
-  "startMs": 73980,
-  "endMs": 74310,
+  "startMs": 73180,
+  "endMs": 73510,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " empleadores",
-  "startMs": 74340,
-  "endMs": 75230,
+  "startMs": 73540,
+  "endMs": 74430,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " también",
-  "startMs": 75300,
-  "endMs": 75910,
+  "startMs": 74480,
+  "endMs": 75090,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " cumplan",
-  "startMs": 76440,
-  "endMs": 76940,
+  "startMs": 75640,
+  "endMs": 76140,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " cuando",
-  "startMs": 76940,
-  "endMs": 77200,
+  "startMs": 76140,
+  "endMs": 76400,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " le",
-  "startMs": 77200,
-  "endMs": 77420,
+  "startMs": 76400,
+  "endMs": 76620,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " llega",
-  "startMs": 77420,
-  "endMs": 77640,
+  "startMs": 76620,
+  "endMs": 76840,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " una",
-  "startMs": 77640,
-  "endMs": 77970,
+  "startMs": 76840,
+  "endMs": 77170,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " orden.",
-  "startMs": 78080,
-  "endMs": 78620,
+  "startMs": 77280,
+  "endMs": 77820,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " Una",
-  "startMs": 78780,
-  "endMs": 79060,
+  "startMs": 77980,
+  "endMs": 78260,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " connotación",
-  "startMs": 79060,
-  "endMs": 79420,
+  "startMs": 78260,
+  "endMs": 78620,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " muy",
-  "startMs": 79420,
-  "endMs": 79750,
+  "startMs": 78620,
+  "endMs": 78950,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " importante",
-  "startMs": 79840,
-  "endMs": 80300,
+  "startMs": 79040,
+  "endMs": 79500,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " en",
-  "startMs": 80300,
-  "endMs": 80400,
+  "startMs": 79500,
+  "endMs": 79600,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " el",
-  "startMs": 80400,
-  "endMs": 80580,
+  "startMs": 79600,
+  "endMs": 79780,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " derecho",
-  "startMs": 80580,
-  "endMs": 80900,
+  "startMs": 79780,
+  "endMs": 80080,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " penal",
-  "startMs": 80900,
-  "endMs": 81200,
+  "startMs": 80080,
+  "endMs": 80400,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " es",
-  "startMs": 81200,
-  "endMs": 81340,
+  "startMs": 80400,
+  "endMs": 80540,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " que",
-  "startMs": 81340,
-  "endMs": 81580,
+  "startMs": 80540,
+  "endMs": 80760,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " la",
-  "startMs": 81580,
-  "endMs": 81840,
+  "startMs": 80760,
+  "endMs": 81020,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " sustracción",
-  "startMs": 81860,
-  "endMs": 82750,
+  "startMs": 81120,
+  "endMs": 81980,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " de",
-  "startMs": 82780,
-  "endMs": 83040,
+  "startMs": 81980,
+  "endMs": 82240,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " cumplir",
-  "startMs": 83120,
-  "endMs": 83380,
+  "startMs": 82320,
+  "endMs": 82580,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " con",
-  "startMs": 83380,
-  "endMs": 83520,
+  "startMs": 82580,
+  "endMs": 82700,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " la",
-  "startMs": 83520,
-  "endMs": 83620,
+  "startMs": 82700,
+  "endMs": 82800,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " obligación",
-  "startMs": 83620,
-  "endMs": 84020,
+  "startMs": 82800,
+  "endMs": 83200,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " alimentaria",
-  "startMs": 84020,
-  "endMs": 84910,
+  "startMs": 83200,
+  "endMs": 84090,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " se",
-  "startMs": 85320,
-  "endMs": 85580,
+  "startMs": 84500,
+  "endMs": 84760,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " haga",
-  "startMs": 85640,
-  "endMs": 85900,
+  "startMs": 84820,
+  "endMs": 85100,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " sin",
-  "startMs": 85900,
-  "endMs": 86120,
+  "startMs": 85100,
+  "endMs": 85300,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " justa",
-  "startMs": 86120,
-  "endMs": 86560,
+  "startMs": 85300,
+  "endMs": 85760,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " causa.",
-  "startMs": 86560,
-  "endMs": 87100,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " No",
-  "startMs": 87440,
-  "endMs": 87700,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " es",
-  "startMs": 87800,
-  "endMs": 88060,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " siempre",
-  "startMs": 88380,
-  "endMs": 88660,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " en",
-  "startMs": 88660,
-  "endMs": 88780,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " todos",
-  "startMs": 88780,
-  "endMs": 89020,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " los",
-  "startMs": 89020,
-  "endMs": 89260,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " casos",
-  "startMs": 89260,
-  "endMs": 89460,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " que",
-  "startMs": 89460,
-  "endMs": 89580,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " la",
-  "startMs": 89580,
-  "endMs": 89840,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " inexistencia",
-  "startMs": 90420,
-  "endMs": 90960,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " alimentaria",
-  "startMs": 90960,
-  "endMs": 91400,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " se",
-  "startMs": 91400,
-  "endMs": 91660,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " constituye",
-  "startMs": 91820,
-  "endMs": 92080,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " en",
-  "startMs": 92080,
-  "endMs": 92180,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " un",
-  "startMs": 92180,
-  "endMs": 92340,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " delito.",
-  "startMs": 92340,
-  "endMs": 92950,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " Hay",
-  "startMs": 93080,
-  "endMs": 93280,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " circunstancias",
-  "startMs": 93280,
-  "endMs": 93840,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " en",
-  "startMs": 93840,
-  "endMs": 93980,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " las",
-  "startMs": 93980,
-  "endMs": 94120,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " que",
-  "startMs": 94120,
-  "endMs": 94280,
+  "text": " causa,",
+  "startMs": 85760,
+  "endMs": 86300,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " no",
-  "startMs": 94280,
-  "endMs": 94540,
+  "startMs": 86540,
+  "endMs": 86800,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " es",
+  "startMs": 86980,
+  "endMs": 87240,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " siempre",
+  "startMs": 87540,
+  "endMs": 87840,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " en",
+  "startMs": 87840,
+  "endMs": 87980,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " todos",
+  "startMs": 87980,
+  "endMs": 88200,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " los",
+  "startMs": 88200,
+  "endMs": 88440,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " casos",
+  "startMs": 88440,
+  "endMs": 88640,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " que",
+  "startMs": 88640,
+  "endMs": 88800,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " la",
+  "startMs": 88800,
+  "endMs": 89060,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " inexistencia",
+  "startMs": 89620,
+  "endMs": 90160,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " alimentaria",
+  "startMs": 90160,
+  "endMs": 90580,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " se",
+  "startMs": 90580,
+  "endMs": 90840,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " constituye",
+  "startMs": 91000,
+  "endMs": 91280,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " en",
+  "startMs": 91280,
+  "endMs": 91360,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " un",
+  "startMs": 91360,
+  "endMs": 91520,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " delito.",
+  "startMs": 91520,
+  "endMs": 92130,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Hay",
+  "startMs": 92280,
+  "endMs": 92500,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " circunstancias",
+  "startMs": 92500,
+  "endMs": 93040,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " en",
+  "startMs": 93040,
+  "endMs": 93180,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " las",
+  "startMs": 93180,
+  "endMs": 93340,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " que",
+  "startMs": 93340,
+  "endMs": 93500,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " no",
+  "startMs": 93500,
+  "endMs": 93760,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " se",
+  "startMs": 93820,
+  "endMs": 94080,
   "timestampMs": null,
   "confidence": null
  },
@@ -1695,596 +1709,603 @@
  },
  {
   "text": " constituye",
-  "startMs": 95620,
-  "endMs": 96020,
+  "startMs": 94880,
+  "endMs": 95240,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " como",
-  "startMs": 96020,
-  "endMs": 96200,
+  "startMs": 95240,
+  "endMs": 95420,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " por",
-  "startMs": 96200,
-  "endMs": 96480,
+  "startMs": 95420,
+  "endMs": 95660,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " ejemplo",
-  "startMs": 96480,
-  "endMs": 96860,
+  "startMs": 95660,
+  "endMs": 96100,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " cuando",
-  "startMs": 96860,
-  "endMs": 97380,
+  "startMs": 96100,
+  "endMs": 96600,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " el",
-  "startMs": 97380,
-  "endMs": 97460,
+  "startMs": 96600,
+  "endMs": 96680,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " deudor",
-  "startMs": 97460,
-  "endMs": 97900,
+  "startMs": 96680,
+  "endMs": 97120,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " alimentario",
-  "startMs": 97900,
-  "endMs": 98480,
+  "startMs": 97120,
+  "endMs": 97700,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " acredita",
-  "startMs": 98480,
-  "endMs": 98840,
+  "startMs": 97700,
+  "endMs": 98060,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " que",
-  "startMs": 98840,
-  "endMs": 99040,
+  "startMs": 98060,
+  "endMs": 98260,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " está",
-  "startMs": 99040,
-  "endMs": 99240,
+  "startMs": 98260,
+  "endMs": 98460,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " desempleado",
-  "startMs": 99240,
-  "endMs": 100130,
+  "startMs": 98460,
+  "endMs": 99350,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " y",
-  "startMs": 100140,
-  "endMs": 100330,
+  "startMs": 99360,
+  "endMs": 99550,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " puede",
-  "startMs": 100380,
-  "endMs": 100700,
+  "startMs": 99600,
+  "endMs": 100020,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " demostrar",
-  "startMs": 100700,
-  "endMs": 101060,
+  "text": " mostrar",
+  "startMs": 100020,
+  "endMs": 100260,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " que",
-  "startMs": 101060,
-  "endMs": 101240,
+  "startMs": 100260,
+  "endMs": 100440,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " está",
-  "startMs": 101240,
-  "endMs": 101640,
+  "startMs": 100440,
+  "endMs": 100840,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " buscando",
-  "startMs": 101700,
-  "endMs": 102140,
+  "startMs": 100920,
+  "endMs": 101340,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " un",
-  "startMs": 102140,
-  "endMs": 102400,
+  "startMs": 101340,
+  "endMs": 101600,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " empleo.",
-  "startMs": 102440,
-  "endMs": 103050,
+  "startMs": 101660,
+  "endMs": 102270,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " Una",
-  "startMs": 103300,
-  "endMs": 103630,
+  "startMs": 102500,
+  "endMs": 102830,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " persona",
-  "startMs": 103740,
-  "endMs": 103960,
+  "startMs": 102940,
+  "endMs": 103160,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " que",
-  "startMs": 103960,
-  "endMs": 104080,
+  "startMs": 103160,
+  "endMs": 103280,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " se",
-  "startMs": 104080,
-  "endMs": 104340,
+  "startMs": 103280,
+  "endMs": 103540,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " encuentre",
-  "startMs": 104360,
-  "endMs": 104860,
+  "startMs": 103560,
+  "endMs": 104060,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " en",
-  "startMs": 104860,
-  "endMs": 105120,
+  "startMs": 104060,
+  "endMs": 104320,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " incapacidad",
-  "startMs": 105140,
-  "endMs": 105700,
+  "startMs": 104360,
+  "endMs": 104920,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " total",
-  "startMs": 105700,
-  "endMs": 106170,
+  "startMs": 104920,
+  "endMs": 105390,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " también",
-  "startMs": 106180,
-  "endMs": 106580,
+  "startMs": 105400,
+  "endMs": 105760,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " tiene",
-  "startMs": 106580,
-  "endMs": 106840,
+  "startMs": 105760,
+  "endMs": 106040,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " una",
-  "startMs": 106840,
-  "endMs": 107020,
+  "startMs": 106040,
+  "endMs": 106240,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " justificación",
-  "startMs": 107020,
-  "endMs": 107800,
+  "startMs": 106240,
+  "endMs": 107060,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " de",
-  "startMs": 107800,
-  "endMs": 108060,
+  "startMs": 107060,
+  "endMs": 107320,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " delito",
-  "startMs": 108600,
-  "endMs": 108980,
+  "startMs": 107820,
+  "endMs": 108200,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " de",
-  "startMs": 108980,
-  "endMs": 109060,
+  "startMs": 108200,
+  "endMs": 108280,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " inexistencia",
-  "startMs": 109060,
-  "endMs": 109640,
+  "startMs": 108280,
+  "endMs": 108880,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " alimentaria,",
-  "startMs": 109640,
-  "endMs": 110600,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " puede",
-  "startMs": 111140,
-  "endMs": 111560,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " verse",
-  "startMs": 111560,
-  "endMs": 112030,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " resuelto",
-  "startMs": 112500,
-  "endMs": 113020,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " en",
-  "startMs": 113020,
-  "endMs": 113120,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " los",
-  "startMs": 113120,
-  "endMs": 113260,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " escenarios",
-  "startMs": 113260,
-  "endMs": 113880,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " de",
-  "startMs": 113880,
-  "endMs": 114020,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " la",
-  "startMs": 114020,
-  "endMs": 114280,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " conciliación.",
-  "startMs": 114540,
-  "endMs": 115460,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " Es",
-  "startMs": 115460,
-  "endMs": 115520,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " que",
-  "startMs": 115520,
-  "endMs": 115680,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " no",
-  "startMs": 115680,
-  "endMs": 115940,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " todos",
-  "startMs": 115940,
-  "endMs": 116160,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " los",
-  "startMs": 116160,
-  "endMs": 116320,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " casos",
-  "startMs": 116320,
-  "endMs": 116580,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " tienen",
-  "startMs": 116580,
-  "endMs": 116740,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " que",
-  "startMs": 116740,
-  "endMs": 116820,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " irse",
-  "startMs": 116820,
-  "endMs": 116980,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " a",
-  "startMs": 116980,
-  "endMs": 117040,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " juicio,",
-  "startMs": 117040,
-  "endMs": 117650,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " sino",
-  "startMs": 117940,
-  "endMs": 118140,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " que",
-  "startMs": 118140,
-  "endMs": 118470,
+  "text": " alimentaria",
+  "startMs": 108880,
+  "endMs": 109770,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " también",
-  "startMs": 118520,
-  "endMs": 118760,
+  "startMs": 109960,
+  "endMs": 110380,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " podemos",
-  "startMs": 118760,
-  "endMs": 119180,
+  "text": " puede",
+  "startMs": 110380,
+  "endMs": 110800,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " llegar",
-  "startMs": 119180,
-  "endMs": 119380,
+  "text": " verse",
+  "startMs": 110800,
+  "endMs": 111270,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " a",
-  "startMs": 119380,
-  "endMs": 119520,
+  "text": " resuelto",
+  "startMs": 111700,
+  "endMs": 112240,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " preacuerdos",
-  "startMs": 119520,
-  "endMs": 119940,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " y",
-  "startMs": 119940,
-  "endMs": 120060,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " acuerdos",
-  "startMs": 120060,
-  "endMs": 120720,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " entre",
-  "startMs": 120720,
-  "endMs": 120920,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " las",
-  "startMs": 120920,
-  "endMs": 121250,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " partes.",
-  "startMs": 121260,
-  "endMs": 121870,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " Entonces",
-  "startMs": 122340,
-  "endMs": 122960,
+  "text": " en",
+  "startMs": 112240,
+  "endMs": 112340,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " los",
-  "startMs": 122960,
-  "endMs": 123200,
+  "startMs": 112340,
+  "endMs": 112480,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " invitamos",
-  "startMs": 123200,
-  "endMs": 123560,
+  "text": " escenarios",
+  "startMs": 112480,
+  "endMs": 113100,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " a",
-  "startMs": 123560,
-  "endMs": 123720,
+  "text": " de",
+  "startMs": 113100,
+  "endMs": 113300,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " nuestros",
-  "startMs": 123720,
-  "endMs": 123980,
+  "text": " la",
+  "startMs": 113300,
+  "endMs": 113560,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " oyentes",
-  "startMs": 123980,
-  "endMs": 124480,
+  "text": " conciliación.",
+  "startMs": 113780,
+  "endMs": 114680,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " a",
-  "startMs": 124480,
-  "endMs": 124660,
+  "text": " En",
+  "startMs": 114680,
+  "endMs": 114820,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " todos",
+  "startMs": 114820,
+  "endMs": 115160,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " los",
+  "startMs": 115160,
+  "endMs": 115360,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " casos",
+  "startMs": 115360,
+  "endMs": 115620,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " tienen",
+  "startMs": 115620,
+  "endMs": 115700,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " que",
-  "startMs": 124660,
-  "endMs": 124900,
+  "startMs": 115700,
+  "endMs": 115840,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " nos",
-  "startMs": 124900,
-  "endMs": 125230,
-  "timestampMs": null,
-  "confidence": null
- },
- {
-  "text": " consulten",
-  "startMs": 125480,
-  "endMs": 126020,
+  "text": " irse",
+  "startMs": 115840,
+  "endMs": 116000,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " a",
-  "startMs": 126020,
-  "endMs": 126210,
+  "startMs": 116000,
+  "endMs": 116060,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " través",
-  "startMs": 126240,
-  "endMs": 126420,
+  "text": " juicio,",
+  "startMs": 116060,
+  "endMs": 116670,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " de",
-  "startMs": 126420,
-  "endMs": 126520,
+  "text": " sino",
+  "startMs": 116960,
+  "endMs": 117160,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " que",
+  "startMs": 117160,
+  "endMs": 117490,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " también",
+  "startMs": 117540,
+  "endMs": 117780,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " podemos",
+  "startMs": 117780,
+  "endMs": 118160,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " llegar",
+  "startMs": 118160,
+  "endMs": 118380,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 118380,
+  "endMs": 118560,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " precuerdos",
+  "startMs": 118560,
+  "endMs": 118940,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " y",
+  "startMs": 118940,
+  "endMs": 119080,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " acuerdos",
+  "startMs": 119080,
+  "endMs": 119720,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " entre",
+  "startMs": 119720,
+  "endMs": 119920,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " las",
+  "startMs": 119920,
+  "endMs": 120250,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " partes.",
+  "startMs": 120280,
+  "endMs": 120890,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Entonces",
+  "startMs": 121360,
+  "endMs": 121980,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " los",
-  "startMs": 126520,
-  "endMs": 126740,
+  "startMs": 121980,
+  "endMs": 122240,
   "timestampMs": null,
   "confidence": null
  },
  {
-  "text": " canales",
-  "startMs": 126740,
-  "endMs": 126960,
+  "text": " invitamos",
+  "startMs": 122240,
+  "endMs": 122580,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 122580,
+  "endMs": 122740,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " nuestros",
+  "startMs": 122740,
+  "endMs": 122980,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " oyentes",
+  "startMs": 122980,
+  "endMs": 123480,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 123480,
+  "endMs": 123670,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " que",
+  "startMs": 123680,
+  "endMs": 123900,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " nos",
+  "startMs": 123900,
+  "endMs": 124230,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " consulten",
+  "startMs": 124520,
+  "endMs": 125040,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 125040,
+  "endMs": 125230,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " través",
+  "startMs": 125280,
+  "endMs": 125440,
   "timestampMs": null,
   "confidence": null
  },
  {
   "text": " de",
-  "startMs": 126960,
-  "endMs": 127220,
+  "startMs": 125440,
+  "endMs": 125540,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " los",
+  "startMs": 125540,
+  "endMs": 125740,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " canales",
+  "startMs": 125740,
+  "endMs": 125960,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " de",
+  "startMs": 125960,
+  "endMs": 126020,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " acción",
+  "startMs": 126020,
+  "endMs": 126300,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " jurídica.",
+  "startMs": 126300,
+  "endMs": 127050,
   "timestampMs": null,
   "confidence": null
  }
