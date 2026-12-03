@@ -2,18 +2,27 @@
   "slug": "team-leon-fight-night-12-dic",
   "composicion": "TeamLeonFightNight",
   "fps": 30,
-  "formatos": ["9x16"],
+  "formatos": [
+    "9x16"
+  ],
   "acento": "#E8772E",
   "_notas": [
     "Promo del Team Leon Fight Night, 12 de diciembre, Boulevard Plaza. 1:20.",
     "Composicion a la medida: _render/src/TeamLeonFightNight.tsx (manual 4f). Se renderiza con el CLI de Remotion, --props=este archivo.",
     "La voz sale del audio del propio Video peleadores (limpio, en sincronia). Audio peleadores.mp3 trae una cama de fondo a -25 dB: no se usa.",
-    "Musica: el drop de la cancion (13,07 s) cae al terminar el gancho; el respiro (64-77 s) en la pelea estelar; el segundo drop en la cartelera y el cierre.",
     "Nombres: como los dice cada peleador, con la ortografia de la cartelera donde es la misma persona. Los marcados con `confirmar` se le preguntan a JD.",
-    "Cara a cara: `recorte` es el WebM con alfa del peleador sin fondo (herramientas/recortar-personas.py, desde in_s hasta el fin de la toma). Sin el, la toma va en panel."
+    "Cara a cara: `recorte` es el WebM con alfa del peleador sin fondo (herramientas/recortar-personas.py, desde in_s hasta el fin de la toma). Sin el, la toma va en panel.",
+    "Apertura: tomas de apoyo de la pelea estelar (Galviz y El Gallo) de Pelea estelar.mp4; el drop de la cancion (13,07 s) cae en el logo.",
+    "Bloque estelar (en el respiro de la cancion): titulo, tomas de ellos entrenando (otras tomas del mismo video, ninguna repetida) y su poster.",
+    "Cara a cara en panel (borrador 1, lo pidio Mauricio). Los recortes quedan en cache/recortes/: usar_recortes true los pone."
   ],
   "duracion_s": 80,
-  "musica": { "archivo": "material/musica-drill.mp3", "desde_s": 9.637, "volumen": 0.5, "volumen_bajo_voz": 0.2 },
+  "musica": {
+    "archivo": "material/musica-drill.mp3",
+    "desde_s": 7.903,
+    "volumen": 0.5,
+    "volumen_bajo_voz": 0.2
+  },
   "voz": "cache/voz-peleadores.wav",
   "video_peleadores": "material/peleadores.mp4",
   "video_cara_a_cara": "material/cara-a-cara.mp4",
@@ -27,42 +36,322 @@
     "cartelera": "cache/graficos/cartel-4.jpg"
   },
   "efectos": "cache/efectos",
-
-  "gancho": { "in_s": 54.95, "out_s": 58.38, "_dice": "Allan, preparate para el 12 de diciembre, la pelea de la noche (Juan Jose Leon a su rival, Allan Punina)" },
-  "titulo_s": 1.62,
-
-  "recap": [
-    { "in_s": 0.75,  "out_s": 3.83,  "nombre": "Santiago", "apellido": "Torrez",   "equipo": "Team León",    "transicion": "golpe",   "_dice": "Santiago Torres, mas conocido como Kirius" },
-    { "in_s": 7.59,  "out_s": 9.29,  "nombre": "Camilo",   "apellido": "Villa",    "equipo": "Team León",    "transicion": "barrido", "desde": "der" },
-    { "in_s": 11.96, "out_s": 13.72, "nombre": "Juan",     "apellido": "Salazar",  "equipo": "Team León",    "transicion": "giro" },
-    { "in_s": 15.93, "out_s": 17.02, "nombre": "Santiago", "apellido": "Gómez",    "equipo": "Team León",    "transicion": "barrido", "desde": "abajo" },
-    { "in_s": 21.27, "out_s": 23.01, "nombre": "Juan José","apellido": "Córdoba",  "equipo": "Team León",    "transicion": "barrido", "desde": "izq" },
-    { "in_s": 26.49, "out_s": 28.12, "nombre": "Yamith",   "apellido": "Domínguez","equipo": "Team León",    "transicion": "giro",    "_dice": "Soy Yami Dominguez; la cartelera escribe Yamith" },
-    { "in_s": 31.92, "out_s": 33.15, "voz_hasta_s": 32.55, "nombre": "", "apellido": "Ángela", "equipo": "Team León · K-1", "transicion": "barrido", "desde": "der", "confirmar": "Su apellido: la cara se parece a Hanna Izquierdo de la cartelera, pero ella dice 'Soy Angela'" },
-    { "in_s": 37.87, "out_s": 39.10, "nombre": "Ángela",   "apellido": "Campaña",  "equipo": "Team León",    "transicion": "golpe" },
-    { "in_s": 43.24, "out_s": 44.28, "nombre": "Alejandro","apellido": "Pérez",    "equipo": "Team León",    "transicion": "barrido", "desde": "arriba" },
-    { "in_s": 59.0,  "out_s": 60.72, "nombre": "Frey",     "apellido": "Urresty",  "equipo": "Gracie Barra", "transicion": "giro",    "confirmar": "Whisper oye 'Freida Menorresti'; la cartelera tiene Frey Urresty, rival de Perez" },
-    { "in_s": 69.0,  "out_s": 70.75, "nombre": "José",     "apellido": "Camilo",   "equipo": "Greco MMA",    "transicion": "barrido", "desde": "izq",   "confirmar": "Dice 'Jose Camilo'; en la cartelera podria ser Jose Villota" },
-    { "in_s": 78.8,  "out_s": 80.21, "nombre": "Gerónimo", "apellido": "Lucero",   "equipo": "Equipo Superior", "transicion": "golpe", "confirmar": "Dice '... Jeronimo'; la cartelera tiene Geronimo Lucero, rival de Salazar" }
+  "video_estelar": "material/pelea-estelar.mp4",
+  "apertura": [
+    {
+      "in_s": 0.5,
+      "out_s": 1.0,
+      "transicion": "golpe",
+      "_toma": "puno vendado"
+    },
+    {
+      "in_s": 1.05,
+      "out_s": 2.0,
+      "transicion": "barrido",
+      "desde": "der",
+      "_toma": "brazo tatuado en la bicicleta (Galviz)"
+    },
+    {
+      "in_s": 4.65,
+      "out_s": 5.55,
+      "transicion": "giro",
+      "_toma": "vendaje"
+    },
+    {
+      "in_s": 18.7,
+      "out_s": 19.7,
+      "transicion": "barrido",
+      "desde": "arriba",
+      "_toma": "El Gallo camina (UWC)"
+    },
+    {
+      "in_s": 21.42,
+      "out_s": 22.22,
+      "transicion": "barrido",
+      "desde": "izq",
+      "_toma": "bascula"
+    },
+    {
+      "in_s": 9.95,
+      "out_s": 10.95,
+      "transicion": "golpe",
+      "_toma": "paos en la jaula"
+    }
   ],
-
+  "titulo_s": 1.62,
+  "recap": [
+    {
+      "in_s": 0.75,
+      "out_s": 3.83,
+      "nombre": "Santiago",
+      "apellido": "Torrez",
+      "equipo": "Team León",
+      "transicion": "golpe",
+      "_dice": "Santiago Torres, mas conocido como Kirius"
+    },
+    {
+      "in_s": 7.59,
+      "out_s": 9.29,
+      "nombre": "Camilo",
+      "apellido": "Villa",
+      "equipo": "Team León",
+      "transicion": "barrido",
+      "desde": "der"
+    },
+    {
+      "in_s": 11.96,
+      "out_s": 13.72,
+      "nombre": "Juan",
+      "apellido": "Salazar",
+      "equipo": "Team León",
+      "transicion": "giro"
+    },
+    {
+      "in_s": 15.93,
+      "out_s": 17.02,
+      "nombre": "Santiago",
+      "apellido": "Gómez",
+      "equipo": "Team León",
+      "transicion": "barrido",
+      "desde": "abajo"
+    },
+    {
+      "in_s": 21.27,
+      "out_s": 23.01,
+      "nombre": "Juan José",
+      "apellido": "Córdoba",
+      "equipo": "Team León",
+      "transicion": "barrido",
+      "desde": "izq"
+    },
+    {
+      "in_s": 26.49,
+      "out_s": 28.12,
+      "nombre": "Yamith",
+      "apellido": "Domínguez",
+      "equipo": "Team León",
+      "transicion": "giro",
+      "_dice": "Soy Yami Dominguez; la cartelera escribe Yamith"
+    },
+    {
+      "in_s": 31.92,
+      "out_s": 33.15,
+      "voz_hasta_s": 32.95,
+      "nombre": "",
+      "apellido": "Ángela",
+      "equipo": "Team León · K-1",
+      "transicion": "barrido",
+      "desde": "der",
+      "_dice": "Soy Angela (el nombre termina en 32,86 s; el silencio de 32,48 es la pausa entre An- y -gela)"
+    },
+    {
+      "in_s": 37.87,
+      "out_s": 39.1,
+      "nombre": "Ángela",
+      "apellido": "Campaña",
+      "equipo": "Team León",
+      "transicion": "golpe"
+    },
+    {
+      "in_s": 43.24,
+      "out_s": 44.28,
+      "nombre": "Alejandro",
+      "apellido": "Pérez",
+      "equipo": "Team León",
+      "transicion": "barrido",
+      "desde": "arriba"
+    },
+    {
+      "in_s": 48.06,
+      "out_s": 49.3,
+      "nombre": "Juan José",
+      "apellido": "León",
+      "equipo": "Team León",
+      "transicion": "golpe"
+    },
+    {
+      "in_s": 59.0,
+      "out_s": 60.72,
+      "nombre": "Frey",
+      "apellido": "Urresty",
+      "equipo": "Gracie Barra",
+      "transicion": "giro",
+      "confirmar": "Whisper oye 'Freida Menorresti'; la cartelera tiene Frey Urresty, rival de Perez"
+    },
+    {
+      "in_s": 69.0,
+      "out_s": 70.75,
+      "nombre": "José",
+      "apellido": "Camilo",
+      "equipo": "Greco MMA",
+      "transicion": "barrido",
+      "desde": "izq",
+      "confirmar": "Dice 'Jose Camilo'; en la cartelera podria ser Jose Villota"
+    },
+    {
+      "in_s": 78.8,
+      "out_s": 80.21,
+      "nombre": "Gerónimo",
+      "apellido": "Lucero",
+      "equipo": "Equipo Superior",
+      "transicion": "golpe",
+      "confirmar": "Dice '... Jeronimo'; la cartelera tiene Geronimo Lucero, rival de Salazar"
+    }
+  ],
   "cara_a_cara": {
     "titulo_s": 1.62,
-    "por_peleador_s": 3.14,
+    "por_peleador_s": 3.0,
     "peleadores": [
-      { "recorte": "cache/recortes/torrez.webm", "in_s": 1.0,   "nombre": "Santiago", "apellido": "Torrez",   "modalidad": "Muay Thai", "voz": [5.39, 7.45] },
-      { "recorte": "cache/recortes/villa.webm", "in_s": 10.29, "nombre": "Camilo",   "apellido": "Villa",    "modalidad": "MMA",       "voz": [10.5, 11.96] },
-      { "recorte": "cache/recortes/salazar.webm", "in_s": 6.64,  "nombre": "Juan",     "apellido": "Salazar",  "modalidad": "MMA",       "voz": [14.85, 15.93] },
-      { "recorte": "cache/recortes/gomez.webm", "in_s": 8.46,  "nombre": "Santiago", "apellido": "Gómez",    "modalidad": "MMA",       "voz": [19.95, 21.09] },
-      { "recorte": "cache/recortes/cordoba.webm", "in_s": 12.08, "nombre": "Juan José","apellido": "Córdoba",  "modalidad": "Muay Thai", "voz": [25.4, 26.49] },
-      { "recorte": "cache/recortes/dominguez.webm", "in_s": 14.0,  "nombre": "Yamith",   "apellido": "Domínguez","modalidad": "MMA",       "voz": [30.45, 31.92], "confirmar": "Toma por el pelo y la camiseta" },
-      { "recorte": "cache/recortes/angela.webm", "in_s": 15.88, "nombre": "",         "apellido": "Ángela",   "modalidad": "K-1",       "voz": [35.62, 37.87] },
-      { "recorte": "cache/recortes/perez.webm", "in_s": 22.06, "nombre": "Alejandro","apellido": "Pérez",    "modalidad": "MMA",       "voz": [46.18, 47.9],  "confirmar": "Toma por los guantes Venum azules y el pelo" },
-      { "recorte": "cache/recortes/campana.webm", "in_s": 17.93, "nombre": "Ángela",   "apellido": "Campaña",  "modalidad": "Muay Thai", "voz": [41.45, 43.0] }
+      {
+        "recorte": "cache/recortes/torrez.webm",
+        "in_s": 1.0,
+        "nombre": "Santiago",
+        "apellido": "Torrez",
+        "modalidad": "Muay Thai",
+        "voz": [
+          5.39,
+          7.45
+        ]
+      },
+      {
+        "recorte": "cache/recortes/villa.webm",
+        "in_s": 10.29,
+        "nombre": "Camilo",
+        "apellido": "Villa",
+        "modalidad": "MMA",
+        "voz": [
+          10.5,
+          11.96
+        ]
+      },
+      {
+        "recorte": "cache/recortes/salazar.webm",
+        "in_s": 6.64,
+        "nombre": "Juan",
+        "apellido": "Salazar",
+        "modalidad": "MMA",
+        "voz": [
+          14.85,
+          15.93
+        ]
+      },
+      {
+        "recorte": "cache/recortes/gomez.webm",
+        "in_s": 8.46,
+        "nombre": "Santiago",
+        "apellido": "Gómez",
+        "modalidad": "MMA",
+        "voz": [
+          19.95,
+          21.09
+        ]
+      },
+      {
+        "recorte": "cache/recortes/cordoba.webm",
+        "in_s": 12.08,
+        "nombre": "Juan José",
+        "apellido": "Córdoba",
+        "modalidad": "Muay Thai",
+        "voz": [
+          25.4,
+          26.49
+        ]
+      },
+      {
+        "recorte": "cache/recortes/dominguez.webm",
+        "in_s": 14.0,
+        "nombre": "Yamith",
+        "apellido": "Domínguez",
+        "modalidad": "MMA",
+        "voz": [
+          30.45,
+          31.92
+        ],
+        "confirmar": "Toma por el pelo y la camiseta"
+      },
+      {
+        "recorte": "cache/recortes/angela.webm",
+        "in_s": 15.88,
+        "nombre": "",
+        "apellido": "Ángela",
+        "modalidad": "K-1",
+        "voz": [
+          35.62,
+          37.87
+        ]
+      },
+      {
+        "recorte": "cache/recortes/perez.webm",
+        "in_s": 22.06,
+        "nombre": "Alejandro",
+        "apellido": "Pérez",
+        "modalidad": "MMA",
+        "voz": [
+          46.18,
+          47.9
+        ],
+        "confirmar": "Toma por los guantes Venum azules y el pelo"
+      },
+      {
+        "recorte": "cache/recortes/campana.webm",
+        "in_s": 17.93,
+        "nombre": "Ángela",
+        "apellido": "Campaña",
+        "modalidad": "Muay Thai",
+        "voz": [
+          41.45,
+          43.0
+        ]
+      }
     ],
-    "_sin_usar": "Tomas 4,0-6,64 s (camiseta Team Leon, de espaldas) y 20,04-22,06 s (guantes blancos, tatuajes): no aparecen en el video de presentaciones. JD dice quienes son."
+    "_sin_usar": "Tomas 4,0-6,64 s (camiseta Team Leon, de espaldas) y 20,04-22,06 s (guantes blancos, tatuajes): no aparecen en el video de presentaciones. JD dice quienes son.",
+    "usar_recortes": false
   },
-
-  "estelar_hasta_s": 68.29,
+  "estelar": {
+    "titulo_s": 1.3,
+    "tomas": [
+      {
+        "in_s": 7.76,
+        "out_s": 8.9,
+        "transicion": "barrido",
+        "desde": "der",
+        "_toma": "le vendan el brazo tatuado"
+      },
+      {
+        "in_s": 12.35,
+        "out_s": 13.55,
+        "transicion": "giro",
+        "_toma": "jaula"
+      },
+      {
+        "in_s": 13.65,
+        "out_s": 14.9,
+        "transicion": "barrido",
+        "desde": "izq",
+        "_toma": "paos de cerca"
+      },
+      {
+        "in_s": 22.58,
+        "out_s": 23.7,
+        "transicion": "golpe",
+        "_toma": "El Gallo celebra (Rampage)"
+      },
+      {
+        "in_s": 23.76,
+        "out_s": 24.76,
+        "transicion": "barrido",
+        "desde": "abajo",
+        "_toma": "vendaje El Gallo"
+      },
+      {
+        "in_s": 24.81,
+        "out_s": 26.5,
+        "transicion": "giro",
+        "_toma": "sparring"
+      }
+    ],
+    "cartel": "golpe"
+  },
+  "estelar_hasta_s": 70.03,
   "cartelera_paradas_s": 0.5
 }

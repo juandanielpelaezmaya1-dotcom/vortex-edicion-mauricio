@@ -24,12 +24,12 @@ import montserrat from "./fuentes/montserrat.ttf";
  * Team Leon Fight Night (12 de diciembre): promo de pelea en cinco actos, todo descrito en
  * el manifest del proyecto (team-leon-fight-night-12-dic/manifest.json, va como --props).
  *
- *   gancho      Juan Jose Leon llama a su rival, en sincronia (G1)
+ *   apertura    tomas de apoyo de la pelea estelar (Galviz y El Gallo), cortes con transicion
  *   titulo      el logo del poster cae con el drop de la cancion
  *   recap       cada peleador dice su nombre: corte seco con transicion que pasa por encima
  *   cara a cara cada peleador en guardia sobre el fondo del poster, uno se desvanece y
  *               aparece el otro, con su voz diciendo la modalidad
- *   estelar     el poster de la pelea estelar con camara (respiro de la cancion)
+ *   estelar     titulo, tomas de los dos entrenando y su poster (respiro de la cancion)
  *   cartelera   la camara recorre la cartelera tarjeta por tarjeta (segundo drop)
  *   cierre      el poster principal: fecha, lugar y boleteria (R4)
  *
@@ -40,6 +40,8 @@ import montserrat from "./fuentes/montserrat.ttf";
 
 type Transicion = "barrido" | "giro" | "golpe";
 type Dir = "izq" | "der" | "arriba" | "abajo";
+
+type Toma = { in_s: number; out_s: number; transicion?: Transicion; desde?: Dir; velocidad?: number };
 
 type RecapClip = {
   in_s: number; out_s: number; voz_hasta_s?: number;
@@ -61,10 +63,12 @@ export type FightNightProps = {
   video_cara_a_cara: string;
   graficos: { logo: string; fecha: string; leon: string; fondo: string; cartel_principal: string; cartel_estelar: string; cartelera: string };
   efectos: string;
-  gancho: { in_s: number; out_s: number };
+  video_estelar: string;
+  apertura: Toma[];
+  estelar: { titulo_s: number; tomas: Toma[]; cartel?: Transicion };
   titulo_s: number;
   recap: RecapClip[];
-  cara_a_cara: { titulo_s: number; por_peleador_s: number; peleadores: Peleador[] };
+  cara_a_cara: { titulo_s: number; por_peleador_s: number; peleadores: Peleador[]; usar_recortes?: boolean };
   estelar_hasta_s: number;
   cartelera_paradas_s: number;
   /** Sin musica: la mezcla para poner la cancion desde la biblioteca de Instagram (S3). */
@@ -99,8 +103,12 @@ export const planFightNight = (p: FightNightProps) => {
   const fps = p.fps ?? 30;
   const F = (s: number) => Math.round(s * fps);
   let t = 0;
-  const gancho = { desde: t, dur: F(p.gancho.out_s - p.gancho.in_s) };
-  t += gancho.dur;
+  const durToma = (x: Toma) => F((x.out_s - x.in_s) / (x.velocidad ?? 1));
+  const apertura = p.apertura.map((x) => {
+    const r = { desde: t, dur: durToma(x), x };
+    t += r.dur;
+    return r;
+  });
   const titulo = { desde: t, dur: F(p.titulo_s) };
   t += titulo.dur;
   const recap = p.recap.map((c) => {
@@ -116,13 +124,22 @@ export const planFightNight = (p: FightNightProps) => {
     return r;
   });
   const estelar = { desde: t, dur: F(p.estelar_hasta_s) - t };
+  const estTitulo = { desde: t, dur: F(p.estelar.titulo_s) };
+  let te = t + estTitulo.dur;
+  const estTomas = p.estelar.tomas.map((x) => {
+    const r = { desde: te, dur: durToma(x), x };
+    te += r.dur;
+    return r;
+  });
+  const estCartel = { desde: te, dur: estelar.desde + estelar.dur - te };
+  if (estCartel.dur < F(2)) throw new Error(`El poster estelar queda con ${estCartel.dur} cuadros: sobran tomas en estelar.tomas`);
   t += estelar.dur;
   const parada = F(p.cartelera_paradas_s);
   const cartelera = { desde: t, dur: PARADAS_CARTELERA.length * parada, parada };
   t += cartelera.dur;
   const total = F(p.duracion_s);
   const cierre = { desde: t, dur: total - t };
-  return { fps, F, gancho, titulo, recap, caraTitulo, cara, estelar, cartelera, cierre, total };
+  return { fps, F, apertura, titulo, recap, caraTitulo, cara, estelar, estTitulo, estTomas, estCartel, cartelera, cierre, total };
 };
 
 export const framesFightNight = (p: FightNightProps) => planFightNight(p).total;
@@ -449,16 +466,19 @@ const Nombre: React.FC<{ nombre: string; apellido: string; ante: string; f: numb
 // Actos
 // ---------------------------------------------------------------------------------------
 
-const Gancho: React.FC<{ p: FightNightProps; dur: number }> = ({ p, dur }) => {
+/** Toma de apoyo (pelea estelar): sin rotulo, con zoom alternado. */
+const TomaApoyo: React.FC<{ src: string; x: Toma; dur: number; i: number }> = ({ src, x, dur, i }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const z = interpolate(f, [0, dur], [1.0, 1.12], { easing: Easing.inOut(Easing.quad) });
+  const modo = i % 3;
+  const z = modo === 0 ? interpolate(f, [0, dur], [1.03, 1.12]) : modo === 1 ? 1.14 : interpolate(f, [0, dur], [1.14, 1.04]);
   return (
     <AbsoluteFill>
-      <AbsoluteFill style={{ transform: `scale(${z})`, transformOrigin: "50% 28%" }}>
-        <OffthreadVideo src={staticFile(p.video_peleadores)} trimBefore={Math.round(p.gancho.in_s * fps)} muted style={{ width: "100%", height: "100%", filter: GRADO }} />
+      <AbsoluteFill style={{ transform: `scale(${z})`, transformOrigin: "50% 40%" }}>
+        <OffthreadVideo src={staticFile(src)} trimBefore={Math.round(x.in_s * fps)} playbackRate={x.velocidad ?? 1} muted style={{ width: "100%", height: "100%", objectFit: "cover", filter: GRADO }} />
       </AbsoluteFill>
       <Look />
+      <Grano />
     </AbsoluteFill>
   );
 };
@@ -550,6 +570,7 @@ const Contrincante: React.FC<{ p: FightNightProps; pe: Peleador; turno: number; 
   const { fps } = useVideoConfig();
   const necesita = (turno + 2 * CRUCE) / fps;
   const fin = pe.fin_toma_s ?? finDeToma(pe.in_s);
+  const recorte = p.cara_a_cara.usar_recortes === false ? undefined : pe.recorte;
   // Con material a 59,94 la camara lenta usa cuadros reales: la toma se estira hasta llenar el turno.
   const velocidad = Math.min(1, Math.max(0.35, (fin - pe.in_s - 0.06) / necesita));
   const aparece = primero ? 1 : interpolate(f, [-CRUCE, CRUCE], [0, 1], { ...clamp, easing: Easing.inOut(Easing.quad) });
@@ -561,12 +582,12 @@ const Contrincante: React.FC<{ p: FightNightProps; pe: Peleador; turno: number; 
   const humo = interpolate(f, [turno - CRUCE, turno + CRUCE], [0, 14], clamp);
   const video = (
     <OffthreadVideo
-      src={staticFile(pe.recorte ?? p.video_cara_a_cara)}
+      src={staticFile(recorte ?? p.video_cara_a_cara)}
       // El recorte ya empieza en in_s (herramientas/recortar-personas.py)
-      trimBefore={pe.recorte ? 0 : Math.round(pe.in_s * fps)}
+      trimBefore={recorte ? 0 : Math.round(pe.in_s * fps)}
       playbackRate={velocidad}
       muted
-      transparent={Boolean(pe.recorte)}
+      transparent={Boolean(recorte)}
       style={{ width: "100%", height: "100%", filter: GRADO }}
     />
   );
@@ -576,7 +597,7 @@ const Contrincante: React.FC<{ p: FightNightProps; pe: Peleador; turno: number; 
         transform: `translateX(${x}%) scale(${z})`, transformOrigin: "50% 40%",
         filter: `brightness(${destello}) blur(${humo}px)`,
       }}>
-        {pe.recorte ? (
+        {recorte ? (
           <AbsoluteFill style={{ filter: `drop-shadow(0 0 40px ${NARANJA}66)` }}>{video}</AbsoluteFill>
         ) : (
           // Sin recorte todavia: la toma en un panel inclinado como las tarjetas de la cartelera.
@@ -626,42 +647,36 @@ const Camara: React.FC<{ src: string; ancho: number; cx: number; cy: number; zoo
   );
 };
 
-const Estelar: React.FC<{ g: FightNightProps["graficos"]; dur: number }> = ({ g, dur }) => {
+const EstelarTitulo: React.FC<{ g: FightNightProps["graficos"] }> = ({ g }) => {
   const f = useCurrentFrame();
-  const intro = 66;
-  const cambio = intro + Math.round((dur - intro) * 0.52);
-  // Titulo "PELEA ESTELAR"
-  if (f < intro) {
-    const a = interpolate(f, [0, 6], [0, 1], { ...clamp, easing: ENTRA });
-    const sac = sacudida(f - 6, "estelar", 24, 12);
-    return (
-      <AbsoluteFill style={{ transform: `translate(${sac.x}px, ${sac.y}px)` }}>
-        <Camara src={g.cartel_estelar} ancho={2700} cx={1350} cy={2400} zoom={1.05 + f * 0.002} id="est-fondo" extra="blur(14px) brightness(0.35)" />
-        <Chispas semilla="est" />
-        <div style={{ position: "absolute", left: 0, right: 0, top: "40%", transform: `translateY(-50%) scale(${1 + (1 - a) * 0.8})`, textAlign: "center", opacity: a }}>
-          <Antetitulo texto="Team León Fight Night" p={interpolate(f, [8, 18], [0, 1], clamp)} tam={30} />
-          <div style={{ fontFamily: "Fjalla One", fontSize: 300, lineHeight: 0.95, color: "#fff", marginTop: 20, textShadow: "0 0.05em 0.2em rgba(0,0,0,0.8)" }}>PELEA</div>
-          <div style={{ fontFamily: "Fjalla One", fontSize: 260, lineHeight: 0.95, color: NARANJA, textShadow: "0 0.05em 0.2em rgba(0,0,0,0.8)" }}>ESTELAR</div>
-        </div>
-        <Grano />
-      </AbsoluteFill>
-    );
-  }
-  // Camara sobre el poster estelar: primero Campana vs Jacome, despues Galviz vs El Gallo.
-  const g1 = f < cambio;
-  const t = g1 ? (f - intro) / (cambio - intro) : (f - cambio) / (dur - cambio);
-  const e = Easing.inOut(Easing.sin)(Math.min(1, Math.max(0, t)));
-  const cam = g1
-    ? { cx: 1350, cy: 1650 + e * 700, zoom: 2.05 - e * 0.25 }
-    : { cx: 1350, cy: 2250 + e * 800, zoom: 1.22 + e * 0.3 };
-  // El paso de un duelo al otro es un barrido vertical con desenfoque
-  const vel = g1 ? interpolate(f, [cambio - 5, cambio], [0, 1], clamp) : interpolate(f, [cambio, cambio + 5], [1, 0], clamp);
-  const desliz = g1 ? -vel * 900 : vel * 900;
-  const entrada = interpolate(f, [intro, intro + 6], [1, 0], clamp);
+  const a = interpolate(f, [0, 6], [0, 1], { ...clamp, easing: ENTRA });
+  const sac = sacudida(f - 6, "estelar", 24, 12);
+  return (
+    <AbsoluteFill style={{ transform: `translate(${sac.x}px, ${sac.y}px)` }}>
+      <Camara src={g.cartel_estelar} ancho={2700} cx={1350} cy={2400} zoom={1.05 + f * 0.002} id="est-fondo" extra="blur(14px) brightness(0.35)" />
+      <Chispas semilla="est" />
+      <div style={{ position: "absolute", left: 0, right: 0, top: "40%", transform: `translateY(-50%) scale(${1 + (1 - a) * 0.8})`, textAlign: "center", opacity: a }}>
+        <Antetitulo texto="Team León Fight Night" p={interpolate(f, [8, 18], [0, 1], clamp)} tam={30} />
+        <div style={{ fontFamily: "Fjalla One", fontSize: 300, lineHeight: 0.95, color: "#fff", marginTop: 20, textShadow: "0 0.05em 0.2em rgba(0,0,0,0.8)" }}>PELEA</div>
+        <div style={{ fontFamily: "Fjalla One", fontSize: 260, lineHeight: 0.95, color: NARANJA, textShadow: "0 0.05em 0.2em rgba(0,0,0,0.8)" }}>ESTELAR</div>
+      </div>
+      <Grano />
+    </AbsoluteFill>
+  );
+};
+
+/** El poster de la pelea estelar: de las caras de Galviz y El Gallo baja a sus nombres. */
+const EstelarCartel: React.FC<{ g: FightNightProps["graficos"]; dur: number }> = ({ g, dur }) => {
+  const f = useCurrentFrame();
+  const e = Easing.inOut(Easing.sin)(Math.min(1, f / Math.max(1, dur - 1)));
+  const cam = { cx: 1350, cy: 1750 + e * 1350, zoom: 1.25 + e * 0.2 };
+  const entrada = interpolate(f, [0, 6], [1, 0], clamp);
+  const brillo = interpolate(f, [dur * 0.55, dur * 0.85], [-30, 130], clamp);
   return (
     <AbsoluteFill>
-      <Camara src={g.cartel_estelar} ancho={2700} cx={cam.cx} cy={cam.cy - desliz / ((W / 2700) * cam.zoom)} zoom={cam.zoom * (1 + entrada * 0.3)}
-        blurY={vel * 90 + entrada * 30} blurX={entrada * 30} id={`est-${g1 ? 1 : 2}`} />
+      <Camara src={g.cartel_estelar} ancho={2700} cx={cam.cx} cy={cam.cy} zoom={cam.zoom * (1 + entrada * 0.3)}
+        blurY={entrada * 30} blurX={entrada * 30} id="est-cartel" />
+      <AbsoluteFill style={{ mixBlendMode: "overlay", background: `linear-gradient(110deg, transparent ${brillo - 10}%, rgba(255,255,255,0.5) ${brillo}%, transparent ${brillo + 10}%)` }} />
       <AbsoluteFill style={{ background: "radial-gradient(ellipse 80% 65% at 50% 45%, transparent 55%, rgba(0,0,0,0.6) 100%)" }} />
       <Chispas semilla="est2" n={30} />
       <Grano />
@@ -739,11 +754,14 @@ export const TeamLeonFightNight: React.FC<FightNightProps> = (p) => {
 
   // Cortes con transicion: [cuadro del corte, tipo, direccion]
   const cortes: [number, Transicion, Dir][] = [];
+  plan.apertura.slice(1).forEach((r) => cortes.push([r.desde, r.x.transicion ?? "barrido", r.x.desde ?? "der"]));
   cortes.push([plan.titulo.desde, "golpe", "der"]);
   plan.recap.forEach((r) => cortes.push([r.desde, r.c.transicion ?? "barrido", r.c.desde ?? "der"]));
   cortes.push([plan.caraTitulo.desde, "giro", "der"]);
   cortes.push([plan.cara[0].desde, "barrido", "der"]);
   cortes.push([plan.estelar.desde, "golpe", "der"]);
+  plan.estTomas.forEach((r) => cortes.push([r.desde, r.x.transicion ?? "barrido", r.x.desde ?? "der"]));
+  cortes.push([plan.estCartel.desde, p.estelar.cartel ?? "golpe", "der"]);
   cortes.push([plan.cartelera.desde, "golpe", "der"]);
   cortes.push([plan.cierre.desde, "golpe", "der"]);
   const tipoEn = (cuadro: number) => {
@@ -753,7 +771,6 @@ export const TeamLeonFightNight: React.FC<FightNightProps> = (p) => {
 
   // Ventanas de voz: la musica baja debajo de cada una
   const voces: { desde: number; src_in: number; src_out: number }[] = [];
-  voces.push({ desde: 0, src_in: p.gancho.in_s, src_out: p.gancho.out_s });
   plan.recap.forEach((r) => voces.push({ desde: r.desde, src_in: r.c.in_s, src_out: r.c.voz_hasta_s ?? r.c.out_s }));
   plan.cara.forEach((r) => voces.push({ desde: r.desde + 6, src_in: r.pe.voz[0], src_out: r.pe.voz[1] }));
   const enVoz = (fr: number) =>
@@ -772,11 +789,16 @@ export const TeamLeonFightNight: React.FC<FightNightProps> = (p) => {
   return (
     <AbsoluteFill style={{ backgroundColor: "#000" }}>
       {/* ---- imagen ---- */}
-      <Sequence durationInFrames={plan.gancho.dur}>
-        <Plano dur={plan.gancho.dur} id="gancho" sale={tipoEn(plan.titulo.desde)}>
-          <Gancho p={p} dur={plan.gancho.dur} />
-        </Plano>
-      </Sequence>
+      {plan.apertura.map((r, i) => {
+        const siguiente = i + 1 < plan.apertura.length ? plan.apertura[i + 1].desde : plan.titulo.desde;
+        return (
+          <Sequence key={`a${i}`} from={r.desde} durationInFrames={r.dur}>
+            <Plano dur={r.dur} id={`apertura${i}`} entra={i > 0 ? tipoEn(r.desde) : undefined} sale={tipoEn(siguiente)}>
+              <TomaApoyo src={p.video_estelar} x={r.x} dur={r.dur} i={i} />
+            </Plano>
+          </Sequence>
+        );
+      })}
       <Sequence from={plan.titulo.desde} durationInFrames={plan.titulo.dur}>
         <Plano dur={plan.titulo.dur} id="titulo" sale={tipoEn(plan.recap[0].desde)}>
           <Titulo g={g} dur={plan.titulo.dur} />
@@ -814,9 +836,24 @@ export const TeamLeonFightNight: React.FC<FightNightProps> = (p) => {
           <Grano />
         </Plano>
       </Sequence>
-      <Sequence from={plan.estelar.desde} durationInFrames={plan.estelar.dur}>
-        <Plano dur={plan.estelar.dur} id="estelar" entra={tipoEn(plan.estelar.desde)} sale={tipoEn(plan.cartelera.desde)}>
-          <Estelar g={g} dur={plan.estelar.dur} />
+      <Sequence from={plan.estTitulo.desde} durationInFrames={plan.estTitulo.dur}>
+        <Plano dur={plan.estTitulo.dur} id="estT" entra={tipoEn(plan.estTitulo.desde)} sale={tipoEn(plan.estTomas[0]?.desde ?? plan.estCartel.desde)}>
+          <EstelarTitulo g={g} />
+        </Plano>
+      </Sequence>
+      {plan.estTomas.map((r, i) => {
+        const siguiente = i + 1 < plan.estTomas.length ? plan.estTomas[i + 1].desde : plan.estCartel.desde;
+        return (
+          <Sequence key={`e${i}`} from={r.desde} durationInFrames={r.dur}>
+            <Plano dur={r.dur} id={`est${i}`} entra={tipoEn(r.desde)} sale={tipoEn(siguiente)}>
+              <TomaApoyo src={p.video_estelar} x={r.x} dur={r.dur} i={i + 1} />
+            </Plano>
+          </Sequence>
+        );
+      })}
+      <Sequence from={plan.estCartel.desde} durationInFrames={plan.estCartel.dur}>
+        <Plano dur={plan.estCartel.dur} id="estC" entra={tipoEn(plan.estCartel.desde)} sale={tipoEn(plan.cartelera.desde)}>
+          <EstelarCartel g={g} dur={plan.estCartel.dur} />
         </Plano>
       </Sequence>
       <Sequence from={plan.cartelera.desde} durationInFrames={plan.cartelera.dur}>
