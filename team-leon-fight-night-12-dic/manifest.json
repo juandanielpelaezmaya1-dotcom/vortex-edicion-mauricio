@@ -52,10 +52,10 @@
       "_toma": "brazo tatuado en la bicicleta (Galviz)"
     },
     {
-      "in_s": 4.65,
-      "out_s": 5.55,
+      "in_s": 7.8,
+      "out_s": 8.7,
       "transicion": "giro",
-      "_toma": "vendaje"
+      "_toma": "brazo tatuado mientras lo vendan (pedido de Mauricio)"
     },
     {
       "in_s": 18.7,
@@ -131,7 +131,7 @@
       "apellido": "Domínguez",
       "equipo": "Team León",
       "transicion": "giro",
-      "_dice": "Soy Yami Dominguez; la cartelera escribe Yamith"
+      "_dice": "Soy Yami Dominguez; la cartelera escribe Yamith (confirmado por Mauricio)"
     },
     {
       "in_s": 31.92,
@@ -154,12 +154,13 @@
     },
     {
       "in_s": 43.24,
-      "out_s": 44.28,
+      "out_s": 44.66,
       "nombre": "Alejandro",
       "apellido": "Pérez",
       "equipo": "Team León",
       "transicion": "barrido",
-      "desde": "arriba"
+      "desde": "arriba",
+      "_dice": "Soy Alejandro Perez (termina en 44,58 s; el silencio de 44,28 es la pausa dentro de Pe-rez)"
     },
     {
       "in_s": 48.06,
@@ -266,8 +267,7 @@
         "voz": [
           30.45,
           31.92
-        ],
-        "confirmar": "Toma por el pelo y la camiseta"
+        ]
       },
       {
         "recorte": "cache/recortes/angela.webm",
@@ -311,11 +311,11 @@
     "titulo_s": 1.3,
     "tomas": [
       {
-        "in_s": 7.76,
-        "out_s": 8.9,
+        "in_s": 6.15,
+        "out_s": 7.3,
         "transicion": "barrido",
         "desde": "der",
-        "_toma": "le vendan el brazo tatuado"
+        "_toma": "vendaje con el tatuaje de colores"
       },
       {
         "in_s": 12.35,
