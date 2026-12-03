@@ -27,6 +27,9 @@ ap.add_argument("video")
 ap.add_argument("salida")
 ap.add_argument("--musica_db", type=float, default=0.0, help="ganancia de la musica al remezclar")
 ap.add_argument("--voz_db", type=float, default=0.0, help="ganancia de la voz al remezclar")
+ap.add_argument("--tramo", action="append", default=[],
+                help="ganancia de la voz solo en un tramo: 'desde-hasta:dB' (p. ej. 7.1-14.15:5). "
+                     "Para una voz en off mas baja que las entrevistas. Los bordes van en silencios")
 ap.add_argument("--ruido", type=float, default=0.8, help="cuanto ruido se quita (0-1)")
 ap.add_argument("--eco", type=float, default=1.0, help="1 aplica WPE, 0 no")
 a = ap.parse_args()
@@ -73,6 +76,10 @@ voz_cadena = ("highpass=f=85,lowpass=f=15000,"
               "equalizer=f=250:t=q:w=1.2:g=-2,equalizer=f=3200:t=q:w=1.0:g=2,"
               "acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=2dB,"
               f"volume={a.voz_db}dB")
+for t in a.tramo:
+    rango, db = t.split(":")
+    desde, hasta = rango.split("-")
+    voz_cadena += f",volume={float(db)}dB:enable='between(t,{float(desde)},{float(hasta)})'"
 subprocess.run([
     "ffmpeg", "-loglevel", "error", "-y", "-i", str(tmp / "voz.wav"), "-i", str(tmp / "musica.wav"),
     "-filter_complex",
