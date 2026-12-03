@@ -11,6 +11,13 @@ import { AJ04Motion, EVENTOS_AJ04, framesAJ04 } from "./AJTipsMotion";
 import { GestanteMotion, EVENTOS_GESTANTE, framesGestante } from "./GestanteMotion";
 import { Abogados, AbogadosProps, framesAbogados } from "./Abogados";
 import { VortexIntro, VortexIntroProps, framesVortexIntro } from "./VortexIntro";
+import { TeamLeonFightNight, FightNightProps, framesFightNight } from "./TeamLeonFightNight";
+
+// Team Leon Fight Night (team-leon-fight-night-12-dic): todo sale del manifest (--props).
+const calcularFN: CalculateMetadataFunction<FightNightProps> = ({ props }) => ({
+  fps: props.fps ?? 30,
+  durationInFrames: Math.max(1, props.recap ? framesFightNight(props) : 30),
+});
 
 // Vortex intro 02: la duracion y los fps salen del manifest del proyecto (--props).
 const calcularVxi: CalculateMetadataFunction<VortexIntroProps> = ({ props }) => ({
@@ -79,6 +86,9 @@ export const RemotionRoot: React.FC = () => (
     {EVENTOS_GESTANTE.map((e) => (
       <Composition key={e.id} id={`GEST-${e.id}`} component={GestanteMotion} defaultProps={{ evento: e.id }} durationInFrames={framesGestante(e.id, 29.97)} fps={29.97} width={1080} height={1920} />
     ))}
+    {/* Promo Team Leon Fight Night. Render directo: --props=../team-leon-fight-night-12-dic/manifest.json */}
+    <Composition id="TeamLeonFightNight9x16" component={TeamLeonFightNight} defaultProps={{} as FightNightProps}
+      calculateMetadata={calcularFN} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="DejasteHuellaLogo16x9" component={DejasteHuellaLogo} durationInFrames={FRAMES_DH(59.94)} fps={59.94} width={1920} height={1080} />
   </>
 );
