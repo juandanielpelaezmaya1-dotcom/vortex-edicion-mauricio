@@ -57,20 +57,25 @@ export type FightNightProps = {
   fps?: number;
   duracion_s: number;
   acento?: string;
-  musica: { archivo: string; desde_s: number; volumen?: number; volumen_bajo_voz?: number };
+  /** `salto_desde_s`: en la cartelera la cancion salta a ese segundo (se come el respiro y el drop cae en las tarjetas). */
+  musica: { archivo: string; desde_s: number; salto_desde_s?: number; volumen?: number; volumen_bajo_voz?: number };
   voz: string;
   video_peleadores: string;
   video_cara_a_cara: string;
   graficos: { logo: string; fecha: string; leon: string; fondo: string; cartel_principal: string; cartel_estelar: string; cartelera: string };
   efectos: string;
-  video_estelar: string;
-  apertura: Toma[];
-  estelar: { titulo_s: number; tomas: Toma[]; cartel?: Transicion };
+  video_estelar?: string;
+  apertura?: Toma[];
+  estelar?: { titulo_s: number; tomas: Toma[]; cartel?: Transicion };
+  /** Cartelera en cortes secos: el titulo CARTELERA y luego una tarjeta por golpe. */
+  cartelera_cortes?: { titulo_s: number; corte_s: number };
+  /** Sin bloque estelar el total sale de sumar: lo que dura el cierre. */
+  cierre_s?: number;
   titulo_s: number;
   recap: RecapClip[];
   cara_a_cara: { titulo_s: number; por_peleador_s: number; peleadores: Peleador[]; usar_recortes?: boolean };
-  estelar_hasta_s: number;
-  cartelera_paradas_s: number;
+  estelar_hasta_s?: number;
+  cartelera_paradas_s?: number;
   /** Sin musica: la mezcla para poner la cancion desde la biblioteca de Instagram (S3). */
   sin_musica?: boolean;
 };
@@ -84,6 +89,8 @@ const CRUCE = 9; // cuadros del fundido entre peleadores del cara a cara
 
 // Fin de cada toma en cara-a-cara.mp4 (los cortes del archivo, medidos con scene detect).
 const CORTES_CARA = [0, 4.004, 6.64, 8.458, 10.294, 12.079, 13.997, 15.883, 17.935, 20.037, 22.055, 24.0];
+// Las diez tarjetas individuales (la primera parada es la palabra CARTELERA).
+const TARJETAS = () => PARADAS_CARTELERA.slice(1);
 const finDeToma = (in_s: number) => CORTES_CARA.find((c) => c > in_s + 0.05) ?? 24;
 
 // Paradas de la camara sobre la cartelera (cartel-4, 2700x4800): centro y zoom (1 = el
@@ -104,7 +111,7 @@ export const planFightNight = (p: FightNightProps) => {
   const F = (s: number) => Math.round(s * fps);
   let t = 0;
   const durToma = (x: Toma) => F((x.out_s - x.in_s) / (x.velocidad ?? 1));
-  const apertura = p.apertura.map((x) => {
+  const apertura = (p.apertura ?? []).map((x) => {
     const r = { desde: t, dur: durToma(x), x };
     t += r.dur;
     return r;
@@ -123,21 +130,25 @@ export const planFightNight = (p: FightNightProps) => {
     t += r.dur;
     return r;
   });
-  const estelar = { desde: t, dur: F(p.estelar_hasta_s) - t };
-  const estTitulo = { desde: t, dur: F(p.estelar.titulo_s) };
+  const est = p.estelar;
+  const estelar = { desde: t, dur: est ? F(p.estelar_hasta_s ?? 0) - t : 0 };
+  const estTitulo = { desde: t, dur: est ? F(est.titulo_s) : 0 };
   let te = t + estTitulo.dur;
-  const estTomas = p.estelar.tomas.map((x) => {
+  const estTomas = (est?.tomas ?? []).map((x) => {
     const r = { desde: te, dur: durToma(x), x };
     te += r.dur;
     return r;
   });
   const estCartel = { desde: te, dur: estelar.desde + estelar.dur - te };
-  if (estCartel.dur < F(2)) throw new Error(`El poster estelar queda con ${estCartel.dur} cuadros: sobran tomas en estelar.tomas`);
+  if (est && estCartel.dur < F(2)) throw new Error(`El poster estelar queda con ${estCartel.dur} cuadros: sobran tomas en estelar.tomas`);
   t += estelar.dur;
-  const parada = F(p.cartelera_paradas_s);
-  const cartelera = { desde: t, dur: PARADAS_CARTELERA.length * parada, parada };
+  const cc = p.cartelera_cortes;
+  const parada = F(p.cartelera_paradas_s ?? 0.5);
+  const tituloCart = cc ? F(cc.titulo_s) : 0;
+  const corte = cc ? F(cc.corte_s) : 0;
+  const cartelera = { desde: t, dur: cc ? tituloCart + TARJETAS().length * corte : PARADAS_CARTELERA.length * parada, parada, titulo: tituloCart, corte };
   t += cartelera.dur;
-  const total = F(p.duracion_s);
+  const total = p.cierre_s != null ? t + F(p.cierre_s) : F(p.duracion_s);
   const cierre = { desde: t, dur: total - t };
   return { fps, F, apertura, titulo, recap, caraTitulo, cara, estelar, estTitulo, estTomas, estCartel, cartelera, cierre, total };
 };
@@ -684,6 +695,39 @@ const EstelarCartel: React.FC<{ g: FightNightProps["graficos"]; dur: number }> =
   );
 };
 
+/** Cartelera en cortes secos al pulso: una tarjeta por golpe, con punch-in, sacudida y destello. */
+const CarteleraCortes: React.FC<{ g: FightNightProps["graficos"]; titulo: number; corte: number }> = ({ g, titulo, corte }) => {
+  const f = useCurrentFrame();
+  if (f < titulo) {
+    const [cx, cy, z] = PARADAS_CARTELERA[0];
+    const e = Easing.in(Easing.cubic)(f / titulo);
+    return (
+      <AbsoluteFill>
+        <Camara src={g.cartelera} ancho={2700} cx={cx} cy={cy + e * 300} zoom={z * (0.92 + e * 0.5)} blurY={e * e * 60} id="cart-t" />
+        <AbsoluteFill style={{ background: "radial-gradient(ellipse 80% 65% at 50% 45%, transparent 55%, rgba(0,0,0,0.6) 100%)" }} />
+        <Chispas semilla="cartT" n={30} />
+        <Grano />
+      </AbsoluteFill>
+    );
+  }
+  const tarjetas = TARJETAS();
+  const i = Math.min(tarjetas.length - 1, Math.floor((f - titulo) / corte));
+  const local = f - titulo - i * corte;
+  const [cx, cy, z] = tarjetas[i];
+  const golpe = Easing.out(Easing.cubic)(Math.min(1, local / 5));
+  const sac = sacudida(local, `cc${i}`, 18, 7);
+  const lado = i % 2 === 0 ? 1 : -1;
+  return (
+    <AbsoluteFill style={{ transform: `translate(${sac.x}px, ${sac.y}px) rotate(${sac.r + (1 - golpe) * 2.5 * lado}deg)` }}>
+      <Camara src={g.cartelera} ancho={2700} cx={cx} cy={cy} zoom={z * (1.22 - 0.22 * golpe) * (1 + local * 0.004)}
+        id={`cc-${i}`} extra={local === 0 ? "grayscale(1) contrast(1.5)" : undefined} />
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse 85% 70% at 50% 45%, transparent 60%, rgba(0,0,0,0.55) 100%)" }} />
+      <AbsoluteFill style={{ backgroundColor: "#fff", opacity: local === 0 ? 0.35 : local === 1 ? 0.12 : 0 }} />
+      <Grano />
+    </AbsoluteFill>
+  );
+};
+
 const Cartelera: React.FC<{ g: FightNightProps["graficos"]; parada: number }> = ({ g, parada }) => {
   const f = useCurrentFrame();
   const i = Math.min(PARADAS_CARTELERA.length - 1, Math.floor(f / parada));
@@ -755,13 +799,15 @@ export const TeamLeonFightNight: React.FC<FightNightProps> = (p) => {
   // Cortes con transicion: [cuadro del corte, tipo, direccion]
   const cortes: [number, Transicion, Dir][] = [];
   plan.apertura.slice(1).forEach((r) => cortes.push([r.desde, r.x.transicion ?? "barrido", r.x.desde ?? "der"]));
-  cortes.push([plan.titulo.desde, "golpe", "der"]);
+  if (plan.apertura.length) cortes.push([plan.titulo.desde, "golpe", "der"]);
   plan.recap.forEach((r) => cortes.push([r.desde, r.c.transicion ?? "barrido", r.c.desde ?? "der"]));
   cortes.push([plan.caraTitulo.desde, "giro", "der"]);
   cortes.push([plan.cara[0].desde, "barrido", "der"]);
-  cortes.push([plan.estelar.desde, "golpe", "der"]);
-  plan.estTomas.forEach((r) => cortes.push([r.desde, r.x.transicion ?? "barrido", r.x.desde ?? "der"]));
-  cortes.push([plan.estCartel.desde, p.estelar.cartel ?? "golpe", "der"]);
+  if (p.estelar) {
+    cortes.push([plan.estelar.desde, "golpe", "der"]);
+    plan.estTomas.forEach((r) => cortes.push([r.desde, r.x.transicion ?? "barrido", r.x.desde ?? "der"]));
+    cortes.push([plan.estCartel.desde, p.estelar.cartel ?? "golpe", "der"]);
+  }
   cortes.push([plan.cartelera.desde, "golpe", "der"]);
   cortes.push([plan.cierre.desde, "golpe", "der"]);
   const tipoEn = (cuadro: number) => {
@@ -775,6 +821,7 @@ export const TeamLeonFightNight: React.FC<FightNightProps> = (p) => {
   plan.cara.forEach((r) => voces.push({ desde: r.desde + 6, src_in: r.pe.voz[0], src_out: r.pe.voz[1] }));
   const enVoz = (fr: number) =>
     voces.some((v) => fr >= v.desde - 4 && fr <= v.desde + F(v.src_out - v.src_in) + 4);
+  const salto = p.musica.salto_desde_s != null ? plan.cartelera.desde : null;
   const volMusica = (fr: number) => {
     const alto = p.musica.volumen ?? 0.5;
     const bajo = p.musica.volumen_bajo_voz ?? 0.2;
@@ -794,7 +841,7 @@ export const TeamLeonFightNight: React.FC<FightNightProps> = (p) => {
         return (
           <Sequence key={`a${i}`} from={r.desde} durationInFrames={r.dur}>
             <Plano dur={r.dur} id={`apertura${i}`} entra={i > 0 ? tipoEn(r.desde) : undefined} sale={tipoEn(siguiente)}>
-              <TomaApoyo src={p.video_estelar} x={r.x} dur={r.dur} i={i} />
+              <TomaApoyo src={p.video_estelar ?? ""} x={r.x} dur={r.dur} i={i} />
             </Plano>
           </Sequence>
         );
@@ -836,6 +883,8 @@ export const TeamLeonFightNight: React.FC<FightNightProps> = (p) => {
           <Grano />
         </Plano>
       </Sequence>
+      {p.estelar ? (
+        <>
       <Sequence from={plan.estTitulo.desde} durationInFrames={plan.estTitulo.dur}>
         <Plano dur={plan.estTitulo.dur} id="estT" entra={tipoEn(plan.estTitulo.desde)} sale={tipoEn(plan.estTomas[0]?.desde ?? plan.estCartel.desde)}>
           <EstelarTitulo g={g} />
@@ -846,7 +895,7 @@ export const TeamLeonFightNight: React.FC<FightNightProps> = (p) => {
         return (
           <Sequence key={`e${i}`} from={r.desde} durationInFrames={r.dur}>
             <Plano dur={r.dur} id={`est${i}`} entra={tipoEn(r.desde)} sale={tipoEn(siguiente)}>
-              <TomaApoyo src={p.video_estelar} x={r.x} dur={r.dur} i={i + 1} />
+              <TomaApoyo src={p.video_estelar ?? ""} x={r.x} dur={r.dur} i={i + 1} />
             </Plano>
           </Sequence>
         );
@@ -856,9 +905,15 @@ export const TeamLeonFightNight: React.FC<FightNightProps> = (p) => {
           <EstelarCartel g={g} dur={plan.estCartel.dur} />
         </Plano>
       </Sequence>
+        </>
+      ) : null}
       <Sequence from={plan.cartelera.desde} durationInFrames={plan.cartelera.dur}>
         <Plano dur={plan.cartelera.dur} id="cartelera" entra={tipoEn(plan.cartelera.desde)} sale={tipoEn(plan.cierre.desde)}>
-          <Cartelera g={g} parada={plan.cartelera.parada} />
+          {p.cartelera_cortes ? (
+            <CarteleraCortes g={g} titulo={plan.cartelera.titulo} corte={plan.cartelera.corte} />
+          ) : (
+            <Cartelera g={g} parada={plan.cartelera.parada} />
+          )}
         </Plano>
       </Sequence>
       <Sequence from={plan.cierre.desde} durationInFrames={plan.cierre.dur}>
@@ -875,8 +930,19 @@ export const TeamLeonFightNight: React.FC<FightNightProps> = (p) => {
       ))}
 
       {/* ---- sonido ---- */}
-      {p.sin_musica ? null : (
+      {p.sin_musica ? null : salto == null ? (
         <Audio src={staticFile(p.musica.archivo)} trimBefore={Math.round(p.musica.desde_s * fps)} volume={volMusica} />
+      ) : (
+        <>
+          <Sequence durationInFrames={salto + 1}>
+            <Audio src={staticFile(p.musica.archivo)} trimBefore={Math.round(p.musica.desde_s * fps)}
+              volume={(fr) => volMusica(fr) * interpolate(fr, [salto - 2, salto], [1, 0], clamp)} />
+          </Sequence>
+          <Sequence from={salto} durationInFrames={plan.total - salto}>
+            <Audio src={staticFile(p.musica.archivo)} trimBefore={Math.round((p.musica.salto_desde_s ?? 0) * fps)}
+              volume={(fr) => volMusica(fr + salto) * interpolate(fr, [0, 2], [0, 1], clamp)} />
+          </Sequence>
+        </>
       )}
       {voces.map((v, i) => (
         <Sequence key={`v${i}`} from={v.desde} durationInFrames={F(v.src_out - v.src_in) + 2}>
@@ -918,13 +984,27 @@ export const TeamLeonFightNight: React.FC<FightNightProps> = (p) => {
           </Sequence>
         </React.Fragment>
       ))}
-      <Sequence from={plan.estelar.desde + 6} durationInFrames={F(2.5)}>
-        <Audio src={fx("boom")} volume={0.45} />
+      {p.estelar ? (
+        <Sequence from={plan.estelar.desde + 6} durationInFrames={F(2.5)}>
+          <Audio src={fx("boom")} volume={0.45} />
+        </Sequence>
+      ) : null}
+      <Sequence from={plan.cartelera.desde + plan.cartelera.titulo - F(2.2)} durationInFrames={F(2.2)}>
+        <Audio src={fx("subida")} volume={p.cartelera_cortes ? 0.24 : 0.3} />
       </Sequence>
-      <Sequence from={plan.cartelera.desde - F(2.2)} durationInFrames={F(2.2)}>
-        <Audio src={fx("subida")} volume={0.3} />
-      </Sequence>
-      {PARADAS_CARTELERA.slice(1).map((_, i) => (
+      {p.cartelera_cortes ? (
+        <>
+          <Sequence from={plan.cartelera.desde + plan.cartelera.titulo} durationInFrames={F(2.5)}>
+            <Audio src={fx("boom")} volume={0.4} />
+          </Sequence>
+          {TARJETAS().map((_, i) => (
+            <Sequence key={`ccfx${i}`} from={plan.cartelera.desde + plan.cartelera.titulo + i * plan.cartelera.corte} durationInFrames={F(0.5)}>
+              <Audio src={fx(i % 2 === 0 ? "golpe" : "barrido-corto")} volume={i % 2 === 0 ? 0.3 : 0.24} />
+            </Sequence>
+          ))}
+        </>
+      ) : null}
+      {(p.cartelera_cortes ? [] : PARADAS_CARTELERA.slice(1)).map((_, i) => (
         <Sequence key={`pfx${i}`} from={plan.cartelera.desde + (i + 1) * plan.cartelera.parada - 6} durationInFrames={F(0.4)}>
           <Audio src={fx("barrido-corto")} volume={0.22} />
         </Sequence>
