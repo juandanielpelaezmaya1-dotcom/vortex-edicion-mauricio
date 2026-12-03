@@ -1,0 +1,258 @@
+{
+  "slug": "dejando-huella-ipiales",
+  "fps": 59.94,
+  "formatos": [
+    "9x16"
+  ],
+  "clips": [
+    {
+      "archivo": "material/dejando-huella-ipiales-original.mp4",
+      "in_s": 0,
+      "out_s": 1.3847,
+      "volumen": 0,
+      "filtro": "lut3d=color/toma01.cube"
+    },
+    {
+      "archivo": "material/dejando-huella-ipiales-original.mp4",
+      "in_s": 1.3847,
+      "out_s": 2.369,
+      "volumen": 0,
+      "filtro": "lut3d=color/toma02.cube"
+    },
+    {
+      "archivo": "material/dejando-huella-ipiales-original.mp4",
+      "in_s": 2.369,
+      "out_s": 3.5035,
+      "volumen": 0,
+      "filtro": "lut3d=color/toma03.cube"
+    },
+    {
+      "archivo": "material/dejando-huella-ipiales-original.mp4",
+      "in_s": 3.5035,
+      "out_s": 4.4044,
+      "volumen": 0,
+      "filtro": "lut3d=color/toma04.cube"
+    },
+    {
+      "archivo": "material/dejando-huella-ipiales-original.mp4",
+      "in_s": 4.4044,
+      "out_s": 5.322,
+      "volumen": 0,
+      "filtro": "lut3d=color/toma05.cube"
+    },
+    {
+      "archivo": "material/dejando-huella-ipiales-original.mp4",
+      "in_s": 5.322,
+      "out_s": 6.2396,
+      "volumen": 0,
+      "filtro": "lut3d=color/toma06.cube"
+    },
+    {
+      "archivo": "material/dejando-huella-ipiales-original.mp4",
+      "in_s": 6.2396,
+      "out_s": 7.4241,
+      "volumen": 0,
+      "filtro": "lut3d=color/toma07.cube"
+    },
+    {
+      "archivo": "material/dejando-huella-ipiales-original.mp4",
+      "in_s": 7.4241,
+      "out_s": 8.325,
+      "volumen": 0,
+      "filtro": "lut3d=color/toma08.cube"
+    },
+    {
+      "archivo": "material/dejando-huella-ipiales-original.mp4",
+      "in_s": 8.325,
+      "out_s": 10.0934,
+      "volumen": 0,
+      "filtro": "lut3d=color/toma09.cube"
+    },
+    {
+      "archivo": "material/dejando-huella-ipiales-original.mp4",
+      "in_s": 10.0934,
+      "out_s": 11.5282,
+      "volumen": 0,
+      "filtro": "lut3d=color/toma10.cube"
+    },
+    {
+      "archivo": "material/dejando-huella-ipiales-original.mp4",
+      "in_s": 11.5282,
+      "out_s": 12.5792,
+      "volumen": 0,
+      "filtro": "lut3d=color/toma11.cube"
+    },
+    {
+      "archivo": "material/dejando-huella-ipiales-original.mp4",
+      "in_s": 12.5792,
+      "out_s": 13.1298,
+      "volumen": 0,
+      "filtro": "lut3d=color/toma12.cube"
+    },
+    {
+      "archivo": "material/dejando-huella-ipiales-original.mp4",
+      "in_s": 13.1298,
+      "out_s": 13.9473,
+      "volumen": 0,
+      "filtro": "lut3d=color/toma13.cube"
+    },
+    {
+      "archivo": "material/dejando-huella-ipiales-original.mp4",
+      "in_s": 13.9473,
+      "out_s": 14.6646,
+      "volumen": 0,
+      "filtro": "lut3d=color/toma14.cube"
+    },
+    {
+      "archivo": "material/dejando-huella-ipiales-original.mp4",
+      "in_s": 14.6646,
+      "out_s": 23.8572,
+      "volumen": 0,
+      "filtro": "lut3d=color/toma15.cube"
+    },
+    {
+      "archivo": "material/dejando-huella-ipiales-original.mp4",
+      "in_s": 23.8572,
+      "out_s": 25.1752,
+      "volumen": 0,
+      "filtro": "lut3d=color/toma16.cube"
+    },
+    {
+      "archivo": "material/dejando-huella-ipiales-original.mp4",
+      "in_s": 25.1752,
+      "out_s": 26.4931,
+      "volumen": 0,
+      "filtro": "lut3d=color/toma17.cube"
+    },
+    {
+      "archivo": "material/dejando-huella-ipiales-original.mp4",
+      "in_s": 26.4931,
+      "out_s": 28.0781,
+      "volumen": 0,
+      "filtro": "lut3d=color/toma18.cube"
+    },
+    {
+      "archivo": "material/dejando-huella-ipiales-original.mp4",
+      "in_s": 28.0781,
+      "out_s": 29.0791,
+      "volumen": 0,
+      "filtro": "lut3d=color/toma19.cube"
+    },
+    {
+      "archivo": "material/dejando-huella-ipiales-original.mp4",
+      "in_s": 29.0791,
+      "out_s": 30.4471,
+      "volumen": 0,
+      "filtro": "lut3d=color/toma20.cube"
+    },
+    {
+      "archivo": "material/dejando-huella-ipiales-original.mp4",
+      "in_s": 30.4471,
+      "out_s": 34.8849,
+      "volumen": 0,
+      "filtro": "lut3d=color/toma21.cube"
+    },
+    {
+      "archivo": "material/dejando-huella-ipiales-original.mp4",
+      "in_s": 34.8849,
+      "out_s": 39.4894,
+      "volumen": 0,
+      "filtro": "lut3d=color/toma22.cube"
+    },
+    {
+      "archivo": "material/dejando-huella-ipiales-original.mp4",
+      "in_s": 39.4894,
+      "out_s": 42.3757,
+      "volumen": 0,
+      "filtro": "lut3d=color/toma23.cube"
+    },
+    {
+      "archivo": "material/dejando-huella-ipiales-original.mp4",
+      "in_s": 42.3757,
+      "out_s": 48.732,
+      "volumen": 0,
+      "filtro": "lut3d=color/toma24.cube"
+    }
+  ],
+  "pistas": [
+    {
+      "archivo": "material/audio-limpio.wav",
+      "en_s": 0,
+      "limpiar": false,
+      "nivel_lufs": -14,
+      "fundido_s": [
+        0.02,
+        0.3
+      ]
+    }
+  ],
+  "subtitulos": {
+    "activo": true,
+    "estilo": "editorial",
+    "sombra": true,
+    "frases": [
+      {
+        "texto": "hoy *Dejaste* / *Huella*",
+        "desde_s": 7.28,
+        "hasta_s": 8.42,
+        "y": 52
+      },
+      {
+        "texto": "se va de _viaje_",
+        "desde_s": 8.45,
+        "hasta_s": 10.02,
+        "y": 64
+      },
+      {
+        "texto": "empezamos / en _Pasto_",
+        "desde_s": 10.16,
+        "hasta_s": 11.49,
+        "y": 64
+      },
+      {
+        "texto": "y hoy llegamos / a *Ipiales*",
+        "desde_s": 12.54,
+        "hasta_s": 14.62,
+        "y": 60
+      },
+      {
+        "texto": "nunca _imaginamos_",
+        "y": 52
+      },
+      {
+        "texto": "que esto iba a ser / tan *grande*",
+        "y": 52
+      },
+      {
+        "texto": "en menos / de dos meses",
+        "y": 52
+      },
+      {
+        "texto": "esto fue una _realidad_",
+        "y": 52
+      },
+      {
+        "texto": "nuestra segunda sede",
+        "y": 52
+      },
+      {
+        "texto": "aquí en _Ipiales_",
+        "hasta_s": 23.8,
+        "y": 52
+      },
+      {
+        "texto": "con el mismo / _cariño_ de siempre",
+        "y": 45
+      },
+      {
+        "texto": "ahora más cerca",
+        "y": 45
+      },
+      {
+        "texto": "de las familias / _del sur_",
+        "hasta_s": 34.86,
+        "y": 45
+      }
+    ]
+  }
+}

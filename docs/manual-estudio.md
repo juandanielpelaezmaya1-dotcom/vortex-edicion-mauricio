@@ -108,6 +108,7 @@ comando a correr.
 | `desenfoques[]` | no | `{ "desde_s": 3, "hasta_s": 7.5, "x": 30, "y": 55, "w": 45, "h": 25, "fuerza": 24 }`: difumina ese rectángulo (esquina superior izquierda + tamaño, en % del cuadro 9:16) en ese tramo. Para una pantalla con datos, una placa, un teléfono pintado. No sigue al objeto: en un POV que se mueve, rectángulo generoso o varios tramos cortos |
 | `velos[]` | no | `{ "desde_s": 40, "hasta_s": 46, "opacidad": 0.55, "desenfoque": 14, "color": "#1E5A48" }`. Oscurece y desenfoca el video debajo de una tarjeta final |
 | `color` | no | `{ "contraste": 1.06, "saturacion": 1.12, "brillo": 1.02 }`. Corrección global, para material nublado y plano |
+| `clips[].filtro` | no | Cadena de ffmpeg que se aplica a la toma al cortarla. Para color **por toma**: `"lut3d=color/toma07.cube"`. Las LUT salen de `herramientas/color-referencia.py`, que mide cada toma contra la misma toma en un video de referencia ya corregido (y levanta las de contraluz). Editar la LUT rehace esa toma en `normalizar` |
 | `acento` | no | Color de la marca del video: iconos, barra de progreso, antetítulos y `**acento**`. Sin él, el azul de Vortex y el dorado de los subtítulos |
 | `formatos` | no | `["9x16"]` para un reel sin versión horizontal. Por defecto los dos |
 
@@ -349,6 +350,11 @@ sea y se coloca en `en_s` de la línea de tiempo; las tomas llevan `"volumen": 0
   - `ganancia_db` fija se salta la medición: los tramos de **una misma canción** llevan la
     misma, o el intro suave y el coro quedan igual de fuertes y el coro pierde su golpe.
   - `fundido_s` (0,06) evita el clic del corte; con `[entrada, salida]` cada borde lleva el suyo.
+- **Video que llega ya mezclado (voz + música en la misma pista) con ruido o eco:**
+  `herramientas/limpiar-voz.py` separa la voz con Demucs, le quita el eco (WPE) y el ruido
+  (noisereduce) y la vuelve a mezclar con la música intacta. Corre con
+  `_assets/audio-venv/Scripts/python` (torch + demucs + nara_wpe + noisereduce; la primera vez
+  baja ~1 GB del modelo). El WAV va como pista con `"limpiar": false` y las tomas en `"volumen": 0`.
 - **Música que se apaga para que alguien cante:** la canción va en `pistas` en dos tramos (hasta
   el momento de la voz, y desde el punto de la canción que convenga), no en `musica`, que suena
   pareja todo el video.

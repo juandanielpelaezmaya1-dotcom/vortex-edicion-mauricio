@@ -1,0 +1,201 @@
+{
+ "nuevo": "material/dejando-huella-ipiales-original.mp4",
+ "referencia": "../dejaste-huella-funeraria/salida/dejaste-huella-funeraria_9x16_20261120.mp4",
+ "tomas": [
+  {
+   "id": "toma01",
+   "desde_s": 0,
+   "hasta_s": 1.3847,
+   "contraluz": 0.55
+  },
+  {
+   "id": "toma02",
+   "desde_s": 1.3847,
+   "hasta_s": 2.369,
+   "contraluz": 0.7
+  },
+  {
+   "id": "toma03",
+   "desde_s": 2.369,
+   "hasta_s": 3.5035
+  },
+  {
+   "id": "toma04",
+   "desde_s": 3.5035,
+   "hasta_s": 4.4044
+  },
+  {
+   "id": "toma05",
+   "desde_s": 4.4044,
+   "hasta_s": 5.322
+  },
+  {
+   "id": "toma06",
+   "desde_s": 5.322,
+   "hasta_s": 6.2396,
+   "ref": [
+    22.7,
+    24
+   ]
+  },
+  {
+   "id": "toma07",
+   "desde_s": 6.2396,
+   "hasta_s": 7.4241,
+   "ref": [
+    0.3,
+    3.9
+   ]
+  },
+  {
+   "id": "toma08",
+   "desde_s": 7.4241,
+   "hasta_s": 8.325,
+   "ref": [
+    4.2,
+    6.3
+   ]
+  },
+  {
+   "id": "toma09",
+   "desde_s": 8.325,
+   "hasta_s": 10.0934,
+   "ref": [
+    6.6,
+    10.4
+   ]
+  },
+  {
+   "id": "toma10",
+   "desde_s": 10.0934,
+   "hasta_s": 11.5282,
+   "ref": [
+    11.2,
+    13.8
+   ]
+  },
+  {
+   "id": "toma11",
+   "desde_s": 11.5282,
+   "hasta_s": 12.5792,
+   "ref": [
+    14.1,
+    16.1
+   ]
+  },
+  {
+   "id": "toma12",
+   "desde_s": 12.5792,
+   "hasta_s": 13.1298,
+   "ref": [
+    14.1,
+    16.1
+   ],
+   "fuerza": 0.55,
+   "saturacion": 0.92
+  },
+  {
+   "id": "toma13",
+   "desde_s": 13.1298,
+   "hasta_s": 13.9473,
+   "ref": [
+    19.4,
+    21.4
+   ],
+   "fuerza": 0.4
+  },
+  {
+   "id": "toma14",
+   "desde_s": 13.9473,
+   "hasta_s": 14.6646,
+   "ref": [
+    21.6,
+    22.5
+   ],
+   "fuerza": 0.6
+  },
+  {
+   "id": "toma15",
+   "desde_s": 14.6646,
+   "hasta_s": 23.8572,
+   "ref": [
+    24.3,
+    32.9
+   ]
+  },
+  {
+   "id": "toma16",
+   "desde_s": 23.8572,
+   "hasta_s": 25.1752,
+   "ref": [
+    33.2,
+    35.9
+   ]
+  },
+  {
+   "id": "toma17",
+   "desde_s": 25.1752,
+   "hasta_s": 26.4931,
+   "ref": [
+    41.7,
+    43.2
+   ]
+  },
+  {
+   "id": "toma18",
+   "desde_s": 26.4931,
+   "hasta_s": 28.0781
+  },
+  {
+   "id": "toma19",
+   "desde_s": 28.0781,
+   "hasta_s": 29.0791
+  },
+  {
+   "id": "toma20",
+   "desde_s": 29.0791,
+   "hasta_s": 30.4471
+  },
+  {
+   "id": "toma21",
+   "desde_s": 30.4471,
+   "hasta_s": 34.8849,
+   "ref": [
+    43.5,
+    48.5
+   ],
+   "contraluz": 0.35
+  },
+  {
+   "id": "toma22",
+   "desde_s": 34.8849,
+   "hasta_s": 39.4894,
+   "ref": [
+    48.8,
+    51.7
+   ]
+  },
+  {
+   "id": "toma23",
+   "desde_s": 39.4894,
+   "hasta_s": 42.3757,
+   "ref": [
+    51.9,
+    53.9
+   ]
+  },
+  {
+   "id": "toma24",
+   "desde_s": 42.3757,
+   "hasta_s": 48.732,
+   "ref": [
+    22.7,
+    24
+   ],
+   "medir": [
+    45.7,
+    48.4
+   ]
+  }
+ ]
+}

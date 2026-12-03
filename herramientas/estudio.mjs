@@ -90,6 +90,13 @@ const tramo = (x, n, que) => {
   return { info, in_s, out_s };
 };
 
+// Si el filtro de una toma lee un archivo (lut3d=color/x.cube), editar ese archivo tambien
+// tiene que rehacer el cache: su fecha entra al hash.
+const filtroMtime = (filtro) =>
+  [...filtro.matchAll(/(?:lut3d=(?:file=)?|lut1d=(?:file=)?)([^:,;\s]+)/g)]
+    .map(([, f]) => (fs.existsSync(f) ? fs.statSync(f).mtimeMs : morir(`El filtro pide ${f} y no existe.`)))
+    .join(",");
+
 const planDeClips = (manifest) =>
   manifest.clips.map((clip, i) => {
     const { info, in_s, out_s } = tramo(clip, i + 1, "Clip");
@@ -97,7 +104,11 @@ const planDeClips = (manifest) =>
     // a 60 fps salen cuadros reales, no repetidos), 2 va al doble.
     const v = clip.velocidad ?? 1;
     if (v < 0.25 || v > 4) morir(`Clip ${i + 1}: velocidad ${v} fuera de 0.25-4.`);
-    return { ...clip, i, in_s, out_s, info, velocidad: v, duracion_s: (out_s - in_s) / v, cache: rutaCache(clip, i, manifest.fps) };
+    // `filtro`: cadena de ffmpeg que se aplica a la toma al cortarla (color por toma: una LUT
+    // con lut3d, curvas para una toma a contraluz). Va antes del escalado.
+    if (clip.filtro != null && typeof clip.filtro !== "string") morir(`Clip ${i + 1}: "filtro" tiene que ser texto (cadena de ffmpeg).`);
+    return { ...clip, i, in_s, out_s, info, velocidad: v, duracion_s: (out_s - in_s) / v,
+      cache: rutaCache(clip, i, manifest.fps, "c", "mp4", clip.filtro ? `${clip.filtro}|${filtroMtime(clip.filtro)}` : "") };
   });
 
 // atempo solo acepta 0,5-100: una camara lenta a 0,4 va encadenada (0,5 x 0,8).
@@ -269,7 +280,7 @@ const comandos = {
       execFileSync("ffmpeg", [
         "-y", "-hide_banner", "-loglevel", "error",
         "-ss", String(ss), "-t", String(c.out_s - c.in_s), "-i", c.archivo,
-        "-vf", `${v !== 1 ? `setpts=PTS/${v},` : ""}${escala},fps=${manifest.fps}`,
+        "-vf", `${c.filtro ? `${c.filtro},` : ""}${v !== 1 ? `setpts=PTS/${v},` : ""}${escala},fps=${manifest.fps}`,
         "-c:v", "libx264", "-preset", SPECS.preset, "-crf", String(SPECS.crf), "-pix_fmt", "yuv420p",
         ...(c.info.audio
           ? [...(v !== 1 ? ["-af", atempo(v)] : []), "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2"]
