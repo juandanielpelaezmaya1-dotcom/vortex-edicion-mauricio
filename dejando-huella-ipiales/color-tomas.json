@@ -45,7 +45,9 @@
    "ref": [
     0.3,
     3.9
-   ]
+   ],
+   "fuerza": 0.5,
+   "saturacion": 0.85
   },
   {
    "id": "toma08",
