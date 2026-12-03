@@ -15,7 +15,8 @@
     "Cara a cara en panel (borrador 1, lo pidio Mauricio). Los recortes quedan en cache/recortes/: usar_recortes true los pone.",
     "Sin material de Pelea estelar.mp4 ni su poster (es otro video, pidio Mauricio). Abre con el logo en el drop.",
     "Musica: el drop (13,07 s de la cancion) cae en el impacto del logo (cuadro 5). El cara a cara termina en la barra 32 y la cancion salta a 1 barra antes del segundo drop: se come el respiro y el drop cae en la primera tarjeta de la cartelera.",
-    "Cartelera en cortes secos: una tarjeta por golpe (0,4 s ~ 1 pulso a 148 BPM)."
+    "Cartelera en cortes secos: una tarjeta por golpe (0,4 s ~ 1 pulso a 148 BPM).",
+    "Nuevas tomas (Team Rai): presentaciones que llegaron aparte, a 29,97 fps con musica pegada. La voz sale limpia con limpiar-voz.py (Demucs, sin musica) a -16 LUFS; la guardia de perfil del cara a cara va interpolada a 59,94 (minterpolate) en cache/guardias/ para la camara lenta. Jacome cierra el cara a cara frente a Campana. Duraciones ajustadas para que el cara a cara siga terminando en barra (cuadro 1951 = barra 40)."
   ],
   "musica": {
     "archivo": "material/musica-drill.mp3",
@@ -156,6 +157,46 @@
       "equipo": "Equipo Superior",
       "transicion": "golpe",
       "confirmar": "Dice '... Jeronimo'; la cartelera tiene Geronimo Lucero, rival de Salazar"
+    },
+    {
+      "video": "material/nueva-1.mp4",
+      "voz": "cache/voz-nueva-1.wav",
+      "in_s": 0.3,
+      "out_s": 1.67,
+      "voz_hasta_s": 1.46,
+      "nombre": "Justin",
+      "apellido": "Villarroel",
+      "equipo": "Team Rai · K-1",
+      "transicion": "golpe",
+      "_dice": "Justin Villarroel, El Loco, Team Rai del Ecuador. No esta en la cartelera (reta a Nicolas Gomez).",
+      "confirmar": "Team Rai (Ecuador): asi lo dicen; la ortografia del equipo se le confirma a JD."
+    },
+    {
+      "video": "material/nueva-2.mp4",
+      "voz": "cache/voz-nueva-2.wav",
+      "in_s": 0.0,
+      "out_s": 1.2,
+      "voz_hasta_s": 1.02,
+      "nombre": "Allan",
+      "apellido": "Punina",
+      "equipo": "Team Rai · K-1",
+      "transicion": "barrido",
+      "desde": "der",
+      "_dice": "Allan Punina; en la cartelera, rival de Juan Jose Leon.",
+      "confirmar": "Team Rai (Ecuador): asi lo dicen; la ortografia del equipo se le confirma a JD."
+    },
+    {
+      "video": "material/nueva-3.mp4",
+      "voz": "cache/voz-nueva-3.wav",
+      "in_s": 0.0,
+      "out_s": 1.2,
+      "voz_hasta_s": 1.02,
+      "nombre": "Scarleth",
+      "apellido": "Jácome",
+      "equipo": "Team Rai · Muay Thai",
+      "transicion": "giro",
+      "_dice": "Es Scarleth Jacome; en la cartelera estelar, rival de Angela Campana.",
+      "confirmar": "Team Rai (Ecuador): asi lo dicen; la ortografia del equipo se le confirma a JD."
     }
   ],
   "cara_a_cara": {
@@ -252,6 +293,34 @@
         "confirmar": "Toma por los guantes Venum azules y el pelo"
       },
       {
+        "video": "cache/guardias/nueva-2.mp4",
+        "voz_archivo": "cache/voz-nueva-2.wav",
+        "in_s": 0.0,
+        "fin_toma_s": 2.91,
+        "nombre": "Allan",
+        "apellido": "Punina",
+        "modalidad": "K-1",
+        "voz": [
+          5.3,
+          8.05
+        ],
+        "_dice": "Vas a tener una de tus mejores peleas"
+      },
+      {
+        "video": "cache/guardias/nueva-1.mp4",
+        "voz_archivo": "cache/voz-nueva-1.wav",
+        "in_s": 0.0,
+        "fin_toma_s": 2.41,
+        "nombre": "Justin",
+        "apellido": "Villarroel",
+        "modalidad": "K-1",
+        "voz": [
+          8.5,
+          10.15
+        ],
+        "_dice": "A ti Nicolas Gomez, alistate"
+      },
+      {
         "recorte": "cache/recortes/campana.webm",
         "in_s": 17.93,
         "nombre": "Ángela",
@@ -261,6 +330,20 @@
           41.45,
           43.0
         ]
+      },
+      {
+        "video": "cache/guardias/nueva-3.mp4",
+        "voz_archivo": "cache/voz-nueva-3.wav",
+        "in_s": 0.0,
+        "fin_toma_s": 2.18,
+        "nombre": "Scarleth",
+        "apellido": "Jácome",
+        "modalidad": "Muay Thai",
+        "voz": [
+          3.86,
+          6.5
+        ],
+        "_dice": "Preparate Colombia, voy con todo este 12 de diciembre"
       }
     ],
     "_sin_usar": "Tomas 4,0-6,64 s (camiseta Team Leon, de espaldas) y 20,04-22,06 s (guantes blancos, tatuajes): no aparecen en el video de presentaciones. JD dice quienes son.",

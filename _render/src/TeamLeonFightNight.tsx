@@ -45,12 +45,16 @@ type Toma = { in_s: number; out_s: number; transicion?: Transicion; desde?: Dir;
 
 type RecapClip = {
   in_s: number; out_s: number; voz_hasta_s?: number;
+  /** Toma de otro archivo (p. ej. una presentacion que llego aparte) y su voz limpia. */
+  video?: string; voz?: string;
   nombre: string; apellido: string; equipo: string;
   transicion?: Transicion; desde?: Dir;
 };
 type Peleador = {
   in_s: number; nombre: string; apellido: string; modalidad: string;
   voz: [number, number]; recorte?: string; fin_toma_s?: number;
+  /** Toma de otro archivo y su voz limpia (`voz` son los segundos dentro de `voz_archivo`). */
+  video?: string; voz_archivo?: string;
 };
 
 export type FightNightProps = {
@@ -535,7 +539,7 @@ const RecapPlano: React.FC<{ p: FightNightProps; c: RecapClip; dur: number; i: n
   return (
     <AbsoluteFill>
       <AbsoluteFill style={{ transform: `scale(${z})`, transformOrigin: "50% 26%" }}>
-        <OffthreadVideo src={staticFile(p.video_peleadores)} trimBefore={Math.round(c.in_s * fps)} muted style={{ width: "100%", height: "100%", filter: GRADO }} />
+        <OffthreadVideo src={staticFile(c.video ?? p.video_peleadores)} trimBefore={Math.round(c.in_s * fps)} muted style={{ width: "100%", height: "100%", filter: GRADO }} />
       </AbsoluteFill>
       <Look />
       <AbsoluteFill style={{ background: "linear-gradient(180deg, transparent 52%, rgba(0,0,0,0.55) 78%, rgba(0,0,0,0.2) 100%)" }} />
@@ -593,7 +597,7 @@ const Contrincante: React.FC<{ p: FightNightProps; pe: Peleador; turno: number; 
   const humo = interpolate(f, [turno - CRUCE, turno + CRUCE], [0, 14], clamp);
   const video = (
     <OffthreadVideo
-      src={staticFile(recorte ?? p.video_cara_a_cara)}
+      src={staticFile(recorte ?? pe.video ?? p.video_cara_a_cara)}
       // El recorte ya empieza en in_s (herramientas/recortar-personas.py)
       trimBefore={recorte ? 0 : Math.round(pe.in_s * fps)}
       playbackRate={velocidad}
@@ -816,9 +820,9 @@ export const TeamLeonFightNight: React.FC<FightNightProps> = (p) => {
   };
 
   // Ventanas de voz: la musica baja debajo de cada una
-  const voces: { desde: number; src_in: number; src_out: number }[] = [];
-  plan.recap.forEach((r) => voces.push({ desde: r.desde, src_in: r.c.in_s, src_out: r.c.voz_hasta_s ?? r.c.out_s }));
-  plan.cara.forEach((r) => voces.push({ desde: r.desde + 6, src_in: r.pe.voz[0], src_out: r.pe.voz[1] }));
+  const voces: { desde: number; src_in: number; src_out: number; archivo: string }[] = [];
+  plan.recap.forEach((r) => voces.push({ desde: r.desde, src_in: r.c.in_s, src_out: r.c.voz_hasta_s ?? r.c.out_s, archivo: r.c.voz ?? p.voz }));
+  plan.cara.forEach((r) => voces.push({ desde: r.desde + 6, src_in: r.pe.voz[0], src_out: r.pe.voz[1], archivo: r.pe.voz_archivo ?? p.voz }));
   const enVoz = (fr: number) =>
     voces.some((v) => fr >= v.desde - 4 && fr <= v.desde + F(v.src_out - v.src_in) + 4);
   const salto = p.musica.salto_desde_s != null ? plan.cartelera.desde : null;
@@ -946,7 +950,7 @@ export const TeamLeonFightNight: React.FC<FightNightProps> = (p) => {
       )}
       {voces.map((v, i) => (
         <Sequence key={`v${i}`} from={v.desde} durationInFrames={F(v.src_out - v.src_in) + 2}>
-          <Audio src={staticFile(p.voz)} trimBefore={Math.round(v.src_in * fps)} trimAfter={Math.round(v.src_out * fps)}
+          <Audio src={staticFile(v.archivo)} trimBefore={Math.round(v.src_in * fps)} trimAfter={Math.round(v.src_out * fps)}
             volume={(fr) => interpolate(fr, [0, 2, F(v.src_out - v.src_in) - 3, F(v.src_out - v.src_in)], [0, 1, 1, 0], clamp)} />
         </Sequence>
       ))}
