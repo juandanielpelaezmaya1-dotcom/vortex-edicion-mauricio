@@ -19,6 +19,7 @@ import {
 // espaciados ("LUGAR BOULEVARD PLAZA"). Las dos OFL, ver fuentes/OFL-*.txt.
 import fjalla from "./fuentes/fjalla-one.ttf";
 import montserrat from "./fuentes/montserrat.ttf";
+import { SubtitulosEditorial, type Pagina, type Pieza } from "./SubtitulosEditorial";
 
 /**
  * Team Leon Fight Night (12 de diciembre): promo de pelea en cinco actos, todo descrito en
@@ -55,6 +56,10 @@ type Peleador = {
   voz: [number, number]; recorte?: string; fin_toma_s?: number;
   /** Toma de otro archivo y su voz limpia (`voz` son los segundos dentro de `voz_archivo`). */
   video?: string; voz_archivo?: string;
+  /** Subtitulos de su frase (estilo editorial, perfil team-leon). `texto`: " / " parte la linea y
+   *  `*...*` va en la serif italica naranja. `t`: segundo (en el archivo de su voz) en que se dice
+   *  cada palabra, una por palabra. */
+  subtitulos?: { texto: string; t: number[] }[];
 };
 
 export type FightNightProps = {
@@ -77,7 +82,7 @@ export type FightNightProps = {
   cierre_s?: number;
   titulo_s: number;
   recap: RecapClip[];
-  cara_a_cara: { titulo_s: number; por_peleador_s: number; peleadores: Peleador[]; usar_recortes?: boolean };
+  cara_a_cara: { titulo_s: number; por_peleador_s: number; peleadores: Peleador[]; usar_recortes?: boolean; subtitulos_y?: number };
   estelar_hasta_s?: number;
   cartelera_paradas_s?: number;
   /** Sin musica: la mezcla para poner la cancion desde la biblioteca de Instagram (S3). */
@@ -793,6 +798,40 @@ const Cierre: React.FC<{ g: FightNightProps["graficos"]; dur: number }> = ({ g, 
 // La pieza
 // ---------------------------------------------------------------------------------------
 
+/** Las paginas de subtitulos del cara a cara, en ms de la linea de tiempo. La voz de cada uno
+ *  empieza 6 cuadros despues de su turno (ver `voces`). */
+const paginasCara = (plan: ReturnType<typeof planFightNight>, p: FightNightProps): Pagina[] => {
+  const paginas: Pagina[] = [];
+  plan.cara.forEach((r) => {
+    const subs = r.pe.subtitulos ?? [];
+    const cero = ((r.desde + 6) / plan.fps) * 1000 - r.pe.voz[0] * 1000;
+    const ms = (t: number) => cero + t * 1000;
+    const finTurno = ((r.desde + r.dur - 2) / plan.fps) * 1000;
+    subs.forEach((sub, k) => {
+      const lineas: Pieza[][] = [];
+      let n = 0;
+      let serif = false;
+      for (const linea of sub.texto.split(" / ")) {
+        const piezas: Pieza[] = [];
+        for (const tok of linea.split(" ").filter(Boolean)) {
+          const abre = tok.startsWith("*");
+          if (abre) serif = true;
+          const texto = tok.replace(/\*/g, "");
+          if (n >= sub.t.length) throw new Error(`Subtitulo de ${r.pe.apellido}: "${sub.texto}" tiene mas palabras que tiempos`);
+          piezas.push({ texto, tipo: serif ? "serif" : "sans", ms: ms(sub.t[n++]) });
+          if (tok.endsWith("*") && (tok.length > 1 || !abre)) serif = false;
+        }
+        lineas.push(piezas);
+      }
+      if (n !== sub.t.length) throw new Error(`Subtitulo de ${r.pe.apellido}: "${sub.texto}" tiene ${n} palabras y ${sub.t.length} tiempos`);
+      const siguiente = subs[k + 1];
+      const hasta = siguiente ? ms(siguiente.t[0]) - 30 : Math.min(ms(r.pe.voz[1]) + 450, finTurno);
+      paginas.push({ desde: ms(sub.t[0]) - 60, hasta, lineas });
+    });
+  });
+  return paginas;
+};
+
 export const TeamLeonFightNight: React.FC<FightNightProps> = (p) => {
   useFuentes();
   const plan = planFightNight(p);
@@ -925,6 +964,9 @@ export const TeamLeonFightNight: React.FC<FightNightProps> = (p) => {
           <Cierre g={g} dur={plan.cierre.dur} />
         </Plano>
       </Sequence>
+
+      {/* Subtitulos del cara a cara (perfil team-leon: el del video de la academia) */}
+      <SubtitulosEditorial paginas={paginasCara(plan, p)} marca="team-leon" cursivaOro sombra pos={{ y: p.cara_a_cara.subtitulos_y ?? 15 }} />
 
       {/* Lo que pasa por encima de cada corte */}
       {cortes.map(([c, tipo, dir], i) => (

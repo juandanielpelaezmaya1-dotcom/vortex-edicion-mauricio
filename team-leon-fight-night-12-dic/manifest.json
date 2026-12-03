@@ -16,7 +16,8 @@
     "Sin material de Pelea estelar.mp4 ni su poster (es otro video, pidio Mauricio). Abre con el logo en el drop.",
     "Musica: el drop (13,07 s de la cancion) cae en el impacto del logo (cuadro 5). El cara a cara termina en la barra 32 y la cancion salta a 1 barra antes del segundo drop: se come el respiro y el drop cae en la primera tarjeta de la cartelera.",
     "Cartelera en cortes secos: una tarjeta por golpe (0,4 s ~ 1 pulso a 148 BPM).",
-    "Nuevas tomas (Team Rai): presentaciones que llegaron aparte, a 29,97 fps con musica pegada. La voz sale limpia con limpiar-voz.py (Demucs, sin musica) a -16 LUFS; la guardia de perfil del cara a cara va interpolada a 59,94 (minterpolate) en cache/guardias/ para la camara lenta. Jacome cierra el cara a cara frente a Campana. Duraciones ajustadas para que el cara a cara siga terminando en barra (cuadro 1951 = barra 40)."
+    "Nuevas tomas (Team Rai): presentaciones que llegaron aparte, a 29,97 fps con musica pegada. La voz sale limpia con limpiar-voz.py (Demucs, sin musica) a -16 LUFS; la guardia de perfil del cara a cara va interpolada a 59,94 (minterpolate) en cache/guardias/ para la camara lenta. Jacome cierra el cara a cara frente a Campana. Duraciones ajustadas para que el cara a cara siga terminando en barra (cuadro 1951 = barra 40).",
+    "Subtitulos solo en el cara a cara, con el diseno del video de la academia (Team Leon 01): perfil team-leon de SubtitulosEditorial (Inter blanca + Playfair italica naranja, escalera), sobre el pecho, encima del nombre (y 53): arriba tocaba el pelo y el logo blanco del fondo. Tiempos por palabra de whisper sobre el audio completo; se quitan las muletillas ('y', 'es', 'que')."
   ],
   "musica": {
     "archivo": "material/musica-drill.mp3",
@@ -212,6 +213,20 @@
         "voz": [
           5.39,
           7.45
+        ],
+        "subtitulos": [
+          {
+            "texto": "el deporte que practico / es *Muay Thai*",
+            "t": [
+              5.72,
+              5.86,
+              6.18,
+              6.32,
+              6.64,
+              6.82,
+              7.18
+            ]
+          }
         ]
       },
       {
@@ -223,6 +238,17 @@
         "voz": [
           10.5,
           11.96
+        ],
+        "subtitulos": [
+          {
+            "texto": "voy a pelear / *MMA*",
+            "t": [
+              10.65,
+              10.95,
+              11.05,
+              11.64
+            ]
+          }
         ]
       },
       {
@@ -234,6 +260,15 @@
         "voz": [
           14.85,
           15.93
+        ],
+        "subtitulos": [
+          {
+            "texto": "practico / *MMA*",
+            "t": [
+              15.18,
+              15.69
+            ]
+          }
         ]
       },
       {
@@ -245,6 +280,17 @@
         "voz": [
           19.95,
           21.09
+        ],
+        "subtitulos": [
+          {
+            "texto": "voy a pelear / *MMA*",
+            "t": [
+              19.99,
+              20.15,
+              20.2,
+              20.61
+            ]
+          }
         ]
       },
       {
@@ -256,6 +302,18 @@
         "voz": [
           25.4,
           26.49
+        ],
+        "subtitulos": [
+          {
+            "texto": "voy a pelear / *Muay Thai*",
+            "t": [
+              25.5,
+              25.69,
+              25.75,
+              26.12,
+              26.3
+            ]
+          }
         ]
       },
       {
@@ -267,6 +325,18 @@
         "voz": [
           30.45,
           31.92
+        ],
+        "subtitulos": [
+          {
+            "texto": "voy a pelear en / *MMA*",
+            "t": [
+              30.93,
+              31.12,
+              31.18,
+              31.55,
+              31.7
+            ]
+          }
         ]
       },
       {
@@ -278,6 +348,26 @@
         "voz": [
           35.62,
           37.87
+        ],
+        "subtitulos": [
+          {
+            "texto": "voy a competir",
+            "t": [
+              35.7,
+              35.77,
+              35.84
+            ]
+          },
+          {
+            "texto": "en la modalidad / de *K-1*",
+            "t": [
+              36.38,
+              36.51,
+              36.64,
+              37.3,
+              37.38
+            ]
+          }
         ]
       },
       {
@@ -290,7 +380,19 @@
           46.18,
           47.9
         ],
-        "confirmar": "Toma por los guantes Venum azules y el pelo"
+        "confirmar": "Toma por los guantes Venum azules y el pelo",
+        "subtitulos": [
+          {
+            "texto": "compito la modalidad / de *MMA*",
+            "t": [
+              46.18,
+              46.51,
+              46.64,
+              47.36,
+              47.38
+            ]
+          }
+        ]
       },
       {
         "video": "cache/guardias/nueva-2.mp4",
@@ -304,7 +406,22 @@
           5.3,
           8.05
         ],
-        "_dice": "Vas a tener una de tus mejores peleas"
+        "_dice": "Vas a tener una de tus mejores peleas",
+        "subtitulos": [
+          {
+            "texto": "vas a tener una de / tus *mejores peleas*",
+            "t": [
+              5.38,
+              6.0,
+              6.08,
+              6.28,
+              6.52,
+              6.68,
+              6.92,
+              7.49
+            ]
+          }
+        ]
       },
       {
         "video": "cache/guardias/nueva-1.mp4",
@@ -318,7 +435,19 @@
           8.5,
           10.15
         ],
-        "_dice": "A ti Nicolas Gomez, alistate"
+        "_dice": "A ti Nicolas Gomez, alistate",
+        "subtitulos": [
+          {
+            "texto": "a ti Nicolás Gómez / *alístate*",
+            "t": [
+              8.51,
+              8.56,
+              8.67,
+              9.12,
+              9.53
+            ]
+          }
+        ]
       },
       {
         "recorte": "cache/recortes/campana.webm",
@@ -329,6 +458,19 @@
         "voz": [
           41.45,
           43.0
+        ],
+        "subtitulos": [
+          {
+            "texto": "en la modalidad de / *Muay Thai*",
+            "t": [
+              41.54,
+              41.65,
+              41.76,
+              42.33,
+              42.38,
+              42.61
+            ]
+          }
         ]
       },
       {
@@ -343,11 +485,33 @@
           3.86,
           6.5
         ],
-        "_dice": "Preparate Colombia, voy con todo este 12 de diciembre"
+        "_dice": "Preparate Colombia, voy con todo este 12 de diciembre",
+        "subtitulos": [
+          {
+            "texto": "Prepárate / *Colombia*",
+            "t": [
+              3.92,
+              4.59
+            ]
+          },
+          {
+            "texto": "voy con todo este / *12 de diciembre*",
+            "t": [
+              5.01,
+              5.14,
+              5.29,
+              5.47,
+              5.65,
+              5.93,
+              6.02
+            ]
+          }
+        ]
       }
     ],
     "_sin_usar": "Tomas 4,0-6,64 s (camiseta Team Leon, de espaldas) y 20,04-22,06 s (guantes blancos, tatuajes): no aparecen en el video de presentaciones. JD dice quienes son.",
-    "usar_recortes": false
+    "usar_recortes": false,
+    "subtitulos_y": 53
   },
   "cartelera_cortes": {
     "titulo_s": 1.62,
