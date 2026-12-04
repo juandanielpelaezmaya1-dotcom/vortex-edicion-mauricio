@@ -1,0 +1,206 @@
+{
+  "slug": "congreso-salud-derechos-udenar",
+  "fps": 59.94,
+  "formatos": [
+    "9x16"
+  ],
+  "clips": [
+    {
+      "archivo": "material/reel36.mp4",
+      "in_s": 0,
+      "out_s": 96.96
+    }
+  ],
+  "subtitulos": {
+    "activo": true,
+    "estilo": "editorial",
+    "sombra": true,
+    "frases": [
+      {
+        "texto": "para la Secretaría / de _Salud_",
+        "y": 55
+      },
+      {
+        "texto": "es muy importante",
+        "y": 55
+      },
+      {
+        "texto": "el desarrollo / de este segundo",
+        "y": 55
+      },
+      {
+        "texto": "*Congreso* / de Salud Pública",
+        "y": 55
+      },
+      {
+        "texto": "y de Salud Colectiva",
+        "y": 55
+      },
+      {
+        "texto": "que lo hemos / denominado",
+        "y": 55
+      },
+      {
+        "texto": "la salud en todos / los *derechos*",
+        "y": 55
+      },
+      {
+        "texto": "y promover / en este sentido",
+        "y": 55
+      },
+      {
+        "texto": "un espacio _académico_",
+        "y": 55
+      },
+      {
+        "texto": "y un espacio social / y _comunitario_",
+        "y": 55
+      },
+      {
+        "texto": "me parece interesante",
+        "y": 55
+      },
+      {
+        "texto": "este tipo / de congresos",
+        "y": 55
+      },
+      {
+        "texto": "porque nos enseña",
+        "y": 55
+      },
+      {
+        "texto": "qué es lo que / debemos hacer",
+        "y": 55
+      },
+      {
+        "texto": "ante unos riesgos / en específico",
+        "y": 55
+      },
+      {
+        "texto": "como es el caso / del _suicidio_",
+        "y": 55
+      },
+      {
+        "texto": "cómo tratar, / cómo _hablar_",
+        "y": 55
+      },
+      {
+        "texto": "me parece que / este encuentro",
+        "y": 55
+      },
+      {
+        "texto": "fue sumamente / *importante*",
+        "y": 55
+      },
+      {
+        "texto": "porque pudimos ver",
+        "y": 55
+      },
+      {
+        "texto": "diferentes maneras",
+        "y": 55
+      },
+      {
+        "texto": "de abordar / la _salud mental_",
+        "y": 55
+      },
+      {
+        "texto": "pero lo interesante",
+        "y": 55
+      },
+      {
+        "texto": "de este conversatorio",
+        "y": 55
+      },
+      {
+        "texto": "es que estamos / hablando lo mismo",
+        "y": 55
+      },
+      {
+        "texto": "tal vez con / diferentes nombres",
+        "y": 55
+      },
+      {
+        "texto": "pero tenemos / las mismas inquietudes",
+        "y": 55
+      },
+      {
+        "texto": "tenemos las / mismas _propuestas_",
+        "y": 55
+      },
+      {
+        "texto": "y yo quisiera / *felicitar*",
+        "y": 55
+      },
+      {
+        "texto": "a la Universidad / de _Nariño_",
+        "y": 55
+      },
+      {
+        "texto": "el programa / de medicina",
+        "y": 55
+      },
+      {
+        "texto": "de igual manera",
+        "y": 55
+      },
+      {
+        "texto": "a la Secretaría / de Salud de _Pasto_",
+        "y": 55
+      },
+      {
+        "texto": "por estos encuentros",
+        "y": 55
+      },
+      {
+        "texto": "pues a compartir / un poco la palabra",
+        "y": 55
+      },
+      {
+        "texto": "desde nuestro saber",
+        "y": 55
+      },
+      {
+        "texto": "desde nuestra / _experiencia_",
+        "y": 55
+      },
+      {
+        "texto": "para entender un poco",
+        "y": 55
+      },
+      {
+        "texto": "la importancia / del diálogo",
+        "y": 55
+      },
+      {
+        "texto": "_intercultural_",
+        "y": 55
+      },
+      {
+        "texto": "desde la medicina / tradicional _indígena_",
+        "y": 55
+      },
+      {
+        "texto": "para que comprendamos",
+        "y": 55
+      },
+      {
+        "texto": "que la salud / es el *territorio*",
+        "y": 55
+      },
+      {
+        "texto": "que la salud / es la _alimentación_",
+        "y": 55
+      },
+      {
+        "texto": "que la salud es / el *buen vivir*",
+        "palabras": 6,
+        "y": 55
+      },
+      {
+        "texto": "de nuestras / _comunidades_",
+        "y": 55
+      }
+    ]
+  }
+}
