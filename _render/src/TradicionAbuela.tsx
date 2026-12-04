@@ -85,10 +85,11 @@ const DATOS: Record<VersionLogo, Datos> = {
 };
 
 const ABUELA = new Set(["camisa", "pelo", "piel", "mejilla", "corazon", "rostro", "rizo", "contorno", "pliegue"]);
-const TRAZOS: Record<string, "contorno" | "rizos" | "rostro" | "pliegues"> = {
+// Ojos, pestanas, cejas y boca ("rostro") NO se animan ni llevan relleno de base: salen tal cual
+// el PDF con la cara (JD, 2026-12-04: las pestanas se veian como lineas mal vectorizadas).
+const TRAZOS: Record<string, "contorno" | "rizos" | "pliegues"> = {
   contorno: "contorno",
   rizo: "rizos",
-  rostro: "rostro",
   pliegue: "pliegues",
 };
 const PROPIOS = new Set(["letra", "borde", "circulo", "insta-icono", "insta-texto"]);
@@ -108,7 +109,6 @@ const azar = (i: number) => {
 const BASE_COLOR: Record<string, string> = {
   rizo: "#352415",
   contorno: "#352415",
-  rostro: "#fbcd97",
   mejilla: "#fbcd97",
   pliegue: "#f08e12",
   corazon: "#f08e12",
@@ -154,19 +154,23 @@ const Trazo: React.FC<{ f: Forma; p: number; ancho: number }> = ({ f, p, ancho }
   );
 };
 
-const Fondo: React.FC<{ t: number; anilloLibre: boolean }> = ({ t, anilloLibre }) => {
-  // Blanco, con dos manchas calidas que apenas se mueven y grano de papel: no es un color liso.
+const Fondo: React.FC<{ t: number; anilloLibre: boolean; negro: boolean }> = ({ t, anilloLibre, negro }) => {
+  // No es un color liso: dos manchas de luz que apenas se mueven, vineta y grano.
+  // Blanco para el logo sin circulo; negro (pedido de JD, 2026-12-04) para el del circulo.
   const a = 0.5 + 0.5 * Math.sin(t * 0.7);
   const anillo = interpolate(t, [T_LOGO.abuela, T_LOGO.abuela + 1.1], [0, 1], cl);
+  const manchas = negro
+    ? `radial-gradient(circle at ${30 + 6 * a}% ${28 + 4 * a}%, rgba(240,142,18,0.10), rgba(240,142,18,0) 45%),
+        radial-gradient(circle at ${72 - 5 * a}% ${74 - 3 * a}%, rgba(128,86,157,0.09), rgba(128,86,157,0) 42%),
+        radial-gradient(ellipse 90% 70% at 50% 47%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.6) 100%)`
+    : `radial-gradient(circle at ${30 + 6 * a}% ${28 + 4 * a}%, rgba(240,142,18,0.075), rgba(240,142,18,0) 42%),
+        radial-gradient(circle at ${72 - 5 * a}% ${74 - 3 * a}%, rgba(128,86,157,0.06), rgba(128,86,157,0) 40%),
+        radial-gradient(ellipse 90% 70% at 50% 47%, rgba(255,255,255,0) 60%, rgba(230,214,196,0.28) 100%)`;
+  // En negro va negro puro, sin manchas ni grano: asi el circulo del logo se funde con el fondo.
+  if (negro) return <AbsoluteFill style={{ backgroundColor: "#000000" }} />;
   return (
     <AbsoluteFill style={{ backgroundColor: "#ffffff" }}>
-      <AbsoluteFill
-        style={{
-          background: `radial-gradient(circle at ${30 + 6 * a}% ${28 + 4 * a}%, rgba(240,142,18,0.075), rgba(240,142,18,0) 42%),
-            radial-gradient(circle at ${72 - 5 * a}% ${74 - 3 * a}%, rgba(128,86,157,0.06), rgba(128,86,157,0) 40%),
-            radial-gradient(ellipse 90% 70% at 50% 47%, rgba(255,255,255,0) 60%, rgba(230,214,196,0.28) 100%)`,
-        }}
-      />
+      <AbsoluteFill style={{ background: manchas }} />
       {anilloLibre && anillo > 0 && anillo < 1 ? (
         <AbsoluteFill>
           <svg width="100%" height="100%" viewBox="0 0 1080 1920">
@@ -182,7 +186,7 @@ const Fondo: React.FC<{ t: number; anilloLibre: boolean }> = ({ t, anilloLibre }
           </svg>
         </AbsoluteFill>
       ) : null}
-      <AbsoluteFill style={{ opacity: 0.05, mixBlendMode: "multiply" }}>
+      <AbsoluteFill style={{ opacity: negro ? 0.06 : 0.05, mixBlendMode: negro ? "screen" : "multiply" }}>
         <svg width="100%" height="100%">
           <filter id="papel">
             <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={1} seed={Math.floor(t * 12) % 8} stitchTiles="stitch" />
@@ -384,7 +388,7 @@ export const TradicionAbuela: React.FC<{ version?: VersionLogo }> = ({ version =
 
   return (
     <AbsoluteFill>
-      <Fondo t={t} anilloLibre={!conCirculo} />
+      <Fondo t={t} anilloLibre={!conCirculo} negro={conCirculo} />
       <AbsoluteFill>
         <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`}>
           <defs>

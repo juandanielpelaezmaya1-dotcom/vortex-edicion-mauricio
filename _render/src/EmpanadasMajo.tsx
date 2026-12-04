@@ -37,7 +37,8 @@ export type EmpanadasMajoProps = {
   cortes: Corte[];
   resplandores: Resplandor[];
   bloom: number;
-  cierre: { blanco_s: number };
+  /** blanco_s: lo que dura el paso al logo. color: a que se funde la ultima toma (defecto blanco). */
+  cierre: { blanco_s: number; color?: string };
   /** Version del logo del cierre: "circulo" (circulo negro, la que pidio JD) o "blanco". */
   logo?: VersionLogo;
 };
@@ -83,7 +84,8 @@ const Video: React.FC<{ p: EmpanadasMajoProps }> = ({ p }) => {
   const bl = Math.round(p.cierre.blanco_s * fps);
   if (f >= ult - bl) {
     const u = interpolate(f, [ult - bl, ult], [0, 1], cl);
-    return <Cuadro src={p.video} n={n} style={{ transform: `scale(${1 + 0.06 * eIn(u)})`, filter: `blur(${10 * eIn(u)}px) brightness(${1 + 0.5 * eIn(u)})` }} />;
+    const luz = (p.cierre.color ?? "#fff") === "#000" ? 1 - 0.5 * eIn(u) : 1 + 0.5 * eIn(u);
+    return <Cuadro src={p.video} n={n} style={{ transform: `scale(${1 + 0.06 * eIn(u)})`, filter: `blur(${10 * eIn(u)}px) brightness(${luz})` }} />;
   }
   if (!c) return <Cuadro src={p.video} n={n} />;
 
@@ -220,7 +222,7 @@ export const EmpanadasMajo: React.FC<EmpanadasMajoProps> = (p) => {
   );
 };
 
-/** El blanco que cierra el video y le entrega el cuadro al logo. */
+/** El blanco (o el negro, con cierre.color) que cierra el video y le entrega el cuadro al logo. */
 const Blanco: React.FC<{ p: EmpanadasMajoProps }> = ({ p }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -228,5 +230,5 @@ const Blanco: React.FC<{ p: EmpanadasMajoProps }> = ({ p }) => {
   const ult = p.fuente_cuadros - 1;
   if (f < ult - bl) return null;
   const u = interpolate(f, [ult - bl, ult], [0, 1], cl);
-  return <AbsoluteFill style={{ backgroundColor: "#fff", opacity: Easing.in(Easing.quad)(u) }} />;
+  return <AbsoluteFill style={{ backgroundColor: p.cierre.color ?? "#fff", opacity: Easing.in(Easing.quad)(u) }} />;
 };
