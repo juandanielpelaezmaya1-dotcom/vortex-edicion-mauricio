@@ -12,11 +12,19 @@ import { GestanteMotion, EVENTOS_GESTANTE, framesGestante } from "./GestanteMoti
 import { Abogados, AbogadosProps, framesAbogados } from "./Abogados";
 import { VortexIntro, VortexIntroProps, framesVortexIntro } from "./VortexIntro";
 import { TeamLeonFightNight, FightNightProps, framesFightNight } from "./TeamLeonFightNight";
+import { TradicionAbuela, framesTradicion } from "./TradicionAbuela";
+import { EmpanadasMajo, EmpanadasMajoProps, framesEmpanadasMajo } from "./EmpanadasMajo";
 
 // Team Leon Fight Night (team-leon-fight-night-12-dic): todo sale del manifest (--props).
 const calcularFN: CalculateMetadataFunction<FightNightProps> = ({ props }) => ({
   fps: props.fps ?? 30,
   durationInFrames: Math.max(1, props.recap ? framesFightNight(props) : 30),
+});
+
+// Empanadas Majo (empanadas-majo-logo): todo sale del manifest (--props).
+const calcularEM: CalculateMetadataFunction<EmpanadasMajoProps> = ({ props }) => ({
+  fps: props.fps ?? 59.94,
+  durationInFrames: Math.max(1, props.fuente_cuadros ? framesEmpanadasMajo(props) : 60),
 });
 
 // Vortex intro 02: la duracion y los fps salen del manifest del proyecto (--props).
@@ -89,6 +97,12 @@ export const RemotionRoot: React.FC = () => (
     {/* Promo Team Leon Fight Night. Render directo: --props=../team-leon-fight-night-12-dic/manifest.json */}
     <Composition id="TeamLeonFightNight9x16" component={TeamLeonFightNight} defaultProps={{} as FightNightProps}
       calculateMetadata={calcularFN} durationInFrames={30} fps={30} width={1080} height={1920} />
+    {/* Empanadas Majo con transiciones, resplandor y el logo de Tradicion de mi Abuela al final.
+        Render directo: --props=../empanadas-majo-logo/manifest.json --public-dir=../empanadas-majo-logo */}
+    <Composition id="EmpanadasMajo9x16" component={EmpanadasMajo} defaultProps={{} as EmpanadasMajoProps}
+      calculateMetadata={calcularEM} durationInFrames={60} fps={59.94} width={1080} height={1920} />
+    {/* El logo animado de Tradicion de mi Abuela solo, sobre blanco. */}
+    <Composition id="TradicionAbuelaLogo9x16" component={TradicionAbuela} durationInFrames={framesTradicion(59.94)} fps={59.94} width={1080} height={1920} />
     <Composition id="DejasteHuellaLogo16x9" component={DejasteHuellaLogo} durationInFrames={FRAMES_DH(59.94)} fps={59.94} width={1920} height={1080} />
   </>
 );

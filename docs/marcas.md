@@ -11,6 +11,7 @@ copia el estilo de otro cliente.
 | **Mi Vieja Burger** | Fjalla One en mayúsculas + Permanent Marker, cinta naranja (`"marca": "mi-vieja-burger"`) | Naranja `#F24405` | Con sombra; su sello arriba a la izquierda todo el video; sin precio en pantalla |
 | **MT** | Archivo Black, Permanent Marker, IBM Plex Mono | Amarillo `#ffe10a` sobre negro `#0e0d0b` | «La calle de noche». Todavía no es perfil de `MARCAS`: si te toca, se agrega |
 | **Daniel Peláez** (marca personal de JD) | Poppins blanca sola, sin variación tipográfica | — | POV crudo y orgánico |
+| **Tradición de mi Abuela** (Empanadas Majo) | Sin tipografía entregada: el logo es vector (PDF del cliente, `empanadas-majo-logo/material/LOGO TA.pdf`) | Naranja camisa `#f08e12`, café pelo `#352415`, morado hojas `#80569d`, rojo flor `#e4363a`, coral `#e7522a`, amarillo corazón `#fbc74f` (del PDF) | Logo sobre fondo blanco. Animado en `_render/src/TradicionAbuela.tsx`; no se redibuja |
 | **U. Mariana** | Sin manual | Azul `#244BC5`, cian `#00B6ED`, logo `#0050A0` (medidos) | Registro formal si lo ve la directiva |
 
 ## Agregar un perfil de subtítulos

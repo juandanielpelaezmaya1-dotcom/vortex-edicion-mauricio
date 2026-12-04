@@ -1,0 +1,201 @@
+{
+  "slug": "empanadas-majo-logo",
+  "composicion": "EmpanadasMajo9x16",
+  "nota": "Borrador 1 (2026-12-03). La pieza llega montada (material/Empanadas Majo - 2.mp4, 46,08 s, 59,94 fps). _render/src/EmpanadasMajo.tsx le suma una transicion por corte (sin mover la linea de tiempo), resplandor y el logo animado (_render/src/TradicionAbuela.tsx, vectores del PDF del cliente via herramientas/pdf-a-formas.py). audio/mezcla.py arma cache/mezcla.wav: musica original + efectos sintetizados. Cuadros de los cortes: scene detect + hoja de contacto (8,725, 8,875 y 14,665 eran la misma toma; 1793-1796 es un negro del montaje original y se deja).",
+  "video": "material/Empanadas Majo - 2.mp4",
+  "fps": 59.94,
+  "fuente_cuadros": 2762,
+  "audio": "cache/mezcla.wav",
+  "formatos": [
+    "9x16"
+  ],
+  "cortes": [
+    {
+      "cuadro": 82,
+      "tipo": "zoom",
+      "nota": "fogon -> olla hirviendo"
+    },
+    {
+      "cuadro": 205,
+      "tipo": "vertical",
+      "nota": "olla -> harina cae",
+      "dir": -1
+    },
+    {
+      "cuadro": 279,
+      "tipo": "destello",
+      "nota": "harina -> silueta en la ventana"
+    },
+    {
+      "cuadro": 400,
+      "tipo": "barrido",
+      "nota": "silueta -> frasco",
+      "dir": 1
+    },
+    {
+      "cuadro": 509,
+      "tipo": "zoom",
+      "nota": "frasco -> manos"
+    },
+    {
+      "cuadro": 605,
+      "tipo": "barrido",
+      "nota": "-> amasado",
+      "dir": -1
+    },
+    {
+      "cuadro": 749,
+      "tipo": "giro",
+      "nota": "-> manos en la masa",
+      "dir": 1
+    },
+    {
+      "cuadro": 847,
+      "tipo": "barrido",
+      "nota": "-> bowl del relleno",
+      "dir": 1
+    },
+    {
+      "cuadro": 979,
+      "tipo": "vertical",
+      "nota": "-> mesa con harina",
+      "dir": 1
+    },
+    {
+      "cuadro": 1090,
+      "tipo": "zoom",
+      "nota": "-> cuchara del relleno"
+    },
+    {
+      "cuadro": 1138,
+      "tipo": "barrido",
+      "nota": "-> disco de masa",
+      "dir": -1
+    },
+    {
+      "cuadro": 1297,
+      "tipo": "giro",
+      "nota": "-> doblado",
+      "dir": -1
+    },
+    {
+      "cuadro": 1416,
+      "tipo": "zoom",
+      "nota": "-> se cierra con la taza"
+    },
+    {
+      "cuadro": 1482,
+      "tipo": "barrido",
+      "nota": "-> empanada cerrada",
+      "dir": 1
+    },
+    {
+      "cuadro": 1530,
+      "tipo": "vertical",
+      "nota": "-> relleno",
+      "dir": -1
+    },
+    {
+      "cuadro": 1570,
+      "tipo": "zoom",
+      "nota": "-> aceite"
+    },
+    {
+      "cuadro": 1624,
+      "tipo": "barrido",
+      "nota": "-> empanadas en la paila",
+      "dir": -1
+    },
+    {
+      "cuadro": 1702,
+      "tipo": "zoom",
+      "nota": "-> fritas"
+    },
+    {
+      "cuadro": 1797,
+      "tipo": "destello",
+      "nota": "negro -> cafe que cae"
+    },
+    {
+      "cuadro": 1860,
+      "tipo": "barrido",
+      "nota": "-> plato con delantal",
+      "dir": 1
+    },
+    {
+      "cuadro": 1984,
+      "tipo": "giro",
+      "nota": "-> la mano toma una",
+      "dir": 1
+    },
+    {
+      "cuadro": 2101,
+      "tipo": "vertical",
+      "nota": "-> plato con limon",
+      "dir": 1
+    },
+    {
+      "cuadro": 2237,
+      "tipo": "desenfoque",
+      "nota": "-> plato servido"
+    },
+    {
+      "cuadro": 2352,
+      "tipo": "barrido",
+      "nota": "-> la mesa",
+      "dir": -1
+    },
+    {
+      "cuadro": 2442,
+      "tipo": "destello",
+      "nota": "-> ella con el cafe"
+    },
+    {
+      "cuadro": 2568,
+      "tipo": "zoom",
+      "nota": "-> de frente"
+    },
+    {
+      "cuadro": 2703,
+      "tipo": "barrido",
+      "nota": "-> el mordisco",
+      "dir": 1
+    }
+  ],
+  "resplandores": [
+    {
+      "desde_s": 0,
+      "hasta_s": 3.4,
+      "intensidad": 0.26,
+      "lado": "izq"
+    },
+    {
+      "desde_s": 10.1,
+      "hasta_s": 14.1,
+      "intensidad": 0.2,
+      "lado": "der"
+    },
+    {
+      "desde_s": 26.2,
+      "hasta_s": 29.9,
+      "intensidad": 0.3,
+      "lado": "izq"
+    },
+    {
+      "desde_s": 29.98,
+      "hasta_s": 33.1,
+      "intensidad": 0.28,
+      "lado": "der"
+    },
+    {
+      "desde_s": 37.3,
+      "hasta_s": 46.0,
+      "intensidad": 0.24,
+      "lado": "izq"
+    }
+  ],
+  "bloom": 0.14,
+  "cierre": {
+    "blanco_s": 0.4
+  }
+}
