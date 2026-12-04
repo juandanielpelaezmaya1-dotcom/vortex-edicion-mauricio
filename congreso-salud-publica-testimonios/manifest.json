@@ -1,0 +1,22 @@
+{
+  "slug": "congreso-salud-publica-testimonios",
+  "fps": 29.97,
+  "formatos": ["9x16"],
+  "clips": [
+    { "archivo": "material/Video testimonios.mp4", "in_s": 0.0, "out_s": 11.80 },
+    { "archivo": "material/Video testimonios.mp4", "in_s": 34.55, "out_s": 45.31,
+      "zoom": { "tipo": "fijo", "hacia": { "x": 50, "y": 28 }, "intensidad": 1.12 },
+      "transicion": { "tipo": "desenfoque", "duracion_s": 0.13 } },
+    { "archivo": "material/Video testimonios.mp4", "in_s": 50.60, "out_s": 56.25,
+      "transicion": { "tipo": "desenfoque", "duracion_s": 0.13 } },
+    { "archivo": "material/Video testimonios.mp4", "in_s": 63.30, "out_s": 75.70 },
+    { "archivo": "material/Video testimonios.mp4", "in_s": 86.12, "out_s": 98.50 },
+    { "archivo": "material/Video testimonios.mp4", "in_s": 103.55, "out_s": 116.25,
+      "zoom": { "tipo": "fijo", "hacia": { "x": 50, "y": 30 }, "intensidad": 1.12 },
+      "transicion": { "tipo": "desenfoque", "duracion_s": 0.13 } },
+    { "archivo": "material/Video testimonios.mp4", "in_s": 162.72, "out_s": 176.55 },
+    { "archivo": "material/Video testimonios.mp4", "in_s": 193.16, "out_s": 214.00,
+      "zoom": { "tipo": "fijo", "hacia": { "x": 50, "y": 30 }, "intensidad": 1.12 },
+      "transicion": { "tipo": "desenfoque", "duracion_s": 0.13 } }
+  ]
+}
