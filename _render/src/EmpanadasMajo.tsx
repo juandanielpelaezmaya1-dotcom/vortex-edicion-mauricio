@@ -11,7 +11,7 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
-import { TradicionAbuela, T_LOGO } from "./TradicionAbuela";
+import { TradicionAbuela, T_LOGO, VersionLogo } from "./TradicionAbuela";
 
 /**
  * Empanadas Majo (Tradicion de mi Abuela): la pieza llega ya montada (un MP4 con la musica).
@@ -38,6 +38,8 @@ export type EmpanadasMajoProps = {
   resplandores: Resplandor[];
   bloom: number;
   cierre: { blanco_s: number };
+  /** Version del logo del cierre: "circulo" (circulo negro, la que pidio JD) o "blanco". */
+  logo?: VersionLogo;
 };
 
 export const framesEmpanadasMajo = (p: EmpanadasMajoProps) =>
@@ -211,7 +213,7 @@ export const EmpanadasMajo: React.FC<EmpanadasMajoProps> = (p) => {
         </>
       ) : null}
       <Sequence from={fin}>
-        <TradicionAbuela />
+        <TradicionAbuela version={p.logo ?? "blanco"} />
       </Sequence>
       {p.audio ? <Audio src={staticFile(p.audio)} /> : null}
     </AbsoluteFill>

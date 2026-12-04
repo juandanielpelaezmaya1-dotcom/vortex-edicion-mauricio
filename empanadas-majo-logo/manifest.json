@@ -1,7 +1,7 @@
 {
   "slug": "empanadas-majo-logo",
   "composicion": "EmpanadasMajo9x16",
-  "nota": "Borrador 1 (2026-12-03). La pieza llega montada (material/Empanadas Majo - 2.mp4, 46,08 s, 59,94 fps). _render/src/EmpanadasMajo.tsx le suma una transicion por corte (sin mover la linea de tiempo), resplandor y el logo animado (_render/src/TradicionAbuela.tsx, vectores del PDF del cliente via herramientas/pdf-a-formas.py). audio/mezcla.py arma cache/mezcla.wav: musica original + efectos sintetizados. Cuadros de los cortes: scene detect + hoja de contacto (8,725, 8,875 y 14,665 eran la misma toma; 1793-1796 es un negro del montaje original y se deja).",
+  "nota": "Final 2 (2026-12-04): logo del circulo negro (pagina 3 del PDF), a pedido de JD. Final 1 (2026-12-03) con el logo sin circulo y sin efectos de sonido. La pieza llega montada (material/Empanadas Majo - 2.mp4, 46,08 s, 59,94 fps). _render/src/EmpanadasMajo.tsx le suma una transicion por corte (sin mover la linea de tiempo), resplandor y el logo animado (_render/src/TradicionAbuela.tsx, vectores del PDF del cliente via herramientas/pdf-a-formas.py). audio/mezcla.py arma cache/mezcla.wav: musica original + efectos sintetizados. Cuadros de los cortes: scene detect + hoja de contacto (8,725, 8,875 y 14,665 eran la misma toma; 1793-1796 es un negro del montaje original y se deja).",
   "video": "material/Empanadas Majo - 2.mp4",
   "fps": 59.94,
   "fuente_cuadros": 2762,
@@ -197,5 +197,6 @@
   "bloom": 0.14,
   "cierre": {
     "blanco_s": 0.4
-  }
+  },
+  "logo": "circulo"
 }

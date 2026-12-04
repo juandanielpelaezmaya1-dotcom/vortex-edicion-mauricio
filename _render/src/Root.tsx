@@ -103,6 +103,7 @@ export const RemotionRoot: React.FC = () => (
       calculateMetadata={calcularEM} durationInFrames={60} fps={59.94} width={1080} height={1920} />
     {/* El logo animado de Tradicion de mi Abuela solo, sobre blanco. */}
     <Composition id="TradicionAbuelaLogo9x16" component={TradicionAbuela} durationInFrames={framesTradicion(59.94)} fps={59.94} width={1080} height={1920} />
+    <Composition id="TradicionAbuelaCirculo9x16" component={TradicionAbuela} defaultProps={{ version: "circulo" as const }} durationInFrames={framesTradicion(59.94)} fps={59.94} width={1080} height={1920} />
     <Composition id="DejasteHuellaLogo16x9" component={DejasteHuellaLogo} durationInFrames={FRAMES_DH(59.94)} fps={59.94} width={1920} height={1080} />
   </>
 );
