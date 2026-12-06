@@ -1,0 +1,90 @@
+{
+  "slug": "video-06-accion-juridica",
+  "composicion": "AJNavidad",
+  "fps": 29.97,
+  "formatos": ["9x16"],
+  "clips": [
+    { "archivo": "material/video-06.mp4", "in_s": 0, "out_s": 8.792, "volumen": 0,
+      "zoom": { "tipo": "in", "hacia": { "x": 50, "y": 40 }, "intensidad": 1.08 } },
+    { "archivo": "material/video-06.mp4", "in_s": 8.792, "out_s": 15.749, "volumen": 0,
+      "transicion": { "tipo": "desenfoque", "duracion_s": 0.2 },
+      "zoom": { "tipo": "out", "hacia": { "x": 50, "y": 30 }, "intensidad": 1.06 } },
+    { "archivo": "material/video-06.mp4", "in_s": 15.749, "out_s": 19.970, "volumen": 0,
+      "transicion": { "tipo": "escala", "duracion_s": 0.25 },
+      "zoom": { "tipo": "in", "hacia": { "x": 50, "y": 28 }, "intensidad": 1.06 } },
+    { "archivo": "material/video-06.mp4", "in_s": 19.970, "out_s": 22.606, "volumen": 0,
+      "transicion": { "tipo": "desenfoque", "duracion_s": 0.15 },
+      "zoom": { "tipo": "out", "hacia": { "x": 50, "y": 28 }, "intensidad": 1.05 } },
+    { "archivo": "material/video-06.mp4", "in_s": 22.606, "out_s": 31.248, "volumen": 0,
+      "transicion": { "tipo": "escala", "duracion_s": 0.25 },
+      "zoom": { "tipo": "in", "hacia": { "x": 55, "y": 28 }, "intensidad": 1.06 } },
+    { "archivo": "material/video-06.mp4", "in_s": 31.248, "out_s": 39.74, "volumen": 0,
+      "transicion": { "tipo": "desenfoque", "duracion_s": 0.2 },
+      "zoom": { "tipo": "in", "hacia": { "x": 50, "y": 40 }, "intensidad": 1.05 } }
+  ],
+  "pistas": [
+    { "archivo": "material/voz-06-mejorada.mp3", "in_s": 0, "out_s": 39.817, "en_s": 0, "volumen": 1, "limpiar": false }
+  ],
+  "subtitulos": {
+    "activo": true,
+    "estilo": "editorial",
+    "marca": "accion-juridica-navidad",
+    "sombra": true,
+    "pos": { "y": 72 },
+    "frases": [
+      "En este diciembre, / desde **Acción Jurídica**",
+      "queremos enviarte / nuestras mejores energías",
+      { "texto": "para ti, tu familia / y tu tranquilidad.", "hasta_s": 8.74 },
+      "Sabemos que / la _Navidad_",
+      "es un tiempo / para compartir",
+      "y cerrar ciclos",
+      "y queremos / acompañarte",
+      { "texto": "con un respaldo / _humano y cercano._", "hasta_s": 15.7 },
+      "Durante todo el año / hemos trabajado",
+      "para proteger / lo que te importa",
+      "y en estas fechas / seguimos velando",
+      { "texto": "por tu bienestar.", "hasta_s": 22.56 },
+      "Sabemos que / en diciembre",
+      "pueden presentarse / imprevistos",
+      "y situaciones / legales,",
+      "por eso te decimos / que aquí estamos",
+      { "texto": "_activos y listos_ / para orientarte.", "hasta_s": 31.2 },
+      "No estás solo / si surge algún caso,",
+      "cuenta con / **nuestro equipo.**",
+      { "texto": "*Feliz Navidad* / y próspero / cierre de año", "palabras": 7 },
+      { "texto": "te desea / **Acción Jurídica.**", "hasta_s": 39.7 }
+    ]
+  },
+  "cine": {
+    "degradado": 0.8,
+    "nieve": { "cantidad": 70, "opacidad": 0.65 },
+    "transiciones": [
+      { "tipo": "estrellas", "en_s": 8.792, "duracion_s": 1.0 },
+      { "tipo": "nieve", "en_s": 15.749, "duracion_s": 1.0 },
+      { "tipo": "destello", "en_s": 19.970, "duracion_s": 0.9, "x": 78, "y": 23 },
+      { "tipo": "bokeh", "en_s": 22.606, "duracion_s": 1.0 },
+      { "tipo": "guirnalda", "en_s": 31.248, "duracion_s": 1.1 },
+      { "tipo": "polvo", "en_s": 39.74, "duracion_s": 1.3, "x": 50, "y": 42 }
+    ],
+    "insignias": [
+      { "icono": "regalo", "desde_s": 2.95, "hasta_s": 5.6, "x": 76, "y": 17 },
+      { "icono": "corona", "desde_s": 10.9, "hasta_s": 13.6, "x": 76, "y": 17 },
+      { "icono": "escudo", "desde_s": 17.5, "hasta_s": 19.85, "x": 76, "y": 17 },
+      { "icono": "balanza", "desde_s": 24.6, "hasta_s": 27.2, "x": 15, "y": 17 },
+      { "icono": "campana", "desde_s": 28.1, "hasta_s": 31.1, "x": 83, "y": 17 }
+    ],
+    "brillos": [
+      { "desde_s": 35.35, "hasta_s": 37.5, "x": 50, "y": 72, "ancho": 66, "alto": 14 }
+    ],
+    "cierre": { "archivo": "material/cortina-final.mp4", "in_s": 0.3, "out_s": 9.3, "volumen": 0.8 },
+    "musica": { "archivo": "material/musica-navidad.mp3", "volumen": 0.14, "volumen_final": 0.32, "sube_en_s": 39.6 },
+    "efectos": [
+      { "archivo": "material/sfx/campanitas.wav", "en_s": 8.55, "volumen": 0.22 },
+      { "archivo": "material/sfx/lucadialessandro-swoosh-transition-143505.mp3", "en_s": 13.85, "volumen": 0.3 },
+      { "archivo": "material/sfx/universfield-swoosh-026-454861.mp3", "en_s": 19.72, "volumen": 0.25 },
+      { "archivo": "material/sfx/aviana_phoenix-soft-transition-338894.mp3", "en_s": 22.1, "volumen": 0.3 },
+      { "archivo": "material/sfx/trading_nation-transition-base-121422.mp3", "en_s": 30.55, "volumen": 0.25 },
+      { "archivo": "material/sfx/polvo-magico.wav", "en_s": 39.15, "volumen": 0.28 }
+    ]
+  }
+}

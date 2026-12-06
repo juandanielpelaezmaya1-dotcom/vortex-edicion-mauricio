@@ -46,6 +46,8 @@ type Marca = {
   escalon?: number;
   /** Sombra propia de la marca (con `subtitulos.sombra`). Team Leon va sobre chaquetas de colores. */
   sombra?: string;
+  /** Peso de las piezas `**...**` (la marca). Sin el, el de la segunda familia. */
+  pesoOro?: number;
 };
 const MARCAS: Record<string, Marca> = {
   "dejaste-huella": {
@@ -85,17 +87,16 @@ const MARCAS: Record<string, Marca> = {
     anchoEm: { sans: 0.6, serif: 0.63 }, espaciado: { sans: "-0.01em", serif: "-0.01em" },
     oro: "texto", acento: "#7FB6E6", inclinar: 0,
   },
-  // Accion Juridica en version sutil (Video 06, navidad dic-2026): se pidio "subtitulos sutiles y
-  // no muy grandes". Misma Montserrat del manual, Medium y a ~72 % del tamano del perfil normal,
-  // cursiva SemiBold para la chica y la grande, y sombra suave en las letras (las tomas son de
-  // dia, con piso claro).
-  "accion-juridica-sutil": {
+  // Accion Juridica, Video 06 de navidad (dic-2026): subtitulos sutiles y no muy grandes (Montserrat
+  // Medium a ~72 % del perfil normal). Las palabras de marca (`**...**`) van en Black (900) y en un
+  // azul vivo derivado del #397EBF del manual (Mauricio: "mas gruesas y el azul mas vivo").
+  "accion-juridica-navidad": {
     sans: '"Montserrat", sans-serif', serif: '"Montserrat", sans-serif',
-    pesoSans: 500, pesoSerif: 600, italica: true, mayusculas: false,
+    pesoSans: 500, pesoSerif: 600, pesoOro: 900, italica: true, mayusculas: false,
     base: 0.042, grande: 1.7, chica: 1.0, cinta: 1.7,
-    anchoEm: { sans: 0.6, serif: 0.6 }, espaciado: { sans: "0.005em", serif: "0em" },
-    oro: "texto", acento: "#A9CCF0", inclinar: 0,
-    sombra: "0 0.03em 0.14em rgba(10,14,35,0.7), 0 0 0.45em rgba(10,14,35,0.35)",
+    anchoEm: { sans: 0.6, serif: 0.64 }, espaciado: { sans: "0.005em", serif: "0em" },
+    oro: "texto", acento: "#2F9BFF", inclinar: 0,
+    sombra: "0 0.03em 0.14em rgba(10,14,35,0.75), 0 0 0.45em rgba(10,14,35,0.4)",
   },
   // Accion Juridica, version sutil (Video 05, dic-2026: "subtitulos sutiles y no muy grandes").
   // La misma Montserrat de la marca, mas chica (4,6 % del ancho contra 5,8 %), Medium de base y
@@ -246,7 +247,7 @@ export const BloqueEditorial: React.FC<{ lineas: Pieza[][]; ms: number; y: numbe
                     marginLeft: j && !pegada ? base * 0.3 * cabe : 0,
                     fontFamily: serif ? m.serif : m.sans,
                     fontStyle: serif && m.italica ? "italic" : "normal",
-                    fontWeight: serif ? m.pesoSerif : m.pesoSans,
+                    fontWeight: p.tipo === "oro" && m.pesoOro ? m.pesoOro : serif ? m.pesoSerif : m.pesoSans,
                     fontSize: tam(p) * cabe,
                     letterSpacing: m.espaciado[serif ? "serif" : "sans"],
                     textTransform: m.mayusculas ? "uppercase" : undefined,
