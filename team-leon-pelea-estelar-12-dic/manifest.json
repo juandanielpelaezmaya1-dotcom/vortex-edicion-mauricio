@@ -68,7 +68,7 @@
     { "in_s": 25.00, "out_s": 26.40, "pulsos": 2, "transicion": "barrido", "desde": "izq", "_que": "paos en el Rampage" },
     { "in_s": 27.80, "out_s": 28.62, "pulsos": 2, "transicion": "barrido", "desde": "der", "_que": "patada" },
     { "in_s": 22.60, "out_s": 23.70, "pulsos": 4, "transicion": "golpe", "_que": "brazos arriba: su rotulo",
-      "rotulo": { "nombre": "Anthony", "apellido": "El Gallo", "equipo": "Pelea estelar" } }
+      "rotulo": { "nombre": "Anthony", "apellido": "El Gallo", "equipo": "Ecuador" } }
   ],
   "gallo": {
     "in_s": 34.89,
