@@ -14,6 +14,7 @@ import { Abogados, AbogadosProps, framesAbogados } from "./Abogados";
 import { AJNavidad, AJNavidadProps, framesAJNavidad } from "./AJNavidad";
 import { VortexIntro, VortexIntroProps, framesVortexIntro } from "./VortexIntro";
 import { TeamLeonFightNight, FightNightProps, framesFightNight } from "./TeamLeonFightNight";
+import { PeleaEstelar, PeleaEstelarProps, framesPeleaEstelar } from "./PeleaEstelar";
 import { TradicionAbuela, framesTradicion } from "./TradicionAbuela";
 import { EmpanadasMajo, EmpanadasMajoProps, framesEmpanadasMajo } from "./EmpanadasMajo";
 
@@ -21,6 +22,12 @@ import { EmpanadasMajo, EmpanadasMajoProps, framesEmpanadasMajo } from "./Empana
 const calcularFN: CalculateMetadataFunction<FightNightProps> = ({ props }) => ({
   fps: props.fps ?? 30,
   durationInFrames: Math.max(1, props.recap ? framesFightNight(props) : 30),
+});
+
+// Pelea estelar Team Leon (team-leon-pelea-estelar-12-dic): todo sale del manifest (--props).
+const calcularPE: CalculateMetadataFunction<PeleaEstelarProps> = ({ props }) => ({
+  fps: props.fps ?? 30,
+  durationInFrames: Math.max(1, props.apertura ? framesPeleaEstelar(props) : 30),
 });
 
 // Empanadas Majo (empanadas-majo-logo): todo sale del manifest (--props).
@@ -112,6 +119,10 @@ export const RemotionRoot: React.FC = () => (
     {/* Promo Team Leon Fight Night. Render directo: --props=../team-leon-fight-night-12-dic/manifest.json */}
     <Composition id="TeamLeonFightNight9x16" component={TeamLeonFightNight} defaultProps={{} as FightNightProps}
       calculateMetadata={calcularFN} durationInFrames={30} fps={30} width={1080} height={1920} />
+    {/* Pelea estelar Team Leon (Galviz vs El Gallo). Render directo:
+        --props=../team-leon-pelea-estelar-12-dic/manifest.json --public-dir=../team-leon-pelea-estelar-12-dic */}
+    <Composition id="PeleaEstelar9x16" component={PeleaEstelar} defaultProps={{} as PeleaEstelarProps}
+      calculateMetadata={calcularPE} durationInFrames={30} fps={30} width={1080} height={1920} />
     {/* Empanadas Majo con transiciones, resplandor y el logo de Tradicion de mi Abuela al final.
         Render directo: --props=../empanadas-majo-logo/manifest.json --public-dir=../empanadas-majo-logo */}
     <Composition id="EmpanadasMajo9x16" component={EmpanadasMajo} defaultProps={{} as EmpanadasMajoProps}

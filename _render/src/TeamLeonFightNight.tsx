@@ -39,10 +39,10 @@ import { SubtitulosEditorial, type Pagina, type Pieza } from "./SubtitulosEditor
  * encima del corte. NO solapan: son animaciones de los 4 cuadros a cada lado del corte.
  */
 
-type Transicion = "barrido" | "giro" | "golpe";
-type Dir = "izq" | "der" | "arriba" | "abajo";
+export type Transicion = "barrido" | "giro" | "golpe";
+export type Dir = "izq" | "der" | "arriba" | "abajo";
 
-type Toma = { in_s: number; out_s: number; transicion?: Transicion; desde?: Dir; velocidad?: number };
+export type Toma = { in_s: number; out_s: number; transicion?: Transicion; desde?: Dir; velocidad?: number };
 
 type RecapClip = {
   in_s: number; out_s: number; voz_hasta_s?: number;
@@ -89,10 +89,10 @@ export type FightNightProps = {
   sin_musica?: boolean;
 };
 
-const NARANJA = "#E8772E";
-const FUEGO = "#ff6a1a";
-const W = 1080;
-const H = 1920;
+export const NARANJA = "#E8772E";
+export const FUEGO = "#ff6a1a";
+export const W = 1080;
+export const H = 1920;
 const VENTANA = 4; // cuadros de transicion a cada lado del corte
 const CRUCE = 9; // cuadros del fundido entre peleadores del cara a cara
 
@@ -168,11 +168,11 @@ export const framesFightNight = (p: FightNightProps) => planFightNight(p).total;
 // Utilidades
 // ---------------------------------------------------------------------------------------
 
-const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
-const SALE = Easing.bezier(0.55, 0, 0.9, 0.4);
-const ENTRA = Easing.bezier(0.1, 0.6, 0.3, 1);
+export const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+export const SALE = Easing.bezier(0.55, 0, 0.9, 0.4);
+export const ENTRA = Easing.bezier(0.1, 0.6, 0.3, 1);
 
-const useFuentes = () => {
+export const useFuentes = () => {
   const [espera] = useState(() => delayRender("Fuentes Fight Night"));
   useEffect(() => {
     const f = [
@@ -189,7 +189,7 @@ const useFuentes = () => {
 };
 
 /** Desenfoque direccional: CSS no lo tiene; un filtro SVG con stdDeviation "x y" si. */
-const Desenfoque: React.FC<{ id: string; x: number; y: number }> = ({ id, x, y }) => (
+export const Desenfoque: React.FC<{ id: string; x: number; y: number }> = ({ id, x, y }) => (
   <svg width={0} height={0} style={{ position: "absolute" }}>
     <filter id={id} x="-30%" y="-30%" width="160%" height="160%">
       <feGaussianBlur stdDeviation={`${x.toFixed(1)} ${y.toFixed(1)}`} edgeMode="duplicate" />
@@ -198,7 +198,7 @@ const Desenfoque: React.FC<{ id: string; x: number; y: number }> = ({ id, x, y }
 );
 
 /** Sacudida de camara que decae: el golpe. */
-const sacudida = (f: number, semilla: string, amp: number, dura = 10) => {
+export const sacudida = (f: number, semilla: string, amp: number, dura = 10) => {
   if (f < 0 || f > dura) return { x: 0, y: 0, r: 0 };
   const k = amp * Math.pow(1 - f / dura, 2);
   return {
@@ -245,7 +245,7 @@ const estiloTransicion = (tipo: Transicion, dir: Dir, k: number, sale: boolean, 
 };
 
 /** Envuelve un plano con su entrada y su salida. */
-const Plano: React.FC<{
+export const Plano: React.FC<{
   dur: number; id: string;
   entra?: { tipo: Transicion; dir: Dir };
   sale?: { tipo: Transicion; dir: Dir };
@@ -273,7 +273,7 @@ const Plano: React.FC<{
 };
 
 /** Lo que pasa por encima del corte: estelas de luz, arcos o destello. 10 cuadros. */
-const Rafaga: React.FC<{ tipo: Transicion; dir: Dir; semilla: string }> = ({ tipo, dir, semilla }) => {
+export const Rafaga: React.FC<{ tipo: Transicion; dir: Dir; semilla: string }> = ({ tipo, dir, semilla }) => {
   const f = useCurrentFrame(); // 0..9, el corte en 5
   const k = interpolate(f, [0, 5, 9], [0, 1, 0], clamp);
   const avance = interpolate(f, [0, 9], [-0.6, 1.6]);
@@ -348,7 +348,7 @@ const Rafaga: React.FC<{ tipo: Transicion; dir: Dir; semilla: string }> = ({ tip
 // Fondo por capas del poster (C2): textura del poster, fuego, humo, chispas, leon, grano
 // ---------------------------------------------------------------------------------------
 
-const Chispas: React.FC<{ n?: number; semilla: string }> = ({ n = 46, semilla }) => {
+export const Chispas: React.FC<{ n?: number; semilla: string }> = ({ n = 46, semilla }) => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill style={{ mixBlendMode: "screen" }}>
@@ -373,7 +373,7 @@ const Chispas: React.FC<{ n?: number; semilla: string }> = ({ n = 46, semilla })
   );
 };
 
-const FondoPoster: React.FC<{ g: FightNightProps["graficos"]; semilla?: string }> = ({ g, semilla = "fp" }) => {
+export const FondoPoster: React.FC<{ g: FightNightProps["graficos"]; semilla?: string }> = ({ g, semilla = "fp" }) => {
   const f = useCurrentFrame();
   const parpadeo = 0.82 + 0.18 * Math.sin(f / 5.3) * Math.sin(f / 2.7 + 1);
   const humo = [0, 1, 2, 3, 4];
@@ -410,7 +410,7 @@ const FondoPoster: React.FC<{ g: FightNightProps["graficos"]; semilla?: string }
 };
 
 /** Grano de pelicula: ruido que cambia cada cuadro. */
-const Grano: React.FC = () => {
+export const Grano: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill style={{ opacity: 0.11, mixBlendMode: "overlay", pointerEvents: "none" }}>
@@ -426,19 +426,19 @@ const Grano: React.FC = () => {
 };
 
 /** Look de las tomas: contraste de pelea, un poco desaturado, luz naranja abajo, vineta. */
-const Look: React.FC = () => (
+export const Look: React.FC = () => (
   <>
     <AbsoluteFill style={{ background: `linear-gradient(180deg, transparent 55%, ${NARANJA}38 100%)`, mixBlendMode: "soft-light" }} />
     <AbsoluteFill style={{ background: "radial-gradient(ellipse 80% 65% at 50% 40%, transparent 50%, rgba(0,0,0,0.62) 100%)" }} />
   </>
 );
-const GRADO = "contrast(1.14) saturate(0.88) brightness(0.97)";
+export const GRADO = "contrast(1.14) saturate(0.88) brightness(0.97)";
 
 // ---------------------------------------------------------------------------------------
 // Rotulos
 // ---------------------------------------------------------------------------------------
 
-const Antetitulo: React.FC<{ texto: string; p: number; tam?: number }> = ({ texto, p, tam = 30 }) => (
+export const Antetitulo: React.FC<{ texto: string; p: number; tam?: number }> = ({ texto, p, tam = 30 }) => (
   <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 22, opacity: p }}>
     <div style={{ height: 3, width: 90 * p, background: NARANJA }} />
     <div style={{
@@ -450,7 +450,7 @@ const Antetitulo: React.FC<{ texto: string; p: number; tam?: number }> = ({ text
 );
 
 /** Nombre a la manera de la cartelera: el nombre chico y espaciado, el apellido grande. */
-const Nombre: React.FC<{ nombre: string; apellido: string; ante: string; f: number; dur: number; y: number; tam?: number }> = ({
+export const Nombre: React.FC<{ nombre: string; apellido: string; ante: string; f: number; dur: number; y: number; tam?: number }> = ({
   nombre, apellido, ante, f, dur, y, tam = 150,
 }) => {
   const entra = interpolate(f, [2, 9], [0, 1], { ...clamp, easing: ENTRA });
@@ -487,7 +487,7 @@ const Nombre: React.FC<{ nombre: string; apellido: string; ante: string; f: numb
 // ---------------------------------------------------------------------------------------
 
 /** Toma de apoyo (pelea estelar): sin rotulo, con zoom alternado. */
-const TomaApoyo: React.FC<{ src: string; x: Toma; dur: number; i: number }> = ({ src, x, dur, i }) => {
+export const TomaApoyo: React.FC<{ src: string; x: Toma; dur: number; i: number }> = ({ src, x, dur, i }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const modo = i % 3;
@@ -648,7 +648,7 @@ const NombreCara: React.FC<{ pe: Peleador; dur: number }> = ({ pe, dur }) => {
 };
 
 /** Camara sobre un poster: centro (px del poster) y zoom (1 = el poster a lo ancho). */
-const Camara: React.FC<{ src: string; ancho: number; cx: number; cy: number; zoom: number; blurX?: number; blurY?: number; id: string; extra?: string }> = ({
+export const Camara: React.FC<{ src: string; ancho: number; cx: number; cy: number; zoom: number; blurX?: number; blurY?: number; id: string; extra?: string }> = ({
   src, ancho, cx, cy, zoom, blurX = 0, blurY = 0, id, extra = "",
 }) => {
   const s = (W / ancho) * zoom;
@@ -667,7 +667,7 @@ const Camara: React.FC<{ src: string; ancho: number; cx: number; cy: number; zoo
   );
 };
 
-const EstelarTitulo: React.FC<{ g: FightNightProps["graficos"] }> = ({ g }) => {
+export const EstelarTitulo: React.FC<{ g: FightNightProps["graficos"] }> = ({ g }) => {
   const f = useCurrentFrame();
   const a = interpolate(f, [0, 6], [0, 1], { ...clamp, easing: ENTRA });
   const sac = sacudida(f - 6, "estelar", 24, 12);
