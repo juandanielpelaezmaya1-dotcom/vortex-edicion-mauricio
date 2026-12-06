@@ -25,7 +25,6 @@ import {
   Nombre,
   Plano,
   Rafaga,
-  TomaApoyo,
   W,
   clamp,
   sacudida,
@@ -60,7 +59,7 @@ type Habla = {
   /** Ganancia de su voz (1 = como sale de limpiar-voz). */
   voz_volumen?: number;
 };
-type Recorte = { recorte: string; desde_s: number; nombre: string };
+type Peleador = { in_s: number; nombre: string };
 
 export type PeleaEstelarProps = {
   fps?: number;
@@ -76,7 +75,7 @@ export type PeleaEstelarProps = {
   galviz: Habla;
   gallo_apoyo: TomaPulso[];
   gallo: Habla;
-  cara_a_cara: { duracion_s: number; velocidad: number; galviz: Recorte; gallo: Recorte; modalidad: string; lugar: string };
+  cara_a_cara: { duracion_s: number; velocidad: number; galviz: Peleador; gallo: Peleador; modalidad: string; lugar: string };
   /** Sin musica: la mezcla para poner la cancion desde la biblioteca de Instagram (S3). */
   sin_musica?: boolean;
 };
@@ -148,10 +147,21 @@ const RotuloLocal: React.FC<{ nombre: string; apellido: string; ante: string; du
   return <Nombre nombre={nombre} apellido={apellido} ante={ante} f={f} dur={dur} y={68} tam={150} />;
 };
 
+/** Toma de apoyo tal cual se grabo: sin zoom, sin color, sin grano (pedido de Mauricio). */
+const TomaLimpia: React.FC<{ src: string; x: Toma }> = ({ src, x }) => {
+  const { fps } = useVideoConfig();
+  return (
+    <AbsoluteFill style={{ backgroundColor: "#000" }}>
+      <OffthreadVideo src={staticFile(src)} trimBefore={Math.round(x.in_s * fps)} playbackRate={x.velocidad ?? 1} muted
+        style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+    </AbsoluteFill>
+  );
+};
+
 /** Toma de apoyo con su rotulo encima (la presentacion del Gallo). */
-const ApoyoConRotulo: React.FC<{ src: string; x: Toma & TomaPulso; dur: number; i: number }> = ({ src, x, dur, i }) => (
+const ApoyoConRotulo: React.FC<{ src: string; x: Toma & TomaPulso; dur: number }> = ({ src, x, dur }) => (
   <AbsoluteFill>
-    <TomaApoyo src={src} x={x} dur={dur} i={i} />
+    <TomaLimpia src={src} x={x} />
     {x.rotulo ? (
       <>
         <AbsoluteFill style={{ background: "linear-gradient(180deg, transparent 50%, rgba(0,0,0,0.55) 78%, rgba(0,0,0,0.2) 100%)" }} />
@@ -183,21 +193,52 @@ const TituloEstelar: React.FC<{ g: PeleaEstelarProps["graficos"] }> = ({ g }) =>
 // Cara a cara
 // ---------------------------------------------------------------------------------------
 
-// Donde cae cada uno (px del cuadro final), medido en los recortes: los dos a la misma
-// escala y con los ojos a la misma altura (y 650). Galviz va en espejo: el borde de sus
-// guantes (que en la toma se salen del cuadro) queda en x 660 y la nariz del Gallo, perfilado,
-// justo delante (x 675).
-const K = 0.72;
-const GALVIZ = { x0: 660, y0: 373 }; // espejo: x final = x0 - K*1080*u
-const GALLO = { x0: 348, y0: 249 }; // x final = x0 + K*1080*u
+// Como en el cara a cara del video de la cartelera: cada toma en un panel inclinado con borde
+// naranja sobre el fondo oscuro del poster. Aqui son dos paneles enfrentados: Galviz en espejo
+// a la izquierda (mira a la derecha) y el Gallo a la derecha (mira a la izquierda).
+// `pts` en % del cuadro; `cara` es el punto de la toma (px del material) que cae en `en` (px
+// del cuadro final), a escala `s`.
+const PANELES = {
+  galviz: { pts: [[3, 22.5], [49, 21], [47.5, 62], [4, 63.5]], cara: [616, 384], en: [300, 610], s: 0.78, espejo: true, lado: -1 },
+  gallo: { pts: [[51, 21], [97, 22.5], [96, 63.5], [52.5, 62]], cara: [670, 557], en: [820, 610], s: 0.78, espejo: false, lado: 1 },
+};
+
+const PanelPeleador: React.FC<{ src: string; in_s: number; velocidad: number; panel: typeof PANELES.galviz; entra: number; id: string }> = ({
+  src, in_s, velocidad, panel, entra, id,
+}) => {
+  const { fps } = useVideoConfig();
+  const poly = panel.pts.map(([x, y]) => `${x}% ${y}%`).join(", ");
+  const puntos = panel.pts.map(([x, y]) => `${(x / 100) * W},${(y / 100) * H}`).join(" ");
+  const { s } = panel;
+  const x0 = panel.espejo ? panel.en[0] + s * panel.cara[0] : panel.en[0] - s * panel.cara[0];
+  const y0 = panel.en[1] - s * panel.cara[1];
+  const dx = panel.lado * entra * 560;
+  return (
+    <AbsoluteFill style={{ transform: `translateX(${dx}px)`, filter: entra > 0.01 ? `url(#${id})` : undefined }}>
+      <Desenfoque id={id} x={entra * 60} y={entra * 3} />
+      <div style={{ position: "absolute", inset: 0, clipPath: `polygon(${poly})` }}>
+        <div style={{
+          position: "absolute", left: 0, top: 0, width: W, height: H, transformOrigin: "0 0",
+          transform: `translate(${x0}px, ${y0}px) scale(${panel.espejo ? -s : s}, ${s})`,
+        }}>
+          <OffthreadVideo src={staticFile(src)} trimBefore={Math.round(in_s * fps)} playbackRate={velocidad} muted
+            style={{ width: "100%", height: "100%", filter: GRADO }} />
+        </div>
+        <AbsoluteFill style={{ background: "linear-gradient(180deg, transparent 60%, rgba(10,6,5,0.55) 100%)" }} />
+      </div>
+      <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
+        <polygon points={puntos} fill="none" stroke={NARANJA} strokeWidth={7} style={{ filter: `drop-shadow(0 0 18px ${FUEGO})` }} />
+      </svg>
+    </AbsoluteFill>
+  );
+};
 
 const CaraACara: React.FC<{ p: PeleaEstelarProps; dur: number }> = ({ p, dur }) => {
   const f = useCurrentFrame();
-  const { fps } = useVideoConfig();
   const c = p.cara_a_cara;
-  // Entran desde los lados con desenfoque de movimiento y se clavan frente a frente.
+  // Los paneles entran desde los lados con desenfoque de movimiento y se clavan frente a frente.
   const entra = interpolate(f, [0, 9], [1, 0], { ...clamp, easing: ENTRA });
-  const empuje = interpolate(f, [0, dur], [1, 1.07]);
+  const empuje = interpolate(f, [0, dur], [1, 1.05]);
   const sac = sacudida(f - 9, "cara-clava", 22, 10);
   const sacVs = sacudida(f - 42, "cara-vs", 14, 8);
   // Nombres (arriba, sobre el fuego) y despues fecha y lugar (abajo).
@@ -206,44 +247,21 @@ const CaraACara: React.FC<{ p: PeleaEstelarProps; dur: number }> = ({ p, dur }) 
   const fecha = interpolate(f, [100, 108], [0, 1], { ...clamp, easing: ENTRA });
   const lugar = interpolate(f, [112, 124], [0, 1], clamp);
   const brillo = interpolate(f, [100, 130], [-40, 140], clamp);
-  const mascaraPie = "linear-gradient(180deg, #000 0%, #000 68%, transparent 90%)";
-  const capa = (r: Recorte, espejo: boolean) => {
-    const pos = espejo ? GALVIZ : GALLO;
-    const dx = (espejo ? -1 : 1) * entra * 520;
-    return (
-      <div style={{
-        position: "absolute", left: 0, top: 0, width: W, height: H, transformOrigin: "0 0",
-        transform: `translate(${pos.x0 + dx}px, ${pos.y0}px) scale(${espejo ? -K : K}, ${K})`,
-        filter: `url(#cara-mov) drop-shadow(0 0 34px ${NARANJA}55)`,
-        WebkitMaskImage: mascaraPie, maskImage: mascaraPie,
-      }}>
-        {/* Galviz: el borde de los guantes se corta en la toma; se funde en vez de verse la linea */}
-        <div style={espejo ? {
-          position: "absolute", inset: 0,
-          WebkitMaskImage: "linear-gradient(90deg, transparent 0%, #000 5%)", maskImage: "linear-gradient(90deg, transparent 0%, #000 5%)",
-        } : { position: "absolute", inset: 0 }}>
-          <OffthreadVideo src={staticFile(r.recorte)} trimBefore={Math.round(r.desde_s * fps)} playbackRate={c.velocidad}
-            muted transparent style={{ width: "100%", height: "100%", filter: GRADO }} />
-        </div>
-      </div>
-    );
-  };
   return (
     <AbsoluteFill style={{ transform: `translate(${sac.x + sacVs.x}px, ${sac.y + sacVs.y}px)` }}>
       <FondoPoster g={{ ...p.graficos, cartel_principal: "", cartelera: "" }} semilla="cara" />
-      <Desenfoque id="cara-mov" x={entra * 70} y={entra * 4} />
-      <AbsoluteFill style={{ transform: `scale(${empuje})`, transformOrigin: "50% 36%" }}>
-        {capa(c.galviz, true)}
-        {capa(c.gallo, false)}
+      <AbsoluteFill style={{ transform: `scale(${empuje})`, transformOrigin: "50% 42%" }}>
+        <PanelPeleador src={p.video} in_s={c.galviz.in_s} velocidad={c.velocidad} panel={PANELES.galviz} entra={entra} id="panel-galviz" />
+        <PanelPeleador src={p.video} in_s={c.gallo.in_s} velocidad={c.velocidad} panel={PANELES.gallo} entra={entra} id="panel-gallo" />
       </AbsoluteFill>
-      {/* Pie oscuro con fuego: ahi descansan los cuerpos y va la fecha */}
-      <AbsoluteFill style={{ background: "linear-gradient(180deg, transparent 58%, rgba(10,6,5,0.85) 80%, rgba(10,6,5,0.95) 100%)" }} />
+      {/* Pie oscuro con fuego: ahi va la fecha */}
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, transparent 66%, rgba(10,6,5,0.7) 84%, rgba(10,6,5,0.9) 100%)" }} />
       <AbsoluteFill style={{ background: `radial-gradient(ellipse 80% 22% at 50% 100%, ${FUEGO}88 0%, transparent 70%)`, mixBlendMode: "screen" }} />
       <Chispas semilla="cara2" n={26} />
 
       {/* GALVIZ VS EL GALLO, como en el poster, sobre las cabezas */}
       <div style={{
-        position: "absolute", left: 0, right: 0, top: "17%", transform: "translateY(-50%)",
+        position: "absolute", left: 0, right: 0, top: "13.5%", transform: "translateY(-50%)",
         display: "flex", flexDirection: "column", alignItems: "center", opacity: nombres,
       }}>
         <Antetitulo texto="Pelea estelar" p={nombres} tam={30} />
@@ -266,10 +284,10 @@ const CaraACara: React.FC<{ p: PeleaEstelarProps; dur: number }> = ({ p, dur }) 
 
       {/* Fecha y lugar, abajo y centrados (zona segura, T2) */}
       <div style={{
-        position: "absolute", left: 0, right: 0, top: "68%", transform: `translateY(calc(-50% + ${(1 - fecha) * 50}px))`,
+        position: "absolute", left: 0, right: 0, top: "71.5%", transform: `translateY(calc(-50% + ${(1 - fecha) * 50}px))`,
         display: "flex", flexDirection: "column", alignItems: "center", opacity: fecha,
       }}>
-        <div style={{ position: "relative", width: 500 }}>
+        <div style={{ position: "relative", width: 440 }}>
           <Img src={staticFile(p.graficos.fecha)} style={{ width: "100%", filter: "drop-shadow(0 10px 24px rgba(0,0,0,0.85))" }} />
           <div style={{
             position: "absolute", inset: 0, mixBlendMode: "overlay",
@@ -329,11 +347,9 @@ export const PeleaEstelar: React.FC<PeleaEstelarProps> = (p) => {
 
   // Cortes con transicion: [cuadro del corte, tipo, direccion]
   const cortes: [number, Transicion, Dir][] = [];
-  plan.apertura.slice(1).forEach((r) => cortes.push([r.desde, r.x.transicion ?? "barrido", r.x.desde ?? "der"]));
+  // Las tomas de apoyo van en corte seco: no entran en `cortes` (sin transicion, rafaga ni efecto).
   cortes.push([plan.titulo.desde, "golpe", "der"]);
   cortes.push([plan.galviz.desde, p.galviz.transicion ?? "golpe", p.galviz.desde ?? "der"]);
-  plan.galloApoyo.forEach((r) => cortes.push([r.desde, r.x.transicion ?? "barrido", r.x.desde ?? "der"]));
-  cortes.push([plan.gallo.desde, p.gallo.transicion ?? "barrido", p.gallo.desde ?? "der"]);
   cortes.push([plan.cara.desde, "golpe", "der"]);
   const tipoEn = (cuadro: number) => {
     const c = cortes.find((x) => x[0] === cuadro);
@@ -357,7 +373,6 @@ export const PeleaEstelar: React.FC<PeleaEstelarProps> = (p) => {
     return v * fin;
   };
 
-  const siguiente = (lista: { desde: number }[], i: number, luego: number) => (i + 1 < lista.length ? lista[i + 1].desde : luego);
   const paginas = [
     ...paginasHabla(p.galviz, plan.galviz.desde, plan.galviz.dur, fps),
     ...paginasHabla(p.gallo, plan.gallo.desde, plan.gallo.dur, fps),
@@ -368,9 +383,7 @@ export const PeleaEstelar: React.FC<PeleaEstelarProps> = (p) => {
       {/* ---- imagen ---- */}
       {plan.apertura.map((r, i) => (
         <Sequence key={`a${i}`} from={r.desde} durationInFrames={r.dur}>
-          <Plano dur={r.dur} id={`apertura${i}`} entra={i > 0 ? tipoEn(r.desde) : undefined} sale={tipoEn(siguiente(plan.apertura, i, plan.titulo.desde))}>
-            <TomaApoyo src={p.video} x={r.x} dur={r.dur} i={i} />
-          </Plano>
+          <TomaLimpia src={p.video} x={r.x} />
         </Sequence>
       ))}
       <Sequence from={plan.titulo.desde} durationInFrames={plan.titulo.dur}>
@@ -379,19 +392,17 @@ export const PeleaEstelar: React.FC<PeleaEstelarProps> = (p) => {
         </Plano>
       </Sequence>
       <Sequence from={plan.galviz.desde} durationInFrames={plan.galviz.dur}>
-        <Plano dur={plan.galviz.dur} id="galviz" entra={tipoEn(plan.galviz.desde)} sale={tipoEn(plan.galloApoyo[0].desde)}>
+        <Plano dur={plan.galviz.dur} id="galviz" entra={tipoEn(plan.galviz.desde)}>
           <PlanoHabla src={p.video} h={p.galviz} dur={plan.galviz.dur} empuja />
         </Plano>
       </Sequence>
       {plan.galloApoyo.map((r, i) => (
         <Sequence key={`g${i}`} from={r.desde} durationInFrames={r.dur}>
-          <Plano dur={r.dur} id={`gallo${i}`} entra={tipoEn(r.desde)} sale={tipoEn(siguiente(plan.galloApoyo, i, plan.gallo.desde))}>
-            <ApoyoConRotulo src={p.video} x={r.x} dur={r.dur} i={i + 1} />
-          </Plano>
+          <ApoyoConRotulo src={p.video} x={r.x} dur={r.dur} />
         </Sequence>
       ))}
       <Sequence from={plan.gallo.desde} durationInFrames={plan.gallo.dur}>
-        <Plano dur={plan.gallo.dur} id="gallo" entra={tipoEn(plan.gallo.desde)} sale={tipoEn(plan.cara.desde)}>
+        <Plano dur={plan.gallo.dur} id="gallo" sale={tipoEn(plan.cara.desde)}>
           <PlanoHabla src={p.video} h={p.gallo} dur={plan.gallo.dur} empuja={false} />
         </Plano>
       </Sequence>

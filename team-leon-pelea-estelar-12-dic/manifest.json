@@ -2,7 +2,9 @@
   "slug": "team-leon-pelea-estelar-12-dic",
   "composicion": "PeleaEstelar",
   "fps": 30,
-  "formatos": ["9x16"],
+  "formatos": [
+    "9x16"
+  ],
   "acento": "#E8772E",
   "_notas": [
     "Promo de la pelea estelar del Team Leon Fight Night: Nicolas Galviz vs Anthony El Gallo, Muay Thai, cinturon welter (cartel-2). 12 de diciembre, Boulevard Plaza.",
@@ -11,12 +13,13 @@
     "Orden: apoyo de Galviz -> PELEA ESTELAR en el drop -> Galviz se presenta -> apoyo del Gallo (su rotulo en los brazos arriba) -> el Gallo habla -> cara a cara en el segundo drop.",
     "Cortes al pulso: 148 BPM, `pulsos` por toma (1 pulso = 0,4054 s). La velocidad sale sola de (out_s - in_s) / duracion.",
     "Voz: cache/voces-mezcla.wav (limpiar-voz.py sobre 28,0-42,6 s del material, musica a -60 dB: solo la voz). Su segundo 0 es el 28,0 del material. Galviz termina en 34,885 y el Gallo empieza en 34,95: no hay silencio entre los dos, el corte va ahi.",
-    "Cara a cara: recortes sin fondo (recortar-personas.py). Galviz en guardia (47,12-51,95) va en espejo a la izquierda mirando a la derecha; el Gallo (42,05-47,07) a la derecha, de frente y gira a mirarlo. Los dos a 0,6 (cuadros reales de 59,94).",
-    "Subtitulos con el perfil team-leon (Inter + Playfair italica naranja), el del video anterior. El nombre de cada uno va como rotulo y no se subtitula ('Hola, soy Nicolas Galviz')."
+    "Subtitulos con el perfil team-leon (Inter + Playfair italica naranja), el del video anterior. El nombre de cada uno va como rotulo y no se subtitula ('Hola, soy Nicolas Galviz').",
+    "Borrador 2 (Mauricio): las tomas de apoyo van tal cual, en corte seco, sin zoom, color, grano ni transiciones, a velocidad real y mas largas (2-4 pulsos).",
+    "Cara a cara como en el video de la cartelera: cada uno en un panel inclinado con borde naranja sobre el fondo oscuro del poster, con su toma original. Galviz (47,13 s) en espejo a la izquierda, el Gallo (42,84 s, gira hacia el) a la derecha, a 0,6 (cuadros reales de 59,94)."
   ],
   "musica": {
     "archivo": "material/musica-drill.mp3",
-    "desde_s": 6.417,
+    "desde_s": 4.795,
     "volumen": 0.5,
     "volumen_bajo_voz": 0.18,
     "salto_desde_s": 77.86
@@ -34,14 +37,48 @@
   },
   "efectos": "cache/efectos",
   "apertura": [
-    { "in_s": 1.10, "out_s": 2.40, "pulsos": 3, "_que": "mano en la barra, camiseta del leon" },
-    { "in_s": 0.50, "out_s": 1.00, "pulsos": 1, "transicion": "golpe", "_que": "puno vendado en la barra" },
-    { "in_s": 2.74, "out_s": 3.38, "pulsos": 2, "transicion": "barrido", "desde": "abajo", "_que": "pie en el cesped" },
-    { "in_s": 3.62, "out_s": 4.55, "pulsos": 2, "transicion": "barrido", "desde": "der", "_que": "subida al cajon" },
-    { "in_s": 4.70, "out_s": 6.10, "pulsos": 2, "transicion": "giro", "_que": "vendaje de los dedos" },
-    { "in_s": 6.40, "out_s": 7.70, "pulsos": 2, "transicion": "barrido", "desde": "izq", "_que": "vendaje, antebrazo tatuado" },
-    { "in_s": 8.30, "out_s": 9.60, "pulsos": 2, "transicion": "golpe", "_que": "vendaje, camiseta blanca" },
-    { "in_s": 12.62, "out_s": 13.50, "pulsos": 2, "transicion": "barrido", "desde": "der", "_que": "paos en la jaula" }
+    {
+      "in_s": 1.1,
+      "out_s": 2.32,
+      "pulsos": 3,
+      "_que": "mano en la barra, camiseta del leon"
+    },
+    {
+      "in_s": 2.75,
+      "out_s": 3.38,
+      "pulsos": 2,
+      "_que": "pie en el cesped (camara lenta real, 59,94)"
+    },
+    {
+      "in_s": 3.65,
+      "out_s": 4.46,
+      "pulsos": 2,
+      "_que": "subida al cajon"
+    },
+    {
+      "in_s": 4.62,
+      "out_s": 6.22,
+      "pulsos": 4,
+      "_que": "vendaje de los dedos"
+    },
+    {
+      "in_s": 6.4,
+      "out_s": 7.62,
+      "pulsos": 3,
+      "_que": "vendaje, antebrazo tatuado"
+    },
+    {
+      "in_s": 8.0,
+      "out_s": 9.62,
+      "pulsos": 4,
+      "_que": "vendaje, camiseta blanca"
+    },
+    {
+      "in_s": 12.66,
+      "out_s": 13.47,
+      "pulsos": 2,
+      "_que": "paos en la jaula"
+    }
   ],
   "titulo_s": 1.676,
   "galviz": {
@@ -55,20 +92,84 @@
     "_dice": "Hola, soy Nicolas Galviz, represento a la ciudad de Pasto y soy peleador profesional de Muay Thai.",
     "subtitulos_y": 72,
     "subtitulos": [
-      { "texto": "represento a la / ciudad de *Pasto*", "t": [30.84, 31.28, 31.32, 31.40, 31.64, 31.72] },
-      { "texto": "y soy peleador / profesional", "t": [32.00, 32.06, 32.24, 32.72] },
-      { "texto": "de *Muay Thai*", "t": [33.40, 33.54, 33.82] }
+      {
+        "texto": "represento a la / ciudad de *Pasto*",
+        "t": [
+          30.84,
+          31.28,
+          31.32,
+          31.4,
+          31.64,
+          31.72
+        ]
+      },
+      {
+        "texto": "y soy peleador / profesional",
+        "t": [
+          32.0,
+          32.06,
+          32.24,
+          32.72
+        ]
+      },
+      {
+        "texto": "de *Muay Thai*",
+        "t": [
+          33.4,
+          33.54,
+          33.82
+        ]
+      }
     ]
   },
   "gallo_apoyo": [
-    { "in_s": 16.80, "out_s": 17.70, "pulsos": 2, "transicion": "barrido", "desde": "der", "_que": "cordones" },
-    { "in_s": 18.70, "out_s": 19.90, "pulsos": 2, "transicion": "barrido", "desde": "abajo", "_que": "camina por la calle, UWC" },
-    { "in_s": 21.45, "out_s": 22.40, "pulsos": 2, "transicion": "golpe", "_que": "bascula" },
-    { "in_s": 23.80, "out_s": 24.70, "pulsos": 2, "transicion": "giro", "_que": "vendaje de billetes" },
-    { "in_s": 25.00, "out_s": 26.40, "pulsos": 2, "transicion": "barrido", "desde": "izq", "_que": "paos en el Rampage" },
-    { "in_s": 27.80, "out_s": 28.62, "pulsos": 2, "transicion": "barrido", "desde": "der", "_que": "patada" },
-    { "in_s": 22.60, "out_s": 23.70, "pulsos": 4, "transicion": "golpe", "_que": "brazos arriba: su rotulo",
-      "rotulo": { "nombre": "Anthony", "apellido": "El Gallo", "equipo": "Ecuador" } }
+    {
+      "in_s": 16.85,
+      "out_s": 17.66,
+      "pulsos": 2,
+      "_que": "cordones"
+    },
+    {
+      "in_s": 18.68,
+      "out_s": 19.9,
+      "pulsos": 3,
+      "_que": "camina por la calle, UWC"
+    },
+    {
+      "in_s": 21.5,
+      "out_s": 22.31,
+      "pulsos": 2,
+      "_que": "bascula"
+    },
+    {
+      "in_s": 23.85,
+      "out_s": 24.66,
+      "pulsos": 2,
+      "_que": "vendaje de billetes"
+    },
+    {
+      "in_s": 25.0,
+      "out_s": 26.62,
+      "pulsos": 4,
+      "_que": "paos en el Rampage"
+    },
+    {
+      "in_s": 27.8,
+      "out_s": 28.61,
+      "pulsos": 2,
+      "_que": "patada"
+    },
+    {
+      "in_s": 22.6,
+      "out_s": 23.7,
+      "pulsos": 4,
+      "_que": "brazos arriba: su rotulo",
+      "rotulo": {
+        "nombre": "Anthony",
+        "apellido": "El Gallo",
+        "equipo": "Ecuador"
+      }
+    }
   ],
   "gallo": {
     "in_s": 34.89,
@@ -79,17 +180,58 @@
     "subtitulos_y": 64,
     "voz_volumen": 1.5,
     "subtitulos": [
-      { "texto": "otro show / del *Gallo*", "t": [34.95, 35.16, 35.50, 35.74] },
-      { "texto": "el Gallo va a / volver a brillar", "t": [36.33, 36.51, 36.93, 37.10, 37.18, 37.69, 37.77] },
-      { "texto": "lo vamos a hacer / ver fácil", "t": [38.74, 38.80, 39.14, 39.22, 39.65, 39.97] },
-      { "texto": "*easy money*", "t": [40.69, 41.04] }
+      {
+        "texto": "otro show / del *Gallo*",
+        "t": [
+          34.95,
+          35.16,
+          35.5,
+          35.74
+        ]
+      },
+      {
+        "texto": "el Gallo va a / volver a brillar",
+        "t": [
+          36.33,
+          36.51,
+          36.93,
+          37.1,
+          37.18,
+          37.69,
+          37.77
+        ]
+      },
+      {
+        "texto": "lo vamos a hacer / ver fácil",
+        "t": [
+          38.74,
+          38.8,
+          39.14,
+          39.22,
+          39.65,
+          39.97
+        ]
+      },
+      {
+        "texto": "*easy money*",
+        "t": [
+          40.69,
+          41.04
+        ]
+      }
     ]
   },
   "cara_a_cara": {
     "duracion_s": 7.0,
     "velocidad": 0.6,
-    "galviz": { "recorte": "cache/recorte-galviz.webm", "desde_s": 0.0, "nombre": "Galviz" },
-    "gallo": { "recorte": "cache/recorte-gallo.webm", "desde_s": 0.3, "nombre": "El Gallo" },
+    "galviz": {
+      "in_s": 47.13,
+      "nombre": "Galviz"
+    },
+    "gallo": {
+      "in_s": 42.84,
+      "nombre": "El Gallo"
+    },
     "modalidad": "Muay Thai · Cinturón welter",
     "lugar": "Boulevard Plaza"
   }
