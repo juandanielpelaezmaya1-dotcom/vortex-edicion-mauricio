@@ -8,8 +8,10 @@ import { DHCierre, framesCierre } from "./DHCierre";
 import { DH03Motion, EVENTOS_DH03, framesDH03 } from "./DH03Motion";
 import { DH02Fotos, DURACION_DH02_FOTOS } from "./DH02Fotos";
 import { AJ04Motion, EVENTOS_AJ04, framesAJ04 } from "./AJTipsMotion";
+import { AJ05Motion, EVENTOS_AJ05, framesAJ05 } from "./AJ05Motion";
 import { GestanteMotion, EVENTOS_GESTANTE, framesGestante } from "./GestanteMotion";
 import { Abogados, AbogadosProps, framesAbogados } from "./Abogados";
+import { AJNavidad, AJNavidadProps, framesAJNavidad } from "./AJNavidad";
 import { VortexIntro, VortexIntroProps, framesVortexIntro } from "./VortexIntro";
 import { TeamLeonFightNight, FightNightProps, framesFightNight } from "./TeamLeonFightNight";
 import { TradicionAbuela, framesTradicion } from "./TradicionAbuela";
@@ -50,6 +52,12 @@ const calcularAbg: CalculateMetadataFunction<AbogadosProps> = ({ props }) => ({
   durationInFrames: framesAbogados(props),
 });
 
+// Accion Juridica, Video 06 de navidad: clips + nieve, transiciones navidenas, insignias y cortina.
+const calcularAJN: CalculateMetadataFunction<AJNavidadProps> = ({ props }) => ({
+  fps: props.fps ?? FPS,
+  durationInFrames: Math.max(1, framesAJNavidad(props)),
+});
+
 const vacio: ReelProps = { clips: [] };
 
 // Las dos composiciones del estudio. Una pieza con motion a la medida va en su propio
@@ -70,6 +78,9 @@ export const RemotionRoot: React.FC = () => (
       durationInFrames={FPS} fps={FPS} width={1080} height={1920} />
     <Composition id="Abogados16x9" component={Abogados} defaultProps={vacio} calculateMetadata={calcularAbg}
       durationInFrames={FPS} fps={FPS} width={1920} height={1080} />
+    {/* Accion Juridica, Video 06 de navidad (video-06-accion-juridica): "composicion": "AJNavidad" en el manifest. */}
+    <Composition id="AJNavidad9x16" component={AJNavidad} defaultProps={vacio} calculateMetadata={calcularAJN}
+      durationInFrames={FPS} fps={FPS} width={1080} height={1920} />
     {/* Pieza ya montada + motion a la medida (vortex-intro-02). Render directo con --props=../vortex-intro-02/manifest.json */}
     <Composition id="VortexIntro9x16" component={VortexIntro} defaultProps={{ fps: 59.94, total_s: 1 } as VortexIntroProps}
       calculateMetadata={calcularVxi} durationInFrames={60} fps={59.94} width={1080} height={1920} />
@@ -89,6 +100,10 @@ export const RemotionRoot: React.FC = () => (
     {/* Motion del Video 04 de tips de Accion Juridica (video-04-tips-abogados), WebM con alfa */}
     {EVENTOS_AJ04.map((e) => (
       <Composition key={e.id} id={`AJ04-${e.id}`} component={AJ04Motion} defaultProps={{ evento: e.id }} durationInFrames={framesAJ04(e.id, 25)} fps={25} width={1080} height={1920} />
+    ))}
+    {/* Motion del Video 05 de Accion Juridica (video-05-accion-juridica), WebM con alfa */}
+    {EVENTOS_AJ05.map((e) => (
+      <Composition key={e.id} id={`AJ05-${e.id}`} component={AJ05Motion} defaultProps={{ evento: e.id }} durationInFrames={framesAJ05(e.id, 29.97)} fps={29.97} width={1080} height={1920} />
     ))}
     {/* Motion del recap Dia de la Escucha a la Gestante (madres-lactantes-recap), WebM con alfa */}
     {EVENTOS_GESTANTE.map((e) => (

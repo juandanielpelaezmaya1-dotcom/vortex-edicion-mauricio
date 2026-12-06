@@ -1,0 +1,828 @@
+[
+  {
+    "text": " Si",
+    "startMs": 340,
+    "endMs": 600,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tienes",
+    "startMs": 700,
+    "endMs": 960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " pendiente",
+    "startMs": 960,
+    "endMs": 1710,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " realizar",
+    "startMs": 1840,
+    "endMs": 2300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 2300,
+    "endMs": 2520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " compraventa,",
+    "startMs": 2520,
+    "endMs": 3040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sucesión",
+    "startMs": 3040,
+    "endMs": 3720,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 3900,
+    "endMs": 4090,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " cualquier",
+    "startMs": 4340,
+    "endMs": 4540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " trámite",
+    "startMs": 4540,
+    "endMs": 5150,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " notarial,",
+    "startMs": 5360,
+    "endMs": 6110,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hacerlo",
+    "startMs": 6260,
+    "endMs": 6870,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " antes",
+    "startMs": 6900,
+    "endMs": 7100,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " del",
+    "startMs": 7100,
+    "endMs": 7430,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " 31",
+    "startMs": 7520,
+    "endMs": 7780,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 7820,
+    "endMs": 7980,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " diciembre",
+    "startMs": 7980,
+    "endMs": 8560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " puede",
+    "startMs": 8560,
+    "endMs": 8760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ahorrarte",
+    "startMs": 8760,
+    "endMs": 9510,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tiempo",
+    "startMs": 9560,
+    "endMs": 9960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 9960,
+    "endMs": 10150,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " dinero.",
+    "startMs": 10200,
+    "endMs": 10810,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Con",
+    "startMs": 10920,
+    "endMs": 11080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 11080,
+    "endMs": 11240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " inicio",
+    "startMs": 11240,
+    "endMs": 11580,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " del",
+    "startMs": 11580,
+    "endMs": 11860,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " nuevo",
+    "startMs": 11860,
+    "endMs": 12120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " año",
+    "startMs": 12120,
+    "endMs": 12420,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " llegan",
+    "startMs": 12420,
+    "endMs": 12920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 12920,
+    "endMs": 13240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ajustes",
+    "startMs": 13240,
+    "endMs": 13850,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 13860,
+    "endMs": 14120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " impuestos,",
+    "startMs": 14160,
+    "endMs": 14900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " gastos",
+    "startMs": 14900,
+    "endMs": 15420,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " notariales",
+    "startMs": 15420,
+    "endMs": 15840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 15840,
+    "endMs": 16030,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tarifas",
+    "startMs": 16040,
+    "endMs": 16560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " legales.",
+    "startMs": 16560,
+    "endMs": 17240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Lo",
+    "startMs": 17400,
+    "endMs": 17660,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 17740,
+    "endMs": 18000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 18000,
+    "endMs": 18160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hagas",
+    "startMs": 18160,
+    "endMs": 18630,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " este",
+    "startMs": 18700,
+    "endMs": 18960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " año",
+    "startMs": 18960,
+    "endMs": 19160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " te",
+    "startMs": 19160,
+    "endMs": 19340,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " saldrá",
+    "startMs": 19340,
+    "endMs": 19880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " mañana",
+    "startMs": 19980,
+    "endMs": 20300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " más",
+    "startMs": 20300,
+    "endMs": 20560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " costoso.",
+    "startMs": 20560,
+    "endMs": 21240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Además,",
+    "startMs": 21640,
+    "endMs": 22180,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " entre",
+    "startMs": 22180,
+    "endMs": 22400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " cierres",
+    "startMs": 22400,
+    "endMs": 22680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 22680,
+    "endMs": 22840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " fin",
+    "startMs": 22840,
+    "endMs": 22980,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 22980,
+    "endMs": 23140,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " año",
+    "startMs": 23140,
+    "endMs": 23340,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 23340,
+    "endMs": 23530,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 23620,
+    "endMs": 23880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " reactivación",
+    "startMs": 23920,
+    "endMs": 24420,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 24420,
+    "endMs": 24560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " enero,",
+    "startMs": 24560,
+    "endMs": 25100,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 25520,
+    "endMs": 25680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " trámite",
+    "startMs": 25680,
+    "endMs": 26180,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 26180,
+    "endMs": 26180,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 26180,
+    "endMs": 26440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " inicia",
+    "startMs": 26600,
+    "endMs": 26940,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ahora",
+    "startMs": 26940,
+    "endMs": 27220,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " puede",
+    "startMs": 27220,
+    "endMs": 27580,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " retrasarse",
+    "startMs": 27580,
+    "endMs": 28400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hasta",
+    "startMs": 28560,
+    "endMs": 28760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " febrero",
+    "startMs": 28760,
+    "endMs": 29260,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 29260,
+    "endMs": 29380,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " marzo",
+    "startMs": 29380,
+    "endMs": 29700,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 29700,
+    "endMs": 29940,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " 2027.",
+    "startMs": 29940,
+    "endMs": 30410,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " En",
+    "startMs": 31360,
+    "endMs": 31520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Acción",
+    "startMs": 31520,
+    "endMs": 31940,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Jurídica",
+    "startMs": 31940,
+    "endMs": 32620,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " revisamos",
+    "startMs": 32660,
+    "endMs": 33240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tu",
+    "startMs": 33240,
+    "endMs": 33500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " documentación,",
+    "startMs": 33660,
+    "endMs": 34420,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " te",
+    "startMs": 34420,
+    "endMs": 34540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " guiamos",
+    "startMs": 34540,
+    "endMs": 35150,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " paso",
+    "startMs": 35200,
+    "endMs": 35380,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 35380,
+    "endMs": 35570,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " paso",
+    "startMs": 35640,
+    "endMs": 35900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 35900,
+    "endMs": 36090,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " agilizamos",
+    "startMs": 36120,
+    "endMs": 36900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tus",
+    "startMs": 36900,
+    "endMs": 37080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " trámites",
+    "startMs": 37080,
+    "endMs": 37720,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " notariales",
+    "startMs": 37720,
+    "endMs": 38540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 38680,
+    "endMs": 38920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 38920,
+    "endMs": 39220,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " finalices",
+    "startMs": 39220,
+    "endMs": 39580,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 39580,
+    "endMs": 39820,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " año",
+    "startMs": 39820,
+    "endMs": 40150,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 40180,
+    "endMs": 40510,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " respaldo",
+    "startMs": 40520,
+    "endMs": 41020,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " legal",
+    "startMs": 41020,
+    "endMs": 41400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 41400,
+    "endMs": 41580,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sin",
+    "startMs": 41580,
+    "endMs": 41860,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sobrecostos.",
+    "startMs": 41860,
+    "endMs": 42820,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Aún",
+    "startMs": 43260,
+    "endMs": 43590,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " estás",
+    "startMs": 43640,
+    "endMs": 43800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 43800,
+    "endMs": 43990,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tiempo",
+    "startMs": 44120,
+    "endMs": 44520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " antes",
+    "startMs": 44520,
+    "endMs": 44700,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " del",
+    "startMs": 44700,
+    "endMs": 45030,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " 31",
+    "startMs": 45140,
+    "endMs": 45400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 45400,
+    "endMs": 45540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " diciembre,",
+    "startMs": 45540,
+    "endMs": 46360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " contáctanos",
+    "startMs": 46420,
+    "endMs": 47080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 47080,
+    "endMs": 47270,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " dejemos",
+    "startMs": 47360,
+    "endMs": 47740,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tu",
+    "startMs": 47740,
+    "endMs": 47920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " trámite",
+    "startMs": 47920,
+    "endMs": 48520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 48520,
+    "endMs": 48660,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " marcha.",
+    "startMs": 48660,
+    "endMs": 49270,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

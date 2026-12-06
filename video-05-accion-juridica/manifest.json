@@ -1,0 +1,281 @@
+{
+  "slug": "video-05-accion-juridica",
+  "fps": 29.97,
+  "formatos": [
+    "9x16"
+  ],
+  "acento": "#7FB6E6",
+  "_nota": "Video ya montado por Mauricio (material/video-05.mp4, 6 tomas; la ultima era negro para el logo), partido en sus cortes. Cada corte lleva una luz distinta (motion/luces.py -> material/luz/*.mp4) y un efecto distinto (audio/mezcla.py -> material/mezcla.wav). Motion: _render/src/AJ05Motion.tsx -> material/mg/*.webm. Cierre: la cortina del logo de AJ (material/cortina-final.mov).",
+  "clips": [
+    {
+      "archivo": "material/video-05.mp4",
+      "in_s": 0,
+      "out_s": 10.527,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "in",
+        "hacia": {
+          "x": 50,
+          "y": 30
+        },
+        "intensidad": 1.06
+      }
+    },
+    {
+      "archivo": "material/video-05.mp4",
+      "in_s": 10.527,
+      "out_s": 17.32,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.2
+      },
+      "zoom": {
+        "tipo": "out",
+        "hacia": {
+          "x": 48,
+          "y": 25
+        },
+        "intensidad": 1.07
+      }
+    },
+    {
+      "archivo": "material/video-05.mp4",
+      "in_s": 17.32,
+      "out_s": 21.121,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "fijo",
+        "hacia": {
+          "x": 48,
+          "y": 24
+        },
+        "intensidad": 1.15
+      }
+    },
+    {
+      "archivo": "material/video-05.mp4",
+      "in_s": 21.121,
+      "out_s": 31.081,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "escala",
+        "duracion_s": 0.25
+      },
+      "zoom": {
+        "tipo": "in",
+        "hacia": {
+          "x": 55,
+          "y": 25
+        },
+        "intensidad": 1.06
+      }
+    },
+    {
+      "archivo": "material/video-05.mp4",
+      "in_s": 31.081,
+      "out_s": 38.61,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.2
+      },
+      "zoom": {
+        "tipo": "out",
+        "hacia": {
+          "x": 62,
+          "y": 35
+        },
+        "intensidad": 1.06
+      }
+    },
+    {
+      "archivo": "material/video-05.mp4",
+      "in_s": 38.61,
+      "out_s": 42.626,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "fijo",
+        "hacia": {
+          "x": 63,
+          "y": 34
+        },
+        "intensidad": 1.12
+      }
+    },
+    {
+      "archivo": "material/video-05.mp4",
+      "in_s": 42.626,
+      "out_s": 49.566,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.25
+      },
+      "zoom": {
+        "tipo": "in",
+        "hacia": {
+          "x": 45,
+          "y": 25
+        },
+        "intensidad": 1.06
+      }
+    },
+    {
+      "archivo": "material/cortina-final.mov",
+      "in_s": 0,
+      "out_s": 8.4,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "disolver",
+        "duracion_s": 0.3
+      }
+    }
+  ],
+  "pistas": [
+    {
+      "archivo": "material/mezcla.wav",
+      "in_s": 0,
+      "out_s": 57.966,
+      "en_s": 0,
+      "volumen": 1,
+      "limpiar": false,
+      "ganancia_db": 0,
+      "fundido_s": 0.01
+    }
+  ],
+  "overlays": [
+    {
+      "archivo": "material/luz/barrido.mp4",
+      "en_s": 10.247,
+      "mezcla": "screen",
+      "opacidad": 0.55,
+      "encima": true
+    },
+    {
+      "archivo": "material/luz/estallido.mp4",
+      "en_s": 20.876,
+      "mezcla": "screen",
+      "opacidad": 0.5,
+      "encima": true
+    },
+    {
+      "archivo": "material/luz/franja.mp4",
+      "en_s": 30.766,
+      "mezcla": "screen",
+      "opacidad": 0.6,
+      "encima": true
+    },
+    {
+      "archivo": "material/luz/esquina.mp4",
+      "en_s": 42.276,
+      "mezcla": "screen",
+      "opacidad": 0.6,
+      "encima": true
+    },
+    {
+      "archivo": "material/luz/rafaga.mp4",
+      "en_s": 49.216,
+      "mezcla": "screen",
+      "opacidad": 0.55,
+      "encima": true
+    },
+    {
+      "archivo": "material/mg/calendario.webm",
+      "en_s": 6.22,
+      "encima": true
+    },
+    {
+      "archivo": "material/mg/ajustes.webm",
+      "en_s": 12.38,
+      "encima": true
+    },
+    {
+      "archivo": "material/mg/linea.webm",
+      "en_s": 25.45,
+      "encima": true
+    },
+    {
+      "archivo": "material/mg/checklist.webm",
+      "en_s": 32.6,
+      "encima": true
+    },
+    {
+      "archivo": "material/mg/atiempo.webm",
+      "en_s": 43.1,
+      "encima": true
+    }
+  ],
+  "subtitulos": {
+    "activo": true,
+    "estilo": "editorial",
+    "marca": "accion-juridica-sutil",
+    "sombra": true,
+    "pos": {
+      "y": 70
+    },
+    "frases": [
+      "Si tienes / pendiente",
+      "realizar una / _compraventa_",
+      "_sucesión_ o / cualquier",
+      {
+        "texto": "trámite / **notarial**",
+        "hasta_s": 6.18
+      },
+      {
+        "texto": "",
+        "palabras": 12,
+        "_nota": "hacerlo antes del 31 de diciembre puede ahorrarte tiempo y dinero: lo dice la tarjeta calendario (T1)"
+      },
+      {
+        "texto": "Con el inicio / del _nuevo año_",
+        "hasta_s": 12.36
+      },
+      {
+        "texto": "",
+        "palabras": 10,
+        "_nota": "llegan los ajustes en impuestos, gastos notariales y tarifas legales: tarjeta ajustes"
+      },
+      "Lo que no hagas / este año",
+      {
+        "texto": "te saldrá / mañana / *más costoso*",
+        "hasta_s": 21.09
+      },
+      "Además, entre / cierres de / _fin de año_",
+      {
+        "texto": "y la / reactivación / en _enero_",
+        "hasta_s": 25.43
+      },
+      {
+        "texto": "",
+        "palabras": 14,
+        "_nota": "un tramite que no inicia ahora puede retrasarse hasta febrero o marzo de 2027: tarjeta linea"
+      },
+      {
+        "texto": "En / **Acción Jurídica**",
+        "hasta_s": 32.58
+      },
+      {
+        "texto": "",
+        "palabras": 13,
+        "_nota": "revisamos tu documentacion, te guiamos paso a paso y agilizamos tus tramites notariales: tarjeta checklist"
+      },
+      "para que / _finalices_ el año",
+      "con _respaldo / legal_",
+      {
+        "texto": "y *sin / sobrecostos*",
+        "hasta_s": 43.08
+      },
+      {
+        "texto": "",
+        "palabras": 8,
+        "_nota": "Aun estas a tiempo antes del 31 de diciembre: tarjeta a tiempo"
+      },
+      "_contáctanos_",
+      {
+        "texto": "y dejemos / tu trámite / **en marcha**",
+        "hasta_s": 49.45
+      }
+    ]
+  }
+}

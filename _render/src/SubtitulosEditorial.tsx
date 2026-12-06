@@ -85,6 +85,29 @@ const MARCAS: Record<string, Marca> = {
     anchoEm: { sans: 0.6, serif: 0.63 }, espaciado: { sans: "-0.01em", serif: "-0.01em" },
     oro: "texto", acento: "#7FB6E6", inclinar: 0,
   },
+  // Accion Juridica en version sutil (Video 06, navidad dic-2026): se pidio "subtitulos sutiles y
+  // no muy grandes". Misma Montserrat del manual, Medium y a ~72 % del tamano del perfil normal,
+  // cursiva SemiBold para la chica y la grande, y sombra suave en las letras (las tomas son de
+  // dia, con piso claro).
+  "accion-juridica-sutil": {
+    sans: '"Montserrat", sans-serif', serif: '"Montserrat", sans-serif',
+    pesoSans: 500, pesoSerif: 600, italica: true, mayusculas: false,
+    base: 0.042, grande: 1.7, chica: 1.0, cinta: 1.7,
+    anchoEm: { sans: 0.6, serif: 0.6 }, espaciado: { sans: "0.005em", serif: "0em" },
+    oro: "texto", acento: "#A9CCF0", inclinar: 0,
+    sombra: "0 0.03em 0.14em rgba(10,14,35,0.7), 0 0 0.45em rgba(10,14,35,0.35)",
+  },
+  // Accion Juridica, version sutil (Video 05, dic-2026: "subtitulos sutiles y no muy grandes").
+  // La misma Montserrat de la marca, mas chica (4,6 % del ancho contra 5,8 %), Medium de base y
+  // la grande apenas 1,35x. Sombra suave en las letras: las paredes de las tomas son claras.
+  "accion-juridica-sutil": {
+    sans: '"Montserrat", sans-serif', serif: '"Montserrat", sans-serif',
+    pesoSans: 500, pesoSerif: 700, italica: true, mayusculas: false,
+    base: 0.046, grande: 1.35, chica: 1.0, cinta: 1.35,
+    anchoEm: { sans: 0.6, serif: 0.63 }, espaciado: { sans: "0em", serif: "-0.01em" },
+    oro: "texto", acento: "#7FB6E6", inclinar: 0,
+    sombra: "0 0.02em 0.12em rgba(0,0,0,0.55), 0 0 0.45em rgba(0,0,0,0.22)",
+  },
   // Secretaria de Salud de Pasto (Reel 34, nov-2026): minimalista y sutil. Montserrat Medium
   // chica de base; la palabra clave cambia de familia (Playfair italica) y de color (el rojo
   // #C8102E de la Secretaria aclarado a rosa para que se lea). Usar con `cursivaOro: true`.
