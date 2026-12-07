@@ -7,6 +7,7 @@ import { DejasteHuellaLogo, FRAMES_DH } from "./DejasteHuellaLogo";
 import { DHCierre, framesCierre } from "./DHCierre";
 import { DH03Motion, EVENTOS_DH03, framesDH03 } from "./DH03Motion";
 import { DH02Fotos, DURACION_DH02_FOTOS } from "./DH02Fotos";
+import { DH03Fotos, T_DH03_FOTOS } from "./DH03Fotos";
 import { AJ04Motion, EVENTOS_AJ04, framesAJ04 } from "./AJTipsMotion";
 import { AJ05Motion, EVENTOS_AJ05, framesAJ05 } from "./AJ05Motion";
 import { GestanteMotion, EVENTOS_GESTANTE, framesGestante } from "./GestanteMotion";
@@ -101,6 +102,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="DHCierreFuneraria" component={DHCierre} defaultProps={{ contactos: ["318 414 1020", "302 674 6545"] }} durationInFrames={framesCierre(59.94)} fps={59.94} width={1080} height={1920} />
     {/* Gancho de fotos del resumen Dejaste Huella 02. Render con --public-dir=../dejaste-huella-resumen */}
     <Composition id="DH02Fotos" component={DH02Fotos} durationInFrames={Math.round(DURACION_DH02_FOTOS * 59.94)} fps={59.94} width={1080} height={1920} />
+    {/* Fotos flotando detras de Gabriela (DH03, 0-10 s). Render con --public-dir=../dejaste-huella-03 */}
+    <Composition id="DH03Fotos" component={DH03Fotos} durationInFrames={Math.round(T_DH03_FOTOS.total * 59.94)} fps={59.94} width={1080} height={1920} />
     {EVENTOS_DH03.map((e) => (
       <Composition key={e.id} id={`DH03-${e.id}`} component={DH03Motion} defaultProps={{ evento: e.id }} durationInFrames={framesDH03(e.id, 59.94)} fps={59.94} width={1080} height={1920} />
     ))}
