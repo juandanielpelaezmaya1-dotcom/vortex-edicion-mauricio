@@ -15,11 +15,12 @@
     "Voz: cache/voces-mezcla.wav (limpiar-voz.py sobre 28,0-42,6 s del material, musica a -60 dB: solo la voz). Su segundo 0 es el 28,0 del material. Galviz termina en 34,885 y el Gallo empieza en 34,95: no hay silencio entre los dos, el corte va ahi.",
     "Subtitulos con el perfil team-leon (Inter + Playfair italica naranja), el del video anterior. El nombre de cada uno va como rotulo y no se subtitula ('Hola, soy Nicolas Galviz').",
     "Borrador 2 (Mauricio): las tomas de apoyo van tal cual, en corte seco, sin zoom, color, grano ni transiciones, a velocidad real y mas largas (2-4 pulsos).",
-    "Cara a cara como en el video de la cartelera: cada uno en un panel inclinado con borde naranja sobre el fondo oscuro del poster, con su toma original. Galviz (47,13 s) en espejo a la izquierda, el Gallo (42,84 s, gira hacia el) a la derecha, a 0,6 (cuadros reales de 59,94)."
+    "Cara a cara como en el video de la cartelera: cada uno en un panel inclinado con borde naranja sobre el fondo oscuro del poster, con su toma original. Galviz (47,13 s) en espejo a la izquierda, el Gallo (42,84 s, gira hacia el) a la derecha, a 0,6 (cuadros reales de 59,94).",
+    "Borrador 3 (Mauricio): el apoyo de Galviz cierra con el sparring (9,9-16,6 s del material: paos, patadas en la jaula, golpes). Apertura de 31 pulsos; musica.desde_s se recalcula para que el drop caiga en el titulo."
   ],
   "musica": {
     "archivo": "material/musica-drill.mp3",
-    "desde_s": 4.795,
+    "desde_s": 0.336,
     "volumen": 0.5,
     "volumen_bajo_voz": 0.18,
     "salto_desde_s": 77.86
@@ -27,7 +28,7 @@
   "pulso_s": 0.40541,
   "video": "material/pelea-estelar.mp4",
   "voz": "cache/voces-mezcla.wav",
-  "voz_desde_s": 28.0,
+  "voz_desde_s": 28,
   "graficos": {
     "logo": "material/graficos/logo-fight-night.png",
     "fecha": "material/graficos/doce-diciembre.png",
@@ -68,16 +69,28 @@
       "_que": "vendaje, antebrazo tatuado"
     },
     {
-      "in_s": 8.0,
+      "in_s": 8,
       "out_s": 9.62,
       "pulsos": 4,
       "_que": "vendaje, camiseta blanca"
     },
     {
-      "in_s": 12.66,
-      "out_s": 13.47,
-      "pulsos": 2,
-      "_que": "paos en la jaula"
+      "in_s": 9.9,
+      "out_s": 10.95,
+      "pulsos": 3,
+      "_que": "sparring: golpes a los paos"
+    },
+    {
+      "in_s": 11.45,
+      "out_s": 14,
+      "pulsos": 6,
+      "_que": "sparring en la jaula: patadas y golpes (plano abierto)"
+    },
+    {
+      "in_s": 15.05,
+      "out_s": 16.62,
+      "pulsos": 4,
+      "_que": "sparring: golpes a los paos, primer plano"
     }
   ],
   "titulo_s": 1.676,
@@ -106,7 +119,7 @@
       {
         "texto": "y soy peleador / profesional",
         "t": [
-          32.0,
+          32,
           32.06,
           32.24,
           32.72
@@ -148,7 +161,7 @@
       "_que": "vendaje de billetes"
     },
     {
-      "in_s": 25.0,
+      "in_s": 25,
       "out_s": 26.62,
       "pulsos": 4,
       "_que": "paos en el Rampage"
@@ -222,7 +235,7 @@
     ]
   },
   "cara_a_cara": {
-    "duracion_s": 7.0,
+    "duracion_s": 7,
     "velocidad": 0.6,
     "galviz": {
       "in_s": 47.13,
