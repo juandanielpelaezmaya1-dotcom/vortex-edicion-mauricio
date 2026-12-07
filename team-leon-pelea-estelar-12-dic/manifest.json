@@ -16,7 +16,8 @@
     "Subtitulos con el perfil team-leon (Inter + Playfair italica naranja), el del video anterior. El nombre de cada uno va como rotulo y no se subtitula ('Hola, soy Nicolas Galviz').",
     "Borrador 2 (Mauricio): las tomas de apoyo van tal cual, en corte seco, sin zoom, color, grano ni transiciones, a velocidad real y mas largas (2-4 pulsos).",
     "Cara a cara como en el video de la cartelera: cada uno en un panel inclinado con borde naranja sobre el fondo oscuro del poster, con su toma original. Galviz (47,13 s) en espejo a la izquierda, el Gallo (42,84 s, gira hacia el) a la derecha, a 0,6 (cuadros reales de 59,94).",
-    "Borrador 3 (Mauricio): el apoyo de Galviz cierra con el sparring (9,9-16,6 s del material: paos, patadas en la jaula, golpes). Apertura de 31 pulsos; musica.desde_s se recalcula para que el drop caiga en el titulo."
+    "Borrador 3 (Mauricio): el apoyo de Galviz cierra con el sparring (9,9-16,6 s del material: paos, patadas en la jaula, golpes). Apertura de 31 pulsos; musica.desde_s se recalcula para que el drop caiga en el titulo.",
+    "Patrocinadores (pedido de Mauricio): franja del pie de cartel-2 (Somos Baterias, Colchones Bambu, MT Clothing Store, Gobernacion de Narino) bajo Boulevard Plaza desde el segundo 39 hasta el final."
   ],
   "musica": {
     "archivo": "material/musica-drill.mp3",
@@ -247,5 +248,10 @@
     },
     "modalidad": "Muay Thai · Cinturón welter",
     "lugar": "Boulevard Plaza"
+  },
+  "patrocinadores": {
+    "archivo": "material/graficos/patrocinadores.png",
+    "desde_s": 39,
+    "ancho": 860
   }
 }

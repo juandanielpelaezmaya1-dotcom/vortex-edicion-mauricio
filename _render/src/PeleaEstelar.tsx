@@ -76,6 +76,8 @@ export type PeleaEstelarProps = {
   gallo_apoyo: TomaPulso[];
   gallo: Habla;
   cara_a_cara: { duracion_s: number; velocidad: number; galviz: Peleador; gallo: Peleador; modalidad: string; lugar: string };
+  /** Franja de patrocinadores (sacada del poster) bajo fecha y lugar, desde `desde_s` del video. */
+  patrocinadores?: { archivo: string; desde_s: number; ancho?: number };
   /** Sin musica: la mezcla para poner la cancion desde la biblioteca de Instagram (S3). */
   sin_musica?: boolean;
 };
@@ -184,6 +186,7 @@ const TituloEstelar: React.FC<{ g: PeleaEstelarProps["graficos"] }> = ({ g }) =>
         <div style={{ fontFamily: "Fjalla One", fontSize: 300, lineHeight: 0.95, color: "#fff", marginTop: 20, textShadow: "0 0.05em 0.2em rgba(0,0,0,0.8)" }}>PELEA</div>
         <div style={{ fontFamily: "Fjalla One", fontSize: 260, lineHeight: 0.95, color: NARANJA, textShadow: "0 0.05em 0.2em rgba(0,0,0,0.8)" }}>ESTELAR</div>
       </div>
+
       <Grano />
     </AbsoluteFill>
   );
@@ -233,8 +236,12 @@ const PanelPeleador: React.FC<{ src: string; in_s: number; velocidad: number; pa
   );
 };
 
-const CaraACara: React.FC<{ p: PeleaEstelarProps; dur: number }> = ({ p, dur }) => {
+const CaraACara: React.FC<{ p: PeleaEstelarProps; dur: number; desde: number }> = ({ p, dur, desde }) => {
   const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const pat = p.patrocinadores;
+  const fPat = pat ? f - (Math.round(pat.desde_s * fps) - desde) : -1;
+  const patIn = pat ? interpolate(fPat, [0, 10], [0, 1], { ...clamp, easing: ENTRA }) : 0;
   const c = p.cara_a_cara;
   // Los paneles entran desde los lados con desenfoque de movimiento y se clavan frente a frente.
   const entra = interpolate(f, [0, 9], [1, 0], { ...clamp, easing: ENTRA });
@@ -284,7 +291,7 @@ const CaraACara: React.FC<{ p: PeleaEstelarProps; dur: number }> = ({ p, dur }) 
 
       {/* Fecha y lugar, abajo y centrados (zona segura, T2) */}
       <div style={{
-        position: "absolute", left: 0, right: 0, top: "71.5%", transform: `translateY(calc(-50% + ${(1 - fecha) * 50}px))`,
+        position: "absolute", left: 0, right: 0, top: "71.5%", transform: `translateY(calc(-50% + ${(1 - fecha) * 50 - patIn * 40}px))`,
         display: "flex", flexDirection: "column", alignItems: "center", opacity: fecha,
       }}>
         <div style={{ position: "relative", width: 440 }}>
@@ -299,6 +306,16 @@ const CaraACara: React.FC<{ p: PeleaEstelarProps; dur: number }> = ({ p, dur }) 
           <Antetitulo texto={c.lugar} p={lugar} tam={28} />
         </div>
       </div>
+
+      {/* Patrocinadores, bajo el lugar (franja del poster; el negro se va con screen) */}
+      {pat ? (
+        <div style={{
+          position: "absolute", left: 0, right: 0, top: "81.5%", display: "flex", justifyContent: "center",
+          transform: `translateY(calc(-50% + ${(1 - patIn) * 30}px))`, opacity: patIn, mixBlendMode: "screen",
+        }}>
+          <Img src={staticFile(pat.archivo)} style={{ width: pat.ancho ?? 860 }} />
+        </div>
+      ) : null}
       <Grano />
     </AbsoluteFill>
   );
@@ -408,7 +425,7 @@ export const PeleaEstelar: React.FC<PeleaEstelarProps> = (p) => {
       </Sequence>
       <Sequence from={plan.cara.desde} durationInFrames={plan.cara.dur}>
         <Plano dur={plan.cara.dur} id="cara" entra={tipoEn(plan.cara.desde)}>
-          <CaraACara p={p} dur={plan.cara.dur} />
+          <CaraACara p={p} dur={plan.cara.dur} desde={plan.cara.desde} />
         </Plano>
       </Sequence>
 
