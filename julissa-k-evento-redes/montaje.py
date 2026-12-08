@@ -152,8 +152,20 @@ for b in BLOQUES:
         impactos.append(round(a0, 3))
         abiertos.append([a0, t + 1])
 
+# Cierre de marca (nota de JD 08-dic): la animacion del logo de Julissa K entera (7,55 s, fondo blanco,
+# sin sonido) despues de la ultima toma, con fundido. La musica sigue abierta debajo y se apaga con el logo.
+LOGO = ("material/logo-julissa-k-9x16.mp4", 7.55)
+a0 = t
+# Corte seco al blanco del logo con un destello blanco encima: `disolver` entra desde negro y
+# dejaba un parpadeo negro entre Leo y el fondo blanco.
+clips.append({"archivo": LOGO[0], "in_s": 0, "out_s": LOGO[1], "volumen": 0})
+destello_logo = {"en_s": round(t - 0.1, 3), "duracion_s": 0.6, "color": "#FFFFFF", "intensidad": 0.6}
+tomas.append([LOGO[0], 0, round(t, 3), LOGO[1]])
+t = round(t + LOGO[1], 3)
+abiertos[-1][1] = t + 1
+
 TOTAL = t
-assert TOTAL <= 90, TOTAL
+assert TOTAL <= 95, TOTAL
 vistos = [c["archivo"] for c in clips]
 apoyo = [x for x in vistos if vistos.count(x) > 1 and x not in [v[0] for v in voces]]
 assert not apoyo, f"toma de apoyo repetida (R3): {apoyo}"
@@ -166,7 +178,7 @@ manifest = {
     "clips": clips,
     "pistas": [{"archivo": "material/mezcla.wav", "in_s": 0, "out_s": TOTAL, "en_s": 0, "volumen": 1,
                 "limpiar": False, "ganancia_db": 0, "fundido_s": [0.01, 0.01]}],
-    "destellos": [{"en_s": i, "duracion_s": 0.3, "color": "#FFF1E6", "intensidad": 0.55} for i in impactos[:2]],
+    "destellos": [{"en_s": i, "duracion_s": 0.3, "color": "#FFF1E6", "intensidad": 0.55} for i in impactos[:2]] + [destello_logo],
     "progreso": False,
 }
 with open(os.path.join(AQUI, "manifest.json"), "w", encoding="utf-8") as f:
