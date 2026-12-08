@@ -20,16 +20,17 @@
     "Patrocinadores (pedido de Mauricio): franja del pie de cartel-2 (Somos Baterias, Colchones Bambu, MT Clothing Store, Gobernacion de Narino) bajo Boulevard Plaza desde el segundo 39 hasta el final.",
     "Logo de Vortex (pedido de Mauricio) al final de la fila de patrocinadores: patrocinadores-vortex.png = franja de cartel-2 + vortex-wordmark-blanco.png (de vortex-cinematico-busqueda).",
     "Version 2 (Mauricio, 7 dic): los dos hablan con sus tomas de apoyo encima y despues el cara a cara. Entrevista de Galviz: material/preguntas-galviz.mp4 (Team Leon 03/Preguntas Nicolas Galviz.mp4, 51 s, 59,94). Las preguntas del entrevistador no se oyen: van escritas sobre una toma de apoyo (bloque pregunta). Las de su rival y el 12 de diciembre las repite el mismo Galviz. Cuerpo: presentacion -> por que peleas -> que te ha costado -> su rival -> apoyo y rotulo del Gallo -> el Gallo habla -> que va a pasar el 12 -> cara a cara. Patrocinadores a 3,72 s del cara a cara.",
+    "Borrador 3 de la v2 (Mauricio, 8 dic): cancion nueva (Shadow Boxing, 135 BPM, drops 5,14 y 62,02 s; entra al terminar el gancho y salta al segundo drop en el cara a cara); fuera el tropiezo del Gallo antes de 'el Gallo va a volver a brillar'; gancho al inicio: Galviz en blanco y negro con eco, 'este 12 de diciembre lo que va a ver es puro show, pura candela'.",
     "Version 2, borrador 2 (Mauricio): entra la entrevista completa del Gallo (material/entrevista-gallo.mp4 = Team Leon 02/Mi video 3.mp4, 4K 30 fps, plano abierto: zoom 1,6-1,75 hacia su cara). Por pregunta: la pregunta con la voz del entrevistador (1 y 2 de la entrevista de Galviz, 3 y 4 de la del Gallo) sobre una toma de apoyo, y responden los dos. Apoyos de entrenamiento encima de la voz: los de Galviz salen de pelea-estelar.mp4 (no hay mas); los del Gallo de material/gallo-brutos (Team Leon 02/Mi video 4-14). Cortes medidos en la forma de onda; subtitulos con el promedio de whisper -ml y DTW (cache/armar-v2.js)."
   ],
   "musica": {
-    "archivo": "material/musica-drill.mp3",
-    "desde_s": 9.66,
-    "volumen": 0.5,
-    "volumen_bajo_voz": 0.18,
-    "salto_desde_s": 77.86
+    "archivo": "material/soulprodmusic-shadow-boxing-476827.mp3",
+    "desde_s": -3.493,
+    "volumen": 0.4,
+    "volumen_bajo_voz": 0.145,
+    "salto_desde_s": 62
   },
-  "pulso_s": 0.40541,
+  "pulso_s": 0.44437,
   "video": "material/pelea-estelar.mp4",
   "voz": "cache/voces-mezcla.wav",
   "voz_desde_s": 28,
@@ -45,21 +46,21 @@
     {
       "in_s": 1.1,
       "out_s": 2.32,
-      "pulsos": 3,
-      "_que": "Galviz: mano en la barra, camiseta del leon"
+      "pulsos": 4,
+      "_que": "Galviz: mano en la barra, camiseta del leon (camara lenta real)"
     },
     {
       "video": "material/gallo-brutos/mi-video-6.mp4",
       "in_s": 1,
-      "out_s": 2.2,
-      "pulsos": 3,
+      "out_s": 2.78,
+      "pulsos": 4,
       "_que": "el Gallo en la calle, se sacude"
     },
     {
       "in_s": 3.65,
       "out_s": 4.46,
-      "pulsos": 2,
-      "_que": "Galviz: subida al cajon"
+      "pulsos": 3,
+      "_que": "Galviz: subida al cajon (camara lenta real)"
     }
   ],
   "titulo_s": 1.676,
@@ -257,8 +258,8 @@
         {
           "en_s": 7.25,
           "video": "material/gallo-brutos/mi-video-6.mp4",
-          "in_s": 5,
-          "out_s": 6.6,
+          "in_s": 3,
+          "out_s": 4.6,
           "_que": "boxeo de sombra en la calle"
         }
       ],
@@ -713,17 +714,8 @@
       "zoom": 1.75,
       "origen": "47% 0%",
       "in_s": 39.58,
-      "out_s": 50.05,
-      "_dice": "el Gallo: el 12 de diciembre",
-      "apoyos": [
-        {
-          "en_s": 45.55,
-          "video": "material/gallo-brutos/mi-video-8.mp4",
-          "in_s": 7.2,
-          "out_s": 9,
-          "_que": "sparring: el entrenador al piso"
-        }
-      ],
+      "out_s": 42.3,
+      "_dice": "el Gallo: el 12 de diciembre (hasta 'otro show del Gallo')",
       "subtitulos": [
         {
           "texto": "ya saben lo que / *va a pasar*",
@@ -745,13 +737,42 @@
             41.71,
             41.95
           ]
+        }
+      ]
+    },
+    {
+      "tipo": "habla",
+      "video": "material/entrevista-gallo.mp4",
+      "voz": "material/entrevista-gallo.mp4",
+      "voz_desde_s": 0,
+      "voz_volumen": 1,
+      "subtitulos_y": 66,
+      "zoom": 1.75,
+      "origen": "47% 0%",
+      "in_s": 43.07,
+      "out_s": 50.05,
+      "_dice": "el Gallo va a volver a brillar... easy money. Os!",
+      "apoyos": [
+        {
+          "en_s": 43.07,
+          "video": "material/gallo-brutos/mi-video-7.mp4",
+          "in_s": 3.4,
+          "out_s": 4.55,
+          "_que": "vendaje de billetes (otro tramo)"
         },
         {
-          "texto": "el show del Gallo / va a *volver a brillar*",
+          "en_s": 45.55,
+          "video": "material/gallo-brutos/mi-video-8.mp4",
+          "in_s": 7.2,
+          "out_s": 9,
+          "_que": "sparring: el entrenador al piso"
+        }
+      ],
+      "subtitulos": [
+        {
+          "texto": "el Gallo va a / *volver a brillar*",
           "t": [
-            42.5,
-            42.7,
-            43.24,
+            43.12,
             43.49,
             43.85,
             43.99,
@@ -807,7 +828,7 @@
           ]
         },
         {
-          "texto": "lo que va a ver es / pura show,",
+          "texto": "lo que va a ver es / puro show,",
           "t": [
             44.2,
             44.33,
@@ -856,6 +877,51 @@
             49.48,
             49.68,
             49.85
+          ]
+        }
+      ]
+    }
+  ],
+  "gancho": [
+    {
+      "tipo": "habla",
+      "video": "material/preguntas-galviz.mp4",
+      "voz": "cache/gancho-eco.wav",
+      "voz_desde_s": 43.38,
+      "voz_volumen": 0.5,
+      "subtitulos_y": 66,
+      "in_s": 43.38,
+      "out_s": 46.95,
+      "blanco_negro": true,
+      "_dice": "gancho: este 12 de diciembre lo que va a ver es puro show, pura candela",
+      "subtitulos": [
+        {
+          "texto": "este 12 de diciembre",
+          "t": [
+            43.42,
+            43.55,
+            43.74,
+            43.85
+          ]
+        },
+        {
+          "texto": "lo que va a ver es / puro show,",
+          "t": [
+            44.2,
+            44.33,
+            44.41,
+            44.55,
+            44.57,
+            44.73,
+            44.84,
+            45.16
+          ]
+        },
+        {
+          "texto": "pura *candela*",
+          "t": [
+            45.42,
+            45.73
           ]
         }
       ]

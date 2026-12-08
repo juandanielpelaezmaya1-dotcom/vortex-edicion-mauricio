@@ -60,6 +60,8 @@ type Habla = {
   voz_volumen?: number;
   /** Acercamiento fijo de la toma (material 4K abierto) y punto hacia donde se acerca. */
   zoom?: number; origen?: string;
+  /** Blanco y negro (el gancho). */
+  blanco_negro?: boolean;
 };
 type Peleador = { in_s: number; nombre: string };
 /** Toma de apoyo que tapa a quien habla mientras sigue su voz. `en_s` es el segundo de su toma. */
@@ -87,6 +89,8 @@ export type PeleaEstelarProps = {
   titulo_s: number;
   /** El cuerpo por bloques. Si no esta, se arma con galviz, gallo_apoyo y gallo (version 1). */
   cuerpo?: Bloque[];
+  /** Gancho: bloques que van antes de la apertura (p. ej. una frase en blanco y negro con eco). */
+  gancho?: Bloque[];
   galviz?: Habla;
   gallo_apoyo?: TomaPulso[];
   gallo?: Habla;
@@ -115,8 +119,21 @@ export const planPeleaEstelar = (p: PeleaEstelarProps) => {
       return { desde: a, dur: b - a, x: { ...x, velocidad } as Toma & TomaPulso };
     });
   };
-  const apertura = alPulso(p.apertura, 0);
-  let t = apertura.length ? apertura[apertura.length - 1].desde + apertura[apertura.length - 1].dur : 0;
+  let t = 0;
+  const armar = (lista: Bloque[], gancho: boolean) =>
+    lista.map((b) => {
+      const desde = t;
+      if (b.tipo === "apoyo") {
+        const tomas = alPulso(b.tomas, t);
+        t = tomas.length ? tomas[tomas.length - 1].desde + tomas[tomas.length - 1].dur : t;
+        return { b, desde, dur: t - desde, tomas, gancho };
+      }
+      t += F(b.out_s - b.in_s);
+      return { b, desde, dur: t - desde, tomas: [] as ReturnType<typeof alPulso>, gancho };
+    });
+  const gancho = armar(p.gancho ?? [], true);
+  const apertura = alPulso(p.apertura, t);
+  t = apertura.length ? apertura[apertura.length - 1].desde + apertura[apertura.length - 1].dur : t;
   const titulo = { desde: t, dur: F(p.titulo_s) };
   t += titulo.dur;
   const cuerpo: Bloque[] = p.cuerpo ?? [
@@ -124,16 +141,7 @@ export const planPeleaEstelar = (p: PeleaEstelarProps) => {
     { tipo: "apoyo", tomas: p.gallo_apoyo ?? [] },
     { tipo: "habla", ...(p.gallo as Habla) },
   ];
-  const bloques = cuerpo.map((b) => {
-    const desde = t;
-    if (b.tipo === "apoyo") {
-      const tomas = alPulso(b.tomas, t);
-      t = tomas.length ? tomas[tomas.length - 1].desde + tomas[tomas.length - 1].dur : t;
-      return { b, desde, dur: t - desde, tomas };
-    }
-    t += F(b.out_s - b.in_s);
-    return { b, desde, dur: t - desde, tomas: [] as ReturnType<typeof alPulso> };
-  });
+  const bloques = [...gancho, ...armar(cuerpo, false)];
   const cara = { desde: t, dur: F(p.cara_a_cara.duracion_s) };
   t += cara.dur;
   return { fps, F, apertura, titulo, bloques, cara, total: t };
@@ -152,7 +160,7 @@ const PlanoHabla: React.FC<{ src: string; h: Habla; dur: number; empuja: boolean
   const z = (h.zoom ?? 1) * (empuja ? interpolate(f, [0, dur], [1.02, 1.1]) : interpolate(f, [0, dur], [1.1, 1.03]));
   const rotulo = h.apellido && h.rotulo_hasta_s ? Math.round((h.rotulo_hasta_s - h.in_s) * fps) : 0;
   return (
-    <AbsoluteFill>
+    <AbsoluteFill style={h.blanco_negro ? { filter: "grayscale(1) contrast(1.18) brightness(1.05)" } : undefined}>
       <AbsoluteFill style={{ transform: `scale(${z})`, transformOrigin: h.origen ?? "50% 26%" }}>
         <OffthreadVideo src={staticFile(src)} trimBefore={Math.round(h.in_s * fps)} muted style={{ width: "100%", height: "100%", filter: GRADO }} />
       </AbsoluteFill>
@@ -424,7 +432,7 @@ export const PeleaEstelar: React.FC<PeleaEstelarProps> = (p) => {
   const cortes: [number, Transicion, Dir][] = [];
   // Las tomas de apoyo van en corte seco: no entran en `cortes` (sin transicion, rafaga ni efecto).
   cortes.push([plan.titulo.desde, "golpe", "der"]);
-  const primeraHabla = plan.bloques.find((x) => x.b.tipo === "habla");
+  const primeraHabla = plan.bloques.find((x) => !x.gancho && x.b.tipo === "habla");
   if (primeraHabla && primeraHabla.b.tipo === "habla") cortes.push([primeraHabla.desde, primeraHabla.b.transicion ?? "golpe", primeraHabla.b.desde ?? "der"]);
   cortes.push([plan.cara.desde, "golpe", "der"]);
   const tipoEn = (cuadro: number) => {
@@ -447,6 +455,9 @@ export const PeleaEstelar: React.FC<PeleaEstelarProps> = (p) => {
   });
   const enVoz = (fr: number) => voces.some((v) => fr >= v.desde - 4 && fr <= v.desde + F(v.src_out - v.src_in) + 4);
   const salto = p.musica.salto_desde_s != null ? plan.cara.desde : null;
+  // desde_s negativo: la cancion entra ese tiempo despues del cuadro 0 (despues del gancho).
+  const musEntra = p.musica.desde_s < 0 ? Math.round(-p.musica.desde_s * fps) : 0;
+  const musTrim = p.musica.desde_s < 0 ? 0 : Math.round(p.musica.desde_s * fps);
   const volMusica = (fr: number) => {
     const alto = p.musica.volumen ?? 0.5;
     const bajo = p.musica.volumen_bajo_voz ?? 0.2;
@@ -521,12 +532,14 @@ export const PeleaEstelar: React.FC<PeleaEstelarProps> = (p) => {
 
       {/* ---- sonido ---- */}
       {p.sin_musica ? null : salto == null ? (
-        <Audio src={staticFile(p.musica.archivo)} trimBefore={Math.round(p.musica.desde_s * fps)} volume={volMusica} />
+        <Sequence from={musEntra}>
+          <Audio src={staticFile(p.musica.archivo)} trimBefore={musTrim} volume={(fr) => volMusica(fr + musEntra)} />
+        </Sequence>
       ) : (
         <>
-          <Sequence durationInFrames={salto + 1}>
-            <Audio src={staticFile(p.musica.archivo)} trimBefore={Math.round(p.musica.desde_s * fps)}
-              volume={(fr) => volMusica(fr) * interpolate(fr, [salto - 2, salto], [1, 0], clamp)} />
+          <Sequence from={musEntra} durationInFrames={salto + 1 - musEntra}>
+            <Audio src={staticFile(p.musica.archivo)} trimBefore={musTrim}
+              volume={(fr) => volMusica(fr + musEntra) * interpolate(fr + musEntra, [salto - 2, salto], [1, 0], clamp)} />
           </Sequence>
           <Sequence from={salto} durationInFrames={plan.total - salto}>
             <Audio src={staticFile(p.musica.archivo)} trimBefore={Math.round((p.musica.salto_desde_s ?? 0) * fps)}
