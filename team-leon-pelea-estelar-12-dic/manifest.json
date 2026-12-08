@@ -25,7 +25,7 @@
   ],
   "musica": {
     "archivo": "material/soulprodmusic-shadow-boxing-476827.mp3",
-    "desde_s": -7.493,
+    "desde_s": 0.061,
     "volumen": 0.4,
     "volumen_bajo_voz": 0.145,
     "salto_desde_s": 62
@@ -46,20 +46,20 @@
     {
       "in_s": 1.1,
       "out_s": 2.32,
-      "pulsos": 4,
+      "pulsos": 5,
       "_que": "Galviz: mano en la barra, camiseta del leon (camara lenta real)"
     },
     {
       "video": "material/gallo-brutos/mi-video-6.mp4",
       "in_s": 1,
-      "out_s": 2.78,
-      "pulsos": 4,
+      "out_s": 3.22,
+      "pulsos": 5,
       "_que": "el Gallo en la calle, se sacude"
     },
     {
       "in_s": 3.65,
       "out_s": 4.46,
-      "pulsos": 3,
+      "pulsos": 4,
       "_que": "Galviz: subida al cajon (camara lenta real)"
     }
   ],
