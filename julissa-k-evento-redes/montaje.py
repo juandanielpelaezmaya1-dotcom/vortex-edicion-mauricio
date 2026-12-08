@@ -33,9 +33,9 @@ BLOQUES = [
     # --- golpe + montaje del encuentro (2 compases): pantalla, notas, asistentes
     ("abierto", [("5617", 1.0, 1.2), ("5624", 1.5, 0.6), ("5611", 6.3, 0.6), ("5626", 4.5, 1.2),
                  ("5616", 4.0, 0.6), ("5609", 41.0, 0.6)], True),
-    # --- bienvenida (voz de Julissa, imagen de la comunidad): "Hola, muy buenas noches ... cuarto
+    # --- bienvenida (voz de Julissa; entra en el "Hola" en 1,00: antes alguien cuenta fuera de cuadro), imagen de la comunidad): "Hola, muy buenas noches ... cuarto
     #     encuentro empresarial Nexus Narino, un espacio para que crezcamos en comunidad"
-    ("voz", "5595", 0.00, 10.05, [("sync", 1.8), ("5603", 22.0, 2.0), ("5614", 6.9, 1.6), ("5604", 14.0, 1.6),
+    ("voz", "5595", 1.00, 10.05, [("sync", 1.8), ("5603", 22.0, 2.0), ("5614", 6.9, 1.6), ("5604", 14.0, 1.6),
                                   ("5619", 10.0, 1.4), ("5610", 13.0, None)]),
     # --- presentaciones: Julian "Mi nombre es Julian Seron, tengo una empresa de serviteca"
     ("voz", "5612", 0.00, 6.05, [("sync", None)]),
@@ -64,6 +64,26 @@ BLOQUES = [
     # --- Leo se rie en camara lenta mientras la musica cierra (R4): termina en la comunidad
     ("final", "5602", 23.5, 3.6, 0.7),
 ]
+# Tomas oscuras (brillo medio < 80/255, medido con signalstats): gamma para llevarlas a ~100 sin
+# quemar las luces. Nota de JD 08-dic: "aclarar los videos oscuros".
+LUZ = {
+    "5624": "eq=gamma=1.70:contrast=1.06:saturation=1.06",  # Y 28.2
+    "5632": "eq=gamma=1.90:contrast=1.06:saturation=1.06",  # Y 40.3
+    "5626": "eq=gamma=1.78:contrast=1.06:saturation=1.06",  # Y 48.2
+    "5595": "eq=gamma=1.69:contrast=1.06:saturation=1.06",  # Y 52.3
+    "5605": "eq=gamma=1.55:contrast=1.06:saturation=1.06",  # Y 59.5
+    "5599": "eq=gamma=1.54:contrast=1.06:saturation=1.06",  # Y 60.4
+    "5598": "eq=gamma=1.50:contrast=1.06:saturation=1.06",  # Y 62.4
+    "5614": "eq=gamma=1.37:contrast=1.06:saturation=1.06",  # Y 70.4
+    "5635": "eq=gamma=1.37:contrast=1.06:saturation=1.06",  # Y 70.5
+    "5606": "eq=gamma=1.34:contrast=1.06:saturation=1.06",  # Y 72.5
+    "5617": "eq=gamma=1.33:contrast=1.06:saturation=1.06",  # Y 73.3
+    "5602": "eq=gamma=1.33:contrast=1.06:saturation=1.06",  # Y 73.2
+    "5612": "eq=gamma=1.32:contrast=1.06:saturation=1.06",  # Y 74.2
+    "5621": "eq=gamma=1.30:contrast=1.06:saturation=1.06",  # Y 75.5
+    "5634": "eq=gamma=1.29:contrast=1.06:saturation=1.06",  # Y 76.1
+    "5604": "eq=gamma=1.25:contrast=1.06:saturation=1.06",  # Y 79.4
+}
 HUECO = 0.15   # respiro entre dos voces seguidas
 D = "desenfoque"
 
@@ -80,6 +100,8 @@ def poner(arch, ins, dur, trans=D, vel=1.0):
     c = {"archivo": M.format(arch), "in_s": round(ins, 3), "out_s": round(ins + dur * vel, 3), "volumen": 0}
     if vel != 1.0:
         c["velocidad"] = vel
+    if arch in LUZ:
+        c["filtro"] = LUZ[arch]
     if z:
         c["zoom"] = {"tipo": z, "intensidad": 1.08}
     if trans and t > 0:
