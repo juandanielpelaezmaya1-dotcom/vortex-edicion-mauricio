@@ -60,6 +60,15 @@ type Habla = {
   voz_volumen?: number;
 };
 type Peleador = { in_s: number; nombre: string };
+/** Toma de apoyo que tapa a quien habla mientras sigue su voz. `en_s` es el segundo de su toma. */
+type Corte = { en_s: number; in_s: number; out_s: number; video?: string };
+/** Bloques del cuerpo (entre el titulo y el cara a cara), en orden. */
+type Bloque =
+  | ({ tipo: "habla"; video?: string; voz?: string; voz_desde_s?: number;
+      /** Donde arranca su voz (si la toma entra antes, mientras tanto va muda). */
+      voz_in_s?: number; apoyos?: Corte[] } & Habla)
+  | { tipo: "apoyo"; video?: string; tomas: TomaPulso[] }
+  | { tipo: "pregunta"; video?: string; texto: string; in_s: number; out_s: number; y?: number };
 
 export type PeleaEstelarProps = {
   fps?: number;
@@ -72,12 +81,14 @@ export type PeleaEstelarProps = {
   efectos: string;
   apertura: TomaPulso[];
   titulo_s: number;
-  galviz: Habla;
-  gallo_apoyo: TomaPulso[];
-  gallo: Habla;
+  /** El cuerpo por bloques. Si no esta, se arma con galviz, gallo_apoyo y gallo (version 1). */
+  cuerpo?: Bloque[];
+  galviz?: Habla;
+  gallo_apoyo?: TomaPulso[];
+  gallo?: Habla;
   cara_a_cara: { duracion_s: number; velocidad: number; galviz: Peleador; gallo: Peleador; modalidad: string; lugar: string };
   /** Franja de patrocinadores (sacada del poster) bajo fecha y lugar, desde `desde_s` del video. */
-  patrocinadores?: { archivo: string; desde_s: number; ancho?: number };
+  patrocinadores?: { archivo: string; desde_s?: number; desde_cara_s?: number; ancho?: number };
   /** Sin musica: la mezcla para poner la cancion desde la biblioteca de Instagram (S3). */
   sin_musica?: boolean;
 };
@@ -104,15 +115,24 @@ export const planPeleaEstelar = (p: PeleaEstelarProps) => {
   let t = apertura.length ? apertura[apertura.length - 1].desde + apertura[apertura.length - 1].dur : 0;
   const titulo = { desde: t, dur: F(p.titulo_s) };
   t += titulo.dur;
-  const galviz = { desde: t, dur: F(p.galviz.out_s - p.galviz.in_s) };
-  t += galviz.dur;
-  const galloApoyo = alPulso(p.gallo_apoyo, t);
-  t = galloApoyo[galloApoyo.length - 1].desde + galloApoyo[galloApoyo.length - 1].dur;
-  const gallo = { desde: t, dur: F(p.gallo.out_s - p.gallo.in_s) };
-  t += gallo.dur;
+  const cuerpo: Bloque[] = p.cuerpo ?? [
+    { tipo: "habla", ...(p.galviz as Habla) },
+    { tipo: "apoyo", tomas: p.gallo_apoyo ?? [] },
+    { tipo: "habla", ...(p.gallo as Habla) },
+  ];
+  const bloques = cuerpo.map((b) => {
+    const desde = t;
+    if (b.tipo === "apoyo") {
+      const tomas = alPulso(b.tomas, t);
+      t = tomas.length ? tomas[tomas.length - 1].desde + tomas[tomas.length - 1].dur : t;
+      return { b, desde, dur: t - desde, tomas };
+    }
+    t += F(b.out_s - b.in_s);
+    return { b, desde, dur: t - desde, tomas: [] as ReturnType<typeof alPulso> };
+  });
   const cara = { desde: t, dur: F(p.cara_a_cara.duracion_s) };
   t += cara.dur;
-  return { fps, F, apertura, titulo, galviz, galloApoyo, gallo, cara, total: t };
+  return { fps, F, apertura, titulo, bloques, cara, total: t };
 };
 
 export const framesPeleaEstelar = (p: PeleaEstelarProps) => planPeleaEstelar(p).total;
@@ -174,6 +194,40 @@ const ApoyoConRotulo: React.FC<{ src: string; x: Toma & TomaPulso; dur: number }
 );
 
 /** PELEA ESTELAR sobre el fondo del poster (sin el cartel detras: dejaba leer otra pelea). */
+/** La pregunta de la entrevista, sobre una toma de apoyo (la voz que pregunta no va). */
+const Pregunta: React.FC<{ texto: string; dur: number; y: number }> = ({ texto, dur, y }) => {
+  const f = useCurrentFrame();
+  const a = interpolate(f, [0, 8], [0, 1], { ...clamp, easing: ENTRA });
+  const b = interpolate(f, [dur - 5, dur], [1, 0], clamp);
+  let serif = false;
+  return (
+    <>
+      <AbsoluteFill style={{ background: `linear-gradient(180deg, transparent ${y - 30}%, rgba(0,0,0,0.6) ${y}%, transparent ${y + 22}%)`, opacity: a * b }} />
+      <div style={{
+        position: "absolute", left: 60, right: 60, top: `${y}%`, transform: `translateY(calc(-50% + ${(1 - a) * 40}px))`,
+        textAlign: "center", opacity: a * b,
+      }}>
+        <Antetitulo texto="Pelea estelar" p={a} tam={28} />
+        <div style={{
+          fontFamily: "Fjalla One", fontSize: 92, lineHeight: 1.08, color: "#fff", textTransform: "uppercase", marginTop: 14,
+          textShadow: "0 0.04em 0.16em rgba(0,0,0,0.9)",
+        }}>
+          {texto.split(" / ").map((linea, i) => (
+            <div key={i}>
+              {linea.split(" ").map((tok, k) => {
+                if (tok.startsWith("*")) serif = true;
+                const el = <span key={k} style={{ color: serif ? NARANJA : "#fff" }}>{tok.replace(/\*/g, "")} </span>;
+                if (tok.endsWith("*")) serif = false;
+                return el;
+              })}
+            </div>
+          ))}
+        </div>
+      </div>
+    </>
+  );
+};
+
 const TituloEstelar: React.FC<{ g: PeleaEstelarProps["graficos"] }> = ({ g }) => {
   const f = useCurrentFrame();
   const a = interpolate(f, [0, 5], [0, 1], { ...clamp, easing: ENTRA });
@@ -240,7 +294,7 @@ const CaraACara: React.FC<{ p: PeleaEstelarProps; dur: number; desde: number }> 
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const pat = p.patrocinadores;
-  const fPat = pat ? f - (Math.round(pat.desde_s * fps) - desde) : -1;
+  const fPat = !pat ? -1 : pat.desde_cara_s != null ? f - Math.round(pat.desde_cara_s * fps) : f - (Math.round((pat.desde_s ?? 0) * fps) - desde);
   const patIn = pat ? interpolate(fPat, [0, 10], [0, 1], { ...clamp, easing: ENTRA }) : 0;
   const c = p.cara_a_cara;
   // Los paneles entran desde los lados con desenfoque de movimiento y se clavan frente a frente.
@@ -366,7 +420,8 @@ export const PeleaEstelar: React.FC<PeleaEstelarProps> = (p) => {
   const cortes: [number, Transicion, Dir][] = [];
   // Las tomas de apoyo van en corte seco: no entran en `cortes` (sin transicion, rafaga ni efecto).
   cortes.push([plan.titulo.desde, "golpe", "der"]);
-  cortes.push([plan.galviz.desde, p.galviz.transicion ?? "golpe", p.galviz.desde ?? "der"]);
+  const primeraHabla = plan.bloques.find((x) => x.b.tipo === "habla");
+  if (primeraHabla && primeraHabla.b.tipo === "habla") cortes.push([primeraHabla.desde, primeraHabla.b.transicion ?? "golpe", primeraHabla.b.desde ?? "der"]);
   cortes.push([plan.cara.desde, "golpe", "der"]);
   const tipoEn = (cuadro: number) => {
     const c = cortes.find((x) => x[0] === cuadro);
@@ -374,10 +429,13 @@ export const PeleaEstelar: React.FC<PeleaEstelarProps> = (p) => {
   };
 
   // Voces: cada una es su propio tramo de voces-mezcla.wav, en sincronia con su toma.
-  const voces = [
-    { desde: plan.galviz.desde, h: p.galviz },
-    { desde: plan.gallo.desde, h: p.gallo },
-  ].map((v) => ({ desde: v.desde, src_in: v.h.in_s - p.voz_desde_s, src_out: v.h.out_s - p.voz_desde_s, vol: v.h.voz_volumen ?? 1 }));
+  const voces = plan.bloques.flatMap((x) => {
+    if (x.b.tipo !== "habla") return [];
+    const h = x.b;
+    const base = h.voz_desde_s ?? (h.voz ? 0 : p.voz_desde_s);
+    const vin = h.voz_in_s ?? h.in_s;
+    return [{ archivo: h.voz ?? p.voz, desde: x.desde + F(vin - h.in_s), src_in: vin - base, src_out: h.out_s - base, vol: h.voz_volumen ?? 1 }];
+  });
   const enVoz = (fr: number) => voces.some((v) => fr >= v.desde - 4 && fr <= v.desde + F(v.src_out - v.src_in) + 4);
   const salto = p.musica.salto_desde_s != null ? plan.cara.desde : null;
   const volMusica = (fr: number) => {
@@ -390,10 +448,8 @@ export const PeleaEstelar: React.FC<PeleaEstelarProps> = (p) => {
     return v * fin;
   };
 
-  const paginas = [
-    ...paginasHabla(p.galviz, plan.galviz.desde, plan.galviz.dur, fps),
-    ...paginasHabla(p.gallo, plan.gallo.desde, plan.gallo.dur, fps),
-  ];
+  const paginas = plan.bloques.flatMap((x) => (x.b.tipo === "habla" ? paginasHabla(x.b, x.desde, x.dur, fps) : []));
+  let nHabla = 0;
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#000" }}>
@@ -404,25 +460,42 @@ export const PeleaEstelar: React.FC<PeleaEstelarProps> = (p) => {
         </Sequence>
       ))}
       <Sequence from={plan.titulo.desde} durationInFrames={plan.titulo.dur}>
-        <Plano dur={plan.titulo.dur} id="titulo" entra={tipoEn(plan.titulo.desde)} sale={tipoEn(plan.galviz.desde)}>
+        <Plano dur={plan.titulo.dur} id="titulo" entra={tipoEn(plan.titulo.desde)} sale={tipoEn(plan.titulo.desde + plan.titulo.dur)}>
           <TituloEstelar g={p.graficos} />
         </Plano>
       </Sequence>
-      <Sequence from={plan.galviz.desde} durationInFrames={plan.galviz.dur}>
-        <Plano dur={plan.galviz.dur} id="galviz" entra={tipoEn(plan.galviz.desde)}>
-          <PlanoHabla src={p.video} h={p.galviz} dur={plan.galviz.dur} empuja />
-        </Plano>
-      </Sequence>
-      {plan.galloApoyo.map((r, i) => (
-        <Sequence key={`g${i}`} from={r.desde} durationInFrames={r.dur}>
-          <ApoyoConRotulo src={p.video} x={r.x} dur={r.dur} />
-        </Sequence>
-      ))}
-      <Sequence from={plan.gallo.desde} durationInFrames={plan.gallo.dur}>
-        <Plano dur={plan.gallo.dur} id="gallo" sale={tipoEn(plan.cara.desde)}>
-          <PlanoHabla src={p.video} h={p.gallo} dur={plan.gallo.dur} empuja={false} />
-        </Plano>
-      </Sequence>
+      {plan.bloques.map((x, i) => {
+        const b = x.b;
+        const src = b.video ?? p.video;
+        if (b.tipo === "apoyo") {
+          return x.tomas.map((r, k) => (
+            <Sequence key={`b${i}-${k}`} from={r.desde} durationInFrames={r.dur}>
+              <ApoyoConRotulo src={src} x={r.x} dur={r.dur} />
+            </Sequence>
+          ));
+        }
+        if (b.tipo === "pregunta") {
+          return (
+            <Sequence key={`b${i}`} from={x.desde} durationInFrames={x.dur}>
+              <TomaLimpia src={src} x={{ in_s: b.in_s, out_s: b.out_s } as Toma} />
+              <Pregunta texto={b.texto} dur={x.dur} y={b.y ?? 66} />
+            </Sequence>
+          );
+        }
+        const empuja = nHabla++ % 2 === 0;
+        return (
+          <Sequence key={`b${i}`} from={x.desde} durationInFrames={x.dur}>
+            <Plano dur={x.dur} id={`habla${i}`} entra={tipoEn(x.desde)} sale={tipoEn(x.desde + x.dur)}>
+              <PlanoHabla src={src} h={b} dur={x.dur} empuja={empuja} />
+              {(b.apoyos ?? []).map((c, k) => (
+                <Sequence key={k} from={F(c.en_s - b.in_s)} durationInFrames={F(c.out_s - c.in_s)}>
+                  <TomaLimpia src={c.video ?? p.video} x={{ in_s: c.in_s, out_s: c.out_s } as Toma} />
+                </Sequence>
+              ))}
+            </Plano>
+          </Sequence>
+        );
+      })}
       <Sequence from={plan.cara.desde} durationInFrames={plan.cara.dur}>
         <Plano dur={plan.cara.dur} id="cara" entra={tipoEn(plan.cara.desde)}>
           <CaraACara p={p} dur={plan.cara.dur} desde={plan.cara.desde} />
@@ -454,7 +527,7 @@ export const PeleaEstelar: React.FC<PeleaEstelarProps> = (p) => {
       )}
       {voces.map((v, i) => (
         <Sequence key={`v${i}`} from={v.desde} durationInFrames={F(v.src_out - v.src_in) + 2}>
-          <Audio src={staticFile(p.voz)} trimBefore={Math.round(v.src_in * fps)} trimAfter={Math.round(v.src_out * fps)}
+          <Audio src={staticFile(v.archivo)} trimBefore={Math.round(v.src_in * fps)} trimAfter={Math.round(v.src_out * fps)}
             volume={(fr) => interpolate(fr, [0, 1, F(v.src_out - v.src_in) - 2, F(v.src_out - v.src_in)], [0, 1, 1, 0], clamp) * v.vol} />
         </Sequence>
       ))}
