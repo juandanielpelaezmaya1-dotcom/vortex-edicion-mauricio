@@ -25,7 +25,7 @@
   ],
   "musica": {
     "archivo": "material/soulprodmusic-shadow-boxing-476827.mp3",
-    "desde_s": -3.493,
+    "desde_s": -7.493,
     "volumen": 0.4,
     "volumen_bajo_voz": 0.145,
     "salto_desde_s": 62
@@ -891,9 +891,9 @@
       "voz_volumen": 0.5,
       "subtitulos_y": 66,
       "in_s": 43.38,
-      "out_s": 46.95,
+      "out_s": 50.95,
       "blanco_negro": true,
-      "_dice": "gancho: este 12 de diciembre lo que va a ver es puro show, pura candela",
+      "_dice": "gancho: este 12 de diciembre ... entonces lo que va a ver es sangre",
       "subtitulos": [
         {
           "texto": "este 12 de diciembre",
@@ -922,6 +922,38 @@
           "t": [
             45.42,
             45.73
+          ]
+        },
+        {
+          "texto": "a mí me gusta mucho",
+          "t": [
+            46.48,
+            46.67,
+            46.92,
+            47.02,
+            47.45
+          ]
+        },
+        {
+          "texto": "irme a *la guerra*",
+          "t": [
+            47.75,
+            47.99,
+            48.11,
+            48.26
+          ]
+        },
+        {
+          "texto": "entonces lo que / va a ver es *sangre*",
+          "t": [
+            48.71,
+            49.05,
+            49.14,
+            49.31,
+            49.46,
+            49.48,
+            49.68,
+            49.85
           ]
         }
       ]
