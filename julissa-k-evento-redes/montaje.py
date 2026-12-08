@@ -25,40 +25,44 @@ COMPAS = 4 * PULSO
 #   (archivo, in_s, dur)     -> toma de apoyo encima de la voz (la voz sigue)
 # Un bloque SIN VOZ: ("abierto", [(archivo, in_s, dur)], golpe) -> montaje al pulso con la musica arriba.
 BLOQUES = [
-    # --- gancho: Julissa en la tarima. "Si no tenemos claro el proposito, esta empresa esta sin alma"
-    ("voz", "5622", 19.80, 25.95, [("sync", 3.3), ("5626", 3.0, None)]),
-    # --- golpe + montaje del evento (2 compases)
-    ("abierto", [("5601", 5.5, 1.2), ("5616", 2.0, 0.6), ("5624", 1.5, 0.6), ("5621", 0.5, 1.2),
-                 ("5617", 1.5, 0.6), ("5606", 3.0, 0.6)], True),
-    # --- bienvenida a camara: "Hola, muy buenas noches ... cuarto encuentro empresarial Nexus Narino,
-    #     un espacio para que crezcamos en comunidad"
-    ("voz", "5595", 0.00, 10.05, [("sync", 4.6), ("5602", 1.5, 1.5), ("5613", 3.4, 1.4), ("sync", None)]),
-    # --- Julissa expone: "Cuando nosotros nos congregamos con un proposito que es crecer en conjunto,
-    #     surgen muchisimas ... ideas, proyectos, alianzas, incluso amistades"
-    ("voz", "5615", 7.35, 19.95, [("sync", 3.65), ("5620", 3.0, 2.0), ("sync", 3.5), ("5608", 3.0, 0.8),
-                                  ("5618", 4.0, 0.8), ("sync", None)]),
-    # --- Karen: "Estos encuentros ya hacen falta y uno necesita la conexion"
+    # Borrador 2 (notas 08-dic): la comunidad es la protagonista; Julissa no es la imagen principal
+    # ni abre el video, y casi no sale de perfil (fuera 5622, 5623, 5627). Recap de toda la reunion
+    # en orden: llegada -> bienvenida -> presentaciones -> charla -> preguntas -> balances -> cierre.
+    # --- gancho: Karen. "Estos encuentros ya hacen falta y uno necesita la conexion"
     ("voz", "5600", 17.25, 20.35, [("sync", None)]),
-    # --- Carito: "Me voy muy feliz con muchos tips, con muchas ideas, con todos mis bombillos encendidos"
-    ("voz", "5599", 18.70, 24.50, [("sync", None)]),
-    # --- montaje de la exposicion (3 compases, una toma larga que rompe el pulso: R2)
-    ("abierto", [("5623", 0.5, 1.2), ("5609", 4.0, 0.6), ("5612", 4.0, 0.6), ("5629", 6.0, 2.4),
-                 ("5630", 3.0, 1.2), ("5627", 21.0, 1.2)], True),
-    # --- Julissa: "Hay muchas maneras de competir sin competir por precio"
-    ("voz", "5628", 17.15, 23.60, [("sync", None)]),
-    # --- Julissa: "Ponerte en la postura de cliente. Tu como cliente, que quieres ver"
-    ("voz", "5631", 1.00, 7.10, [("sync", None)]),
-    # --- diseñadora: "Como empresarios a nosotros nos ha costado mucho sacar nuestra marca, y es algo
+    # --- golpe + montaje del encuentro (2 compases): pantalla, notas, asistentes
+    ("abierto", [("5617", 1.0, 1.2), ("5624", 1.5, 0.6), ("5611", 6.3, 0.6), ("5626", 4.5, 1.2),
+                 ("5616", 4.0, 0.6), ("5609", 41.0, 0.6)], True),
+    # --- bienvenida (voz de Julissa, imagen de la comunidad): "Hola, muy buenas noches ... cuarto
+    #     encuentro empresarial Nexus Narino, un espacio para que crezcamos en comunidad"
+    ("voz", "5595", 0.00, 10.05, [("sync", 1.8), ("5603", 22.0, 2.0), ("5614", 6.9, 1.6), ("5604", 14.0, 1.6),
+                                  ("5619", 10.0, 1.4), ("5610", 13.0, None)]),
+    # --- presentaciones: Julian "Mi nombre es Julian Seron, tengo una empresa de serviteca"
+    ("voz", "5612", 0.00, 6.05, [("sync", None)]),
+    # --- asistente (contadora, runner): "Porque estoy aca: porque yo le dije a Julie que iba a aprender de ella, y aqui estoy"
+    ("voz", "5606", 22.45, 27.45, [("sync", None)]),
+    # --- la charla: "Hay muchas maneras de competir sin competir por precio" (de frente; el publico encima)
+    ("voz", "5628", 17.15, 23.60, [("sync", 2.2), ("5632", 8.0, 1.6), ("5630", 7.3, None)]),
+    # --- pregunta del publico: "Lo primero que se me llega es como hacer la publicidad por medio de
+    #     los medios digitales"
+    ("voz", "5620", 0.40, 5.45, [("sync", None)]),
+    # --- disenadora: "Como empresarios a nosotros nos ha costado mucho sacar nuestra marca, y es algo
     #     que queremos como un hijo"
     ("voz", "5607", 68.90, 76.25, [("sync", 3.5), ("5605", 9.0, 1.4), ("sync", None)]),
-    # --- Leo: "El encuentro supero mis expectativas, me nutrio demasiado en conocimiento"
+    # --- montaje de la charla y la sala (3 compases, una toma larga que rompe el pulso: R2)
+    ("abierto", [("5629", 6.0, 2.4), ("5621", 6.0, 0.6), ("5634", 2.0, 1.2), ("5601", 62.0, 0.6),
+                 ("5618", 20.0, 0.6), ("5613", 40.0, 0.6), ("5608", 3.0, 1.2)], True),
+    # --- Leo: "El encuentro supero muchas expectativas, me nutri demasiado en conocimiento"
     ("voz", "5635", 20.50, 25.00, [("sync", None)]),
     # --- Monica: "No es solamente la parte de dinero sino la parte de educacion, que es la mas importante"
     ("voz", "5637", 96.40, 101.10, [("sync", None)]),
-    # --- cierre: "Todos unidos a un proposito, que es crecer en comunidad desde el ganar-ganar"
-    ("voz", "5636", 10.70, 15.60, [("sync", None)]),
-    # --- Julissa sonrie a camara en camara lenta mientras la musica cierra (R4)
-    ("final", "5594", 4.8, 3.6, 0.7),
+    # --- Carito: "Me voy muy feliz con muchos tips, con muchas ideas, con todos mis bombillos encendidos"
+    ("voz", "5599", 18.70, 24.50, [("sync", None)]),
+    # --- cierre (voz de Julissa sobre la comunidad): "Todos unidos a un proposito, que es crecer en
+    #     comunidad desde el ganar-ganar"
+    ("voz", "5636", 10.70, 15.60, [("5596", 15.0, 2.4), ("5598", 40.0, None)]),
+    # --- Leo se rie en camara lenta mientras la musica cierra (R4): termina en la comunidad
+    ("final", "5602", 23.5, 3.6, 0.7),
 ]
 HUECO = 0.15   # respiro entre dos voces seguidas
 D = "desenfoque"
