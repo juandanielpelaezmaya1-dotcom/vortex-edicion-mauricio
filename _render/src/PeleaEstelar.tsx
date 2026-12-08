@@ -49,7 +49,7 @@ import { SubtitulosEditorial, type Pagina, type Pieza } from "./SubtitulosEditor
  *                izquierda, el Gallo a la derecha, en el segundo drop. Cierra con fecha y lugar.
  */
 
-type TomaPulso = { in_s: number; out_s: number; pulsos: number; transicion?: Transicion; desde?: Dir;
+type TomaPulso = { in_s: number; out_s: number; pulsos: number; transicion?: Transicion; desde?: Dir; video?: string;
   rotulo?: { nombre: string; apellido: string; equipo: string } };
 type Sub = { texto: string; t: number[] };
 type Habla = {
@@ -58,17 +58,21 @@ type Habla = {
   subtitulos_y?: number; subtitulos?: Sub[];
   /** Ganancia de su voz (1 = como sale de limpiar-voz). */
   voz_volumen?: number;
+  /** Acercamiento fijo de la toma (material 4K abierto) y punto hacia donde se acerca. */
+  zoom?: number; origen?: string;
 };
 type Peleador = { in_s: number; nombre: string };
 /** Toma de apoyo que tapa a quien habla mientras sigue su voz. `en_s` es el segundo de su toma. */
-type Corte = { en_s: number; in_s: number; out_s: number; video?: string };
+type Corte = { en_s: number; in_s: number; out_s: number; video?: string; velocidad?: number };
 /** Bloques del cuerpo (entre el titulo y el cara a cara), en orden. */
 type Bloque =
   | ({ tipo: "habla"; video?: string; voz?: string; voz_desde_s?: number;
       /** Donde arranca su voz (si la toma entra antes, mientras tanto va muda). */
       voz_in_s?: number; apoyos?: Corte[] } & Habla)
   | { tipo: "apoyo"; video?: string; tomas: TomaPulso[] }
-  | { tipo: "pregunta"; video?: string; texto: string; in_s: number; out_s: number; y?: number };
+  | { tipo: "pregunta"; video?: string; texto: string; in_s: number; out_s: number; y?: number;
+      /** La voz que pregunta: tramo de su archivo, entra `voz_en_s` despues del corte. */
+      voz?: string; voz_in_s?: number; voz_out_s?: number; voz_volumen?: number; voz_en_s?: number };
 
 export type PeleaEstelarProps = {
   fps?: number;
@@ -145,11 +149,11 @@ export const framesPeleaEstelar = (p: PeleaEstelarProps) => planPeleaEstelar(p).
 const PlanoHabla: React.FC<{ src: string; h: Habla; dur: number; empuja: boolean }> = ({ src, h, dur, empuja }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const z = empuja ? interpolate(f, [0, dur], [1.02, 1.1]) : interpolate(f, [0, dur], [1.1, 1.03]);
+  const z = (h.zoom ?? 1) * (empuja ? interpolate(f, [0, dur], [1.02, 1.1]) : interpolate(f, [0, dur], [1.1, 1.03]));
   const rotulo = h.apellido && h.rotulo_hasta_s ? Math.round((h.rotulo_hasta_s - h.in_s) * fps) : 0;
   return (
     <AbsoluteFill>
-      <AbsoluteFill style={{ transform: `scale(${z})`, transformOrigin: "50% 26%" }}>
+      <AbsoluteFill style={{ transform: `scale(${z})`, transformOrigin: h.origen ?? "50% 26%" }}>
         <OffthreadVideo src={staticFile(src)} trimBefore={Math.round(h.in_s * fps)} muted style={{ width: "100%", height: "100%", filter: GRADO }} />
       </AbsoluteFill>
       <Look />
@@ -430,6 +434,11 @@ export const PeleaEstelar: React.FC<PeleaEstelarProps> = (p) => {
 
   // Voces: cada una es su propio tramo de voces-mezcla.wav, en sincronia con su toma.
   const voces = plan.bloques.flatMap((x) => {
+    if (x.b.tipo === "pregunta") {
+      const q = x.b;
+      if (!q.voz || q.voz_in_s == null || q.voz_out_s == null) return [];
+      return [{ archivo: q.voz, desde: x.desde + F(q.voz_en_s ?? 0.1), src_in: q.voz_in_s, src_out: q.voz_out_s, vol: q.voz_volumen ?? 1 }];
+    }
     if (x.b.tipo !== "habla") return [];
     const h = x.b;
     const base = h.voz_desde_s ?? (h.voz ? 0 : p.voz_desde_s);
@@ -456,7 +465,7 @@ export const PeleaEstelar: React.FC<PeleaEstelarProps> = (p) => {
       {/* ---- imagen ---- */}
       {plan.apertura.map((r, i) => (
         <Sequence key={`a${i}`} from={r.desde} durationInFrames={r.dur}>
-          <TomaLimpia src={p.video} x={r.x} />
+          <TomaLimpia src={r.x.video ?? p.video} x={r.x} />
         </Sequence>
       ))}
       <Sequence from={plan.titulo.desde} durationInFrames={plan.titulo.dur}>
@@ -470,7 +479,7 @@ export const PeleaEstelar: React.FC<PeleaEstelarProps> = (p) => {
         if (b.tipo === "apoyo") {
           return x.tomas.map((r, k) => (
             <Sequence key={`b${i}-${k}`} from={r.desde} durationInFrames={r.dur}>
-              <ApoyoConRotulo src={src} x={r.x} dur={r.dur} />
+              <ApoyoConRotulo src={r.x.video ?? src} x={r.x} dur={r.dur} />
             </Sequence>
           ));
         }
@@ -488,8 +497,8 @@ export const PeleaEstelar: React.FC<PeleaEstelarProps> = (p) => {
             <Plano dur={x.dur} id={`habla${i}`} entra={tipoEn(x.desde)} sale={tipoEn(x.desde + x.dur)}>
               <PlanoHabla src={src} h={b} dur={x.dur} empuja={empuja} />
               {(b.apoyos ?? []).map((c, k) => (
-                <Sequence key={k} from={F(c.en_s - b.in_s)} durationInFrames={F(c.out_s - c.in_s)}>
-                  <TomaLimpia src={c.video ?? p.video} x={{ in_s: c.in_s, out_s: c.out_s } as Toma} />
+                <Sequence key={k} from={F(c.en_s - b.in_s)} durationInFrames={F((c.out_s - c.in_s) / (c.velocidad ?? 1))}>
+                  <TomaLimpia src={c.video ?? p.video} x={{ in_s: c.in_s, out_s: c.out_s, velocidad: c.velocidad ?? 1 } as Toma} />
                 </Sequence>
               ))}
             </Plano>

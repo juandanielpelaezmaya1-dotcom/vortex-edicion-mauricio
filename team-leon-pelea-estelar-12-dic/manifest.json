@@ -19,11 +19,12 @@
     "Borrador 3 (Mauricio): el apoyo de Galviz cierra con el sparring (9,9-16,6 s del material: paos, patadas en la jaula, golpes). Apertura de 31 pulsos; musica.desde_s se recalcula para que el drop caiga en el titulo.",
     "Patrocinadores (pedido de Mauricio): franja del pie de cartel-2 (Somos Baterias, Colchones Bambu, MT Clothing Store, Gobernacion de Narino) bajo Boulevard Plaza desde el segundo 39 hasta el final.",
     "Logo de Vortex (pedido de Mauricio) al final de la fila de patrocinadores: patrocinadores-vortex.png = franja de cartel-2 + vortex-wordmark-blanco.png (de vortex-cinematico-busqueda).",
-    "Version 2 (Mauricio, 7 dic): los dos hablan con sus tomas de apoyo encima y despues el cara a cara. Entrevista de Galviz: material/preguntas-galviz.mp4 (Team Leon 03/Preguntas Nicolas Galviz.mp4, 51 s, 59,94). Las preguntas del entrevistador no se oyen: van escritas sobre una toma de apoyo (bloque pregunta). Las de su rival y el 12 de diciembre las repite el mismo Galviz. Cuerpo: presentacion -> por que peleas -> que te ha costado -> su rival -> apoyo y rotulo del Gallo -> el Gallo habla -> que va a pasar el 12 -> cara a cara. Patrocinadores a 3,72 s del cara a cara."
+    "Version 2 (Mauricio, 7 dic): los dos hablan con sus tomas de apoyo encima y despues el cara a cara. Entrevista de Galviz: material/preguntas-galviz.mp4 (Team Leon 03/Preguntas Nicolas Galviz.mp4, 51 s, 59,94). Las preguntas del entrevistador no se oyen: van escritas sobre una toma de apoyo (bloque pregunta). Las de su rival y el 12 de diciembre las repite el mismo Galviz. Cuerpo: presentacion -> por que peleas -> que te ha costado -> su rival -> apoyo y rotulo del Gallo -> el Gallo habla -> que va a pasar el 12 -> cara a cara. Patrocinadores a 3,72 s del cara a cara.",
+    "Version 2, borrador 2 (Mauricio): entra la entrevista completa del Gallo (material/entrevista-gallo.mp4 = Team Leon 02/Mi video 3.mp4, 4K 30 fps, plano abierto: zoom 1,6-1,75 hacia su cara). Por pregunta: la pregunta con la voz del entrevistador (1 y 2 de la entrevista de Galviz, 3 y 4 de la del Gallo) sobre una toma de apoyo, y responden los dos. Apoyos de entrenamiento encima de la voz: los de Galviz salen de pelea-estelar.mp4 (no hay mas); los del Gallo de material/gallo-brutos (Team Leon 02/Mi video 4-14). Cortes medidos en la forma de onda; subtitulos con el promedio de whisper -ml y DTW (cache/armar-v2.js)."
   ],
   "musica": {
     "archivo": "material/musica-drill.mp3",
-    "desde_s": 10.065,
+    "desde_s": 9.66,
     "volumen": 0.5,
     "volumen_bajo_voz": 0.18,
     "salto_desde_s": 77.86
@@ -45,19 +46,20 @@
       "in_s": 1.1,
       "out_s": 2.32,
       "pulsos": 3,
-      "_que": "mano en la barra, camiseta del leon"
+      "_que": "Galviz: mano en la barra, camiseta del leon"
     },
     {
-      "in_s": 2.75,
-      "out_s": 3.38,
-      "pulsos": 2,
-      "_que": "pie en el cesped (camara lenta real, 59,94)"
+      "video": "material/gallo-brutos/mi-video-6.mp4",
+      "in_s": 1,
+      "out_s": 2.2,
+      "pulsos": 3,
+      "_que": "el Gallo en la calle, se sacude"
     },
     {
       "in_s": 3.65,
       "out_s": 4.46,
       "pulsos": 2,
-      "_que": "subida al cajon"
+      "_que": "Galviz: subida al cajon"
     }
   ],
   "titulo_s": 1.676,
@@ -128,266 +130,90 @@
       "texto": "¿Por qué / *peleas*?",
       "in_s": 4.62,
       "out_s": 6.22,
-      "_que": "vendaje de los dedos"
+      "_que": "Galviz: vendaje de los dedos",
+      "voz": "material/preguntas-galviz.mp4",
+      "voz_in_s": 0,
+      "voz_out_s": 1.3,
+      "voz_volumen": 0.5,
+      "voz_en_s": 0.15
     },
     {
       "tipo": "habla",
       "video": "material/preguntas-galviz.mp4",
       "voz": "material/preguntas-galviz.mp4",
       "voz_desde_s": 0,
-      "voz_volumen": 0.55,
+      "voz_volumen": 0.5,
       "subtitulos_y": 66,
-      "in_s": 2.12,
-      "out_s": 10.75,
-      "_dice": "Yo peleo porque es un estilo de vida...",
+      "in_s": 2.4,
+      "out_s": 10.8,
+      "_dice": "Galviz: por que peleas",
       "apoyos": [
         {
-          "en_s": 8,
-          "in_s": 6.4,
-          "out_s": 7.62,
-          "_que": "vendaje, antebrazo tatuado"
+          "en_s": 4.62,
+          "in_s": 8,
+          "out_s": 9.62,
+          "_que": "vendaje, camiseta blanca"
+        },
+        {
+          "en_s": 8.3,
+          "in_s": 9.9,
+          "out_s": 10.95,
+          "_que": "sparring: paos"
         }
       ],
       "subtitulos": [
         {
           "texto": "yo peleo porque es / un *estilo de vida*",
           "t": [
-            2.22,
-            2.43,
-            2.96,
-            3.36,
-            3.72,
-            3.84,
-            4.12,
-            4.24
+            2.44,
+            2.45,
+            3.17,
+            3.48,
+            3.73,
+            3.91,
+            4.14,
+            4.29
           ]
         },
         {
           "texto": "el cual adopté / hace *muchos años*",
           "t": [
-            4.46,
+            4.64,
             4.97,
-            5.1,
-            5.4,
-            5.6,
-            5.92
+            5.14,
+            5.43,
+            5.67,
+            6.09
           ]
         },
         {
           "texto": "el cual ha llevado / a *esforzarme*",
           "t": [
-            6.24,
-            6.63,
-            6.67,
-            6.76,
-            7.22,
-            7.28
+            6.46,
+            6.7,
+            6.81,
+            6.96,
+            7.43,
+            7.52
           ]
         },
         {
           "texto": "trabajar duro y ver / cuál es mi",
           "t": [
-            8.07,
-            8.6,
-            8.86,
-            8.92,
+            8.32,
+            8.73,
+            8.97,
             9.12,
-            9.44,
-            9.58
+            9.32,
+            9.56,
+            9.7
           ]
         },
         {
           "texto": "*mayor potencial*",
           "t": [
-            9.71,
-            10.04
-          ]
-        }
-      ]
-    },
-    {
-      "tipo": "pregunta",
-      "texto": "¿Qué te ha costado / llegar *hasta aquí*?",
-      "in_s": 8,
-      "out_s": 9.62,
-      "_que": "vendaje, camiseta blanca"
-    },
-    {
-      "tipo": "habla",
-      "video": "material/preguntas-galviz.mp4",
-      "voz": "material/preguntas-galviz.mp4",
-      "voz_desde_s": 0,
-      "voz_volumen": 0.55,
-      "subtitulos_y": 66,
-      "in_s": 13.38,
-      "out_s": 26.03,
-      "apoyos": [
-        {
-          "en_s": 15.22,
-          "in_s": 9.9,
-          "out_s": 10.95,
-          "_que": "sparring: paos"
-        },
-        {
-          "en_s": 18.05,
-          "in_s": 11.45,
-          "out_s": 14,
-          "_que": "sparring en la jaula"
-        },
-        {
-          "en_s": 24.46,
-          "in_s": 15.05,
-          "out_s": 16.62,
-          "_que": "sparring: paos, primer plano"
-        }
-      ],
-      "subtitulos": [
-        {
-          "texto": "llegar hasta aquí / me ha costado *mucho*",
-          "t": [
-            13.46,
-            13.56,
-            13.88,
-            14.2,
-            14.32,
-            14.48,
-            14.88
-          ]
-        },
-        {
-          "texto": "mucho trabajo duro, / mucho *esfuerzo*",
-          "t": [
-            15.24,
-            15.53,
-            15.91,
-            16.24,
-            16.53
-          ]
-        },
-        {
-          "texto": "mucho sacrificio, / muchas *madrugadas*",
-          "t": [
-            17.08,
-            17.36,
-            18.08,
-            18.72
-          ]
-        },
-        {
-          "texto": "muchas pérdidas de / reuniones *familiares*",
-          "t": [
-            20,
-            20.39,
-            20.95,
-            21.09,
-            21.67
-          ]
-        },
-        {
-          "texto": "fiestas, salidas / con *amigos*",
-          "t": [
-            22.45,
-            23.04,
-            23.48,
-            23.67
-          ]
-        },
-        {
-          "texto": "pero todo esto va a / *valer la pena*",
-          "t": [
-            24.28,
-            24.88,
-            25.12,
-            25.28,
-            25.39,
-            25.44,
-            25.72,
-            25.85
-          ]
-        }
-      ]
-    },
-    {
-      "tipo": "habla",
-      "video": "material/preguntas-galviz.mp4",
-      "voz": "material/preguntas-galviz.mp4",
-      "voz_desde_s": 0,
-      "voz_volumen": 0.55,
-      "subtitulos_y": 66,
-      "in_s": 32.78,
-      "out_s": 40.98,
-      "apoyos": [
-        {
-          "en_s": 38.05,
-          "in_s": 18.68,
-          "out_s": 19.9,
-          "_que": "el Gallo camina por la calle (UWC)"
-        }
-      ],
-      "subtitulos": [
-        {
-          "texto": "¿qué pienso / de mi *rival*?",
-          "t": [
-            32.86,
-            33.57,
-            33.77,
-            33.92,
-            34.07
-          ]
-        },
-        {
-          "texto": "yo lo único que / te voy a decir",
-          "t": [
-            34.72,
-            34.84,
-            34.96,
-            35.33,
-            35.51,
-            35.63,
-            35.81,
-            35.87
-          ]
-        },
-        {
-          "texto": "es que el que mucho / habla *poco hace*",
-          "t": [
-            36.24,
-            36.32,
-            36.44,
-            36.52,
-            36.67,
-            36.93,
-            37.2,
-            37.52
-          ]
-        },
-        {
-          "texto": "que es un *ecuatoriano*",
-          "t": [
-            37.8,
-            37.95,
-            38.05,
-            38.15
-          ]
-        },
-        {
-          "texto": "que tiene nivel / *internacional*",
-          "t": [
-            38.72,
-            38.87,
-            39.13,
-            39.39
-          ]
-        },
-        {
-          "texto": "y que es muy / *buen peleador*",
-          "t": [
-            40.12,
-            40.27,
-            40.28,
-            40.39,
-            40.52,
-            40.8
+            9.88,
+            10.33
           ]
         }
       ]
@@ -396,22 +222,10 @@
       "tipo": "apoyo",
       "tomas": [
         {
-          "in_s": 25,
-          "out_s": 26.62,
-          "pulsos": 4,
-          "_que": "paos en el Rampage"
-        },
-        {
-          "in_s": 23.85,
-          "out_s": 24.66,
-          "pulsos": 2,
-          "_que": "vendaje de billetes"
-        },
-        {
           "in_s": 22.6,
           "out_s": 23.7,
           "pulsos": 4,
-          "_que": "brazos arriba: su rotulo",
+          "_que": "el Gallo, brazos arriba: su rotulo",
           "rotulo": {
             "nombre": "Anthony",
             "apellido": "El Gallo",
@@ -422,51 +236,552 @@
     },
     {
       "tipo": "habla",
-      "in_s": 34.89,
-      "out_s": 41.98,
-      "transicion": "barrido",
-      "desde": "der",
-      "_dice": "Otro show del Gallo. El Gallo va a volver a brillar. Lo vamos a hacer ver facil. Easy money.",
-      "subtitulos_y": 64,
-      "voz_volumen": 1.5,
+      "video": "material/entrevista-gallo.mp4",
+      "voz": "material/entrevista-gallo.mp4",
+      "voz_desde_s": 0,
+      "voz_volumen": 1,
+      "subtitulos_y": 66,
+      "zoom": 1.6,
+      "origen": "47% 0%",
+      "in_s": 1.4,
+      "out_s": 10.7,
+      "_dice": "el Gallo: por que peleas",
+      "apoyos": [
+        {
+          "en_s": 2.9,
+          "video": "material/gallo-brutos/mi-video-8.mp4",
+          "in_s": 0,
+          "out_s": 1.8,
+          "_que": "sparring en el Rampage: paos"
+        },
+        {
+          "en_s": 7.25,
+          "video": "material/gallo-brutos/mi-video-6.mp4",
+          "in_s": 5,
+          "out_s": 6.6,
+          "_que": "boxeo de sombra en la calle"
+        }
+      ],
       "subtitulos": [
+        {
+          "texto": "yo peleo porque / adentro de *la jaula*",
+          "t": [
+            1.48,
+            1.79,
+            2.66,
+            3.02,
+            3.38,
+            3.55,
+            3.68
+          ]
+        },
+        {
+          "texto": "es donde se calman / todos mis *demonios*",
+          "t": [
+            4.2,
+            4.34,
+            4.55,
+            4.75,
+            5.12,
+            5.42,
+            5.69
+          ]
+        },
+        {
+          "texto": "donde puedo ser yo,",
+          "t": [
+            6.24,
+            6.55,
+            6.85,
+            7.06
+          ]
+        },
+        {
+          "texto": "me siento *libre*",
+          "t": [
+            7.29,
+            7.5,
+            7.88
+          ]
+        },
+        {
+          "texto": "y amo *pelear*",
+          "t": [
+            8.11,
+            8.26,
+            8.5
+          ]
+        },
+        {
+          "texto": "amo lo que *hago*",
+          "t": [
+            9.27,
+            9.69,
+            9.85,
+            10.19
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "¿Qué te ha costado / llegar *hasta aquí*?",
+      "video": "material/gallo-brutos/mi-video-4.mp4",
+      "in_s": 0.5,
+      "out_s": 2.5,
+      "_que": "el Gallo: cordones",
+      "voz": "material/preguntas-galviz.mp4",
+      "voz_in_s": 11.18,
+      "voz_out_s": 12.78,
+      "voz_volumen": 0.5,
+      "voz_en_s": 0.15
+    },
+    {
+      "tipo": "habla",
+      "video": "material/preguntas-galviz.mp4",
+      "voz": "material/preguntas-galviz.mp4",
+      "voz_desde_s": 0,
+      "voz_volumen": 0.5,
+      "subtitulos_y": 66,
+      "in_s": 13.4,
+      "out_s": 26.12,
+      "_dice": "Galviz: que le ha costado",
+      "apoyos": [
+        {
+          "en_s": 15.6,
+          "in_s": 6.4,
+          "out_s": 7.62,
+          "_que": "vendaje, antebrazo tatuado"
+        },
+        {
+          "en_s": 18.1,
+          "in_s": 11.45,
+          "out_s": 14,
+          "_que": "sparring en la jaula"
+        },
+        {
+          "en_s": 24.56,
+          "in_s": 15.05,
+          "out_s": 16.62,
+          "_que": "sparring: paos, primer plano"
+        }
+      ],
+      "subtitulos": [
+        {
+          "texto": "llegar hasta aquí / me ha costado *mucho*",
+          "t": [
+            13.64,
+            13.81,
+            14.03,
+            14.25,
+            14.37,
+            14.56,
+            15.01
+          ]
+        },
+        {
+          "texto": "mucho trabajo duro, / mucho *esfuerzo*",
+          "t": [
+            15.34,
+            15.7,
+            15.99,
+            16.34,
+            16.66
+          ]
+        },
+        {
+          "texto": "mucho sacrificio, / muchas *madrugadas*",
+          "t": [
+            17.19,
+            17.62,
+            18.68,
+            19.18
+          ]
+        },
+        {
+          "texto": "muchas pérdidas de / reuniones *familiares*",
+          "t": [
+            20.67,
+            20.95,
+            21.43,
+            21.56,
+            22.12
+          ]
+        },
+        {
+          "texto": "fiestas, salidas / con *amigos*",
+          "t": [
+            22.7,
+            23.24,
+            23.63,
+            23.94
+          ]
+        },
+        {
+          "texto": "pero todo esto va a / *valer la pena*",
+          "t": [
+            24.52,
+            24.93,
+            25.11,
+            25.27,
+            25.38,
+            25.43,
+            25.71,
+            25.88
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "habla",
+      "video": "material/entrevista-gallo.mp4",
+      "voz": "material/entrevista-gallo.mp4",
+      "voz_desde_s": 0,
+      "voz_volumen": 1,
+      "subtitulos_y": 66,
+      "zoom": 1.75,
+      "origen": "47% 0%",
+      "in_s": 12.86,
+      "out_s": 22.6,
+      "_dice": "el Gallo: que le ha costado",
+      "apoyos": [
+        {
+          "en_s": 15.35,
+          "video": "material/gallo-brutos/mi-video-7.mp4",
+          "in_s": 0.5,
+          "out_s": 2.9,
+          "_que": "vendaje de billetes"
+        },
+        {
+          "en_s": 19.8,
+          "video": "material/gallo-brutos/mi-video-8.mp4",
+          "in_s": 2.3,
+          "out_s": 4.6,
+          "_que": "sparring: patadas"
+        }
+      ],
+      "subtitulos": [
+        {
+          "texto": "llegar hasta acá me ha / costado *muchas cosas*",
+          "t": [
+            12.9,
+            13.31,
+            13.5,
+            13.7,
+            13.77,
+            13.96,
+            14.39,
+            14.86
+          ]
+        },
+        {
+          "texto": "*sangre, sudor, lágrima*",
+          "t": [
+            15.39,
+            15.99,
+            16.76
+          ]
+        },
+        {
+          "texto": "mucho, mucho / *sacrificio*",
+          "t": [
+            18.13,
+            18.48,
+            19.02
+          ]
+        },
+        {
+          "texto": "y muchas horas / de *entrenamiento*",
+          "t": [
+            19.7,
+            19.86,
+            20.14,
+            20.41,
+            20.59
+          ]
+        },
+        {
+          "texto": "para llegar hasta / donde *estoy*",
+          "t": [
+            21.24,
+            21.48,
+            21.76,
+            22.17,
+            22.62
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "¿Qué es lo que respetas / de tu *rival*?",
+      "video": "material/gallo-brutos/mi-video-13_2.mp4",
+      "in_s": 0.5,
+      "out_s": 3,
+      "_que": "el Gallo en la bascula",
+      "voz": "material/entrevista-gallo.mp4",
+      "voz_in_s": 23.35,
+      "voz_out_s": 25.45,
+      "voz_volumen": 1.1,
+      "voz_en_s": 0.15
+    },
+    {
+      "tipo": "habla",
+      "video": "material/preguntas-galviz.mp4",
+      "voz": "material/preguntas-galviz.mp4",
+      "voz_desde_s": 0,
+      "voz_volumen": 0.5,
+      "subtitulos_y": 66,
+      "in_s": 34.9,
+      "out_s": 41.32,
+      "_dice": "Galviz: su rival",
+      "apoyos": [
+        {
+          "en_s": 38,
+          "video": "material/gallo-brutos/mi-video-5.mp4",
+          "in_s": 2,
+          "out_s": 3.5,
+          "_que": "el Gallo camina por la calle"
+        }
+      ],
+      "subtitulos": [
+        {
+          "texto": "yo lo único que / te voy a decir",
+          "t": [
+            34.94,
+            34.99,
+            35.13,
+            35.38,
+            35.53,
+            35.67,
+            35.84,
+            35.96
+          ]
+        },
+        {
+          "texto": "es que el que mucho / habla *poco hace*",
+          "t": [
+            36.25,
+            36.34,
+            36.47,
+            36.68,
+            36.75,
+            36.98,
+            37.29,
+            37.6
+          ]
+        },
+        {
+          "texto": "que es un *ecuatoriano*",
+          "t": [
+            37.82,
+            37.92,
+            38.03,
+            38.19
+          ]
+        },
+        {
+          "texto": "que tiene nivel / *internacional*",
+          "t": [
+            38.73,
+            38.89,
+            39.14,
+            39.61
+          ]
+        },
+        {
+          "texto": "y que es muy / *buen peleador*",
+          "t": [
+            40.16,
+            40.3,
+            40.33,
+            40.48,
+            40.6,
+            40.88
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "habla",
+      "video": "material/entrevista-gallo.mp4",
+      "voz": "material/entrevista-gallo.mp4",
+      "voz_desde_s": 0,
+      "voz_volumen": 1,
+      "subtitulos_y": 66,
+      "zoom": 1.6,
+      "origen": "47% 0%",
+      "in_s": 25.55,
+      "out_s": 36.05,
+      "_dice": "el Gallo: su rival",
+      "apoyos": [
+        {
+          "en_s": 27.3,
+          "in_s": 2.75,
+          "out_s": 3.38,
+          "velocidad": 0.6,
+          "_que": "Galviz: pie en el cesped (camara lenta real)"
+        },
+        {
+          "en_s": 32.45,
+          "video": "material/gallo-brutos/mi-video-8.mp4",
+          "in_s": 4.6,
+          "out_s": 6.4,
+          "_que": "sparring: patadas y golpes"
+        }
+      ],
+      "subtitulos": [
+        {
+          "texto": "respeto que es / un buen *contrincante*",
+          "t": [
+            25.63,
+            25.96,
+            26.09,
+            26.22,
+            26.32,
+            26.58
+          ]
+        },
+        {
+          "texto": "que se está preparando / *muy bien*",
+          "t": [
+            27.16,
+            27.3,
+            27.48,
+            27.9,
+            28.66,
+            28.94
+          ]
+        },
+        {
+          "texto": "que es un buen / *muaythaitero*",
+          "t": [
+            29.71,
+            29.93,
+            30.16,
+            30.73,
+            31.02
+          ]
+        },
+        {
+          "texto": "pero el 12 de diciembre / *me va a ver*",
+          "t": [
+            32.48,
+            32.77,
+            33.18,
+            33.41,
+            33.56,
+            34.13,
+            34.28,
+            34.41,
+            34.59
+          ]
+        },
+        {
+          "texto": "voy a ir / por *su cabeza*",
+          "t": [
+            34.98,
+            35.15,
+            35.22,
+            35.36,
+            35.59,
+            35.95
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "¿Y el 12 de diciembre / qué es lo que *va a pasar*?",
+      "video": "material/gallo-brutos/mi-video-6.mp4",
+      "in_s": 5.75,
+      "out_s": 8.3,
+      "_que": "el Gallo en la calle",
+      "voz": "material/entrevista-gallo.mp4",
+      "voz_in_s": 36.92,
+      "voz_out_s": 39.3,
+      "voz_volumen": 1.1,
+      "voz_en_s": 0.12
+    },
+    {
+      "tipo": "habla",
+      "video": "material/entrevista-gallo.mp4",
+      "voz": "material/entrevista-gallo.mp4",
+      "voz_desde_s": 0,
+      "voz_volumen": 1,
+      "subtitulos_y": 66,
+      "zoom": 1.75,
+      "origen": "47% 0%",
+      "in_s": 39.58,
+      "out_s": 50.05,
+      "_dice": "el Gallo: el 12 de diciembre",
+      "apoyos": [
+        {
+          "en_s": 45.55,
+          "video": "material/gallo-brutos/mi-video-8.mp4",
+          "in_s": 7.2,
+          "out_s": 9,
+          "_que": "sparring: el entrenador al piso"
+        }
+      ],
+      "subtitulos": [
+        {
+          "texto": "ya saben lo que / *va a pasar*",
+          "t": [
+            39.62,
+            39.81,
+            40.09,
+            40.17,
+            40.38,
+            40.63,
+            40.71
+          ]
+        },
         {
           "texto": "otro show / del *Gallo*",
           "t": [
-            34.95,
-            35.16,
-            35.5,
-            35.74
+            41.22,
+            41.45,
+            41.71,
+            41.95
           ]
         },
         {
-          "texto": "el Gallo va a / volver a brillar",
+          "texto": "el show del Gallo / va a *volver a brillar*",
           "t": [
-            36.33,
-            36.51,
-            36.93,
-            37.1,
-            37.18,
-            37.69,
-            37.77
+            42.5,
+            42.7,
+            43.24,
+            43.49,
+            43.85,
+            43.99,
+            44.14,
+            44.55,
+            44.71
           ]
         },
         {
-          "texto": "lo vamos a hacer / ver fácil",
+          "texto": "lo vamos a hacer / *ver fácil*",
           "t": [
-            38.74,
-            38.8,
-            39.14,
-            39.22,
-            39.65,
-            39.97
+            45.62,
+            45.82,
+            46.21,
+            46.39,
+            46.75,
+            47.27
           ]
         },
         {
           "texto": "*easy money*",
           "t": [
-            40.69,
-            41.04
+            47.98,
+            48.49
+          ]
+        },
+        {
+          "texto": "*¡Os!*",
+          "t": [
+            49.55
           ]
         }
       ]
@@ -476,89 +791,71 @@
       "video": "material/preguntas-galviz.mp4",
       "voz": "material/preguntas-galviz.mp4",
       "voz_desde_s": 0,
-      "voz_volumen": 0.55,
+      "voz_volumen": 0.5,
       "subtitulos_y": 66,
-      "in_s": 41.05,
+      "in_s": 43.38,
       "out_s": 50.3,
+      "_dice": "Galviz: el 12 de diciembre",
       "subtitulos": [
-        {
-          "texto": "¿y qué va a pasar",
-          "t": [
-            41.08,
-            41.24,
-            41.45,
-            41.57,
-            41.78
-          ]
-        },
-        {
-          "texto": "este *12 de diciembre*?",
-          "t": [
-            41.9,
-            42.12,
-            42.46,
-            42.61
-          ]
-        },
         {
           "texto": "este 12 de diciembre",
           "t": [
-            43.32,
-            43.49,
-            43.75,
-            43.83
+            43.42,
+            43.55,
+            43.74,
+            43.85
           ]
         },
         {
           "texto": "lo que va a ver es / pura show,",
           "t": [
-            44.22,
-            44.38,
-            44.43,
-            44.52,
-            44.56,
-            44.68,
-            44.76,
-            45.08
+            44.2,
+            44.33,
+            44.41,
+            44.55,
+            44.57,
+            44.73,
+            44.84,
+            45.16
           ]
         },
         {
           "texto": "pura *candela*",
           "t": [
-            45.36,
-            45.61
+            45.42,
+            45.73
           ]
         },
         {
           "texto": "a mí me gusta mucho",
           "t": [
-            46.31,
-            46.33,
-            46.62,
-            46.63,
-            46.96
+            46.48,
+            46.67,
+            46.92,
+            47.02,
+            47.45
           ]
         },
         {
           "texto": "irme a *la guerra*",
           "t": [
-            47.29,
-            47.55,
-            47.61,
-            47.74
+            47.75,
+            47.99,
+            48.11,
+            48.26
           ]
         },
         {
           "texto": "entonces lo que / va a ver es *sangre*",
           "t": [
-            48.26,
-            48.78,
-            48.91,
-            49.1,
-            49.28,
-            49.29,
-            49.5,
-            49.61
+            48.71,
+            49.05,
+            49.14,
+            49.31,
+            49.46,
+            49.48,
+            49.68,
+            49.85
           ]
         }
       ]
