@@ -284,21 +284,21 @@ const Renovando: React.FC = () => {
         <div
           style={{
             position: "absolute", left: -width * 0.6 + barrido * width * 1.8, top: -height * 0.1, width: width * 0.35, height: height * 1.2,
-            transform: "rotate(18deg)", background: "linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.32) 50%, rgba(255,255,255,0) 100%)",
+            transform: "rotate(18deg)", background: "linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.16) 50%, rgba(255,255,255,0) 100%)",
             mixBlendMode: "screen",
           }}
         />
       )}
       {PUNTOS.map(([x, y, en, tam, color], i) => {
-        const e = resorte(r, en, 8, 180, 0.6) * 1.35;
+        const e = resorte(r, en, 8, 180, 0.6) * 0.6; // chicas y sutiles
         const brillo = 0.75 + 0.25 * Math.sin((r.t - en) * 5 + i);
         return (
           <Estrella
             key={i} size={tam} color={color}
             style={{
               position: "absolute", left: width * x - tam / 2, top: height * y - tam / 2,
-              transform: `scale(${e * brillo}) rotate(${(r.t - en) * 40}deg)`, opacity: r.t >= en ? 1 : 0,
-              filter: `drop-shadow(0 0 ${tam * 0.25}px ${color === AZUL ? "rgba(0,104,240,0.6)" : "rgba(255,200,80,0.7)"})`,
+              transform: `scale(${e * brillo}) rotate(${(r.t - en) * 40}deg)`, opacity: r.t >= en ? 0.8 : 0,
+              filter: `drop-shadow(0 0 ${tam * 0.15}px ${color === AZUL ? "rgba(0,104,240,0.45)" : "rgba(255,200,80,0.5)"})`,
             }}
           />
         );
