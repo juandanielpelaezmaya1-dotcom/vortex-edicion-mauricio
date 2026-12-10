@@ -1,0 +1,779 @@
+[
+  {
+    "text": " Si",
+    "startMs": 0,
+    "endMs": 260,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " nosotros",
+    "startMs": 340,
+    "endMs": 560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " denunciamos,",
+    "startMs": 560,
+    "endMs": 1520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " podemos",
+    "startMs": 1920,
+    "endMs": 2260,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " prevenir",
+    "startMs": 2260,
+    "endMs": 2940,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 3000,
+    "endMs": 3160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " femenicidio,",
+    "startMs": 3160,
+    "endMs": 4120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " podemos",
+    "startMs": 4500,
+    "endMs": 4900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " salvar",
+    "startMs": 4900,
+    "endMs": 5140,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 5140,
+    "endMs": 5420,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " vida.",
+    "startMs": 5420,
+    "endMs": 5890,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Vamos",
+    "startMs": 12680,
+    "endMs": 12840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 12840,
+    "endMs": 12980,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hablar",
+    "startMs": 12980,
+    "endMs": 13240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " por",
+    "startMs": 13240,
+    "endMs": 13480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ellas",
+    "startMs": 13480,
+    "endMs": 13660,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 13660,
+    "endMs": 13820,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " por",
+    "startMs": 13820,
+    "endMs": 13940,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " todas",
+    "startMs": 13940,
+    "endMs": 14140,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 14140,
+    "endMs": 14380,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " mujeres",
+    "startMs": 14380,
+    "endMs": 14720,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hoy",
+    "startMs": 14720,
+    "endMs": 15050,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 15180,
+    "endMs": 15320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 15320,
+    "endMs": 15540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " pueden",
+    "startMs": 15540,
+    "endMs": 15800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hablar.",
+    "startMs": 15800,
+    "endMs": 16140,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Vamos",
+    "startMs": 16140,
+    "endMs": 16340,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 16340,
+    "endMs": 16530,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " completar",
+    "startMs": 16580,
+    "endMs": 17260,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tres",
+    "startMs": 17260,
+    "endMs": 17660,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " meses",
+    "startMs": 17840,
+    "endMs": 18310,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 18520,
+    "endMs": 18710,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " todavía",
+    "startMs": 19000,
+    "endMs": 19610,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 19720,
+    "endMs": 19980,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " han",
+    "startMs": 20420,
+    "endMs": 20750,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " dado",
+    "startMs": 21380,
+    "endMs": 21720,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 21720,
+    "endMs": 21840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 21840,
+    "endMs": 22170,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " responsables",
+    "startMs": 22200,
+    "endMs": 22980,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " del",
+    "startMs": 22980,
+    "endMs": 23220,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " abuso",
+    "startMs": 23220,
+    "endMs": 23690,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 23880,
+    "endMs": 24060,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " del",
+    "startMs": 24060,
+    "endMs": 24360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " femenicidio",
+    "startMs": 24360,
+    "endMs": 25100,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 25100,
+    "endMs": 25280,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Blanca",
+    "startMs": 25280,
+    "endMs": 25720,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Pardo.",
+    "startMs": 25720,
+    "endMs": 26260,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Entonces",
+    "startMs": 26560,
+    "endMs": 26920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sé",
+    "startMs": 26920,
+    "endMs": 27020,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 27020,
+    "endMs": 27300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " todos",
+    "startMs": 27300,
+    "endMs": 27520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 27520,
+    "endMs": 27680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 27680,
+    "endMs": 27960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " estamos",
+    "startMs": 27960,
+    "endMs": 28420,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " aquí",
+    "startMs": 28420,
+    "endMs": 28820,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " exigimos",
+    "startMs": 28820,
+    "endMs": 29500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " justicia",
+    "startMs": 29520,
+    "endMs": 30200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " recordarles",
+    "startMs": 30360,
+    "endMs": 31040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 31040,
+    "endMs": 31180,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 31180,
+    "endMs": 31380,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " están",
+    "startMs": 31380,
+    "endMs": 31660,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " solas,",
+    "startMs": 31660,
+    "endMs": 32100,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 32100,
+    "endMs": 32320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " siempre",
+    "startMs": 32320,
+    "endMs": 32540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " salimos",
+    "startMs": 32540,
+    "endMs": 32900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ahí",
+    "startMs": 32900,
+    "endMs": 33060,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 33060,
+    "endMs": 33460,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " acompañarlas.",
+    "startMs": 33500,
+    "endMs": 34530,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " La",
+    "startMs": 34680,
+    "endMs": 34840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " violencia",
+    "startMs": 34840,
+    "endMs": 35460,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " pues",
+    "startMs": 35460,
+    "endMs": 35860,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " aparte",
+    "startMs": 36020,
+    "endMs": 36400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 36400,
+    "endMs": 36540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 36540,
+    "endMs": 36870,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 37740,
+    "endMs": 38000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " solo",
+    "startMs": 38020,
+    "endMs": 38300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " están",
+    "startMs": 38300,
+    "endMs": 38580,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " generando",
+    "startMs": 38580,
+    "endMs": 39330,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " golpes,",
+    "startMs": 39360,
+    "endMs": 39800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sino",
+    "startMs": 39800,
+    "endMs": 40100,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " también",
+    "startMs": 40100,
+    "endMs": 40260,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 40260,
+    "endMs": 40480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " generan",
+    "startMs": 40480,
+    "endMs": 40880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " imigraciones,",
+    "startMs": 40880,
+    "endMs": 41910,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " productos,",
+    "startMs": 42040,
+    "endMs": 42560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " piedazas,",
+    "startMs": 42560,
+    "endMs": 43300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ¿no?",
+    "startMs": 43300,
+    "endMs": 43700,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " porque",
+    "startMs": 50840,
+    "endMs": 51080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " si",
+    "startMs": 51080,
+    "endMs": 51200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 51200,
+    "endMs": 51400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " nos",
+    "startMs": 51400,
+    "endMs": 51540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " unimos",
+    "startMs": 51540,
+    "endMs": 51920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 51920,
+    "endMs": 52040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tejemos",
+    "startMs": 52040,
+    "endMs": 52420,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 52420,
+    "endMs": 52640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " red,",
+    "startMs": 52640,
+    "endMs": 53040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " pues",
+    "startMs": 53120,
+    "endMs": 53300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 53300,
+    "endMs": 53420,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " lo",
+    "startMs": 53420,
+    "endMs": 53660,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " vamos",
+    "startMs": 53660,
+    "endMs": 53900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 53900,
+    "endMs": 54060,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hacer.",
+    "startMs": 54060,
+    "endMs": 54500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Ni",
+    "startMs": 54500,
+    "endMs": 54700,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 54700,
+    "endMs": 55030,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " más,",
+    "startMs": 55140,
+    "endMs": 55540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ni",
+    "startMs": 56160,
+    "endMs": 56340,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 56340,
+    "endMs": 56670,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " menos,",
+    "startMs": 56920,
+    "endMs": 57460,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " vivas",
+    "startMs": 57680,
+    "endMs": 58150,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " nos",
+    "startMs": 58460,
+    "endMs": 58790,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " queremos.",
+    "startMs": 58840,
+    "endMs": 59590,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

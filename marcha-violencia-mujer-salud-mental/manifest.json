@@ -319,17 +319,23 @@
     {
       "archivo": "material/sdr/IMG_7143.mp4",
       "in_s": 13.865,
-      "out_s": 15.965,
+      "out_s": 15.365,
       "volumen": 0,
-      "filtro": "colorchannelmixer=rr=0.878:gg=1.007:bb=1.158,eq=gamma=0.841,eq=contrast=1.07:saturation=0.90,colorbalance=rs=0.01:gs=-0.015:bs=0.02:rm=0.01:bm=0.0:rh=0.04:gh=0.01:bh=-0.03,vignette=angle=0.45",
+      "filtro": "colorchannelmixer=rr=0.883:gg=0.998:bb=1.161,eq=gamma=0.852,eq=contrast=1.07:saturation=0.90,colorbalance=rs=0.01:gs=-0.015:bs=0.02:rm=0.01:bm=0.0:rh=0.04:gh=0.01:bh=-0.03,vignette=angle=0.45",
       "velocidad": 0.5
+    },
+    {
+      "archivo": "material/alcaldia/colilla-vertical.mp4",
+      "in_s": 0,
+      "out_s": 7.0,
+      "volumen": 0
     }
   ],
   "pistas": [
     {
       "archivo": "material/mezcla.wav",
       "in_s": 0,
-      "out_s": 63.575,
+      "out_s": 69.375,
       "en_s": 0,
       "volumen": 1,
       "limpiar": false,
@@ -354,5 +360,122 @@
       "intensidad": 0.55
     }
   ],
+  "overlays": [
+    {
+      "archivo": "material/alcaldia/marco-vertical.png",
+      "en_s": 0,
+      "duracion_s": 62.375,
+      "encima": true
+    }
+  ],
+  "subtitulos": {
+    "activo": true,
+    "estilo": "editorial",
+    "marca": "secretaria-salud",
+    "cursiva_oro": true,
+    "sombra": true,
+    "pos": {
+      "y": 60
+    },
+    "frases": [
+      {
+        "texto": "Si nosotros / _denunciamos_",
+        "y": 60
+      },
+      {
+        "texto": "podemos prevenir / un _feminicidio_",
+        "y": 60
+      },
+      {
+        "texto": "podemos / *salvar una vida*",
+        "y": 60
+      },
+      {
+        "texto": "vamos a hablar / por _ellas_",
+        "y": 60
+      },
+      {
+        "texto": "y por todas / las _mujeres_",
+        "y": 60
+      },
+      {
+        "texto": "hoy que no / pueden _hablar_",
+        "y": 60
+      },
+      {
+        "texto": "vamos a completar / _tres meses_",
+        "y": 60
+      },
+      {
+        "texto": "y todavía no han dado / con los responsables",
+        "y": 60
+      },
+      {
+        "texto": "del abuso / y del feminicidio",
+        "y": 60
+      },
+      {
+        "texto": "de _Blanca Pardo_",
+        "y": 60
+      },
+      {
+        "texto": "entonces sé que todos / los que estamos aquí",
+        "y": 60
+      },
+      {
+        "texto": "*exigimos justicia*",
+        "y": 68
+      },
+      {
+        "texto": "recordarles que / no están _solas_",
+        "y": 60
+      },
+      {
+        "texto": "que siempre salimos ahí / para _acompañarlas_",
+        "y": 60
+      },
+      {
+        "texto": "la _violencia_ / aparte de que",
+        "palabras": 6,
+        "y": 60
+      },
+      {
+        "texto": "no solo se genera / en _golpes_",
+        "palabras": 5,
+        "y": 60
+      },
+      {
+        "texto": "sino también / se generan _humillaciones_",
+        "y": 60
+      },
+      {
+        "texto": "_insultos_ / _amenazas_",
+        "palabras": 3,
+        "hasta_s": 43.75,
+        "y": 60
+      },
+      {
+        "texto": "porque si no nos unimos / y tejemos la _red_",
+        "y": 60
+      },
+      {
+        "texto": "pues no lo vamos / a hacer",
+        "y": 60
+      },
+      {
+        "texto": "*ni una más*",
+        "y": 54
+      },
+      {
+        "texto": "*ni una menos*",
+        "y": 54
+      },
+      {
+        "texto": "_vivas_ nos queremos",
+        "y": 54,
+        "hasta_s": 62.27
+      }
+    ]
+  },
   "progreso": false
 }

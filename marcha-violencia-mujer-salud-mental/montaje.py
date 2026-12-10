@@ -64,8 +64,8 @@ BLOQUES = [
     ("voz", "7132", 74.98, 78.85, [("7154", 44.0, 1.9), ("7165", 17.0, None)]),
     # --- cierre: "Ni una mas, ni una menos. Vivas nos queremos." -> la foto grupal en camara lenta
     ("voz", "7132", 84.62, 89.45, [("sync", 1.9), ("7143", 12.4, None, 0.5)]),
-    # --- la foto grupal sigue en camara lenta mientras la musica cierra (R4)
-    ("final", "7143", None, 4.2, 0.5),
+    # --- la foto grupal sigue en camara lenta (R4) y entra la colilla de la Secretaria
+    ("final", "7143", None, 3.0, 0.5),
 ]
 HUECO = 0.15   # respiro entre dos voces seguidas
 D = "desenfoque"
@@ -189,7 +189,52 @@ for b in BLOQUES:
         poner(arch, pos_7143 if ins is None else ins, dur, None, vel)
         abiertos.append([a0, t + 1])
 
+# Colilla de la Secretaria de Salud (7 s, muda, ya trae su animacion): corte seco despues de la
+# foto grupal, sin color ni zoom. La musica sigue debajo y se apaga con ella.
+CONTENIDO = t
+COLILLA = ("material/alcaldia/colilla-vertical.mp4", 7.0)
+clips.append({"archivo": COLILLA[0], "in_s": 0, "out_s": COLILLA[1], "volumen": 0})
+tomas.append([COLILLA[0], 0, round(t, 3), COLILLA[1]])
+t = round(t + COLILLA[1], 3)
+abiertos[-1][1] = t + 1
 TOTAL = t
+
+# Subtitulos con el estilo de la Secretaria de Salud (referencia: Reel 35, discapacidad): Montserrat
+# Medium chica, la palabra clave en Playfair italica rosada. Los tiempos salen de whisper sobre
+# material/mezcla-sin-musica.wav (la voz ya en la linea final): subtitulos/captions.json.
+# `*grande*` solo en el gancho, la justicia y el cierre (T5). Altura por toma (T3): bajo la cara
+# de quien habla; en el cierre a y=54, la franja oscura sobre la gente (a y=30 la fachada blanca no deja leer el rosado).
+Y = 60
+FRASES = [
+    "Si nosotros / _denunciamos_",
+    "podemos prevenir / un _feminicidio_",
+    "podemos / *salvar una vida*",
+    "vamos a hablar / por _ellas_",
+    "y por todas / las _mujeres_",
+    "hoy que no / pueden _hablar_",
+    "vamos a completar / _tres meses_",
+    "y todavía no han dado / con los responsables",
+    "del abuso / y del feminicidio",
+    "de _Blanca Pardo_",
+    "entonces sé que todos / los que estamos aquí",
+    {"texto": "*exigimos justicia*", "y": 68},   # a y=60 caia sobre los corazones rosados del pendon
+    "recordarles que / no están _solas_",
+    "que siempre salimos ahí / para _acompañarlas_",
+    {"texto": "la _violencia_ / aparte de que", "palabras": 6},
+    {"texto": "no solo se genera / en _golpes_", "palabras": 5},
+    "sino también / se generan _humillaciones_",
+    {"texto": "_insultos_ / _amenazas_", "palabras": 3, "hasta_s": 43.75},
+    "porque si no nos unimos / y tejemos la _red_",
+    "pues no lo vamos / a hacer",
+    {"texto": "*ni una más*", "y": 54},
+    {"texto": "*ni una menos*", "y": 54},
+    {"texto": "_vivas_ nos queremos", "y": 54},
+]
+FRASES = [f if isinstance(f, dict) else {"texto": f} for f in FRASES]
+for f in FRASES:
+    f.setdefault("y", Y)
+# La ultima frase no puede entrar en la colilla
+FRASES[-1]["hasta_s"] = round(CONTENIDO - 0.1, 2)
 # R3: ningun tramo se repite. Un archivo largo de apoyo sale dos veces solo si son momentos
 # distintos (>= 5 s de distancia): 7154 (abrazo / la calle) y 7165 (la espera / la marcha).
 voz_arch = {v[0] for v in voces}
@@ -202,6 +247,9 @@ for arch, tramos in usados.items():
         assert a1 >= b0 - 0.01, f"tramo repetido (R3): {arch} {a0}-{b0} / {a1}-{b1}"
         assert arch in voz_arch or arch.endswith("7143.mp4") or a1 - b0 >= 5, f"misma toma muy cerca (R3): {arch}"
 
+# El filtro de color va solo en el material de la marcha, no en la colilla de la marca
+assert "filtro" not in clips[-1]
+
 json.dump(medidas, open(COLOR_JSON, "w"), indent=1)
 manifest = {
     "slug": "marcha-violencia-mujer-salud-mental",
@@ -212,6 +260,12 @@ manifest = {
     "pistas": [{"archivo": "material/mezcla.wav", "in_s": 0, "out_s": TOTAL, "en_s": 0, "volumen": 1,
                 "limpiar": False, "ganancia_db": 0, "fundido_s": [0.01, 0.01]}],
     "destellos": [{"en_s": i, "duracion_s": 0.3, "color": "#FFF1E6", "intensidad": 0.55} for i in impactos[:2]],
+    # Marco de la Secretaria de Salud (logo arriba a la derecha) encima de todo el contenido,
+    # hasta que entra la colilla. Sin `pos`: cubre el cuadro (el PNG ya es 9:16).
+    "overlays": [{"archivo": "material/alcaldia/marco-vertical.png", "en_s": 0, "duracion_s": CONTENIDO,
+                  "encima": True}],
+    "subtitulos": {"activo": True, "estilo": "editorial", "marca": "secretaria-salud", "cursiva_oro": True,
+                   "sombra": True, "pos": {"y": Y}, "frases": FRASES},
     "progreso": False,
 }
 with open(os.path.join(AQUI, "manifest.json"), "w", encoding="utf-8") as f:
