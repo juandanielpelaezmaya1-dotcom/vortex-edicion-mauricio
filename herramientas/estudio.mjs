@@ -183,6 +183,8 @@ const repartir = (lineas, desde, ventana) => {
 //   { "texto": "...", "desde_s": 12.4, "hasta_s": 15 } tiempo a mano, sin whisper: para
 //   lo cantado, donde whisper estira y encoge las palabras. No consume palabras de whisper.
 //   { "texto": "...", "hasta_s": 26.33 } tiempo de whisper, pero se cierra ahi (antes de un corte).
+//   { "ocultar": true, "palabras": 13 } consume esas palabras de whisper sin pintarlas: el tramo
+//   lo lleva una tarjeta de motion con el mismo dato (T1, una sola capa de texto a la vez).
 const armarPaginas = (captions, frases) => {
   // Whisper da sub-palabras: una palabra nueva empieza donde el token trae espacio delante.
   const palabras = captions.reduce((acc, c) => {
@@ -197,6 +199,12 @@ const armarPaginas = (captions, frases) => {
   let k = 0;
   const avisos = [];
   const paginas = frases.map((f, n) => {
+    if (typeof f === "object" && f.ocultar) {
+      if (!f.palabras) morir(`Frase ${n + 1}: "ocultar" necesita "palabras" (cuantas de whisper se saltan).`);
+      if (k + f.palabras > palabras.length) morir(`Frase ${n + 1}: oculta mas palabras de las que quedan en whisper.`);
+      k += f.palabras;
+      return null;
+    }
     const { texto, palabras: cuantas, y, desde_s, hasta_s } = typeof f === "string" ? { texto: f } : f;
     // Zona segura de Instagram (plantilla de JD): nada por encima del 8 % ni por debajo del
     // 78,6 %; el centro de una frase de dos lineas necesita margen a los dos lados.
@@ -224,6 +232,8 @@ const armarPaginas = (captions, frases) => {
       ...(hasta_s != null ? { hasta: hasta_s * 1000 } : {}), lineas, ...extra };
   });
   // Cada pagina dura hasta que empieza la siguiente; si hay un silencio largo, se va antes.
+  // Las ocultas (null) salen de la lista: la frase anterior se cierra por su silencio.
+  for (let i = paginas.length - 1; i >= 0; i--) if (paginas[i] === null) paginas.splice(i, 1);
   paginas.forEach((p, i) => {
     const sig = paginas[i + 1];
     p.hasta ??= sig && sig.desde - p.fin < 700 ? sig.desde : p.fin + (sig ? 500 : 900);

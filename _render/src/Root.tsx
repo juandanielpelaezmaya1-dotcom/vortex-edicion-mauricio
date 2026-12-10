@@ -18,6 +18,7 @@ import { TeamLeonFightNight, FightNightProps, framesFightNight } from "./TeamLeo
 import { PeleaEstelar, PeleaEstelarProps, framesPeleaEstelar } from "./PeleaEstelar";
 import { TradicionAbuela, framesTradicion } from "./TradicionAbuela";
 import { SaludCanCierre, DURACION_SC_S } from "./SaludCanCierre";
+import { SaludCanMotion, SaludCanMotionProps, framesPiezaSC } from "./SaludCanMotion";
 import { EmpanadasMajo, EmpanadasMajoProps, framesEmpanadasMajo } from "./EmpanadasMajo";
 
 // Team Leon Fight Night (team-leon-fight-night-12-dic): todo sale del manifest (--props).
@@ -134,6 +135,10 @@ export const RemotionRoot: React.FC = () => (
     {/* El logo animado de Tradicion de mi Abuela solo, sobre blanco. */}
     <Composition id="TradicionAbuelaLogo9x16" component={TradicionAbuela} durationInFrames={framesTradicion(59.94)} fps={59.94} width={1080} height={1920} />
     <Composition id="TradicionAbuelaCirculo9x16" component={TradicionAbuela} defaultProps={{ version: "circulo" as const }} durationInFrames={framesTradicion(59.94)} fps={59.94} width={1080} height={1920} />
+    {/* Salud Can video 01: una pieza de motion por render (--props='{"pieza":"horario"}'), con alfa. */}
+    <Composition id="SaludCanMotion9x16" component={SaludCanMotion} defaultProps={{ pieza: "horario" } as SaludCanMotionProps}
+      calculateMetadata={({ props }) => ({ durationInFrames: framesPiezaSC(props, 59.94) })}
+      durationInFrames={60} fps={59.94} width={1080} height={1920} />
     <Composition id="SaludCanCierre9x16" component={SaludCanCierre} durationInFrames={Math.round(DURACION_SC_S * 59.94)} fps={59.94} width={1080} height={1920} />
     <Composition id="DejasteHuellaLogo16x9" component={DejasteHuellaLogo} durationInFrames={FRAMES_DH(59.94)} fps={59.94} width={1920} height={1080} />
   </>

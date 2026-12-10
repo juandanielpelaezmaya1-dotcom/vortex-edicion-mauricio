@@ -32,24 +32,69 @@
       "Gracias por / _confiar_ en / nosotros",
       "Muy pronto / celebraremos",
       "nuestra nueva / _reinauguración_",
-      "Recuerda que / estamos a tu / _servicio_",
       {
-        "texto": "de _8 a. m._ / a _8 p. m._",
-        "palabras": 10
+        "texto": "Recuerda que / estamos a tu / _servicio_",
+        "hasta_s": 28.3
       },
-      "en jornada / _continua_",
-      "pero si / _reservas_",
-      "de _3 a 6_ / de la tarde",
-      "tienes un / *10%*",
-      "_descuento_ en / la consulta",
+      {
+        "ocultar": true,
+        "palabras": 13
+      },
+      {
+        "ocultar": true,
+        "palabras": 17
+      },
       "Gracias por / hacer parte de",
       {
         "texto": "**SaludCan**",
         "palabras": 1
       }
-    ]
+    ],
+    "cursiva_oro": true
   },
   "overlays": [
+    {
+      "archivo": "material/motion/integral.webm",
+      "en_s": 1.35,
+      "mezcla": "normal",
+      "encima": true
+    },
+    {
+      "archivo": "material/motion/corazones.webm",
+      "en_s": 7.85,
+      "mezcla": "normal",
+      "encima": true
+    },
+    {
+      "archivo": "material/motion/renovando.webm",
+      "en_s": 12.1,
+      "mezcla": "normal",
+      "encima": true
+    },
+    {
+      "archivo": "material/motion/fiesta.webm",
+      "en_s": 21.6,
+      "mezcla": "normal",
+      "encima": true
+    },
+    {
+      "archivo": "material/motion/horario.webm",
+      "en_s": 28.3,
+      "mezcla": "normal",
+      "encima": true
+    },
+    {
+      "archivo": "material/motion/promo.webm",
+      "en_s": 32.5,
+      "mezcla": "normal",
+      "encima": true
+    },
+    {
+      "archivo": "material/motion/gracias.webm",
+      "en_s": 39.2,
+      "mezcla": "normal",
+      "encima": true
+    },
     {
       "archivo": "material/motion/cierre.webm",
       "en_s": 41.6,
