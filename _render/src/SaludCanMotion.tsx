@@ -139,11 +139,11 @@ const Dibujo: React.FC<{ f: string; w: number; blanco?: boolean; style?: React.C
   />
 );
 const Simbolo: React.FC<{ w: number }> = ({ w }) => {
-  // Las dos mitades del simbolo en el lienzo del logo (3556x3184); el simbolo ocupa x 936-2620, y 20-2234.
-  const esc = w / 1684;
-  const st: React.CSSProperties = { position: "absolute", left: -936 * esc, top: -20 * esc, width: 3556 * esc, height: 3184 * esc };
+  // Las dos mitades del simbolo en el lienzo del logo (3556x3184); el simbolo ocupa x 860-2698, y 17-2270.
+  const esc = w / 1838;
+  const st: React.CSSProperties = { position: "absolute", left: -860 * esc, top: -17 * esc, width: 3556 * esc, height: 3184 * esc };
   return (
-    <div style={{ position: "relative", width: w, height: 2214 * esc }}>
+    <div style={{ position: "relative", width: w, height: 2253 * esc }}>
       <Img src={staticFile("material/capas/simbolo-arriba.png")} style={st} />
       <Img src={staticFile("material/capas/simbolo-abajo.png")} style={st} />
     </div>

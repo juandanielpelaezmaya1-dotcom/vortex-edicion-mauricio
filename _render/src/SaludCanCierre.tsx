@@ -54,8 +54,8 @@ const ANCHO_LOGO = 720;
 const ESC = ANCHO_LOGO / LIENZO.w;
 const LOGO_Y = 610; // borde superior del logo en pantalla
 // Centros de cada mitad en el lienzo (de capas.py, +20 del margen).
-const C_PERRO = { x: 1778, y: 645 };
-const C_GATO = { x: 1778, y: 1605 };
+const C_PERRO = { x: 1778, y: 668 };
+const C_GATO = { x: 1778, y: 1613 };
 
 // Dibujos de linea alrededor del logo: archivo, centro (px de pantalla), ancho, giro base.
 const DIBUJOS: { f: string; x: number; y: number; w: number; r: number }[] = [
@@ -123,7 +123,7 @@ export const SaludCanCierre: React.FC = () => {
 
   // Onda del encaje
   const onda = k(T.encaje, T.encaje + 0.75, Easing.out(Easing.cubic));
-  const centroSimbolo = { x: width / 2, y: LOGO_Y + 1127 * ESC };
+  const centroSimbolo = { x: width / 2, y: LOGO_Y + 1143 * ESC };
 
   // Wordmark: sube por mascara, con desenfoque que se va
   const wm = k(T.wordmark, T.wordmark + 0.55);
@@ -266,7 +266,7 @@ export const SaludCanCierre: React.FC = () => {
               width: ANCHO_LOGO,
               height: LIENZO.h * ESC,
               transform: `scale(${golpe})`,
-              transformOrigin: `50% ${1127 * ESC}px`,
+              transformOrigin: `50% ${1143 * ESC}px`,
               filter: `drop-shadow(0 18px 40px rgba(6,36,74,0.35))`,
             }}
           >
@@ -283,12 +283,12 @@ export const SaludCanCierre: React.FC = () => {
             {/* SaludCan: mascara que sube */}
             <div
               style={{
-                position: "absolute", left: 0, top: 2250 * ESC, width: ANCHO_LOGO, height: 660 * ESC,
+                position: "absolute", left: 0, top: 2300 * ESC, width: ANCHO_LOGO, height: 650 * ESC,
                 overflow: "hidden",
               }}
             >
               {capa("material/capas/wordmark.png", {
-                top: -2250 * ESC,
+                top: -2300 * ESC,
                 transform: `translateY(${(1 - wm) * 150}px)`,
                 filter: wm < 1 ? `blur(${(1 - wm) * 10}px)` : undefined,
                 opacity: Math.min(1, wm * 1.6),
@@ -297,7 +297,7 @@ export const SaludCanCierre: React.FC = () => {
             {/* CASA VETERINARIA: cierra el espaciado (escala horizontal) */}
             {capa("material/capas/casa-veterinaria.png", {
               transform: `scaleX(${1.35 - tg * 0.35})`,
-              transformOrigin: `50% ${3091 * ESC}px`,
+              transformOrigin: `50% ${3095 * ESC}px`,
               opacity: tg,
               filter: tg < 1 ? `blur(${(1 - tg) * 6}px)` : undefined,
             })}
@@ -307,7 +307,7 @@ export const SaludCanCierre: React.FC = () => {
                 key={lado}
                 style={{
                   position: "absolute",
-                  top: 3091 * ESC - 2,
+                  top: 3095 * ESC - 2,
                   height: 4,
                   borderRadius: 2,
                   width: 80 * k(T.tagline + 0.15, T.tagline + 0.7),
