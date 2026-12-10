@@ -1,0 +1,358 @@
+{
+  "slug": "marcha-violencia-mujer-salud-mental",
+  "fps": 30,
+  "formatos": [
+    "9x16"
+  ],
+  "_nota": "Generado por montaje.py (no editar a mano). Material en SDR: material/sdr/. Audio: audio/mezcla.py -> material/mezcla.wav (voces de las tomas + musica original). Sin musica: material/mezcla-sin-musica.wav",
+  "clips": [
+    {
+      "archivo": "material/sdr/IMG_7132.mp4",
+      "in_s": 16.12,
+      "out_s": 19.22,
+      "volumen": 0,
+      "filtro": "colorchannelmixer=rr=0.956:gg=0.916:bb=1.165,eq=gamma=0.800,eq=contrast=1.07:saturation=0.90,colorbalance=rs=0.01:gs=-0.015:bs=0.02:rm=0.01:bm=0.0:rh=0.04:gh=0.01:bh=-0.03,vignette=angle=0.45",
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.07
+      }
+    },
+    {
+      "archivo": "material/sdr/IMG_7155.mp4",
+      "in_s": 0.6,
+      "out_s": 3.43,
+      "volumen": 0,
+      "filtro": "colorchannelmixer=rr=0.874:gg=1.08:bb=1.08,eq=gamma=1.030,eq=contrast=1.07:saturation=0.90,colorbalance=rs=0.01:gs=-0.015:bs=0.02:rm=0.01:bm=0.0:rh=0.04:gh=0.01:bh=-0.03,vignette=angle=0.45",
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/sdr/IMG_7125.mp4",
+      "in_s": 3.6,
+      "out_s": 5.267,
+      "volumen": 0,
+      "filtro": "colorchannelmixer=rr=0.919:gg=0.992:bb=1.11,eq=gamma=0.838,eq=contrast=1.07:saturation=0.90,colorbalance=rs=0.01:gs=-0.015:bs=0.02:rm=0.01:bm=0.0:rh=0.04:gh=0.01:bh=-0.03,vignette=angle=0.45",
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.07
+      },
+      "transicion": {
+        "tipo": "escala",
+        "duracion_s": 0.25
+      }
+    },
+    {
+      "archivo": "material/sdr/IMG_7120.mp4",
+      "in_s": 1.0,
+      "out_s": 2.667,
+      "volumen": 0,
+      "filtro": "colorchannelmixer=rr=0.912:gg=1.019:bb=1.087,eq=gamma=0.808,eq=contrast=1.07:saturation=0.90,colorbalance=rs=0.01:gs=-0.015:bs=0.02:rm=0.01:bm=0.0:rh=0.04:gh=0.01:bh=-0.03,vignette=angle=0.45",
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.07
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/sdr/IMG_7164.mp4",
+      "in_s": 0.8,
+      "out_s": 2.467,
+      "volumen": 0,
+      "filtro": "colorchannelmixer=rr=1.274:gg=1.147:bb=0.756,eq=gamma=1.019,eq=contrast=1.07:saturation=0.90,colorbalance=rs=0.01:gs=-0.015:bs=0.02:rm=0.01:bm=0.0:rh=0.04:gh=0.01:bh=-0.03,vignette=angle=0.45",
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/sdr/IMG_7165.mp4",
+      "in_s": 8.6,
+      "out_s": 10.267,
+      "volumen": 0,
+      "filtro": "format=gbrpf32le,grayworld,format=yuv420p,eq=gamma=0.992:saturation=0.82,eq=contrast=1.07:saturation=0.90,colorbalance=rs=0.01:gs=-0.015:bs=0.02:rm=0.01:bm=0.0:rh=0.04:gh=0.01:bh=-0.03,vignette=angle=0.45",
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.07
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/sdr/IMG_7126.mp4",
+      "in_s": 35.3,
+      "out_s": 38.9,
+      "volumen": 0,
+      "filtro": "colorchannelmixer=rr=0.936:gg=0.974:bb=1.107,eq=gamma=0.800,eq=contrast=1.07:saturation=0.90,colorbalance=rs=0.01:gs=-0.015:bs=0.02:rm=0.01:bm=0.0:rh=0.04:gh=0.01:bh=-0.03,vignette=angle=0.45",
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.07
+      },
+      "transicion": {
+        "tipo": "escala",
+        "duracion_s": 0.25
+      }
+    },
+    {
+      "archivo": "material/sdr/IMG_7127.mp4",
+      "in_s": 52.0,
+      "out_s": 55.2,
+      "volumen": 0,
+      "filtro": "colorchannelmixer=rr=0.83:gg=1.121:bb=1.116,eq=gamma=1.060,eq=contrast=1.07:saturation=0.90,colorbalance=rs=0.01:gs=-0.015:bs=0.02:rm=0.01:bm=0.0:rh=0.04:gh=0.01:bh=-0.03,vignette=angle=0.45",
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/sdr/IMG_7159.mp4",
+      "in_s": 0.2,
+      "out_s": 2.8,
+      "volumen": 0,
+      "filtro": "format=gbrpf32le,grayworld,format=yuv420p,eq=gamma=0.957:saturation=0.82,eq=contrast=1.07:saturation=0.90,colorbalance=rs=0.01:gs=-0.015:bs=0.02:rm=0.01:bm=0.0:rh=0.04:gh=0.01:bh=-0.03,vignette=angle=0.45",
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.07
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/sdr/IMG_7158.mp4",
+      "in_s": 40.5,
+      "out_s": 42.5,
+      "volumen": 0,
+      "filtro": "colorchannelmixer=rr=0.804:gg=1.099:bb=1.198,eq=gamma=0.998,eq=contrast=1.07:saturation=0.90,colorbalance=rs=0.01:gs=-0.015:bs=0.02:rm=0.01:bm=0.0:rh=0.04:gh=0.01:bh=-0.03,vignette=angle=0.45",
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.07
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/sdr/IMG_7127.mp4",
+      "in_s": 59.8,
+      "out_s": 62.2,
+      "volumen": 0,
+      "filtro": "colorchannelmixer=rr=0.828:gg=1.118:bb=1.124,eq=gamma=1.066,eq=contrast=1.07:saturation=0.90,colorbalance=rs=0.01:gs=-0.015:bs=0.02:rm=0.01:bm=0.0:rh=0.04:gh=0.01:bh=-0.03,vignette=angle=0.45",
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/sdr/IMG_7127.mp4",
+      "in_s": 64.16,
+      "out_s": 68.05,
+      "volumen": 0,
+      "filtro": "colorchannelmixer=rr=0.881:gg=1.059:bb=1.091,eq=gamma=0.945,eq=contrast=1.07:saturation=0.90,colorbalance=rs=0.01:gs=-0.015:bs=0.02:rm=0.01:bm=0.0:rh=0.04:gh=0.01:bh=-0.03,vignette=angle=0.45",
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.07
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/sdr/IMG_7128.mp4",
+      "in_s": 32.08,
+      "out_s": 36.2,
+      "volumen": 0,
+      "filtro": "colorchannelmixer=rr=0.896:gg=0.969:bb=1.179,eq=gamma=0.867,eq=contrast=1.07:saturation=0.90,colorbalance=rs=0.01:gs=-0.015:bs=0.02:rm=0.01:bm=0.0:rh=0.04:gh=0.01:bh=-0.03,vignette=angle=0.45",
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.07
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/sdr/IMG_7158.mp4",
+      "in_s": 11.0,
+      "out_s": 15.2,
+      "volumen": 0,
+      "filtro": "colorchannelmixer=rr=0.785:gg=1.229:bb=1.114,eq=gamma=1.043,eq=contrast=1.07:saturation=0.90,colorbalance=rs=0.01:gs=-0.015:bs=0.02:rm=0.01:bm=0.0:rh=0.04:gh=0.01:bh=-0.03,vignette=angle=0.45",
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/sdr/IMG_7154.mp4",
+      "in_s": 3.6,
+      "out_s": 6.0,
+      "volumen": 0,
+      "filtro": "format=gbrpf32le,grayworld,format=yuv420p,eq=gamma=1.020:saturation=0.82,eq=contrast=1.07:saturation=0.90,colorbalance=rs=0.01:gs=-0.015:bs=0.02:rm=0.01:bm=0.0:rh=0.04:gh=0.01:bh=-0.03,vignette=angle=0.45",
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.07
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/sdr/IMG_7157.mp4",
+      "in_s": 16.0,
+      "out_s": 18.85,
+      "volumen": 0,
+      "filtro": "colorchannelmixer=rr=0.817:gg=1.036:bb=1.252,eq=gamma=1.065,eq=contrast=1.07:saturation=0.90,colorbalance=rs=0.01:gs=-0.015:bs=0.02:rm=0.01:bm=0.0:rh=0.04:gh=0.01:bh=-0.03,vignette=angle=0.45",
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.07
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/sdr/IMG_7146.mp4",
+      "in_s": 27.5,
+      "out_s": 29.167,
+      "volumen": 0,
+      "filtro": "colorchannelmixer=rr=0.923:gg=0.967:bb=1.137,eq=gamma=1.309,eq=contrast=1.07:saturation=0.90,colorbalance=rs=0.01:gs=-0.015:bs=0.02:rm=0.01:bm=0.0:rh=0.04:gh=0.01:bh=-0.03,vignette=angle=0.45",
+      "transicion": {
+        "tipo": "escala",
+        "duracion_s": 0.25
+      }
+    },
+    {
+      "archivo": "material/sdr/IMG_7161.mp4",
+      "in_s": 6.8,
+      "out_s": 8.467,
+      "volumen": 0,
+      "filtro": "format=gbrpf32le,grayworld,format=yuv420p,eq=gamma=1.243:saturation=0.82,eq=contrast=1.07:saturation=0.90,colorbalance=rs=0.01:gs=-0.015:bs=0.02:rm=0.01:bm=0.0:rh=0.04:gh=0.01:bh=-0.03,vignette=angle=0.45",
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.07
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/sdr/IMG_7167.mp4",
+      "in_s": 5.6,
+      "out_s": 8.933,
+      "volumen": 0,
+      "filtro": "colorchannelmixer=rr=0.91:gg=1.007:bb=1.104,eq=gamma=0.842,eq=contrast=1.07:saturation=0.90,colorbalance=rs=0.01:gs=-0.015:bs=0.02:rm=0.01:bm=0.0:rh=0.04:gh=0.01:bh=-0.03,vignette=angle=0.45",
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.07
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/sdr/IMG_7154.mp4",
+      "in_s": 44.0,
+      "out_s": 45.9,
+      "volumen": 0,
+      "filtro": "format=gbrpf32le,grayworld,format=yuv420p,eq=gamma=0.974:saturation=0.82,eq=contrast=1.07:saturation=0.90,colorbalance=rs=0.01:gs=-0.015:bs=0.02:rm=0.01:bm=0.0:rh=0.04:gh=0.01:bh=-0.03,vignette=angle=0.45",
+      "transicion": {
+        "tipo": "escala",
+        "duracion_s": 0.25
+      }
+    },
+    {
+      "archivo": "material/sdr/IMG_7165.mp4",
+      "in_s": 17.0,
+      "out_s": 19.12,
+      "volumen": 0,
+      "filtro": "format=gbrpf32le,grayworld,format=yuv420p,eq=gamma=1.107:saturation=0.82,eq=contrast=1.07:saturation=0.90,colorbalance=rs=0.01:gs=-0.015:bs=0.02:rm=0.01:bm=0.0:rh=0.04:gh=0.01:bh=-0.03,vignette=angle=0.45",
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.07
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/sdr/IMG_7132.mp4",
+      "in_s": 84.62,
+      "out_s": 86.52,
+      "volumen": 0,
+      "filtro": "colorchannelmixer=rr=1.002:gg=0.956:bb=1.048,eq=gamma=0.844,eq=contrast=1.07:saturation=0.90,colorbalance=rs=0.01:gs=-0.015:bs=0.02:rm=0.01:bm=0.0:rh=0.04:gh=0.01:bh=-0.03,vignette=angle=0.45",
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.07
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/sdr/IMG_7143.mp4",
+      "in_s": 12.4,
+      "out_s": 13.865,
+      "volumen": 0,
+      "filtro": "colorchannelmixer=rr=0.878:gg=1.006:bb=1.16,eq=gamma=0.853,eq=contrast=1.07:saturation=0.90,colorbalance=rs=0.01:gs=-0.015:bs=0.02:rm=0.01:bm=0.0:rh=0.04:gh=0.01:bh=-0.03,vignette=angle=0.45",
+      "velocidad": 0.5,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/sdr/IMG_7143.mp4",
+      "in_s": 13.865,
+      "out_s": 15.965,
+      "volumen": 0,
+      "filtro": "colorchannelmixer=rr=0.878:gg=1.007:bb=1.158,eq=gamma=0.841,eq=contrast=1.07:saturation=0.90,colorbalance=rs=0.01:gs=-0.015:bs=0.02:rm=0.01:bm=0.0:rh=0.04:gh=0.01:bh=-0.03,vignette=angle=0.45",
+      "velocidad": 0.5
+    }
+  ],
+  "pistas": [
+    {
+      "archivo": "material/mezcla.wav",
+      "in_s": 0,
+      "out_s": 63.575,
+      "en_s": 0,
+      "volumen": 1,
+      "limpiar": false,
+      "ganancia_db": 0,
+      "fundido_s": [
+        0.01,
+        0.01
+      ]
+    }
+  ],
+  "destellos": [
+    {
+      "en_s": 5.93,
+      "duracion_s": 0.3,
+      "color": "#FFF1E6",
+      "intensidad": 0.55
+    },
+    {
+      "en_s": 43.858,
+      "duracion_s": 0.3,
+      "color": "#FFF1E6",
+      "intensidad": 0.55
+    }
+  ],
+  "progreso": false
+}
