@@ -46,6 +46,7 @@ const CELESTE = "#7FC0FF";
 const LINEA = "#183050"; // el trazo de los dibujos
 const FUENTE = '"Causten Round", sans-serif';
 
+const ESCALA_TARJETA = 0.7; // horario y cupon: chicos, debajo de la cara del doctor
 const ENTRA = Easing.bezier(0.16, 1, 0.3, 1);
 const SUAVE = Easing.bezier(0.45, 0, 0.25, 1);
 
@@ -152,8 +153,8 @@ const Simbolo: React.FC<{ w: number }> = ({ w }) => {
 /** Confeti con fisica simple: sale de `origen` con un abanico de velocidades, cae y aletea. */
 const Confeti: React.FC<{
   r: Reloj; en: number; n: number; origen: { x: number; y: number }; angulo: number; abanico: number;
-  vel: [number, number]; semilla: string; lluvia?: boolean;
-}> = ({ r, en, n, origen, angulo, abanico, vel, semilla, lluvia }) => {
+  vel: [number, number]; semilla: string; lluvia?: boolean; escala?: number; opacidad?: number;
+}> = ({ r, en, n, origen, angulo, abanico, vel, semilla, lluvia, escala = 1, opacidad = 1 }) => {
   const { width } = useVideoConfig();
   const dt = r.t - en;
   if (dt < 0) return null;
@@ -177,7 +178,7 @@ const Confeti: React.FC<{
           x = origen.x + Math.cos(a) * v * arrastre + Math.sin(dt * 4 + i) * 22 * Math.min(1, dt);
           y = origen.y - Math.sin(a) * v * arrastre + 0.5 * g * Math.max(0, dt - 0.35) ** 2 * 0.35;
         }
-        const tam = 14 + rnd("t") * 16;
+        const tam = (14 + rnd("t") * 16) * escala;
         const forma = rnd("f");
         const giro = dt * (200 + rnd("g") * 500) * (rnd("s") > 0.5 ? 1 : -1);
         const aleteo = Math.abs(Math.cos(dt * (6 + rnd("w") * 6) + i));
@@ -187,9 +188,9 @@ const Confeti: React.FC<{
             style={{
               position: "absolute", left: x, top: y, width: tam, height: forma < 0.55 ? tam * 0.45 : tam,
               background: COLORES[i % COLORES.length],
-              borderRadius: forma < 0.55 ? 3 : forma < 0.8 ? "50%" : 4,
+              borderRadius: forma < 0.55 ? 3 * escala : forma < 0.8 ? "50%" : 4 * escala,
               transform: `rotate(${giro}deg) scaleY(${0.25 + aleteo * 0.75})`,
-              boxShadow: "0 2px 4px rgba(0,0,0,0.15)",
+              boxShadow: "0 2px 4px rgba(0,0,0,0.15)", opacity: opacidad,
             }}
           />
         );
@@ -313,12 +314,89 @@ const Fiesta: React.FC = () => {
   const fuera = salida(r, "fiesta", 0.45);
   return (
     <AbsoluteFill style={{ opacity: fuera }}>
-      {/* "celebraremos": dos cañones desde las esquinas de abajo */}
-      <Confeti r={r} en={21.78} n={70} origen={{ x: -20, y: height * 0.8 }} angulo={62} abanico={34} vel={[1300, 2300]} semilla="izq" />
-      <Confeti r={r} en={21.78} n={70} origen={{ x: width + 20, y: height * 0.8 }} angulo={118} abanico={34} vel={[1300, 2300]} semilla="der" />
-      {/* "reinauguracion": lluvia desde arriba */}
-      <Confeti r={r} en={23.2} n={110} origen={{ x: 0, y: 0 }} angulo={0} abanico={0} vel={[0, 0]} semilla="lluvia" lluvia />
+      {/* "celebraremos": dos cañones suaves desde las esquinas de abajo (sutil, papel chico) */}
+      <Confeti r={r} en={21.78} n={24} origen={{ x: -20, y: height * 0.8 }} angulo={62} abanico={30} vel={[1000, 1700]} semilla="izq" escala={0.5} opacidad={0.85} />
+      <Confeti r={r} en={21.78} n={24} origen={{ x: width + 20, y: height * 0.8 }} angulo={118} abanico={30} vel={[1000, 1700]} semilla="der" escala={0.5} opacidad={0.85} />
+      {/* "reinauguracion": lluvia fina desde arriba */}
+      <Confeti r={r} en={23.2} n={38} origen={{ x: 0, y: 0 }} angulo={0} abanico={0} vel={[0, 0]} semilla="lluvia" lluvia escala={0.45} opacidad={0.8} />
+      <DestelloFachada r={r} />
     </AbsoluteFill>
+  );
+};
+
+/**
+ * Posicion del simbolo (perro y gato) pintado en la fachada: centro y alto en pixeles,
+ * medidos cuadro a cuadro con salud-can-video-01/seguir-logo.py (la camara se abre y baja).
+ */
+const FACHADA: [number, number, number, number][] = [
+  // t, x, y, alto
+  [24.05, 220, 230, 404], [24.3, 236, 282, 388], [24.55, 252, 332, 368], [24.8, 268, 380, 352],
+  [25.05, 286, 424, 336], [25.3, 306, 468, 328], [25.55, 324, 508, 312], [25.8, 342, 548, 304],
+  [26.33, 378, 640, 290], // extrapolado: al final de la toma la medicion se confunde con las ventanas
+];
+const enFachada = (t: number) => {
+  const ts = FACHADA.map((k) => k[0]);
+  const v = (j: number) => interpolate(t, ts, FACHADA.map((k) => k[j]), { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  return { x: v(1), y: v(2), alto: v(3) };
+};
+
+/**
+ * Destello sobre el logo de la fachada: resplandor, una estrella grande con su haz de luz
+ * y dos chispas, que siguen al logo mientras la camara se mueve. Sin mascara con la forma:
+ * el logo de la pared esta en perspectiva y una forma plana encima se nota corrida.
+ */
+const DestelloFachada: React.FC<{ r: Reloj }> = ({ r }) => {
+  const EN = 24.6;
+  if (r.t < EN) return null;
+  const { x, y, alto } = enFachada(r.t);
+  const ancho = alto * 0.76;
+  const brillo = Math.sin(rango(r.t, EN, EN + 1.1, SUAVE) * Math.PI); // sube y baja
+  const chispa = (en: number, fin: number) => resorte(r, en, 8, 180, 0.6) * (1 - rango(r.t, fin, fin + 0.35, SUAVE));
+  const principal = chispa(EN + 0.1, EN + 1.0);
+  const haz = Math.sin(rango(r.t, EN + 0.1, EN + 0.75, SUAVE) * Math.PI);
+  const T = 140;
+  const estrellas: [number, number, number, number, string][] = [
+    // x e y relativos al simbolo, tamaño, entrada, color
+    [0.12, 0.66, 70, EN + 0.35, AMBAR],
+    [0.62, 0.96, 55, EN + 0.55, "#FFFFFF"],
+  ];
+  return (
+    <div style={{ position: "absolute", left: x - ancho / 2, top: y - alto / 2, width: ancho, height: alto }}>
+      {/* resplandor sobre el logo */}
+      <div
+        style={{
+          position: "absolute", inset: -alto * 0.22, borderRadius: "50%",
+          background: "radial-gradient(closest-side, rgba(255,255,255,0.5), rgba(255,255,255,0.12) 60%, rgba(255,255,255,0))",
+          opacity: brillo, mixBlendMode: "screen",
+        }}
+      />
+      {/* haz horizontal de la estrella principal */}
+      <div
+        style={{
+          position: "absolute", left: ancho * 0.86 - 260, top: alto * 0.1 - 3, width: 520, height: 6, borderRadius: 3,
+          background: "linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,0.95), rgba(255,255,255,0))",
+          transform: `scaleX(${haz})`, opacity: haz, filter: "blur(1px) drop-shadow(0 0 8px rgba(255,214,120,0.9))",
+        }}
+      />
+      <Estrella
+        size={T} color="#FFFFFF"
+        style={{
+          position: "absolute", left: ancho * 0.86 - T / 2, top: alto * 0.1 - T / 2,
+          transform: `scale(${principal}) rotate(${(r.t - EN) * 50}deg)`,
+          filter: "drop-shadow(0 0 22px rgba(255,214,120,0.95))",
+        }}
+      />
+      {estrellas.map(([ex, ey, tam, en, color], i) => (
+        <Estrella
+          key={i} size={tam} color={color}
+          style={{
+            position: "absolute", left: ancho * ex - tam / 2, top: alto * ey - tam / 2,
+            transform: `scale(${chispa(en, en + 0.6)}) rotate(${(r.t - en) * -70}deg)`,
+            filter: `drop-shadow(0 0 ${tam * 0.2}px rgba(255,200,80,0.9))`,
+          }}
+        />
+      ))}
+    </div>
   );
 };
 
@@ -370,9 +448,11 @@ const Horario: React.FC = () => {
   const hora = 240 + vuelta * 360;
   const minuto = vuelta * 360 * 12;
   const D = 240;
+  // Mas chica y abajo de la barbilla del doctor (cara en y 15-45 %): termina en el 73 %.
+  const Y = height * 0.64;
   return (
-    <AbsoluteFill>
-      <Tarjeta r={r} en={28.32} fuera={fuera} y={height * 0.585} w={880} h={470}>
+    <AbsoluteFill style={{ transform: `scale(${ESCALA_TARJETA})`, transformOrigin: `50% ${Y}px` }}>
+      <Tarjeta r={r} en={28.32} fuera={fuera} y={Y} w={880} h={470}>
         <div style={{ position: "absolute", inset: 0, borderRadius: 46, overflow: "hidden" }}>
           <PatronSuave opacidad={0.07} />
         </div>
@@ -421,7 +501,9 @@ const Promo: React.FC = () => {
   const { width, height } = useVideoConfig();
   const fuera = salida(r, "promo");
   const W = 820, H = 640, ARRIBA = 250;
-  const Y = height * 0.585;
+  // Mas chico y abajo de la barbilla: se escala desde el borde de arriba, que queda en el 50,5 %.
+  const TOP = height * 0.505;
+  const Y = TOP + H / 2;
   // el 10 rueda de 0 a 10 cuando lo dice
   const cuenta = Math.round(interpolate(r.t, [35.82, 36.45], [0, 10], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) }));
   const golpe = interpolate(r.t, [36.42, 36.52, 36.8], [1, 1.12, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
@@ -429,9 +511,8 @@ const Promo: React.FC = () => {
   // Hasta "tienes un" el cupon es solo la parte azul; la blanca se despliega cuando lo dice.
   const abre = resorte(r, 35.45, 14, 120, 0.8);
   const alto = ARRIBA + (H - ARRIBA) * abre;
-  const TOP = Y - H / 2;
   return (
-    <AbsoluteFill>
+    <AbsoluteFill style={{ transform: `scale(${ESCALA_TARJETA})`, transformOrigin: `50% ${TOP}px` }}>
       {/* El perrito se asoma por encima del cupon */}
       <div
         style={{
