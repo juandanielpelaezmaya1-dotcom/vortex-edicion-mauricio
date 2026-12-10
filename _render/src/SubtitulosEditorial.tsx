@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { cancelRender, continueRender, delayRender, Easing, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
+import { cancelRender, continueRender, delayRender, Easing, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 // Importada (no staticFile): el --public-dir de los reels es la carpeta de cada proyecto.
 // Poppins y Playfair Display, las dos OFL (ver fuentes/OFL-*.txt). Solo el subset latin.
 // Fjalla One (OFL) y Permanent Marker (Apache 2.0): las del manual de Mi Vieja Burger.
@@ -120,6 +120,18 @@ const MARCAS: Record<string, Marca> = {
     oro: "texto", acento: "#F4A3B4", inclinar: 0,
     sombra: "0 0.02em 0.12em rgba(0,0,0,0.55), 0 0 0.5em rgba(0,0,0,0.25)",
   },
+  // Salud Can, casa veterinaria (dic-2026): Causten Round, la del wordmark. Medium de base y
+  // Bold para las palabras importantes (`_chica_`, mismo tamano: cambia solo el peso). `*grande*`
+  // es Bold a 1,45x para el golpe; `**marca**` en el ambar de sus ilustraciones. Las paredes de
+  // la clinica son blancas: va con `sombra: true`.
+  "salud-can": {
+    sans: '"Causten Round", sans-serif', serif: '"Causten Round", sans-serif',
+    pesoSans: 500, pesoSerif: 700, italica: false, mayusculas: false,
+    base: 0.06, grande: 1.45, chica: 1.0, cinta: 1.45,
+    anchoEm: { sans: 0.55, serif: 0.58 }, espaciado: { sans: "0em", serif: "0em" },
+    oro: "texto", acento: "#FFB21E", inclinar: 0,
+    sombra: "0 0.03em 0.14em rgba(4,22,48,0.7), 0 0 0.45em rgba(4,22,48,0.35)",
+  },
 };
 const marcaDe = (nombre?: string) => {
   if (nombre && !MARCAS[nombre]) throw new Error(`subtitulos.marca "${nombre}" no existe. Hay: ${Object.keys(MARCAS).join(", ")}`);
@@ -127,7 +139,20 @@ const marcaDe = (nombre?: string) => {
 };
 
 /** Carga las fuentes una vez por proceso de render: la usan subtitulos, titulos y antetitulos. */
-export const useFuentes = () => {
+/**
+ * Fuentes comerciales: no viajan por git. Van en `material/fuentes/` del proyecto (llegan por
+ * Drive con el material) y se cargan con staticFile solo cuando el manifest usa esa marca: asi
+ * el estudio compila igual en un equipo que no las tiene.
+ */
+const FUENTES_DEL_PROYECTO: Record<string, () => FontFace[]> = {
+  // Causten Round (Salud Can): copia instalada en el PC de edicion.
+  "salud-can": () => [
+    new FontFace("Causten Round", `url(${staticFile("material/fuentes/caustenround-medium.otf")}) format("opentype")`, { weight: "500" }),
+    new FontFace("Causten Round", `url(${staticFile("material/fuentes/caustenround-bold.otf")}) format("opentype")`, { weight: "700" }),
+  ],
+};
+
+export const useFuentes = (marca?: string) => {
   const [espera] = useState(() => delayRender("Fuentes de los subtitulos editoriales"));
   useEffect(() => {
     const fuentes = [
@@ -138,6 +163,7 @@ export const useFuentes = () => {
       new FontFace("Inter", `url(${inter}) format("truetype")`, { weight: "100 900" }),
       new FontFace("Montserrat", `url(${montserrat}) format("truetype")`, { weight: "100 900" }),
       new FontFace("Montserrat", `url(${montserratItalica}) format("truetype")`, { style: "italic", weight: "100 900" }),
+      ...(marca && FUENTES_DEL_PROYECTO[marca] ? FUENTES_DEL_PROYECTO[marca]() : []),
     ];
     Promise.all(fuentes.map((f) => f.load()))
       .then(() => {
@@ -145,7 +171,7 @@ export const useFuentes = () => {
         continueRender(espera);
       })
       .catch((e: unknown) => cancelRender(e));
-  }, [espera]);
+  }, [espera, marca]);
 };
 
 /** Cuanto suben las chicas de una linea mezclada, en fraccion de lo que la grande le saca a la base. */
@@ -274,7 +300,7 @@ export const BloqueEditorial: React.FC<{ lineas: Pieza[][]; ms: number; y: numbe
 };
 
 export const SubtitulosEditorial: React.FC<{ paginas: Pagina[]; pos?: { y: number }; oro?: string; sombra?: boolean; marca?: string; cursivaOro?: boolean; compacto?: boolean }> = ({ paginas, pos, oro, sombra, marca, cursivaOro, compacto }) => {
-  useFuentes();
+  useFuentes(marca);
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const ms = (frame / fps) * 1000;

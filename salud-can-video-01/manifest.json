@@ -1,0 +1,60 @@
+{
+  "slug": "salud-can-video-01",
+  "fps": 59.94,
+  "formatos": [
+    "9x16"
+  ],
+  "clips": [
+    {
+      "archivo": "material/video-salud-can-01.mp4"
+    }
+  ],
+  "subtitulos": {
+    "activo": true,
+    "estilo": "editorial",
+    "marca": "salud-can",
+    "sombra": true,
+    "pos": {
+      "y": 68
+    },
+    "frases": [
+      "Cada _diagnóstico_ / nace de nuestra",
+      "_experiencia_",
+      "_tecnología_ / _integral_",
+      "en un mismo / _lugar_",
+      "y un _equipo_ / que dedica",
+      "_tiempo real_ en / cada _paciente_",
+      "Hoy estamos / _renovando_",
+      "nuestros / _espacios_",
+      "_transformando_ / cada detalle",
+      "para brindarte / una atención",
+      "más _ágil_ / _cómoda_ y / _cercana_",
+      "Gracias por / _confiar_ en / nosotros",
+      "Muy pronto / celebraremos",
+      "nuestra nueva / _reinauguración_",
+      "Recuerda que / estamos a tu / _servicio_",
+      {
+        "texto": "de _8 a. m._ / a _8 p. m._",
+        "palabras": 10
+      },
+      "en jornada / _continua_",
+      "pero si / _reservas_",
+      "de _3 a 6_ / de la tarde",
+      "tienes un / *10%*",
+      "_descuento_ en / la consulta",
+      "Gracias por / hacer parte de",
+      {
+        "texto": "**SaludCan**",
+        "palabras": 1
+      }
+    ]
+  },
+  "overlays": [
+    {
+      "archivo": "material/motion/cierre.webm",
+      "en_s": 41.6,
+      "mezcla": "normal",
+      "encima": true
+    }
+  ]
+}
