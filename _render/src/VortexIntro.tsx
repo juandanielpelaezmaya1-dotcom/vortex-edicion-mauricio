@@ -5,6 +5,7 @@ import {
   Easing,
   Freeze,
   OffthreadVideo,
+  Sequence,
   cancelRender,
   continueRender,
   delayRender,
@@ -13,12 +14,13 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
-// Helvetica Now Text Bold (subtitulos) y Open Sans (lo secundario): pedido de JD para este
-// video (2026-11-30). Open Sans es OFL (fuentes/OFL-opensans.txt). Helvetica Now es comercial:
-// la copia de este PC es de uso personal y no viaja por git (.gitignore).
-import helvetica from "./fuentes/helvetica-now-text-bold.ttf";
-import helveticaBlack from "./fuentes/helvetica-now-text-black.ttf";
+// Borrador 4: Montserrat (subtitulos y titulos, la de la referencia y la de marca de Vortex) e
+// Inter (texto chico de las tarjetas). Ambas OFL. Open Sans queda para el tagline del cierre.
+// (Helvetica Now salio: su licencia era de uso personal.)
+import montserrat from "./fuentes/montserrat.ttf";
+import inter from "./fuentes/inter.ttf";
 import opensans from "./fuentes/opensans.ttf";
+import { MotionIntro, PalabraDetras, camaraIntro, grandeActivo, type MotionProps } from "./VortexIntroMotion";
 import vectores from "./vortex-logo-vectores.json";
 
 /**
@@ -44,7 +46,15 @@ export type VortexIntroProps = {
   fuente_cuadros: number;
   total_s: number;
   audio?: string;
-  look: { desde_s: number; tinte: number; vineta: number; grano: number };
+  look: {
+    desde_s: number;
+    tinte: number;
+    vineta: number;
+    grano: number;
+    gancho_hasta_s?: number;
+    gancho_tinte?: number;
+    gancho_vineta?: number;
+  };
   chats_gancho: {
     celular: Punto[];
     viaje_s: number;
@@ -53,6 +63,7 @@ export type VortexIntroProps = {
   };
   paneo: { corte: number; desde: number; hasta: number; direccion: "derecha" | "izquierda" };
   subtitulos: { frases: Frase[] };
+  motion: MotionProps;
   cierre: {
     toma_desde_s: number;
     pantalla_desde_s: number;
@@ -81,7 +92,7 @@ const WM = vectores.wordmark as { ancho: number; alto: number; letras: Letra[] }
 const LETRAS = WM.letras.filter((l) => l.letra !== "O");
 const O_CENTRO = [414, 145.5];
 const O_DIAM = 290;
-const HEL = '"Helvetica Now Text", "Helvetica Neue", Arial, sans-serif';
+const MON = '"Montserrat", "Helvetica Neue", Arial, sans-serif';
 const OPS = '"Open Sans", sans-serif';
 
 // ------------------------------------------------------------------ fuentes y pista
@@ -90,8 +101,8 @@ const useCargas = (pista: string) => {
   const [tablet, setTablet] = useState<{ desde_cuadro: number; esquinas: number[][] } | null>(null);
   useEffect(() => {
     const fuentes = [
-      new FontFace("Helvetica Now Text", `url(${helvetica}) format("truetype")`, { weight: "700" }),
-      new FontFace("Helvetica Now Text", `url(${helveticaBlack}) format("truetype")`, { weight: "900" }),
+      new FontFace("Montserrat", `url(${montserrat}) format("truetype")`, { weight: "100 900" }),
+      new FontFace("Inter", `url(${inter}) format("truetype")`, { weight: "100 900" }),
       new FontFace("Open Sans", `url(${opensans}) format("truetype")`, { weight: "300 800" }),
     ];
     Promise.all([
@@ -177,12 +188,16 @@ const Look: React.FC<{ p: VortexIntroProps }> = ({ p }) => {
   const t = f / fps;
   const L = p.look;
   const enLook = t >= L.desde_s;
+  // Borrador 5: la primera toma va casi sin vineta ni tinte (estaba oscura)
+  const gancho = L.gancho_hasta_s !== undefined && t < L.gancho_hasta_s;
+  const tinte = gancho ? L.gancho_tinte ?? L.tinte : L.tinte;
+  const vineta = gancho ? L.gancho_vineta ?? L.vineta : enLook ? L.vineta : 0.3;
   return (
     <>
-      {enLook ? <AbsoluteFill style={{ backgroundColor: "#0b1a48", mixBlendMode: "soft-light", opacity: L.tinte }} /> : null}
+      {enLook && tinte > 0 ? <AbsoluteFill style={{ backgroundColor: "#0b1a48", mixBlendMode: "soft-light", opacity: tinte }} /> : null}
       <AbsoluteFill
         style={{
-          background: `radial-gradient(ellipse 80% 64% at 50% 45%, rgba(4,6,24,0) 56%, rgba(4,6,24,${enLook ? L.vineta : 0.3}) 100%)`,
+          background: `radial-gradient(ellipse 80% 64% at 50% 45%, rgba(4,6,24,0) 56%, rgba(4,6,24,${vineta}) 100%)`,
         }}
       />
       <Grano op={enLook ? L.grano : 0.03} id="grano-look" />
@@ -354,22 +369,29 @@ const ChatsGancho: React.FC<{ p: VortexIntroProps }> = ({ p }) => {
 
 
 // ------------------------------------------------------------------ 4. subtitulos
-/** Palabra por palabra; las `clave` van en Helvetica Now Black, mas grandes y con rebote. */
+/**
+ * Palabra por palabra como la referencia de JD: Montserrat Bold blanca a la altura del pecho,
+ * sombra suave solo en las letras. Las `clave` van un poco mas grandes y en ExtraBold.
+ */
 const Subtitulos: React.FC<{ p: VortexIntroProps }> = ({ p }) => {
   const f = useCurrentFrame();
   const { fps, width: W, height: H } = useVideoConfig();
   const t = f / fps;
+  // Borrador 5: mientras hay una palabra gigante, el subtitulo se calla (una sola capa: T1)
+  if (grandeActivo(p.motion, t)) return null;
   const fr = p.subtitulos.frases.find((x) => t >= x.desde_s && t < x.hasta_s);
   if (!fr) return null;
   const u = W / 1080;
   const d = t - fr.desde_s;
-  const clave = !!fr.clave;
-  const pop = clave
-    ? interpolate(d, [0, 0.16], [0.7, 1], { ...cl, easing: Easing.bezier(0.34, 1.56, 0.64, 1) })
-    : interpolate(d, [0, 0.1], [0.84, 1], { ...cl, easing: ENTRA });
-  const op = interpolate(d, [0, 0.05], [0, 1], cl);
-  const largo = fr.texto.length;
-  const fs = clave ? (largo > 9 ? 104 : 118) * u : (largo > 11 ? 74 : 84) * u;
+  // Como la referencia: minusculas y sin puntuacion (los nombres propios se quedan)
+  const texto = fr.texto
+    .replace(/[.,;:]/g, "")
+    .split(" ")
+    .map((w) => (/^(Vortex|WhatsApp)$/.test(w) ? w : w.toLowerCase()))
+    .join(" ");
+  const pop = interpolate(d, [0, 0.07], [0.94, 1], { ...cl, easing: ENTRA });
+  const op = interpolate(d, [0, 0.035], [0, 1], cl);
+  const fs = (texto.length > 10 ? 70 : 78) * u;
   return (
     <div
       style={{
@@ -380,16 +402,16 @@ const Subtitulos: React.FC<{ p: VortexIntroProps }> = ({ p }) => {
         transform: `translateY(-50%) scale(${pop})`,
         opacity: op,
         textAlign: "center",
-        fontFamily: HEL,
-        fontWeight: clave ? 900 : 700,
+        fontFamily: MON,
+        fontWeight: 700,
         fontSize: fs,
-        letterSpacing: (clave ? -2.2 : -1.2) * u,
+        letterSpacing: -0.035 * fs,
         lineHeight: 1,
         color: "#ffffff",
-        textShadow: `0 ${3 * u}px ${16 * u}px rgba(0,0,0,0.38), 0 ${1 * u}px ${3 * u}px rgba(0,0,0,0.25)`,
+        textShadow: `0 ${2 * u}px ${18 * u}px rgba(4,6,24,0.38), 0 ${1 * u}px ${3 * u}px rgba(4,6,24,0.28)`,
       }}
     >
-      {fr.texto}
+      {texto}
     </div>
   );
 };
@@ -968,6 +990,19 @@ export const VortexIntro: React.FC<VortexIntroProps> = (p) => {
   const q = tablet?.esquinas[Math.max(0, Math.min(tablet.esquinas.length - 1, f - tablet.desde_cuadro))];
   const ox = q ? (q[0] + q[2] + q[4] + q[6]) / 4 : W / 2;
   const oy = q ? (q[1] + q[3] + q[5] + q[7]) / 4 : 0;
+  // golpes de zoom en las palabras clave y transicion en los cortes (borrador 4)
+  const cam = camaraIntro(p.motion, t, W);
+  // Borrador 5: la palabra detras de Daniel, con la imagen casi en blanco y negro (el "200" de la referencia)
+  const det = p.motion?.detras;
+  const enDetras = !!det?.texto && t >= (det.desde_s ?? 0) && t < (det.hasta_s ?? 0);
+  const gris = det?.texto
+    ? (det.gris ?? 0) *
+      Math.min(
+        interpolate(t, [(det.desde_s ?? 0) - 0.05, (det.desde_s ?? 0) + 0.1], [0, 1], cl),
+        interpolate(t, [(det.hasta_s ?? 0) - 0.2, det.hasta_s ?? 0], [1, 0], cl),
+      )
+    : 0;
+  const filtros = [cam.blur > 0.2 ? `blur(${cam.blur}px)` : "", gris > 0.01 ? `grayscale(${gris}) contrast(${1 + 0.12 * gris})` : ""].join(" ").trim();
 
   return (
     <AbsoluteFill style={{ backgroundColor: "black" }}>
@@ -978,12 +1013,34 @@ export const VortexIntro: React.FC<VortexIntroProps> = (p) => {
           filter: dsp > 0 ? `blur(${dsp * 16 * (W / 1080)}px)` : undefined,
         }}
       >
-        <Video p={p} />
-        <Look p={p} />
-        <Cierre p={p} tablet={tablet} capa="pantalla" />
+        <AbsoluteFill
+          style={{
+            transform: `translate(${cam.x}px, ${cam.y}px) scale(${cam.escala})`,
+            transformOrigin: "50% 32%",
+            filter: filtros || undefined,
+          }}
+        >
+          <Video p={p} />
+          {det && enDetras ? (
+            <>
+              <PalabraDetras m={p.motion} />
+              <Sequence from={Math.round(det.recorte_desde_s * fps)} layout="none">
+                <AbsoluteFill>
+                  <OffthreadVideo src={staticFile(det.video)} transparent muted style={{ width: "100%", height: "100%" }} />
+                </AbsoluteFill>
+              </Sequence>
+            </>
+          ) : null}
+          <Look p={p} />
+          <Cierre p={p} tablet={tablet} capa="pantalla" />
+        </AbsoluteFill>
+        {cam.destello > 0.01 ? (
+          <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 40%, #ffffff, #7cb9f2)", opacity: cam.destello, mixBlendMode: "screen" }} />
+        ) : null}
       </AbsoluteFill>
       <Cierre p={p} tablet={tablet} capa="encima" />
       <ChatsGancho p={p} />
+      <MotionIntro m={p.motion} />
       <Subtitulos p={p} />
       {p.audio ? <Audio src={staticFile(p.audio)} /> : null}
     </AbsoluteFill>

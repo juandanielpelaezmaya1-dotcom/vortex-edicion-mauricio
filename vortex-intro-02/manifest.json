@@ -1,7 +1,7 @@
 {
   "slug": "vortex-intro-02",
   "composicion": "VortexIntro",
-  "nota": "Borrador 3 (2026-11-30). color/armar.py corta los tramos y etaloniza -> cache/base.mp4; la composicion _render/src/VortexIntro.tsx le suma chats del gancho, look frio, subtitulos, pantalla de la tablet y cortina; audio/construir-audio.py arma la mezcla con los mismos tramos. Todo el tiempo de aqui abajo es el de la linea final.",
+  "nota": "Borrador 5 (2026-12-10): primera toma mas luminosa y sin amarillo, vineta mas suave, subtitulos como la referencia (minusculas, sin puntuacion, Montserrat Bold mas chica) y mas motion (palabras gigantes, palabra detras de Daniel, orbita de chats). Borrador 4 (2026-12-04): piel menos amarilla (color.cine*), musica nueva de reto a 156 BPM, subtitulos en Montserrat como la referencia y motion en todo el video (bloque motion). Borrador 3 (2026-11-30). color/armar.py corta los tramos y etaloniza -> cache/base.mp4; la composicion _render/src/VortexIntro.tsx le suma chats del gancho, look frio, subtitulos, pantalla de la tablet y cortina; audio/construir-audio.py arma la mezcla con los mismos tramos. Todo el tiempo de aqui abajo es el de la linea final.",
   "material": "material/vortex-02.mp4",
   "tramos": [
     {
@@ -9,7 +9,7 @@
       "hasta_cuadro": 417,
       "nota": "gancho",
       "color": "cine_gancho",
-      "bloom": 0.32
+      "bloom": 0.22
     },
     {
       "desde_cuadro": 834,
@@ -20,14 +20,20 @@
     }
   ],
   "color": {
-    "cine": "colortemperature=temperature=7200:mix=0.7:pl=1,colorbalance=rs=-0.05:gs=-0.01:bs=0.07:rm=-0.02:bm=0.02:rh=0.015:gh=0.005:bh=-0.01:pl=1,eq=contrast=1.06:brightness=0.025:saturation=0.92:gamma=1.06,curves=all='0/0.035 0.15/0.13 0.5/0.53 0.85/0.88 1/0.97'",
-    "cine_gancho": "colortemperature=temperature=6900:mix=0.4:pl=1,colorbalance=rs=-0.03:bs=0.04:pl=1,eq=contrast=1.05:saturation=0.95,curves=all='0/0.03 0.5/0.51 1/0.98'"
+    "cine": "colortemperature=temperature=7200:mix=0.7:pl=1,colorbalance=rs=-0.05:gs=-0.01:bs=0.07:rm=-0.02:bm=0.02:rh=0.015:gh=0.005:bh=-0.01:pl=1,eq=contrast=1.06:brightness=0.025:saturation=0.92:gamma=1.06,curves=all='0/0.035 0.15/0.13 0.5/0.53 0.85/0.88 1/0.97',huesaturation=hue=-5:saturation=-0.2:intensity=0.02:colors=r+y:strength=2:lightness=1,selectivecolor=reds='0 0.03 -0.06 0':yellows='0 0.04 -0.12 0'",
+    "cine_gancho": "colortemperature=temperature=7000:mix=0.45:pl=1,colorbalance=rs=-0.03:bs=0.035:rm=-0.02:bm=0.015:pl=1,eq=contrast=1.04:saturation=0.97:gamma=1.10:brightness=0.03,curves=all='0/0.02 0.25/0.29 0.5/0.6 0.8/0.87 1/0.99',huesaturation=hue=-7:saturation=-0.25:intensity=0.03:colors=r+y:strength=2:lightness=1,selectivecolor=reds='0 0.04 -0.08 0':yellows='0 0.06 -0.18 0'",
+    "nota_piel": "Borrador 4: la piel salia amarilla (tono 25, sat 0,46). huesaturation + selectivecolor solo en rojos y amarillos la llevan a tono 18, sat 0,39, misma luz.",
+    "nota_gancho": "Borrador 5 (2026-12-10): la primera toma mas luminosa (gamma 1,10, medios 0,5->0,6) y la piel de Daniel sin amarillo (rojos/amarillos mas abajo). Cara 166/150/149 contra 128/112/111 del borrador 4."
   },
   "look": {
     "desde_s": 0,
-    "tinte": 0.1,
-    "vineta": 0.26,
-    "grano": 0.045
+    "tinte": 0.08,
+    "vineta": 0.14,
+    "grano": 0.04,
+    "gancho_hasta_s": 6.957,
+    "gancho_tinte": 0.0,
+    "gancho_vineta": 0.05,
+    "nota": "Borrador 5: vineta 0,26->0,14 en todo el video y casi nada (0,05) en la primera toma; sin tinte navy en la primera toma."
   },
   "video": "cache/base.mp4",
   "fps": 59.94,
@@ -620,5 +626,133 @@
     "tagline": "Un giro hacia el éxito.",
     "pista": "motion/tablet.json",
     "llega_s": 31.25
+  },
+  "motion": {
+    "nota": "Borrador 5 (2026-12-10): como la referencia, 'diciembre' gigante DETRAS de Daniel con la imagen casi en gris (recorte en cache/recorte.webm, motion/recorte.py), '+clientes' y '+mensajes' gigantes con chats orbitando la cabeza; sale el calendario. Borrador 4: tarjetas de vidrio navy, isotipo, checks. Los textos de los chats los escribio Claude: JD los aprueba.",
+    "golpes": [
+      2.7,
+      6.38,
+      12.5,
+      14.56,
+      19.44,
+      22.48
+    ],
+    "cortes": [
+      6.957,
+      18.969,
+      23.957
+    ],
+    "carrera": {
+      "desde_s": 5.4,
+      "gana_s": 6.35,
+      "hasta_s": 6.88,
+      "x": 71,
+      "y": 19
+    },
+    "chats": {
+      "desde_s": 7.32,
+      "filas_s": [
+        7.4,
+        7.8,
+        8.9
+      ],
+      "tarde_s": 9.34,
+      "se_van_s": [
+        10.94,
+        11.14,
+        11.34
+      ],
+      "local_s": 10.85,
+      "sello_s": 11.55,
+      "hasta_s": 12.92,
+      "filas": [
+        {
+          "numero": "+57 31• ••• ••47",
+          "texto": "¿Tienen disponibilidad?"
+        },
+        {
+          "numero": "+57 30• ••• ••12",
+          "texto": "¿Hay cupo para mañana?"
+        },
+        {
+          "numero": "+57 32• ••• ••85",
+          "texto": "¿Todavía tienen el producto?"
+        }
+      ],
+      "sello": "VENTAS / PERDIDAS"
+    },
+    "notificaciones": {
+      "en_s": [
+        16.1,
+        16.55,
+        16.95,
+        17.4,
+        17.8
+      ],
+      "hasta_s": 18.88,
+      "x": 70,
+      "y": 13,
+      "textos": [
+        "¿Tienen disponibilidad?",
+        "¿Hay cupo para mañana?",
+        "¿Todavía tienen el producto?",
+        "¿Me confirmas si hay disponible?",
+        "¿Siguen atendiendo?"
+      ]
+    },
+    "agente": {
+      "vortex_s": 19.44,
+      "agente_s": 20.48,
+      "whatsapp_s": 22.48,
+      "hasta_s": 23.88,
+      "y": 11
+    },
+    "chat_cierre": {
+      "desde_s": 25.96,
+      "escribe_s": 26.6,
+      "responde_s": 27.8,
+      "hasta_s": 28.55,
+      "y": 8.8,
+      "mensaje": "Hola, quiero más información",
+      "respuesta": "¡Hola! Claro, te cuento cómo funciona."
+    },
+    "detras": {
+      "recorte_desde_s": 13.9,
+      "recorte_hasta_s": 18.97,
+      "video": "cache/recorte.webm",
+      "texto": "diciembre",
+      "sub": "ya se viene",
+      "desde_s": 14.28,
+      "hasta_s": 15.7,
+      "y": 29.5,
+      "gris": 0.85
+    },
+    "grandes": [
+      {
+        "texto": "+clientes",
+        "desde_s": 16.1,
+        "hasta_s": 16.9,
+        "y": 64
+      },
+      {
+        "texto": "+mensajes",
+        "sub": "en tu celular",
+        "desde_s": 16.9,
+        "hasta_s": 18.95,
+        "y": 64
+      }
+    ],
+    "orbita": {
+      "desde_s": 16.1,
+      "hasta_s": 18.92,
+      "x": 39,
+      "y": 40,
+      "radio": 250
+    }
+  },
+  "musica": {
+    "archivo": "material/the_mountain-tech-innovation-149935.mp3",
+    "desde_s": 20.45,
+    "nota": "Pista que mando Mauricio (2026-12-04). Arranca en el 20,45 s del tema: su puente (44,5-51,7) cae en 'Pero bueno, no nos creas' (24,05 s) y vuelve con todo cuando el logo encaja (llega_s 31,25)."
   }
 }
