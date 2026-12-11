@@ -24,7 +24,9 @@ import {
  */
 
 // Tabla de tiempos (s). Una correccion es cambiar un numero.
-const T = {
+// Otra pieza puede pasar sus propios tiempos y el origen de los circulos (props); sin props,
+// la cortina es la del video 01.
+const T_BASE = {
   ambar: [0.0, 0.4],
   azul: [0.07, 0.46],
   dibujos: 0.3, // el primero; luego escalonados
@@ -83,7 +85,10 @@ const Grano: React.FC<{ frame: number }> = ({ frame }) => (
   </AbsoluteFill>
 );
 
-export const SaludCanCierre: React.FC = () => {
+export type SaludCanCierreProps = { tiempos?: Partial<typeof T_BASE>; origen?: { x: number; y: number } };
+
+export const SaludCanCierre: React.FC<SaludCanCierreProps> = ({ tiempos, origen: origenProp }) => {
+  const T = { ...T_BASE, ...(tiempos ?? {}) };
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const s = frame / fps;
@@ -94,7 +99,7 @@ export const SaludCanCierre: React.FC = () => {
 
   // --- Entrada: dos circulos desde abajo al centro ---
   const radioMax = Math.hypot(width, height) * 1.05;
-  const origen = { x: width * 0.5, y: height * 0.62 };
+  const origen = origenProp ?? { x: width * 0.5, y: height * 0.62 };
   const rAmbar = k(T.ambar[0], T.ambar[1], Easing.bezier(0.65, 0, 0.35, 1)) * radioMax;
   const rAzul = k(T.azul[0], T.azul[1], Easing.bezier(0.65, 0, 0.35, 1)) * radioMax;
   const circulo = (r: number) => `circle(${r}px at ${origen.x}px ${origen.y}px)`;
