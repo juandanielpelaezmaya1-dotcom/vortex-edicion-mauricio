@@ -77,6 +77,15 @@ const MARCAS: Record<string, Marca> = {
     oro: "texto", acento: "#E8772E", inclinar: 0, escalon: 1.3,
     sombra: "0 0.03em 0.1em rgba(0,0,0,0.9), 0 0 0.3em rgba(0,0,0,0.7), 0 0 0.8em rgba(0,0,0,0.45)",
   },
+  // Team Leon con las lineas centradas, sin escalera (Mauricio, video 04 del Fight Night).
+  "team-leon-centrado": {
+    sans: '"Inter", "Helvetica Neue", sans-serif', serif: '"Playfair Display", Georgia, serif',
+    pesoSans: 500, pesoSerif: 800, italica: true, mayusculas: false,
+    base: 0.056, grande: 1.5, chica: 0.9, cinta: 1.5,
+    anchoEm: { sans: 0.55, serif: 0.5 }, espaciado: { sans: "-0.01em", serif: "-0.01em" },
+    oro: "texto", acento: "#E8772E", inclinar: 0,
+    sombra: "0 0.03em 0.1em rgba(0,0,0,0.9), 0 0 0.3em rgba(0,0,0,0.7), 0 0 0.8em rgba(0,0,0,0.45)",
+  },
   // Accion Juridica (bufete): Montserrat del manual. Base SemiBold; la segunda familia es la
   // misma Montserrat en cursiva real (ExtraBold); `**...**` va en azul claro, solo en lo importante.
   // El azul claro es el #397EBF del manual aclarado para que se lea sobre la imagen.

@@ -1,0 +1,370 @@
+{
+  "slug": "team-leon-domingo-te-lo-cuentan",
+  "composicion": "TeamLeonSketch",
+  "fps": 59.94,
+  "formatos": [
+    "9x16"
+  ],
+  "acento": "#E8772E",
+  "_notas": [
+    "Video 04 del Team Leon Fight Night (guion 'El domingo te lo cuentan', material/guion.pdf). Material: material/sketch.mp4 = Team Leon/Video 04/Team Leon 04.mp4, el montaje de Mauricio ya armado (plano y contraplano en la academia, 54,4 s, 59,94 fps, SDR). Va entero, sin recortes.",
+    "Lo grabado no es el dialogo del PDF: el Profe (Cesar) le pregunta al alumno por que no fue anoche, el alumno se excusa (la suegra, el pesebre) y Cesar cierra a camara: 'es manana, los esperamos este 12 de diciembre en Boulevard Plaza'. Se aplican las indicaciones de edicion del guion sobre lo grabado.",
+    "Guion: dialogo SIN musica. El export traia una base musical: material/voz-limpia.wav es la voz sola (limpiar-voz.py --musica_db -60 --eco 0 --ruido 0.5 sobre sketch.mp4). La toma va muda y la voz como pista.",
+    "Gancho del guion (texto en pantalla): DOMINGO 13 DE DICIEMBRE / CUANDO NO FUISTE AL FIGHT NIGHT, en los 2,2 s antes de la primera palabra (T1).",
+    "El 'pum' del guion: en 'se lo tiraron' entra 1 s de golpe real de Team Leon (material/apoyo/patada-jaula.mp4 = pelea-estelar.mp4 11,45-12,45 s, sparring de Galviz en la jaula; impacto a 0,55 s) con el efecto de golpe a 0,4 (S2).",
+    "Silencio corto cuando entra Cesar a camara (43,7-44,9 s): nada suena. La cancion del evento (musica-drill.mp3, la del video de la cartelera; drop en 13,07 s) entra en el corte a Cesar bajo su voz y el drop cae en la tarjeta de cierre.",
+    "Tarjeta de cierre (composicion TeamLeonSketch.tsx): fondo del poster, logo del Fight Night y el texto final del guion. Linea grafica de las piezas anteriores: Inter blanca + Playfair italica naranja #E8772E, rotulos Montserrat espaciados.",
+    "Correcciones de Mauricio (10 dic): el sketch va partido en sus tomas (cortes de scene detect) con un desenfoque de 0,1 s en cada corte; en el 34,15 (arbol -> alumno) una transicion 'espalda' (una silueta oscura cruza el cuadro, como pasar por detras del Profe); la frase de las lucecitas es material/audio-lucecitas.wav (Team Leon 04/Audio lucecitas y todo.wav) en lugar del audio original (32,3-34,0); la sorpresa de las gafas termina en 43,95 y entra Cesar (desde 44,45) con transicion 'golpe' animada; subtitulos sin escalera (perfil team-leon-centrado); tarjeta final centrada, frase en Fjalla One mayusculas y patrocinadores; efectos estilo TikTok sintetizados con herramientas/efectos-tiktok.py.",
+    "Correcciones de Mauricio (11 dic): musica de fondo = material/atlasaudio-fitness-workout-606254.mp3 todo el video, suave bajo la voz (0,09), con su golpe del 102,2 s en la tarjeta (reemplaza la drill); ambiente de gimnasio sintetizado (herramientas/ambiente-gimnasio.py) del 0 al 44; la patada del 21 suena con efectos/patada.wav (impacto a 0,15 s del archivo); la frase de las lucecitas igualada a la voz del alumno (herramientas/igualar-voz.py: EQ por tercios contra 28,2-30,6 s, volumen y aire de sala de 31,55-32,35 s); en el 43,95 la imagen se funde a negro, 0,6 s de negro (material/negro.mp4) con la musica callada, y vuelve con Cesar; fuera los efectos de sonido de las transiciones (barridos y el boom de la tarjeta).",
+    "Mauricio (11 dic): fuera los efectos del 11,1 (pop), 21,45 (patada), 30,68 (rayon del pesebre) y 43,1 (dun dun dun).",
+    "Mauricio (11 dic): musica de fondo = material/jonasblakewood-rock-626839.mp3 (90 BPM, 41 s, mas corta que el video). Tramos: 0-32,82 desde el inicio; en 32,82 salta 4 compases atras (22,15 de la cancion) hasta el negro; despues del negro entra en 21,57 (donde la cancion se pone fuerte) y su golpe del 31,49 cae en el primer cuadro de la tarjeta (54,47).",
+    "Mauricio (11 dic): el ultimo tramo (Cesar + tarjeta, despues del negro) va con la cancion de la pelea estelar (soulprodmusic-shadow-boxing-476827.mp3, la del final 20261208) desde 52,1 s: su drop del 62,02 cae en el primer cuadro de la tarjeta (54,47).",
+    "Mauricio (11 dic): musica de fondo del 0 al negro = material/jonasblakewood-upbeat-indie-rock-641654.mp3 de corrido desde su inicio, ganancia 0,6 (llega masterizada a -5,6 LUFS); el tramo final (Shadow Boxing) igual. Fuera el titulo del gancho (DOMINGO 13 DE DICIEMBRE / cuando no fuiste al Fight Night) y su swoosh del segundo 0.",
+    "Mauricio (11 dic): musica del 0 al negro = material/vaitsez-fight-fighting-boxing-music-507240.mp3 desde su inicio, ganancia 0,95. Efectos del paquete 'Premium Sound Effects For Editing' (material/efectos/paquete/, cortados del video del paquete) en el lugar de los sintetizados, con el pico en el mismo segundo: woosh en 'anoche' (pico 3,5), woosh-2 en 'dormido' (pico 25,45), digital-text en las lucecitas (33,45), cinematic en 'la estelar' (golpe 35,0). El ambiente de gimnasio se queda."
+  ],
+  "clips": [
+    {
+      "archivo": "material/sketch.mp4",
+      "in_s": 0,
+      "out_s": 3.75375,
+      "volumen": 0
+    },
+    {
+      "archivo": "material/sketch.mp4",
+      "in_s": 3.75375,
+      "out_s": 5.872533,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.1
+      }
+    },
+    {
+      "archivo": "material/sketch.mp4",
+      "in_s": 5.872533,
+      "out_s": 9.275933,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.1
+      }
+    },
+    {
+      "archivo": "material/sketch.mp4",
+      "in_s": 9.275933,
+      "out_s": 10.727383,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.1
+      }
+    },
+    {
+      "archivo": "material/sketch.mp4",
+      "in_s": 10.727383,
+      "out_s": 14.631283,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.1
+      }
+    },
+    {
+      "archivo": "material/sketch.mp4",
+      "in_s": 14.631283,
+      "out_s": 19.019,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.1
+      }
+    },
+    {
+      "archivo": "material/sketch.mp4",
+      "in_s": 19.019,
+      "out_s": 26.042683,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.1
+      }
+    },
+    {
+      "archivo": "material/sketch.mp4",
+      "in_s": 26.042683,
+      "out_s": 31.915217,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.1
+      }
+    },
+    {
+      "archivo": "material/sketch.mp4",
+      "in_s": 31.915217,
+      "out_s": 33.450083,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.1
+      }
+    },
+    {
+      "archivo": "material/sketch.mp4",
+      "in_s": 33.450083,
+      "out_s": 34.150783,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.1
+      }
+    },
+    {
+      "archivo": "material/sketch.mp4",
+      "in_s": 34.150783,
+      "out_s": 39.38935,
+      "volumen": 0
+    },
+    {
+      "archivo": "material/sketch.mp4",
+      "in_s": 39.38935,
+      "out_s": 43.109733,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.1
+      }
+    },
+    {
+      "archivo": "material/sketch.mp4",
+      "in_s": 43.109733,
+      "out_s": 43.95,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.1
+      }
+    },
+    {
+      "archivo": "material/negro.mp4",
+      "volumen": 0
+    },
+    {
+      "archivo": "material/sketch.mp4",
+      "in_s": 44.45,
+      "out_s": 54.37,
+      "volumen": 0
+    }
+  ],
+  "pistas": [
+    {
+      "archivo": "material/voz-limpia.wav",
+      "in_s": 0,
+      "out_s": 32.3,
+      "en_s": 0,
+      "limpiar": false,
+      "ganancia_db": 1.4
+    },
+    {
+      "archivo": "material/audio-lucecitas-igualado.wav",
+      "in_s": 0,
+      "out_s": 1.51,
+      "en_s": 32.3,
+      "limpiar": false,
+      "ganancia_db": 2.8
+    },
+    {
+      "archivo": "material/voz-limpia.wav",
+      "in_s": 34.0,
+      "out_s": 43.95,
+      "en_s": 34.0,
+      "limpiar": false,
+      "ganancia_db": 1.4
+    },
+    {
+      "archivo": "material/voz-limpia.wav",
+      "in_s": 44.45,
+      "out_s": 54.37,
+      "en_s": 44.55,
+      "limpiar": false,
+      "ganancia_db": 1.4
+    }
+  ],
+  "overlays": [
+    {
+      "archivo": "material/apoyo/patada-jaula.mp4",
+      "en_s": 21.05
+    }
+  ],
+  "efectos": [
+    {
+      "archivo": "material/efectos/ambiente-gimnasio.wav",
+      "en_s": 0,
+      "volumen": 0.16
+    },
+    {
+      "archivo": "material/efectos/paquete/woosh.wav",
+      "en_s": 3.1,
+      "volumen": 0.3
+    },
+    {
+      "archivo": "material/efectos/paquete/woosh-2.wav",
+      "en_s": 24.85,
+      "volumen": 0.3
+    },
+    {
+      "archivo": "material/efectos/paquete/digital-text.wav",
+      "en_s": 33.45,
+      "volumen": 1.0
+    },
+    {
+      "archivo": "material/efectos/paquete/cinematic.wav",
+      "en_s": 34.73,
+      "volumen": 0.3
+    }
+  ],
+  "textos": [],
+  "subtitulos": {
+    "activo": true,
+    "estilo": "editorial",
+    "marca": "team-leon-centrado",
+    "pos": {
+      "y": 66
+    },
+    "frases": [
+      {
+        "texto": "¿Y usted dónde / se metía *anoche?*",
+        "palabras": 6
+      },
+      {
+        "texto": "Profe, no me diga eso,",
+        "palabras": 5
+      },
+      "es que ayer llegaba / mi suegra",
+      "y me tocó ir / a recogerla.",
+      "Ajá.",
+      "Después llegaba / a las 7.",
+      "¿A las 7?",
+      "A las 7 estaba / comenzando",
+      {
+        "texto": "la primer pelea / en el Boulevard.",
+        "palabras": 6
+      },
+      "Profe, pero / se lo juro,",
+      "se lo prometo",
+      "que yo me iba / a volar, en serio.",
+      {
+        "texto": "No, a esa hora pues",
+        "palabras": 4
+      },
+      "dañaron a un man / y se lo *tiraron*",
+      "y pues la gente / se volvió loca,",
+      "se volvió loca, / porque pues",
+      "el man quedó / ahí *dormido.*",
+      "No, y llegando / a la casa",
+      "mi mujer me pone / a armar el pesebre.",
+      "*¿El pesebre?*",
+      {
+        "texto": "Y con lucecitas / y todo.",
+        "palabras": 5,
+        "hasta_s": 33.95
+      },
+      "A esa hora / era *la estelar*",
+      "y lo mejor era que / era por el cinturón.",
+      "¿Sí vio de lo / que se perdió?",
+      "Profe, ¿y cuándo / es la otra?",
+      "El otro, el otro / ya es el otro año,",
+      {
+        "texto": "este ya se pasó.",
+        "hasta_s": 43.9
+      },
+      {
+        "texto": "Tranquilo, que todavía / no ha pasado,",
+        "palabras": 6,
+        "y": 73
+      },
+      {
+        "texto": "*es mañana.*",
+        "y": 73
+      },
+      {
+        "texto": "Los esperamos / este 12 de diciembre",
+        "y": 73
+      },
+      {
+        "texto": "en **Boulevard Plaza.**",
+        "y": 73
+      },
+      {
+        "texto": "Recuerda adquirir / tu bono de apoyo",
+        "y": 73
+      },
+      {
+        "texto": "en **boleteriavortex.com**",
+        "palabras": 2,
+        "y": 73
+      }
+    ]
+  },
+  "cine": {
+    "cierre_s": 4.5,
+    "graficos": {
+      "logo": "material/graficos/logo-fight-night.png",
+      "fondo": "material/graficos/fondo-poster.jpg",
+      "leon": "material/graficos/leon.png"
+    },
+    "musica": {
+      "archivo": "material/vaitsez-fight-fighting-boxing-music-507240.mp3",
+      "en_s": 0,
+      "drop_s": 31.49,
+      "volumen_bajo_voz": 0.12,
+      "volumen": 0.35,
+      "silencio": [
+        43.95,
+        44.550000000000004
+      ],
+      "tramos": [
+        {
+          "en_s": 0,
+          "hasta_s": 43.95,
+          "desde_s": 0,
+          "ganancia": 0.95
+        },
+        {
+          "en_s": 44.55,
+          "hasta_s": 60,
+          "desde_s": 52.1,
+          "archivo": "material/soulprodmusic-shadow-boxing-476827.mp3",
+          "ganancia": 1.2
+        }
+      ]
+    },
+    "frase": [
+      "No seas el que",
+      "se lo cuenta",
+      "el domingo"
+    ],
+    "fecha": "Sábado 12 de diciembre",
+    "lugar": "Boulevard Plaza",
+    "boletas": [
+      "Últimas boletas en la",
+      "boletería de Vortex y",
+      "puntos autorizados"
+    ],
+    "transiciones": [
+      {
+        "en_s": 34.150783,
+        "tipo": "espalda"
+      },
+      {
+        "en_s": 43.95,
+        "tipo": "negro",
+        "duracion_s": 0.6
+      }
+    ],
+    "patrocinadores": {
+      "archivo": "material/graficos/patrocinadores-vortex.png",
+      "ancho": 960
+    }
+  }
+}

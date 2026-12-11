@@ -16,6 +16,7 @@ import { AJNavidad, AJNavidadProps, framesAJNavidad } from "./AJNavidad";
 import { VortexIntro, VortexIntroProps, framesVortexIntro } from "./VortexIntro";
 import { TeamLeonFightNight, FightNightProps, framesFightNight } from "./TeamLeonFightNight";
 import { PeleaEstelar, PeleaEstelarProps, framesPeleaEstelar } from "./PeleaEstelar";
+import { TeamLeonSketch, SketchProps, framesSketch } from "./TeamLeonSketch";
 import { TradicionAbuela, framesTradicion } from "./TradicionAbuela";
 import { SaludCanCierre, DURACION_SC_S } from "./SaludCanCierre";
 import { SaludCanTransicion, DURACION_SCT_S } from "./SaludCanTransicion";
@@ -32,6 +33,12 @@ const calcularFN: CalculateMetadataFunction<FightNightProps> = ({ props }) => ({
 const calcularPE: CalculateMetadataFunction<PeleaEstelarProps> = ({ props }) => ({
   fps: props.fps ?? 30,
   durationInFrames: Math.max(1, props.apertura ? framesPeleaEstelar(props) : 30),
+});
+
+// Sketch Team Leon (team-leon-domingo-te-lo-cuentan): Reel + tarjeta de cierre (estudio.mjs, `cine`).
+const calcularTLS: CalculateMetadataFunction<SketchProps> = ({ props }) => ({
+  fps: props.fps ?? FPS,
+  durationInFrames: Math.max(1, framesSketch(props)),
 });
 
 // Empanadas Majo (empanadas-majo-logo): todo sale del manifest (--props).
@@ -129,6 +136,8 @@ export const RemotionRoot: React.FC = () => (
         --props=../team-leon-pelea-estelar-12-dic/manifest.json --public-dir=../team-leon-pelea-estelar-12-dic */}
     <Composition id="PeleaEstelar9x16" component={PeleaEstelar} defaultProps={{} as PeleaEstelarProps}
       calculateMetadata={calcularPE} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="TeamLeonSketch9x16" component={TeamLeonSketch} defaultProps={vacio as SketchProps}
+      calculateMetadata={calcularTLS} durationInFrames={30} fps={30} width={1080} height={1920} />
     {/* Empanadas Majo con transiciones, resplandor y el logo de Tradicion de mi Abuela al final.
         Render directo: --props=../empanadas-majo-logo/manifest.json --public-dir=../empanadas-majo-logo */}
     <Composition id="EmpanadasMajo9x16" component={EmpanadasMajo} defaultProps={{} as EmpanadasMajoProps}
