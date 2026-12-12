@@ -17,6 +17,7 @@ import { VortexIntro, VortexIntroProps, framesVortexIntro } from "./VortexIntro"
 import { TeamLeonFightNight, FightNightProps, framesFightNight } from "./TeamLeonFightNight";
 import { PeleaEstelar, PeleaEstelarProps, framesPeleaEstelar } from "./PeleaEstelar";
 import { TeamLeonSketch, SketchProps, framesSketch } from "./TeamLeonSketch";
+import { TeamLeonCaraACara, CaraACaraProps, framesCaraACara } from "./TeamLeonCaraACara";
 import { TradicionAbuela, framesTradicion } from "./TradicionAbuela";
 import { SaludCanCierre, DURACION_SC_S } from "./SaludCanCierre";
 import { SaludCanTransicion, DURACION_SCT_S } from "./SaludCanTransicion";
@@ -33,6 +34,12 @@ const calcularFN: CalculateMetadataFunction<FightNightProps> = ({ props }) => ({
 const calcularPE: CalculateMetadataFunction<PeleaEstelarProps> = ({ props }) => ({
   fps: props.fps ?? 30,
   durationInFrames: Math.max(1, props.apertura ? framesPeleaEstelar(props) : 30),
+});
+
+// Cara a cara Team Leon (team-leon-cara-a-cara): todo sale del manifest (--props).
+const calcularTLC: CalculateMetadataFunction<CaraACaraProps> = ({ props }) => ({
+  fps: props.fps ?? 23.976,
+  durationInFrames: Math.max(1, props.segmentos ? framesCaraACara(props) : 24),
 });
 
 // Sketch Team Leon (team-leon-domingo-te-lo-cuentan): Reel + tarjeta de cierre (estudio.mjs, `cine`).
@@ -134,6 +141,8 @@ export const RemotionRoot: React.FC = () => (
       calculateMetadata={calcularFN} durationInFrames={30} fps={30} width={1080} height={1920} />
     {/* Pelea estelar Team Leon (Galviz vs El Gallo). Render directo:
         --props=../team-leon-pelea-estelar-12-dic/manifest.json --public-dir=../team-leon-pelea-estelar-12-dic */}
+    <Composition id="TeamLeonCaraACara9x16" component={TeamLeonCaraACara} defaultProps={{} as CaraACaraProps}
+      calculateMetadata={calcularTLC} durationInFrames={24} fps={23.976} width={1080} height={1920} />
     <Composition id="PeleaEstelar9x16" component={PeleaEstelar} defaultProps={{} as PeleaEstelarProps}
       calculateMetadata={calcularPE} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="TeamLeonSketch9x16" component={TeamLeonSketch} defaultProps={vacio as SketchProps}

@@ -1,0 +1,699 @@
+{
+  "slug": "team-leon-cara-a-cara",
+  "composicion": "TeamLeonCaraACara",
+  "fps": 23.976023976023978,
+  "formatos": [
+    "9x16"
+  ],
+  "acento": "#E8772E",
+  "_notas": [
+    "Cara a cara y rueda de prensa del Team Leon Fight Night (11 dic 2026, la vispera del evento). Material: G:/PRIVATE/M4ROOT/CLIP/Cara a Cara (66 tomas Sony 4K HEVC 23,976; 6303 y 6307 llegan acostadas sin metadato: el proxy las endereza).",
+    "Pedido de Mauricio: testimonios como base, lo mas importante que dicen, tension y dinamismo; cancion kulakovka-boxing; maximo 1:30; para Instagram.",
+    "Este manifest lo escribe montaje/armar.mjs (frases + tiempos de subtitulos/palabras.json). No se edita a mano: se cambia armar.mjs y se vuelve a correr.",
+    "Composicion: _render/src/TeamLeonCaraACara.tsx. Proxies 1080x1920 en cache/proxy (sh montaje/proxy.sh <n>), mismo tiempo que el original.",
+    "Quien es quien: Galviz = camiseta blanca 'tfn' (dice 'Cesar y Nicolas' en 6303; coincide con su entrevista de la pelea estelar). El Gallo = camiseta negra adidas (6291: 'toda la gente va con el porque es colombiano'). Los demas no dicen su nombre: van sin rotulo.",
+    "6291 termina en 'presion': lo que sigue whisper lo oye 'la presion es para los frijoles' y no es seguro."
+  ],
+  "musica": {
+    "archivo": "material/kulakovka-boxing-283968.mp3",
+    "desde_s": 0.041,
+    "volumen": 0.5,
+    "volumen_bajo_voz": 0.16,
+    "salto_desde_s": 123.86
+  },
+  "pulso_s": 0.4296,
+  "graficos": {
+    "logo": "material/graficos/logo-fight-night.png",
+    "fecha": "material/graficos/doce-diciembre.png",
+    "leon": "material/graficos/leon.png",
+    "fondo": "material/graficos/fondo-poster.jpg",
+    "patrocinadores": "material/graficos/patrocinadores-vortex.png"
+  },
+  "efectos": "material/efectos",
+  "segmentos": [
+    {
+      "tipo": "habla",
+      "archivo": "cache/proxy/6286.mp4",
+      "in_s": 0,
+      "out_s": 8.14,
+      "subtitulos": [
+        {
+          "texto": "van a ver algo / muy distinto",
+          "t": [
+            0.01,
+            0.27,
+            0.36,
+            0.63,
+            0.99,
+            1.26
+          ]
+        },
+        {
+          "texto": "fuera de / lo normal",
+          "t": [
+            2.25,
+            2.59,
+            2.74,
+            2.89
+          ]
+        },
+        {
+          "texto": "un *animal / diferente*",
+          "t": [
+            3.44,
+            3.62,
+            4.17
+          ]
+        },
+        {
+          "texto": "no se lo pierdan",
+          "t": [
+            5.24,
+            5.49,
+            5.74,
+            6
+          ]
+        },
+        {
+          "texto": "le va a arrancar / *la cabeza*",
+          "t": [
+            6.56,
+            6.64,
+            6.72,
+            6.76,
+            7.28,
+            7.6
+          ]
+        }
+      ],
+      "blanco_negro": true,
+      "subtitulos_y": 64,
+      "_dice": "gancho",
+      "voz_volumen": 0.525
+    },
+    {
+      "tipo": "montaje",
+      "tomas": [
+        {
+          "archivo": "cache/proxy/6274.mp4",
+          "in_s": 3,
+          "pulsos": 3,
+          "volumen": 0.22,
+          "_que": "gorra azul vs tatuado, gritos"
+        },
+        {
+          "archivo": "cache/proxy/6270.mp4",
+          "in_s": 3.5,
+          "pulsos": 3,
+          "volumen": 0.22,
+          "_que": "capuchas negras, frente a frente"
+        },
+        {
+          "archivo": "cache/proxy/6268.mp4",
+          "in_s": 6.8,
+          "pulsos": 2,
+          "volumen": 0.22,
+          "_que": "sin camiseta, frente con frente"
+        },
+        {
+          "archivo": "cache/proxy/6279.mp4",
+          "in_s": 7.5,
+          "pulsos": 2,
+          "volumen": 0.22,
+          "_que": "Gracie Barra vs camiseta blanca"
+        },
+        {
+          "archivo": "cache/proxy/6266.mp4",
+          "in_s": 7.4,
+          "pulsos": 4,
+          "volumen": 0.22,
+          "_que": "capucha vs camiseta blanca"
+        }
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "ante": "Team León Fight Night",
+      "linea1": "CARA",
+      "linea2": "A CARA",
+      "dur_s": 1.7184
+    },
+    {
+      "tipo": "habla",
+      "archivo": "cache/proxy/6290.mp4",
+      "in_s": 0,
+      "out_s": 10.9,
+      "subtitulos": [
+        {
+          "texto": "a mí me gusta mucho / la gente que habla",
+          "t": [
+            0.01,
+            0.06,
+            0.19,
+            0.33,
+            0.65,
+            0.98,
+            1.11,
+            1.44,
+            1.64
+          ]
+        },
+        {
+          "texto": "la gente que habla / *se la calla*",
+          "t": [
+            2.11,
+            2.23,
+            2.52,
+            2.7,
+            2.99,
+            3.11,
+            3.23
+          ]
+        },
+        {
+          "texto": "mañana vamos / a demostrarle",
+          "t": [
+            3.7,
+            4.12,
+            4.76,
+            4.82
+          ]
+        },
+        {
+          "texto": "lo que es el verdadero / *poder colombiano*",
+          "t": [
+            5.55,
+            5.68,
+            5.88,
+            5.99,
+            6.14,
+            6.74,
+            7.08
+          ]
+        },
+        {
+          "texto": "lo que es el / muay thai puro",
+          "t": [
+            7.88,
+            8.01,
+            8.21,
+            8.34,
+            8.47,
+            8.92
+          ]
+        },
+        {
+          "texto": "y que mucho habla / *poco hace*",
+          "t": [
+            9.36,
+            9.6,
+            9.8,
+            10.11,
+            10.42,
+            10.66
+          ]
+        }
+      ],
+      "rotulo": {
+        "nombre": "Nicolás",
+        "apellido": "Galviz",
+        "ante": "Pelea estelar",
+        "hasta_s": 2.3,
+        "y": 20
+      },
+      "subtitulos_y": 66,
+      "apoyos": [
+        {
+          "archivo": "cache/proxy/6273.mp4",
+          "in_s": 0.3,
+          "en_s": 7.85,
+          "dur_s": 1.45
+        }
+      ],
+      "_dice": "Galviz",
+      "voz_volumen": 0.556
+    },
+    {
+      "tipo": "habla",
+      "archivo": "cache/proxy/6291.mp4",
+      "in_s": 4.96,
+      "out_s": 10.1,
+      "subtitulos": [
+        {
+          "texto": "sé que toda la gente / va con él",
+          "t": [
+            5,
+            5.19,
+            5.4,
+            5.67,
+            5.8,
+            6.14,
+            6.28,
+            6.47
+          ]
+        },
+        {
+          "texto": "porque es / *colombiano*",
+          "t": [
+            6.67,
+            7.08,
+            7.21
+          ]
+        },
+        {
+          "texto": "pero no siento / ningún tipo / de *presión*",
+          "t": [
+            8.14,
+            8.43,
+            8.57,
+            9.01,
+            9.52,
+            9.81,
+            10
+          ]
+        }
+      ],
+      "rotulo": {
+        "nombre": "Anthony",
+        "apellido": "El Gallo",
+        "ante": "Ecuador",
+        "hasta_s": 6.9,
+        "y": 20
+      },
+      "subtitulos_y": 66,
+      "transicion": "barrido",
+      "desde": "der",
+      "_dice": "el Gallo",
+      "voz_volumen": 0.569
+    },
+    {
+      "tipo": "habla",
+      "archivo": "cache/proxy/6288.mp4",
+      "in_s": 14.86,
+      "out_s": 20.7,
+      "subtitulos": [
+        {
+          "texto": "me gustan / los retos",
+          "t": [
+            14.9,
+            15.15,
+            15.89,
+            16.26
+          ]
+        },
+        {
+          "texto": "me gusta la gente / *difícil*",
+          "t": [
+            17.04,
+            17.19,
+            17.56,
+            17.71,
+            18.1
+          ]
+        },
+        {
+          "texto": "y lo voy a / *aplastar*",
+          "t": [
+            18.9,
+            19.9,
+            20,
+            20.2,
+            20.27
+          ]
+        }
+      ],
+      "subtitulos_y": 66,
+      "apoyos": [
+        {
+          "archivo": "cache/proxy/6282.mp4",
+          "in_s": 4,
+          "en_s": 14.86,
+          "dur_s": 1.2
+        }
+      ],
+      "_dice": "el Gallo: lo voy a aplastar (apoyo tapa el salto desde 6291)",
+      "voz_volumen": 0.537
+    },
+    {
+      "tipo": "montaje",
+      "tomas": [
+        {
+          "archivo": "cache/proxy/6275.mp4",
+          "in_s": 6.5,
+          "pulsos": 2,
+          "volumen": 0.22,
+          "_que": "levanta el cinturon"
+        },
+        {
+          "archivo": "cache/proxy/6269.mp4",
+          "in_s": 4,
+          "pulsos": 2,
+          "volumen": 0.22,
+          "_que": "camisa vinotinto vs Palace"
+        },
+        {
+          "archivo": "cache/proxy/6280.mp4",
+          "in_s": 3.2,
+          "pulsos": 2,
+          "volumen": 0.22,
+          "_que": "sacan bicep"
+        },
+        {
+          "archivo": "cache/proxy/6264.mp4",
+          "in_s": 3.5,
+          "pulsos": 2,
+          "volumen": 0.22,
+          "_que": "guardia arriba"
+        }
+      ]
+    },
+    {
+      "tipo": "habla",
+      "archivo": "cache/proxy/6294.mp4",
+      "in_s": 6.98,
+      "out_s": 16.14,
+      "subtitulos": [
+        {
+          "texto": "la primera vez / que peleé con ella",
+          "t": [
+            7,
+            7.14,
+            7.63,
+            7.84,
+            8.05,
+            8.47,
+            8.68
+          ]
+        },
+        {
+          "texto": "peleé con ella / y había entrenado / 7 meses",
+          "t": [
+            9.06,
+            9.24,
+            9.35,
+            9.45,
+            9.48,
+            9.67,
+            10,
+            10.36
+          ]
+        },
+        {
+          "texto": "no hice muay thai / porque no sabía",
+          "t": [
+            11,
+            11.1,
+            11.31,
+            11.72,
+            12.03,
+            12.13
+          ]
+        },
+        {
+          "texto": "muay thai, / *ya lo sé*",
+          "t": [
+            12.43,
+            12.63,
+            13.27,
+            13.6
+          ]
+        },
+        {
+          "texto": "entonces vamos a ver / si me puedes ganar",
+          "t": [
+            14,
+            14.35,
+            14.61,
+            14.61,
+            14.74,
+            14.82,
+            14.9,
+            15.16
+          ]
+        },
+        {
+          "texto": "por *segunda vez*",
+          "t": [
+            15.37,
+            15.5,
+            15.81
+          ]
+        }
+      ],
+      "subtitulos_y": 66,
+      "transicion": "barrido",
+      "desde": "izq",
+      "apoyos": [
+        {
+          "archivo": "cache/proxy/6265.mp4",
+          "in_s": 6.6,
+          "en_s": 11,
+          "dur_s": 1.9
+        }
+      ],
+      "_dice": "revancha",
+      "voz_volumen": 0.562
+    },
+    {
+      "tipo": "montaje",
+      "tomas": [
+        {
+          "archivo": "cache/proxy/6271.mp4",
+          "in_s": 11,
+          "pulsos": 2,
+          "volumen": 0.22,
+          "_que": "ellas con el cinturon"
+        },
+        {
+          "archivo": "cache/proxy/6277.mp4",
+          "in_s": 1.4,
+          "pulsos": 2,
+          "volumen": 0.22,
+          "_que": "ellas, guardia"
+        },
+        {
+          "archivo": "cache/proxy/6276.mp4",
+          "in_s": 2,
+          "pulsos": 2,
+          "volumen": 0.22,
+          "_que": "tatuado con el cinturon"
+        }
+      ]
+    },
+    {
+      "tipo": "habla",
+      "archivo": "cache/proxy/6299.mp4",
+      "in_s": 4.96,
+      "out_s": 12.84,
+      "subtitulos": [
+        {
+          "texto": "lo único que aprendí / de mi última pelea",
+          "t": [
+            5,
+            5.17,
+            5.68,
+            5.93,
+            6.61,
+            6.78,
+            6.95,
+            7.54
+          ]
+        },
+        {
+          "texto": "es que más que / demostrarle a la gente",
+          "t": [
+            8,
+            8.08,
+            8.21,
+            8.38,
+            8.51,
+            9,
+            9.05,
+            9.15
+          ]
+        },
+        {
+          "texto": "quiero demostrarme / a mí mismo",
+          "t": [
+            9.51,
+            9.84,
+            10,
+            10.11,
+            10.44
+          ]
+        },
+        {
+          "texto": "que uno puede / *evolucionar*",
+          "t": [
+            11,
+            11.24,
+            11.49,
+            11.88
+          ]
+        }
+      ],
+      "subtitulos_y": 66,
+      "_dice": "demostrarme a mi mismo",
+      "voz_volumen": 0.569
+    },
+    {
+      "tipo": "habla",
+      "archivo": "cache/proxy/6299.mp4",
+      "in_s": 22.04,
+      "out_s": 25.98,
+      "subtitulos": [
+        {
+          "texto": "vengo preparado / de la mejor forma",
+          "t": [
+            22.18,
+            22.67,
+            23.55,
+            23.75,
+            23.97,
+            24.45
+          ]
+        },
+        {
+          "texto": "mi *mejor versión*",
+          "t": [
+            25.11,
+            25.22,
+            25.51
+          ]
+        }
+      ],
+      "subtitulos_y": 66,
+      "apoyos": [
+        {
+          "archivo": "cache/proxy/6281.mp4",
+          "in_s": 0.3,
+          "en_s": 22.04,
+          "dur_s": 1.3
+        }
+      ],
+      "_dice": "mi mejor version",
+      "voz_volumen": 0.589
+    },
+    {
+      "tipo": "habla",
+      "archivo": "cache/proxy/6284.mp4",
+      "in_s": 11.7,
+      "out_s": 18.98,
+      "subtitulos": [
+        {
+          "texto": "que le quiten / el tabú al deporte",
+          "t": [
+            11.88,
+            12.07,
+            12.19,
+            12.56,
+            12.68,
+            12.99,
+            13.11
+          ]
+        },
+        {
+          "texto": "esto no es solamente / violencia",
+          "t": [
+            13.67,
+            13.92,
+            14.24,
+            14.35,
+            14.85
+          ]
+        },
+        {
+          "texto": "esto es *disciplina*",
+          "t": [
+            15.46,
+            15.68,
+            15.78
+          ]
+        },
+        {
+          "texto": "esto es respeto",
+          "t": [
+            16.45,
+            16.67,
+            16.78
+          ]
+        },
+        {
+          "texto": "esto es amor, / esto es perseverancia",
+          "t": [
+            17.27,
+            17.49,
+            17.6,
+            17.93,
+            18.15,
+            18.26
+          ]
+        }
+      ],
+      "subtitulos_y": 66,
+      "transicion": "golpe",
+      "_dice": "no es solamente violencia",
+      "voz_volumen": 0.575
+    },
+    {
+      "tipo": "habla",
+      "archivo": "cache/proxy/6305.mp4",
+      "in_s": 7.7,
+      "out_s": 14.16,
+      "subtitulos": [
+        {
+          "texto": "hay talento, / está la plataforma",
+          "t": [
+            7.8,
+            7.96,
+            8.88,
+            9.96,
+            10.1
+          ]
+        },
+        {
+          "texto": "mañana nos vamos / a encontrar",
+          "t": [
+            11.64,
+            11.95,
+            12.08,
+            12.3,
+            12.34
+          ]
+        },
+        {
+          "texto": "en *Boulevard Plaza*",
+          "t": [
+            12.74,
+            12.83,
+            13.22
+          ]
+        },
+        {
+          "texto": "desde las 5 / de la tarde",
+          "t": [
+            13.44,
+            13.69,
+            13.8,
+            13.92,
+            14.01,
+            14.1
+          ]
+        }
+      ],
+      "subtitulos_y": 66,
+      "_dice": "organizador: Boulevard Plaza",
+      "voz_volumen": 0.519
+    },
+    {
+      "tipo": "cierre",
+      "archivo": "cache/proxy/6267.mp4",
+      "in_s": 3,
+      "velocidad": 0.5,
+      "dur_s": 6,
+      "ante": "",
+      "lugar": "Boulevard Plaza",
+      "patrocinadores_s": 2.6
+    }
+  ]
+}
