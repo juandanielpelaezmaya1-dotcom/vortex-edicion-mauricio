@@ -1,6 +1,9 @@
 """Musica ORIGINAL provisional de ambrosia-reel-01 (sin licencias): groove calido a 120 BPM.
 
-    .venv/Scripts/python -I ambrosia-reel-01/musica.py        (desde la raiz)
+    .venv/Scripts/python -I ambrosia-reel-01/musica.py [montaje-b.json]        (desde la raiz)
+
+Con `"musica_estilo": "cine"` en el montaje (version B): media velocidad, acordes largos en
+Re menor (Dm9 - Bbmaj7 - Fmaj7 - C), bombo grave en 1 y 3, aro en el 3 y hat parejo, sin swing.
 
 Re menor, Dm9 - G13 - Cmaj9 - Am9: bombo, palmas en 2 y 4, hi-hat en semicorcheas con swing,
 bajo redondo y acordes de piano electrico (FM). Un barrido de aire suave en cada corte de
@@ -10,11 +13,13 @@ corta y queda el acorde final sonando. Deja cache/musica.wav a ~-14 LUFS.
 import json
 import os
 import subprocess
+import sys
 
 import numpy as np
 
 PROY = os.path.dirname(os.path.abspath(__file__))
-M = json.load(open(os.path.join(PROY, "montaje.json"), encoding="utf-8"))
+M = json.load(open(os.path.join(PROY, sys.argv[1] if len(sys.argv) > 1 else "montaje.json"), encoding="utf-8"))
+CINE = M.get("musica_estilo") == "cine"
 SR = 48000
 BPM = M["bpm"]
 P = 60.0 / BPM
@@ -115,6 +120,9 @@ def hz(m):
 # Dm9, G13, Cmaj9, Am9 (voicings cerrados en registro medio)
 ACORDES = [[62, 65, 69, 72, 76], [59, 64, 65, 69, 71], [59, 62, 64, 67, 71], [60, 64, 67, 69, 71]]
 BAJOS = [38, 43, 36, 45]
+if CINE:
+    ACORDES = [[57, 62, 65, 69, 76], [58, 62, 65, 69, 74], [57, 60, 64, 65, 72], [55, 60, 64, 67, 72]]
+    BAJOS = [38, 34, 41, 36]
 COMPAS = 4 * P
 SWING = 0.12 * P / 2
 
@@ -122,26 +130,29 @@ ncomp = int(np.ceil(FIN_RITMO / COMPAS))
 for c in range(ncomp):
     t0 = c * COMPAS
     ac = ACORDES[c % 4]
-    # acordes: golpe en 1 y anticipacion en el "y" del 2
-    for (tp, d, v) in [(0, 1.4, 0.9), (1.5 * P, 1.2, 0.6), (3 * P, 0.8, 0.5)]:
+    # acordes: golpe en 1 y anticipacion en el "y" del 2 (en cine: un acorde largo por compas)
+    for (tp, d, v) in ([(0, COMPAS + 0.4, 0.9)] if CINE else [(0, 1.4, 0.9), (1.5 * P, 1.2, 0.6), (3 * P, 0.8, 0.5)]):
         if t0 + tp < FIN_RITMO:
             add(ep([hz(m) for m in ac], d, v), t0 + tp, 0.22, pan=-0.15)
     # bajo
     b = BAJOS[c % 4]
-    for (tp, m, d) in [(0, b, 0.7), (0.75 * P * 2, b, 0.2), (2 * P, b + 12, 0.25), (2.5 * P, b + 7, 0.4), (3.5 * P, b + 10, 0.2)]:
+    for (tp, m, d) in ([(0, b, 1.1), (2 * P, b, 0.5), (3.5 * P, b + 12, 0.25)] if CINE else
+                       [(0, b, 0.7), (0.75 * P * 2, b, 0.2), (2 * P, b + 12, 0.25), (2.5 * P, b + 7, 0.4), (3.5 * P, b + 10, 0.2)]):
         if t0 + tp < FIN_RITMO:
             add(bajo(hz(m), d), t0 + tp, 0.42)
     # bateria (el primer compas sin bombo ni palmas: entra con el hat)
     for k in range(16):
-        tk = t0 + k * P / 4 + (SWING if k % 2 else 0)
+        if CINE and k % 2:
+            continue
+        tk = t0 + k * P / 4 + (0 if CINE else (SWING if k % 2 else 0))
         if tk >= FIN_RITMO:
             break
         add(hat(0.05 if k % 4 == 2 else 0.025), tk, 0.10 if k % 2 else 0.16, pan=0.3)
     if c >= 1:
-        for k in [0, 2.5, 2.75 if c % 2 else None]:
+        for k in ([0, 2, 3.5 if c % 2 else None] if CINE else [0, 2.5, 2.75 if c % 2 else None]):
             if k is not None and t0 + k * P < FIN_RITMO:
                 add(kick(), t0 + k * P, 0.85)
-        for k in [1, 3]:
+        for k in ([2] if CINE else [1, 3]):
             if t0 + k * P < FIN_RITMO:
                 add(clap(), t0 + k * P, 0.45, pan=0.05)
 
@@ -167,7 +178,7 @@ mix += eco
 mix /= np.abs(mix).max() * 1.05
 
 tmp = os.path.join(PROY, "cache", "musica-cruda.wav")
-dst = os.path.join(PROY, "cache", "musica.wav")
+dst = os.path.join(PROY, *M["musica"].split("/"))
 import wave
 with wave.open(tmp, "wb") as w:
     w.setnchannels(2)

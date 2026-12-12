@@ -1,0 +1,182 @@
+{
+  "slug": "ambrosia-reel-01-b",
+  "version": "B: referencia 'Prawns, pasta, and precision' (proceso, cortes secos, look de cine). Sin la toma 6337 por pedido de Mauricio",
+  "fps": 23.976,
+  "bpm": 100,
+  "musica": "cache/musica-b.wav",
+  "musica_estilo": "cine",
+  "look": "cine",
+  "entrada": "seco",
+  "tomas": [
+    {
+      "id": "6330",
+      "in_s": 0.0,
+      "out_s": 2.4,
+      "pulsos": 2,
+      "rampa": "frena",
+      "fin": 0.9,
+      "zoom": "in",
+      "nota": "fachada: el letrero de Ambrosia, giro de gimbal"
+    },
+    {
+      "id": "6329",
+      "in_s": 1.0,
+      "out_s": 1.9,
+      "pulsos": 1,
+      "rampa": "frena",
+      "fin": 1.0,
+      "zoom": "out",
+      "nota": "estatua dorada"
+    },
+    {
+      "id": "6338",
+      "in_s": 2.4,
+      "out_s": 4.6,
+      "pulsos": 3,
+      "rampa": "frena",
+      "fin": 1.0,
+      "zoom": "in",
+      "nota": "cocina: la tapa del pan cae sobre la hamburguesa"
+    },
+    {
+      "id": "6334",
+      "in_s": 0.0,
+      "out_s": 1.4,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1.0,
+      "zoom": "out",
+      "nota": "carne y lechuga, quieta"
+    },
+    {
+      "id": "6336",
+      "in_s": 0.4,
+      "out_s": 2.0,
+      "pulsos": 2,
+      "rampa": "frena",
+      "fin": 1.0,
+      "zoom": "in",
+      "nota": "hamburguesa, deslizamiento"
+    },
+    {
+      "id": "6339",
+      "in_s": 0.3,
+      "out_s": 1.7,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1.0,
+      "zoom": "out",
+      "nota": "barra: los platos salen"
+    },
+    {
+      "id": "6318",
+      "in_s": 0.0,
+      "out_s": 1.35,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1.0,
+      "zoom": "in",
+      "nota": "mesera lleva la hamburguesa"
+    },
+    {
+      "id": "6326",
+      "in_s": 0.6,
+      "out_s": 1.95,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1.0,
+      "zoom": "out",
+      "nota": "mesera sirve la bebida"
+    },
+    {
+      "id": "6310",
+      "in_s": 0.6,
+      "out_s": 2.0,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1.0,
+      "zoom": "in",
+      "nota": "mesera pone el plato en la mesa"
+    },
+    {
+      "id": "6311",
+      "in_s": 0.8,
+      "out_s": 2.8,
+      "pulsos": 3,
+      "rampa": "frena",
+      "fin": 0.9,
+      "zoom": "out",
+      "nota": "la hamburguesa en la mesa, gente detras"
+    },
+    {
+      "id": "6309",
+      "in_s": 3.6,
+      "out_s": 4.95,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1.0,
+      "zoom": "in",
+      "nota": "brindan con gaseosa"
+    },
+    {
+      "id": "6315",
+      "in_s": 8.3,
+      "out_s": 10.3,
+      "pulsos": 3,
+      "rampa": "ninguna",
+      "fin": 1.0,
+      "zoom": "out",
+      "nota": "clienta sonrie a camara y come"
+    },
+    {
+      "id": "6312",
+      "in_s": 3.9,
+      "out_s": 5.75,
+      "pulsos": 3,
+      "rampa": "ninguna",
+      "fin": 1.0,
+      "zoom": "in",
+      "nota": "mordisco (antes del destello azul de 5,8 s)"
+    },
+    {
+      "id": "6313",
+      "in_s": 0.55,
+      "out_s": 1.9,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1.0,
+      "zoom": "out",
+      "nota": "nino muerde"
+    },
+    {
+      "id": "6317",
+      "in_s": 6.1,
+      "out_s": 7.95,
+      "pulsos": 3,
+      "rampa": "ninguna",
+      "fin": 1.0,
+      "zoom": "in",
+      "nota": "mastica y pulgar arriba"
+    },
+    {
+      "id": "6327",
+      "in_s": 3.0,
+      "out_s": 4.4,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1.0,
+      "zoom": "out",
+      "nota": "mesa larga"
+    },
+    {
+      "id": "6332",
+      "in_s": 0.0,
+      "out_s": 3.0,
+      "pulsos": 4,
+      "rampa": "frena",
+      "fin": 0.8,
+      "zoom": "in",
+      "nota": "cierre en la fachada (R4)"
+    }
+  ]
+}

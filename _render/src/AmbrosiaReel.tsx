@@ -22,14 +22,27 @@ export type TomaAmbrosia = {
   out_s: number;
   /** Duracion en la linea de tiempo, en pulsos de la musica. */
   pulsos: number;
-  /** `frena`: entra rapido y termina a velocidad `fin`. `acelera`: empieza a `fin` y sale rapido. */
-  rampa: "frena" | "acelera";
+  /** `frena`: entra rapido y termina a velocidad `fin`. `acelera`: empieza a `fin` y sale rapido.
+   *  `ninguna`: velocidad pareja (la que da el tramo en los pulsos). */
+  rampa: "frena" | "acelera" | "ninguna";
   fin: number;
   zoom?: "in" | "out";
   nota?: string;
 };
 
-export type AmbrosiaProps = { fps: number; bpm: number; musica?: string; tomas: TomaAmbrosia[] };
+export type AmbrosiaProps = {
+  fps: number;
+  bpm: number;
+  musica?: string;
+  /** `calido` (version A, referencia gimbal) o `cine` (version B: dorado en las luces, sombras frias). */
+  look?: "calido" | "cine";
+  /** `golpe`: cada toma entra con un acercamiento y desenfoque de 4 cuadros. `seco`: corte limpio. */
+  entrada?: "golpe" | "seco";
+  tomas: TomaAmbrosia[];
+};
+
+/** Proxy de la toma: uno por tramo, para que dos versiones con cortes distintos no se pisen. */
+export const proxyAmbrosia = (t: { id: string; in_s: number; out_s: number }) => `cache/tomas/${t.id}_${t.in_s}_${t.out_s}.mp4`;
 
 const segPulso = (p: AmbrosiaProps) => 60 / p.bpm;
 
@@ -53,7 +66,7 @@ export const framesAmbrosia = (p: AmbrosiaProps, fps: number) => {
 const perfil = (t: TomaAmbrosia, durOut: number) => {
   const D = t.out_s - t.in_s;
   const k = D / durOut;
-  const vB = Math.min(t.fin, k);
+  const vB = t.rampa === "ninguna" ? k : Math.min(t.fin, k);
   const vA = vB + 3 * (k - vB);
   const pos = (u: number) => {
     const x = Math.max(0, Math.min(1, u));
@@ -73,13 +86,13 @@ const Capa: React.FC<{ src: string; n: number; op: number }> = ({ src, n, op }) 
   </AbsoluteFill>
 );
 
-const Toma: React.FC<{ t: TomaAmbrosia; f: number; dur: number; fps: number; idx: number }> = ({ t, f, dur, fps, idx }) => {
+const Toma: React.FC<{ t: TomaAmbrosia; f: number; dur: number; fps: number; idx: number; seco: boolean }> = ({ t, f, dur, fps, idx, seco }) => {
   const durOut = dur / fps;
   const { pos, vel, D } = perfil(t, durOut);
   const u = f / dur;
   const ult = Math.floor(D * fps) - 1;
   const v = vel(u);
-  const src = staticFile(`cache/tomas/${t.id}.mp4`);
+  const src = staticFile(proxyAmbrosia(t));
   // Muestras del intervalo que cubre este cuadro (obturador de 180°): mas rapido, mas cuadros mezclados.
   const s0 = pos(u) * fps;
   const s1 = pos(u + 0.5 / dur) * fps;
@@ -99,8 +112,8 @@ const Toma: React.FC<{ t: TomaAmbrosia; f: number; dur: number; fps: number; idx
   }
   // Zoom lento alternado + golpe de entrada de 4 cuadros al pulso.
   const z = t.zoom === "out" ? interpolate(u, [0, 1], [1.08, 1.02]) : interpolate(u, [0, 1], [1.02, 1.08]);
-  const golpe = interpolate(f, [0, 4], [0.06, 0], { extrapolateRight: "clamp" });
-  const desenf = interpolate(f, [0, 3], [6, 0], { extrapolateRight: "clamp" });
+  const golpe = seco ? 0 : interpolate(f, [0, 4], [0.06, 0], { extrapolateRight: "clamp" });
+  const desenf = seco ? 0 : interpolate(f, [0, 3], [6, 0], { extrapolateRight: "clamp" });
   return (
     <AbsoluteFill style={{ transform: `scale(${z + golpe})`, filter: desenf > 0.1 && idx > 0 ? `blur(${desenf}px)` : undefined }}>
       {capas.map((c, i) => (
@@ -132,14 +145,22 @@ export const AmbrosiaReel: React.FC<AmbrosiaProps> = (p) => {
   let i = 0;
   while (i < p.tomas.length - 1 && f >= c[i + 1]) i++;
   const t = p.tomas[i];
+  const cine = p.look === "cine";
   const volMusica = (x: number) => interpolate(x, [0, durationInFrames - fps * 1.2, durationInFrames], [1, 1, 0], { extrapolateRight: "clamp" });
   return (
     <AbsoluteFill style={{ backgroundColor: "black", overflow: "hidden" }}>
-      {/* Look: calido, contraste y negros profundos, como la referencia. */}
-      <AbsoluteFill style={{ filter: "contrast(1.1) saturate(1.08) brightness(0.97)" }}>
-        {t ? <Toma t={t} f={f - c[i]} dur={c[i + 1] - c[i]} fps={fps} idx={i} /> : null}
+      {/* Look A: calido, contraste y negros profundos. Look B: de cine, dorado en las luces y sombras frias. */}
+      <AbsoluteFill style={{ filter: cine ? "contrast(1.22) saturate(0.88) sepia(0.12) brightness(0.94)" : "contrast(1.1) saturate(1.08) brightness(0.97)" }}>
+        {t ? <Toma t={t} f={f - c[i]} dur={c[i + 1] - c[i]} fps={fps} idx={i} seco={p.entrada === "seco"} /> : null}
       </AbsoluteFill>
-      <AbsoluteFill style={{ backgroundColor: "#ff9a3c", mixBlendMode: "soft-light", opacity: 0.14 }} />
+      {cine ? (
+        <>
+          <AbsoluteFill style={{ backgroundColor: "#123c3a", mixBlendMode: "screen", opacity: 0.12 }} />
+          <AbsoluteFill style={{ backgroundColor: "#ffae42", mixBlendMode: "soft-light", opacity: 0.16 }} />
+        </>
+      ) : (
+        <AbsoluteFill style={{ backgroundColor: "#ff9a3c", mixBlendMode: "soft-light", opacity: 0.14 }} />
+      )}
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.45) 100%)" }} />
       <Grano />
       {p.musica ? <Audio src={staticFile(p.musica)} volume={volMusica} /> : null}
