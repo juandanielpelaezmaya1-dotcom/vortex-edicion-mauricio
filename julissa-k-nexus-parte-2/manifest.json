@@ -1,0 +1,599 @@
+{
+  "slug": "julissa-k-nexus-parte-2",
+  "fps": 29.97,
+  "formatos": [
+    "9x16"
+  ],
+  "_nota": "Generado por montaje.py (no editar a mano). Audio: audio/mezcla.py -> material/mezcla.wav (voces de las tomas + musica original de la parte 1). Sin musica: material/mezcla-sin-musica.wav",
+  "clips": [
+    {
+      "archivo": "material/C20261118_5637.MP4",
+      "in_s": 36.72,
+      "out_s": 40.75,
+      "volumen": 0,
+      "filtro": "eq=gamma=1.38:contrast=1.06:saturation=1.06",
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      }
+    },
+    {
+      "archivo": "material/C20261118_5631.MP4",
+      "in_s": 6.0,
+      "out_s": 7.2,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "escala",
+        "duracion_s": 0.25
+      }
+    },
+    {
+      "archivo": "material/C20261118_5616.MP4",
+      "in_s": 1.0,
+      "out_s": 1.6,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5624.MP4",
+      "in_s": 3.4,
+      "out_s": 4.0,
+      "volumen": 0,
+      "filtro": "eq=gamma=1.90:contrast=1.06:saturation=1.06",
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5617.MP4",
+      "in_s": 3.8,
+      "out_s": 5.0,
+      "volumen": 0,
+      "filtro": "eq=gamma=1.24:contrast=1.06:saturation=1.06",
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5630.MP4",
+      "in_s": 13.0,
+      "out_s": 13.6,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5626.MP4",
+      "in_s": 0.4,
+      "out_s": 1.0,
+      "volumen": 0,
+      "filtro": "eq=gamma=1.90:contrast=1.06:saturation=1.06",
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5601.MP4",
+      "in_s": 69.15,
+      "out_s": 70.95,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "escala",
+        "duracion_s": 0.25
+      }
+    },
+    {
+      "archivo": "material/C20261118_5619.MP4",
+      "in_s": 2.0,
+      "out_s": 3.6,
+      "volumen": 0,
+      "filtro": "eq=gamma=1.25:contrast=1.06:saturation=1.06",
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5610.MP4",
+      "in_s": 0.5,
+      "out_s": 2.1,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5605.MP4",
+      "in_s": 22.0,
+      "out_s": 23.6,
+      "volumen": 0,
+      "filtro": "eq=gamma=1.68:contrast=1.06:saturation=1.06",
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5609.MP4",
+      "in_s": 20.0,
+      "out_s": 22.15,
+      "volumen": 0,
+      "filtro": "eq=gamma=1.12:contrast=1.06:saturation=1.06",
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5604.MP4",
+      "in_s": 0.05,
+      "out_s": 5.95,
+      "volumen": 0,
+      "filtro": "eq=gamma=1.37:contrast=1.06:saturation=1.06",
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5636.MP4",
+      "in_s": 60.95,
+      "out_s": 65.55,
+      "volumen": 0,
+      "filtro": "eq=gamma=1.15:contrast=1.06:saturation=1.06",
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5632.MP4",
+      "in_s": 14.0,
+      "out_s": 15.6,
+      "volumen": 0,
+      "filtro": "eq=gamma=1.90:contrast=1.06:saturation=1.06",
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5636.MP4",
+      "in_s": 67.15,
+      "out_s": 69.55,
+      "volumen": 0,
+      "filtro": "eq=gamma=1.15:contrast=1.06:saturation=1.06",
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5615.MP4",
+      "in_s": 40.0,
+      "out_s": 42.0,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5636.MP4",
+      "in_s": 71.55,
+      "out_s": 73.65,
+      "volumen": 0,
+      "filtro": "eq=gamma=1.15:contrast=1.06:saturation=1.06",
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5629.MP4",
+      "in_s": 14.0,
+      "out_s": 14.6,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "escala",
+        "duracion_s": 0.25
+      }
+    },
+    {
+      "archivo": "material/C20261118_5611.MP4",
+      "in_s": 2.0,
+      "out_s": 2.6,
+      "volumen": 0,
+      "filtro": "eq=gamma=1.18:contrast=1.06:saturation=1.06",
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5594.MP4",
+      "in_s": 3.0,
+      "out_s": 4.2,
+      "volumen": 0,
+      "filtro": "eq=gamma=1.84:contrast=1.06:saturation=1.06",
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5608.MP4",
+      "in_s": 20.0,
+      "out_s": 20.6,
+      "volumen": 0,
+      "filtro": "eq=gamma=1.14:contrast=1.06:saturation=1.06",
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5618.MP4",
+      "in_s": 12.0,
+      "out_s": 12.6,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5612.MP4",
+      "in_s": 20.0,
+      "out_s": 21.2,
+      "volumen": 0,
+      "filtro": "eq=gamma=1.34:contrast=1.06:saturation=1.06",
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5596.MP4",
+      "in_s": 7.75,
+      "out_s": 13.85,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "escala",
+        "duracion_s": 0.25
+      }
+    },
+    {
+      "archivo": "material/C20261118_5613.MP4",
+      "in_s": 34.75,
+      "out_s": 38.35,
+      "volumen": 0,
+      "filtro": "eq=gamma=1.23:contrast=1.06:saturation=1.06",
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5606.MP4",
+      "in_s": 2.0,
+      "out_s": 3.6,
+      "volumen": 0,
+      "filtro": "eq=gamma=1.40:contrast=1.06:saturation=1.06",
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5613.MP4",
+      "in_s": 39.95,
+      "out_s": 43.55,
+      "volumen": 0,
+      "filtro": "eq=gamma=1.23:contrast=1.06:saturation=1.06",
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5636.MP4",
+      "in_s": 96.05,
+      "out_s": 100.05,
+      "volumen": 0,
+      "filtro": "eq=gamma=1.15:contrast=1.06:saturation=1.06",
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5620.MP4",
+      "in_s": 9.0,
+      "out_s": 10.6,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5636.MP4",
+      "in_s": 101.65,
+      "out_s": 104.25,
+      "volumen": 0,
+      "filtro": "eq=gamma=1.15:contrast=1.06:saturation=1.06",
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5628.MP4",
+      "in_s": 9.0,
+      "out_s": 10.4,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5636.MP4",
+      "in_s": 105.65,
+      "out_s": 107.5,
+      "volumen": 0,
+      "filtro": "eq=gamma=1.15:contrast=1.06:saturation=1.06",
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5600.MP4",
+      "in_s": 53.5,
+      "out_s": 57.1,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5599.MP4",
+      "in_s": 36.0,
+      "out_s": 37.8,
+      "volumen": 0,
+      "filtro": "eq=gamma=1.59:contrast=1.06:saturation=1.06",
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5600.MP4",
+      "in_s": 58.9,
+      "out_s": 61.5,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5602.MP4",
+      "in_s": 12.0,
+      "out_s": 13.6,
+      "volumen": 0,
+      "filtro": "eq=gamma=1.42:contrast=1.06:saturation=1.06",
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5600.MP4",
+      "in_s": 63.1,
+      "out_s": 64.2,
+      "volumen": 0,
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/C20261118_5596.MP4",
+      "in_s": 19.9,
+      "out_s": 21.7,
+      "volumen": 0,
+      "velocidad": 0.6,
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "disolver",
+        "duracion_s": 0.4
+      }
+    },
+    {
+      "archivo": "material/logo-julissa-k-9x16.mp4",
+      "in_s": 0,
+      "out_s": 7.55,
+      "volumen": 0
+    }
+  ],
+  "pistas": [
+    {
+      "archivo": "material/mezcla.wav",
+      "in_s": 0,
+      "out_s": 88.58,
+      "en_s": 0,
+      "volumen": 1,
+      "limpiar": false,
+      "ganancia_db": 0,
+      "fundido_s": [
+        0.01,
+        0.01
+      ]
+    }
+  ],
+  "efectos": [
+    {
+      "archivo": "material/efectos/cinematic.wav",
+      "en_s": 3.71,
+      "volumen": 0.3
+    },
+    {
+      "archivo": "material/efectos/woosh.wav",
+      "en_s": 8.33,
+      "volumen": 0.28
+    },
+    {
+      "archivo": "material/efectos/woosh-2.wav",
+      "en_s": 35.54,
+      "volumen": 0.3
+    },
+    {
+      "archivo": "material/efectos/woosh.wav",
+      "en_s": 40.48,
+      "volumen": 0.28
+    },
+    {
+      "archivo": "material/efectos/slow-woosh.wav",
+      "en_s": 77.26,
+      "volumen": 0.3
+    },
+    {
+      "archivo": "material/efectos/cinematic.wav",
+      "en_s": 80.71,
+      "volumen": 0.3
+    }
+  ],
+  "destellos": [
+    {
+      "en_s": 4.03,
+      "duracion_s": 0.3,
+      "color": "#FFF1E6",
+      "intensidad": 0.55
+    },
+    {
+      "en_s": 36.18,
+      "duracion_s": 0.3,
+      "color": "#FFF1E6",
+      "intensidad": 0.55
+    },
+    {
+      "en_s": 80.93,
+      "duracion_s": 0.6,
+      "color": "#FFFFFF",
+      "intensidad": 0.6
+    }
+  ],
+  "progreso": false
+}
