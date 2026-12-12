@@ -27,6 +27,8 @@ export type TomaAmbrosia = {
   rampa: "frena" | "acelera" | "ninguna";
   fin: number;
   zoom?: "in" | "out";
+  /** Proxy pasado por vidstab (proxys.py lo deja con `_e`); un numero es el recorte en % (`_e10`). */
+  estabilizar?: boolean | number;
   nota?: string;
 };
 
@@ -42,7 +44,8 @@ export type AmbrosiaProps = {
 };
 
 /** Proxy de la toma: uno por tramo, para que dos versiones con cortes distintos no se pisen. */
-export const proxyAmbrosia = (t: { id: string; in_s: number; out_s: number }) => `cache/tomas/${t.id}_${t.in_s}_${t.out_s}.mp4`;
+export const proxyAmbrosia = (t: { id: string; in_s: number; out_s: number; estabilizar?: boolean | number }) =>
+  `cache/tomas/${t.id}_${t.in_s}_${t.out_s}${t.estabilizar === true ? "_e" : typeof t.estabilizar === "number" ? `_e${t.estabilizar}` : ""}.mp4`;
 
 const segPulso = (p: AmbrosiaProps) => 60 / p.bpm;
 
