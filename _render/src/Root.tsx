@@ -22,6 +22,7 @@ import { TradicionAbuela, framesTradicion } from "./TradicionAbuela";
 import { SaludCanCierre, DURACION_SC_S } from "./SaludCanCierre";
 import { SaludCanTransicion, DURACION_SCT_S } from "./SaludCanTransicion";
 import { SaludCanMotion, SaludCanMotionProps, framesPiezaSC } from "./SaludCanMotion";
+import { AmbrosiaReel, AmbrosiaProps, framesAmbrosia } from "./AmbrosiaReel";
 import { EmpanadasMajo, EmpanadasMajoProps, framesEmpanadasMajo } from "./EmpanadasMajo";
 
 // Team Leon Fight Night (team-leon-fight-night-12-dic): todo sale del manifest (--props).
@@ -83,6 +84,11 @@ const calcularAJN: CalculateMetadataFunction<AJNavidadProps> = ({ props }) => ({
   durationInFrames: Math.max(1, framesAJNavidad(props)),
 });
 
+const calcularAmb: CalculateMetadataFunction<AmbrosiaProps> = ({ props }) => {
+  const fps = props.fps ?? 23.976;
+  return { fps, durationInFrames: framesAmbrosia(props, fps) };
+};
+
 const vacio: ReelProps = { clips: [] };
 
 // Las dos composiciones del estudio. Una pieza con motion a la medida va en su propio
@@ -136,6 +142,9 @@ export const RemotionRoot: React.FC = () => (
     {EVENTOS_GESTANTE.map((e) => (
       <Composition key={e.id} id={`GEST-${e.id}`} component={GestanteMotion} defaultProps={{ evento: e.id }} durationInFrames={framesGestante(e.id, 29.97)} fps={29.97} width={1080} height={1920} />
     ))}
+    {/* Reel de comida de Ambrosia con rampas de velocidad. Render: --public-dir=../ambrosia-reel-01 --props=../ambrosia-reel-01/montaje.json */}
+    <Composition id="AmbrosiaReel9x16" component={AmbrosiaReel} defaultProps={{ fps: 23.976, bpm: 120, tomas: [] } as AmbrosiaProps}
+      calculateMetadata={calcularAmb} durationInFrames={30} fps={23.976} width={1080} height={1920} />
     {/* Promo Team Leon Fight Night. Render directo: --props=../team-leon-fight-night-12-dic/manifest.json */}
     <Composition id="TeamLeonFightNight9x16" component={TeamLeonFightNight} defaultProps={{} as FightNightProps}
       calculateMetadata={calcularFN} durationInFrames={30} fps={30} width={1080} height={1920} />

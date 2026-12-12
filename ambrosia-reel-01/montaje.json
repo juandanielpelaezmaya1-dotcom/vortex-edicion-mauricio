@@ -1,0 +1,168 @@
+{
+  "slug": "ambrosia-reel-01",
+  "fps": 23.976,
+  "bpm": 120,
+  "musica": "cache/musica.wav",
+  "tomas": [
+    {
+      "id": "6338",
+      "in_s": 1.6,
+      "out_s": 4.6,
+      "pulsos": 4,
+      "rampa": "frena",
+      "fin": 0.85,
+      "zoom": "in",
+      "nota": "gancho: lechuga y la tapa del pan cae"
+    },
+    {
+      "id": "6330",
+      "in_s": 0.0,
+      "out_s": 3.0,
+      "pulsos": 2,
+      "rampa": "frena",
+      "fin": 0.9,
+      "zoom": "out",
+      "nota": "letrero de Ambrosia, giro de gimbal"
+    },
+    {
+      "id": "6329",
+      "in_s": 0.8,
+      "out_s": 3.4,
+      "pulsos": 2,
+      "rampa": "frena",
+      "fin": 0.9,
+      "zoom": "in",
+      "nota": "estatua dorada"
+    },
+    {
+      "id": "6333",
+      "in_s": 0.5,
+      "out_s": 4.6,
+      "pulsos": 2,
+      "rampa": "frena",
+      "fin": 0.9,
+      "zoom": "out",
+      "nota": "mural, giro"
+    },
+    {
+      "id": "6337",
+      "in_s": 1.0,
+      "out_s": 3.9,
+      "pulsos": 2,
+      "rampa": "frena",
+      "fin": 0.9,
+      "zoom": "in",
+      "nota": "cocina: papas"
+    },
+    {
+      "id": "6334",
+      "in_s": 0.0,
+      "out_s": 2.45,
+      "pulsos": 2,
+      "rampa": "acelera",
+      "fin": 0.8,
+      "zoom": "out",
+      "nota": "carne y lechuga, sale con el barrido de la toma"
+    },
+    {
+      "id": "6336",
+      "in_s": 0.4,
+      "out_s": 3.4,
+      "pulsos": 2,
+      "rampa": "frena",
+      "fin": 0.85,
+      "zoom": "in",
+      "nota": "hamburguesa, deslizamiento"
+    },
+    {
+      "id": "6311",
+      "in_s": 0.8,
+      "out_s": 3.6,
+      "pulsos": 3,
+      "rampa": "frena",
+      "fin": 0.8,
+      "zoom": "out",
+      "nota": "hamburguesa con papas, fondo de gente: toma larga (R2)"
+    },
+    {
+      "id": "6339",
+      "in_s": 0.3,
+      "out_s": 3.5,
+      "pulsos": 2,
+      "rampa": "frena",
+      "fin": 0.9,
+      "zoom": "in",
+      "nota": "barra: los platos salen"
+    },
+    {
+      "id": "6310",
+      "in_s": 1.5,
+      "out_s": 4.0,
+      "pulsos": 2,
+      "rampa": "frena",
+      "fin": 0.9,
+      "zoom": "out",
+      "nota": "mesera sirve"
+    },
+    {
+      "id": "6309",
+      "in_s": 3.6,
+      "out_s": 6.2,
+      "pulsos": 2,
+      "rampa": "frena",
+      "fin": 0.9,
+      "zoom": "in",
+      "nota": "mesa: brindan con gaseosa"
+    },
+    {
+      "id": "6327",
+      "in_s": 3.0,
+      "out_s": 4.95,
+      "pulsos": 2,
+      "rampa": "frena",
+      "fin": 0.9,
+      "zoom": "out",
+      "nota": "mesa larga, empuje"
+    },
+    {
+      "id": "6312",
+      "in_s": 2.4,
+      "out_s": 5.0,
+      "pulsos": 3,
+      "rampa": "frena",
+      "fin": 0.85,
+      "zoom": "in",
+      "nota": "primer mordisco (R2)"
+    },
+    {
+      "id": "6313",
+      "in_s": 0.0,
+      "out_s": 2.2,
+      "pulsos": 2,
+      "rampa": "frena",
+      "fin": 0.9,
+      "zoom": "out",
+      "nota": "nino muerde"
+    },
+    {
+      "id": "6317",
+      "in_s": 5.9,
+      "out_s": 7.95,
+      "pulsos": 2,
+      "rampa": "frena",
+      "fin": 0.9,
+      "zoom": "in",
+      "nota": "pulgar arriba"
+    },
+    {
+      "id": "6332",
+      "in_s": 0.0,
+      "out_s": 4.0,
+      "pulsos": 5,
+      "rampa": "frena",
+      "fin": 0.6,
+      "zoom": "out",
+      "nota": "cierre en el letrero (R4)"
+    }
+  ]
+}
