@@ -1,0 +1,282 @@
+[
+  {
+    "text": " A",
+    "startMs": 0,
+    "endMs": 0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " mi",
+    "startMs": 0,
+    "endMs": 20,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " me",
+    "startMs": 20,
+    "endMs": 260,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " gusta",
+    "startMs": 260,
+    "endMs": 560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " mucho",
+    "startMs": 560,
+    "endMs": 700,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 700,
+    "endMs": 900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " gente",
+    "startMs": 900,
+    "endMs": 1140,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 1140,
+    "endMs": 1300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " habla,",
+    "startMs": 1300,
+    "endMs": 1500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 1500,
+    "endMs": 1740,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " gente",
+    "startMs": 1740,
+    "endMs": 1900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 1900,
+    "endMs": 2100,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " habla",
+    "startMs": 2100,
+    "endMs": 2570,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 2820,
+    "endMs": 3060,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 3060,
+    "endMs": 3220,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " calla,",
+    "startMs": 3220,
+    "endMs": 3760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " mañana",
+    "startMs": 3840,
+    "endMs": 4260,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " vamos",
+    "startMs": 4260,
+    "endMs": 4730,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 4820,
+    "endMs": 5010,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " demostrarle",
+    "startMs": 5100,
+    "endMs": 5540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " lo",
+    "startMs": 5540,
+    "endMs": 5800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 5800,
+    "endMs": 6130,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " es",
+    "startMs": 6260,
+    "endMs": 6360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 6360,
+    "endMs": 6620,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " verdadero",
+    "startMs": 6620,
+    "endMs": 6960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " poder",
+    "startMs": 6960,
+    "endMs": 7360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " colombiano,",
+    "startMs": 7360,
+    "endMs": 7760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " lo",
+    "startMs": 7760,
+    "endMs": 7880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 7880,
+    "endMs": 8040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " es",
+    "startMs": 8040,
+    "endMs": 8180,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 8180,
+    "endMs": 8300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Muaythai",
+    "startMs": 8300,
+    "endMs": 8760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " puro",
+    "startMs": 8760,
+    "endMs": 9160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 9440,
+    "endMs": 9630,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 9680,
+    "endMs": 9920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " mucho",
+    "startMs": 9920,
+    "endMs": 10080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " habla",
+    "startMs": 10080,
+    "endMs": 10360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " poco",
+    "startMs": 10360,
+    "endMs": 10540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hace,",
+    "startMs": 10540,
+    "endMs": 10780,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " entonces...",
+    "startMs": 10780,
+    "endMs": 11670,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

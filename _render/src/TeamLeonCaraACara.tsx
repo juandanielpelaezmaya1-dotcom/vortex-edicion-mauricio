@@ -59,7 +59,9 @@ type Habla = {
   transicion?: Transicion; desde?: Dir; _dice?: string;
 };
 type TomaPulso = { archivo: string; in_s: number; out_s?: number; pulsos: number; zoom?: number; origen?: string;
-  volumen?: number; transicion?: Transicion; desde?: Dir; espejo?: boolean; _que?: string };
+  volumen?: number; transicion?: Transicion; desde?: Dir; espejo?: boolean; _que?: string;
+  /** La musica baja a este nivel mientras dura la toma (para oir los gritos de la gente). */
+  musica_a?: number };
 type Montaje = { tipo: "montaje"; tomas: TomaPulso[] };
 type Titulo = { tipo: "titulo"; ante: string; linea1: string; linea2: string; dur_s: number };
 type Cierre = { tipo: "cierre"; archivo: string; in_s: number; velocidad: number; dur_s: number; zoom?: number; origen?: string;
@@ -289,6 +291,8 @@ export const TeamLeonCaraACara: React.FC<CaraACaraProps> = (p) => {
     return [{ archivo: h.voz ?? h.archivo, desde: x.desde, src_in: h.in_s - base, src_out: h.out_s - base, vol: h.voz_volumen ?? 1 }];
   });
   const enVoz = (fr: number) => voces.some((v) => fr >= v.desde - 3 && fr <= v.desde + F(v.src_out - v.src_in) + 3);
+  // Tomas del montaje cuyo sonido tiene que oirse: la musica baja mientras duran
+  const gritos = plan.segs.flatMap((x) => ("tomas" in x ? x.tomas.filter((r) => r.x.musica_a != null).map((r) => ({ a: r.desde, b: r.desde + r.dur, v: r.x.musica_a as number })) : []));
   const cierre = plan.segs.find((x) => x.s.tipo === "cierre");
   const salto = p.musica.salto_desde_s != null && cierre ? cierre.desde : null;
   const volMusica = (fr: number) => {
@@ -296,7 +300,11 @@ export const TeamLeonCaraACara: React.FC<CaraACaraProps> = (p) => {
     const bajo = p.musica.volumen_bajo_voz ?? 0.18;
     let n = 0;
     for (let d = -4; d <= 4; d++) n += enVoz(fr + d) ? 1 : 0;
-    const v = alto + (bajo - alto) * (n / 9);
+    let v = alto + (bajo - alto) * (n / 9);
+    for (const g of gritos) {
+      const k = interpolate(fr, [g.a - 4, g.a + 2, g.b - 3, g.b + 3], [0, 1, 1, 0], clamp);
+      v = v + (Math.min(v, g.v) - v) * k;
+    }
     return v * interpolate(fr, [plan.total - F(1.6), plan.total - 1], [1, 0], clamp);
   };
 

@@ -17,8 +17,13 @@ const NB = "\u00a0";
 // Cada frase: texto con marcas (*serif*, " / " parte la linea). `w` = palabras de whisper que
 // cubre si no coincide con las del texto.
 const habla = (n, in_s, out_s, frases, extra = {}) => {
-  const lista = (palabras[n] ?? []).filter(([a]) => a >= in_s - 0.15 && a < out_s);
-  let k = 0;
+  const lista = (palabras[n] ?? []).filter(([a]) => a >= in_s - 0.6 && a < out_s + 0.3);
+  // DTW adelanta las palabras: la ventana trae alguna del tramo anterior. Se arranca en la
+  // primera que coincide con la primera palabra de la primera frase.
+  const norma = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9ñ]/g, "");
+  const f0 = typeof frases[0] === "string" ? frases[0] : frases[0].texto;
+  const p0 = norma(f0.replace(/\*/g, "").split(" ")[0]);
+  let k = Math.max(0, lista.findIndex((w) => norma(w[2]) === p0));
   const subtitulos = frases.map((f) => {
     const texto = (typeof f === "string" ? f : f.texto).replace(/muay thai/gi, (m) => m.replace(" ", NB));
     const toks = texto.replace(/ \/ /g, " ").split(" ").filter(Boolean);
@@ -30,7 +35,7 @@ const habla = (n, in_s, out_s, frases, extra = {}) => {
     const t = toks.map((_, i) => ws[Math.min(ws.length - 1, Math.round((i * ws.length) / toks.length))][0]);
     const avisos = typeof f === "string" ? ws.map((w) => w[2]).join(" ") : null;
     if (avisos) console.log(`  ${n}  ${texto.replace(/\*/g, "")}   <- ${avisos}`);
-    return { texto, t: t.map((x) => Math.max(in_s, +x.toFixed(2))), ...(typeof f === "object" && f.y ? { y: f.y } : {}) };
+    return { texto, t: t.map((x) => Math.min(out_s - 0.15, Math.max(in_s, +x.toFixed(2)))), ...(typeof f === "object" && f.y ? { y: f.y } : {}) };
   });
   if (k < lista.length) console.log(`  ${n}: sin frase -> ${lista.slice(k).map((w) => w[2]).join(" ")}`);
   return { tipo: "habla", archivo: P(n), in_s, out_s, subtitulos, ...extra };
@@ -49,11 +54,10 @@ const segmentos = [
 
   // 2. Cara a cara al pulso hasta el drop
   { tipo: "montaje", tomas: [
-    toma(6274, 3.0, 3, { _que: "gorra azul vs tatuado, gritos" }),
-    toma(6270, 3.5, 3, { _que: "capuchas negras, frente a frente" }),
+    // Mauricio (borrador 2): en el segundo 9 va el forcejeo y la gente gritando, con su sonido.
+    toma(6274, 21.6, 10, { volumen: 0.55, musica_a: 0.25, _que: "forcejeo: el tatuado lo agarra del cuello, la gente grita, el arbitro los separa" }),
+    toma(6270, 3.5, 2, { _que: "capuchas negras, frente a frente" }),
     toma(6268, 6.8, 2, { _que: "sin camiseta, frente con frente" }),
-    toma(6279, 7.5, 2, { _que: "Gracie Barra vs camiseta blanca" }),
-    toma(6266, 7.4, 4, { _que: "capucha vs camiseta blanca" }),
   ] },
 
   // 3. Titulo en el drop
@@ -124,12 +128,21 @@ const segmentos = [
     "esto es respeto",
     "esto es amor, / esto es perseverancia",
   ], { subtitulos_y: 66, transicion: "golpe", _dice: "no es solamente violencia" }),
-  habla(6305, 7.7, 14.16, [
-    "hay talento, / está la plataforma",
-    "mañana nos vamos / a encontrar",
-    "en *Boulevard Plaza*",
-    "desde las 5 / de la tarde",
-  ], { subtitulos_y: 66, _dice: "organizador: Boulevard Plaza" }),
+  // Mauricio (borrador 2): en el 1:12 va Cesar hablando de la importancia del apoyo al deporte
+  // (6296), no el anuncio de Boulevard Plaza (6305; el lugar ya sale en el cierre).
+  // Tiempos a mano sobre la forma de onda: whisper se corre ~0,3 s en esta toma.
+  { tipo: "habla", archivo: P(6296), in_s: 6.24, out_s: 12.76, subtitulos_y: 66, transicion: "barrido", desde: "der", subtitulos: [
+    { texto: "es de suma / *importancia*", t: [6.3, 6.55, 6.7, 7.1] },
+    { texto: "que valga la pena", t: [9.46, 9.66, 9.95, 10.2] },
+    { texto: "que estos eventos / *crezcan*", t: [11.34, 11.5, 11.8, 12.26] },
+  ], _dice: "Cesar: es de suma importancia, digamoslo, que valga la pena que estos eventos crezcan" },
+  { tipo: "habla", archivo: P(6296), in_s: 26.4, out_s: 27.27, subtitulos_y: 66, subtitulos: [
+    { texto: "hay mucho talento", t: [26.62, 26.8, 27.0] },
+  ], apoyos: [{ archivo: P(6292), in_s: 1.6, en_s: 26.4, dur_s: 0.87 }], _dice: "Cesar: hay mucho talento (sobre el publico)" },
+  { tipo: "habla", archivo: P(6296), in_s: 29.1, out_s: 31.5, subtitulos_y: 66, subtitulos: [
+    { texto: "pero que necesita / estas plataformas", t: [29.16, 29.38, 29.62, 29.9, 30.2] },
+    { texto: "para poderse / *impulsar*", t: [30.52, 30.75, 31.02] },
+  ], _dice: "Cesar: pero que necesita estas plataformas para poderse impulsar" },
 
   // 7. Cierre en el segundo drop
   { tipo: "cierre", archivo: P(6267), in_s: 3.0, velocidad: 0.5, dur_s: 6, ante: "", lugar: "Boulevard Plaza", patrocinadores_s: 2.6 },
@@ -182,7 +195,7 @@ console.log(`\nmusica.desde_s = ${desde_s} | duracion = ${(total / FPS).toFixed(
 // Niveles: la voz llega por el sonido de la sala a ~-10 LUFS (medido con loudnorm en cada
 // tramo). Se baja a ~-15 para que la cancion tenga lugar sin que la mezcla se pase.
 const LUFS = { "6286:0": -9.4, "6290:0": -9.9, "6291:4.96": -10.1, "6288:14.86": -9.6, "6294:6.98": -10.0,
-  "6299:4.96": -10.1, "6299:22.04": -10.4, "6284:11.7": -10.2, "6305:7.7": -9.3 };
+  "6299:4.96": -10.1, "6299:22.04": -10.4, "6284:11.7": -10.2, "6296:6.24": -9.5, "6296:26.4": -10.3, "6296:29.1": -10.2 };
 for (const s of manifest.segmentos) {
   if (s.tipo !== "habla") continue;
   const l = LUFS[`${s.archivo.match(/\d+/)[0]}:${s.in_s}`];

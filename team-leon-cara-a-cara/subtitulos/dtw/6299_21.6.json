@@ -1,0 +1,79 @@
+[
+  {
+    "text": " entonces",
+    "startMs": 1000,
+    "endMs": 1380,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 1380,
+    "endMs": 1580,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " vengo",
+    "startMs": 1580,
+    "endMs": 2050,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " preparado",
+    "startMs": 2560,
+    "endMs": 2800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 2800,
+    "endMs": 2980,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 2980,
+    "endMs": 3240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " mejor",
+    "startMs": 3240,
+    "endMs": 3710,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " forma",
+    "startMs": 3720,
+    "endMs": 4180,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " mi",
+    "startMs": 4180,
+    "endMs": 4440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " mejor",
+    "startMs": 4440,
+    "endMs": 4560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " versión",
+    "startMs": 4560,
+    "endMs": 5170,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

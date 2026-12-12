@@ -1,0 +1,149 @@
+[
+  {
+    "text": " Yo",
+    "startMs": 0,
+    "endMs": 0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " siento",
+    "startMs": 0,
+    "endMs": 380,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " increíble.",
+    "startMs": 380,
+    "endMs": 960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Sé",
+    "startMs": 960,
+    "endMs": 1140,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 1140,
+    "endMs": 1300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " toda",
+    "startMs": 1300,
+    "endMs": 1440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 1440,
+    "endMs": 1640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " gente",
+    "startMs": 1640,
+    "endMs": 1820,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " va",
+    "startMs": 1820,
+    "endMs": 2020,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 2020,
+    "endMs": 2180,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " él",
+    "startMs": 2180,
+    "endMs": 2360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " porque",
+    "startMs": 2360,
+    "endMs": 2560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " es",
+    "startMs": 2560,
+    "endMs": 2820,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " colombiano,",
+    "startMs": 2820,
+    "endMs": 3710,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " pero",
+    "startMs": 3880,
+    "endMs": 4280,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 4360,
+    "endMs": 4620,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " siento",
+    "startMs": 4620,
+    "endMs": 5060,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ningún",
+    "startMs": 5060,
+    "endMs": 5340,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tipo",
+    "startMs": 5340,
+    "endMs": 5520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 5520,
+    "endMs": 5780,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " presión.",
+    "startMs": 5780,
+    "endMs": 6460,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

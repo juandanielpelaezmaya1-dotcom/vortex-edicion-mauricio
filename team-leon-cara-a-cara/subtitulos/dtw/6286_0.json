@@ -1,0 +1,163 @@
+[
+  {
+    "text": " van",
+    "startMs": 0,
+    "endMs": 80,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 80,
+    "endMs": 200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ver",
+    "startMs": 200,
+    "endMs": 530,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " algo",
+    "startMs": 680,
+    "endMs": 1080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " muy",
+    "startMs": 1100,
+    "endMs": 1430,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " distinto.",
+    "startMs": 1640,
+    "endMs": 2280,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Fuera",
+    "startMs": 2280,
+    "endMs": 2580,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 2580,
+    "endMs": 2780,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " lo",
+    "startMs": 2780,
+    "endMs": 3040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " normal,",
+    "startMs": 3140,
+    "endMs": 3480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 3480,
+    "endMs": 3740,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " animal",
+    "startMs": 3800,
+    "endMs": 4340,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " diferente.",
+    "startMs": 4540,
+    "endMs": 5360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " No",
+    "startMs": 5600,
+    "endMs": 5760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 5760,
+    "endMs": 6000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " lo",
+    "startMs": 6000,
+    "endMs": 6240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " pierdan,",
+    "startMs": 6240,
+    "endMs": 6480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " le",
+    "startMs": 6480,
+    "endMs": 6640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " va",
+    "startMs": 6640,
+    "endMs": 6700,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 6700,
+    "endMs": 6890,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " arrancar",
+    "startMs": 7000,
+    "endMs": 7580,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 7580,
+    "endMs": 7840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " cabeza.",
+    "startMs": 7960,
+    "endMs": 8570,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "text": " muy",
+    "startMs": 0,
+    "endMs": 280,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " contento,",
+    "startMs": 280,
+    "endMs": 620,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " muy",
+    "startMs": 620,
+    "endMs": 900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " feliz,",
+    "startMs": 900,
+    "endMs": 1140,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " me",
+    "startMs": 1140,
+    "endMs": 1340,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " gustan",
+    "startMs": 1340,
+    "endMs": 1620,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 1620,
+    "endMs": 1860,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " retos,",
+    "startMs": 1860,
+    "endMs": 2400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " me",
+    "startMs": 2420,
+    "endMs": 2620,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " gusta",
+    "startMs": 2620,
+    "endMs": 2800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 2800,
+    "endMs": 3060,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " gente",
+    "startMs": 3680,
+    "endMs": 4150,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " difícil",
+    "startMs": 4520,
+    "endMs": 5130,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 5400,
+    "endMs": 5590,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " lo",
+    "startMs": 5600,
+    "endMs": 5740,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " voy",
+    "startMs": 5740,
+    "endMs": 5920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 5920,
+    "endMs": 6110,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " aplastar.",
+    "startMs": 6180,
+    "endMs": 6930,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

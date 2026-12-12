@@ -40,49 +40,49 @@
         {
           "texto": "van a ver algo / muy distinto",
           "t": [
-            0.01,
-            0.27,
-            0.36,
-            0.63,
-            0.99,
-            1.26
+            0,
+            0.08,
+            0.2,
+            0.68,
+            1.1,
+            1.64
           ]
         },
         {
           "texto": "fuera de / lo normal",
           "t": [
-            2.25,
-            2.59,
-            2.74,
-            2.89
+            2.28,
+            2.58,
+            2.78,
+            3.14
           ]
         },
         {
           "texto": "un *animal / diferente*",
           "t": [
-            3.44,
-            3.62,
-            4.17
+            3.48,
+            3.8,
+            4.54
           ]
         },
         {
           "texto": "no se lo pierdan",
           "t": [
-            5.24,
-            5.49,
-            5.74,
-            6
+            5.6,
+            5.76,
+            6,
+            6.24
           ]
         },
         {
           "texto": "le va a arrancar / *la cabeza*",
           "t": [
-            6.56,
+            6.48,
             6.64,
-            6.72,
-            6.76,
-            7.28,
-            7.6
+            6.7,
+            7,
+            7.58,
+            7.96
           ]
         }
       ],
@@ -96,15 +96,16 @@
       "tomas": [
         {
           "archivo": "cache/proxy/6274.mp4",
-          "in_s": 3,
-          "pulsos": 3,
-          "volumen": 0.22,
-          "_que": "gorra azul vs tatuado, gritos"
+          "in_s": 21.6,
+          "pulsos": 10,
+          "volumen": 0.55,
+          "musica_a": 0.25,
+          "_que": "forcejeo: el tatuado lo agarra del cuello, la gente grita, el arbitro los separa"
         },
         {
           "archivo": "cache/proxy/6270.mp4",
           "in_s": 3.5,
-          "pulsos": 3,
+          "pulsos": 2,
           "volumen": 0.22,
           "_que": "capuchas negras, frente a frente"
         },
@@ -114,20 +115,6 @@
           "pulsos": 2,
           "volumen": 0.22,
           "_que": "sin camiseta, frente con frente"
-        },
-        {
-          "archivo": "cache/proxy/6279.mp4",
-          "in_s": 7.5,
-          "pulsos": 2,
-          "volumen": 0.22,
-          "_que": "Gracie Barra vs camiseta blanca"
-        },
-        {
-          "archivo": "cache/proxy/6266.mp4",
-          "in_s": 7.4,
-          "pulsos": 4,
-          "volumen": 0.22,
-          "_que": "capucha vs camiseta blanca"
         }
       ]
     },
@@ -147,70 +134,70 @@
         {
           "texto": "a mí me gusta mucho / la gente que habla",
           "t": [
-            0.01,
-            0.06,
-            0.19,
-            0.33,
-            0.65,
-            0.98,
-            1.11,
-            1.44,
-            1.64
+            0,
+            0,
+            0.02,
+            0.26,
+            0.56,
+            0.7,
+            0.9,
+            1.14,
+            1.3
           ]
         },
         {
           "texto": "la gente que habla / *se la calla*",
           "t": [
-            2.11,
-            2.23,
-            2.52,
-            2.7,
-            2.99,
-            3.11,
-            3.23
+            1.5,
+            1.74,
+            1.9,
+            2.1,
+            2.82,
+            3.06,
+            3.22
           ]
         },
         {
           "texto": "mañana vamos / a demostrarle",
           "t": [
-            3.7,
-            4.12,
-            4.76,
-            4.82
+            3.84,
+            4.26,
+            4.82,
+            5.1
           ]
         },
         {
           "texto": "lo que es el verdadero / *poder colombiano*",
           "t": [
-            5.55,
-            5.68,
-            5.88,
-            5.99,
-            6.14,
-            6.74,
-            7.08
+            5.54,
+            5.8,
+            6.26,
+            6.36,
+            6.62,
+            6.96,
+            7.36
           ]
         },
         {
           "texto": "lo que es el / muay thai puro",
           "t": [
+            7.76,
             7.88,
-            8.01,
-            8.21,
-            8.34,
-            8.47,
-            8.92
+            8.04,
+            8.18,
+            8.3,
+            8.76
           ]
         },
         {
           "texto": "y que mucho habla / *poco hace*",
           "t": [
-            9.36,
-            9.6,
-            9.8,
-            10.11,
-            10.42,
-            10.66
+            9.44,
+            9.68,
+            9.92,
+            10.08,
+            10.36,
+            10.54
           ]
         }
       ],
@@ -242,34 +229,34 @@
         {
           "texto": "sé que toda la gente / va con él",
           "t": [
-            5,
-            5.19,
-            5.4,
-            5.67,
+            5.46,
+            5.64,
             5.8,
+            5.94,
             6.14,
-            6.28,
-            6.47
+            6.32,
+            6.52,
+            6.68
           ]
         },
         {
           "texto": "porque es / *colombiano*",
           "t": [
-            6.67,
-            7.08,
-            7.21
+            6.86,
+            7.06,
+            7.32
           ]
         },
         {
           "texto": "pero no siento / ningún tipo / de *presión*",
           "t": [
-            8.14,
-            8.43,
-            8.57,
-            9.01,
-            9.52,
-            9.81,
-            10
+            8.38,
+            8.86,
+            9.12,
+            9.56,
+            9.84,
+            9.95,
+            9.95
           ]
         }
       ],
@@ -295,30 +282,30 @@
         {
           "texto": "me gustan / los retos",
           "t": [
-            14.9,
-            15.15,
-            15.89,
+            15.54,
+            15.74,
+            16.02,
             16.26
           ]
         },
         {
           "texto": "me gusta la gente / *difícil*",
           "t": [
-            17.04,
-            17.19,
-            17.56,
-            17.71,
-            18.1
+            16.82,
+            17.02,
+            17.2,
+            18.08,
+            18.92
           ]
         },
         {
           "texto": "y lo voy a / *aplastar*",
           "t": [
-            18.9,
-            19.9,
+            19.8,
             20,
-            20.2,
-            20.27
+            20.14,
+            20.32,
+            20.55
           ]
         }
       ],
@@ -376,67 +363,67 @@
         {
           "texto": "la primera vez / que peleé con ella",
           "t": [
-            7,
-            7.14,
-            7.63,
-            7.84,
-            8.05,
-            8.47,
-            8.68
+            7.62,
+            7.88,
+            8.12,
+            8.3,
+            8.42,
+            8.66,
+            8.88
           ]
         },
         {
           "texto": "peleé con ella / y había entrenado / 7 meses",
           "t": [
-            9.06,
-            9.24,
-            9.35,
-            9.45,
-            9.48,
-            9.67,
-            10,
-            10.36
+            9.12,
+            9.36,
+            9.52,
+            9.66,
+            9.82,
+            10.08,
+            10.48,
+            10.84
           ]
         },
         {
           "texto": "no hice muay thai / porque no sabía",
           "t": [
-            11,
-            11.1,
-            11.31,
-            11.72,
-            12.03,
-            12.13
+            11.48,
+            11.64,
+            11.78,
+            12.34,
+            12.52,
+            12.64
           ]
         },
         {
           "texto": "muay thai, / *ya lo sé*",
           "t": [
-            12.43,
-            12.63,
-            13.27,
-            13.6
+            12.88,
+            13.18,
+            13.8,
+            13.98
           ]
         },
         {
           "texto": "entonces vamos a ver / si me puedes ganar",
           "t": [
-            14,
-            14.35,
-            14.61,
-            14.61,
-            14.74,
+            14.38,
+            14.62,
+            14.72,
             14.82,
-            14.9,
-            15.16
+            14.92,
+            15.04,
+            15.16,
+            15.36
           ]
         },
         {
           "texto": "por *segunda vez*",
           "t": [
-            15.37,
-            15.5,
-            15.81
+            15.62,
+            15.86,
+            15.96
           ]
         }
       ],
@@ -489,46 +476,46 @@
         {
           "texto": "lo único que aprendí / de mi última pelea",
           "t": [
-            5,
-            5.17,
-            5.68,
-            5.93,
-            6.61,
-            6.78,
-            6.95,
-            7.54
+            5.6,
+            5.96,
+            6.1,
+            6.4,
+            6.64,
+            6.76,
+            7.12,
+            7.44
           ]
         },
         {
           "texto": "es que más que / demostrarle a la gente",
           "t": [
-            8,
-            8.08,
-            8.21,
-            8.38,
-            8.51,
-            9,
-            9.05,
-            9.15
+            7.9,
+            8.14,
+            8.34,
+            8.48,
+            8.78,
+            9.04,
+            9.18,
+            9.38
           ]
         },
         {
           "texto": "quiero demostrarme / a mí mismo",
           "t": [
-            9.51,
-            9.84,
-            10,
-            10.11,
-            10.44
+            9.62,
+            10.04,
+            10.38,
+            10.54,
+            10.96
           ]
         },
         {
           "texto": "que uno puede / *evolucionar*",
           "t": [
-            11,
-            11.24,
-            11.49,
-            11.88
+            11.9,
+            12.14,
+            12.38,
+            12.69
           ]
         }
       ],
@@ -545,20 +532,20 @@
         {
           "texto": "vengo preparado / de la mejor forma",
           "t": [
-            22.18,
-            22.67,
-            23.55,
-            23.75,
-            23.97,
-            24.45
+            23.18,
+            24.16,
+            24.4,
+            24.58,
+            24.84,
+            25.32
           ]
         },
         {
           "texto": "mi *mejor versión*",
           "t": [
-            25.11,
-            25.22,
-            25.51
+            25.78,
+            25.830000000000002,
+            25.830000000000002
           ]
         }
       ],
@@ -583,50 +570,50 @@
         {
           "texto": "que le quiten / el tabú al deporte",
           "t": [
-            11.88,
-            12.07,
-            12.19,
-            12.56,
-            12.68,
-            12.99,
-            13.11
+            12.46,
+            12.66,
+            12.76,
+            13.06,
+            13.22,
+            13.4,
+            13.6
           ]
         },
         {
           "texto": "esto no es solamente / violencia",
           "t": [
-            13.67,
-            13.92,
-            14.24,
-            14.35,
-            14.85
+            13.94,
+            14.06,
+            14.62,
+            15.08,
+            15.38
           ]
         },
         {
           "texto": "esto es *disciplina*",
           "t": [
-            15.46,
-            15.68,
-            15.78
+            15.78,
+            15.92,
+            16.26
           ]
         },
         {
           "texto": "esto es respeto",
           "t": [
-            16.45,
-            16.67,
-            16.78
+            16.52,
+            16.68,
+            16.92
           ]
         },
         {
           "texto": "esto es amor, / esto es perseverancia",
           "t": [
-            17.27,
-            17.49,
+            17.18,
+            17.32,
             17.6,
-            17.93,
-            18.15,
-            18.26
+            18.1,
+            18.26,
+            18.66
           ]
         }
       ],
@@ -637,53 +624,99 @@
     },
     {
       "tipo": "habla",
-      "archivo": "cache/proxy/6305.mp4",
-      "in_s": 7.7,
-      "out_s": 14.16,
+      "archivo": "cache/proxy/6296.mp4",
+      "in_s": 6.24,
+      "out_s": 12.76,
+      "subtitulos_y": 66,
+      "transicion": "barrido",
+      "desde": "der",
       "subtitulos": [
         {
-          "texto": "hay talento, / está la plataforma",
+          "texto": "es de suma / *importancia*",
           "t": [
-            7.8,
-            7.96,
-            8.88,
-            9.96,
-            10.1
+            6.3,
+            6.55,
+            6.7,
+            7.1
           ]
         },
         {
-          "texto": "mañana nos vamos / a encontrar",
+          "texto": "que valga la pena",
           "t": [
-            11.64,
-            11.95,
-            12.08,
-            12.3,
-            12.34
+            9.46,
+            9.66,
+            9.95,
+            10.2
           ]
         },
         {
-          "texto": "en *Boulevard Plaza*",
+          "texto": "que estos eventos / *crezcan*",
           "t": [
-            12.74,
-            12.83,
-            13.22
-          ]
-        },
-        {
-          "texto": "desde las 5 / de la tarde",
-          "t": [
-            13.44,
-            13.69,
-            13.8,
-            13.92,
-            14.01,
-            14.1
+            11.34,
+            11.5,
+            11.8,
+            12.26
           ]
         }
       ],
+      "_dice": "Cesar: es de suma importancia, digamoslo, que valga la pena que estos eventos crezcan",
+      "voz_volumen": 0.531
+    },
+    {
+      "tipo": "habla",
+      "archivo": "cache/proxy/6296.mp4",
+      "in_s": 26.4,
+      "out_s": 27.27,
       "subtitulos_y": 66,
-      "_dice": "organizador: Boulevard Plaza",
-      "voz_volumen": 0.519
+      "subtitulos": [
+        {
+          "texto": "hay mucho talento",
+          "t": [
+            26.62,
+            26.8,
+            27
+          ]
+        }
+      ],
+      "apoyos": [
+        {
+          "archivo": "cache/proxy/6292.mp4",
+          "in_s": 1.6,
+          "en_s": 26.4,
+          "dur_s": 0.87
+        }
+      ],
+      "_dice": "Cesar: hay mucho talento (sobre el publico)",
+      "voz_volumen": 0.582
+    },
+    {
+      "tipo": "habla",
+      "archivo": "cache/proxy/6296.mp4",
+      "in_s": 29.1,
+      "out_s": 31.5,
+      "subtitulos_y": 66,
+      "subtitulos": [
+        {
+          "texto": "pero que necesita / estas plataformas",
+          "t": [
+            29.16,
+            29.38,
+            29.62,
+            29.9,
+            30.2
+          ]
+        },
+        {
+          "texto": "para poderse / *impulsar*",
+          "t": [
+            30.52,
+            30.75,
+            31.02
+          ]
+        }
+      ],
+      "_dice": "Cesar: pero que necesita estas plataformas para poderse impulsar",
+      "voz_volumen": 0.575
     },
     {
       "tipo": "cierre",
