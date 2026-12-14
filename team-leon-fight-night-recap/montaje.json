@@ -170,14 +170,14 @@
       "nota": "cara, mirada fija"
     },
     {
-      "id": "6497",
-      "in_s": 6.8,
-      "out_s": 7.7,
+      "id": "6451",
+      "in_s": 6.1,
+      "out_s": 7.0,
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
       "zoom": "out",
-      "nota": "cara de cerca"
+      "nota": "peleadora de trenzas, perfil concentrada (reemplaza 6497 desenfocada)"
     },
     {
       "id": "6413",
@@ -668,15 +668,15 @@
     },
     {
       "id": "6503",
-      "in_s": 12.0,
-      "out_s": 14.6,
+      "in_s": 14.6,
+      "out_s": 16.4,
       "pulsos": 7,
       "rampa": "frena",
       "fin": 1,
       "zoom": "out",
       "lenta": 0.6,
       "golpe": true,
-      "nota": "se trepa a la jaula, camara lenta"
+      "nota": "ya arriba de la reja, camara lenta"
     },
     {
       "id": "6542",
