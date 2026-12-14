@@ -1,0 +1,715 @@
+{
+  "slug": "team-leon-fight-night-recap",
+  "version": "Borrador 1. Recap del Team Leon Fight Night (12 dic 2026, Boulevard Plaza). Sin guion de JD: armado exploratorio con el pedido de Mauricio (lo mas importante, cambios de ritmo, violencia, entradas, publico, camara lenta)",
+  "fps": 23.976,
+  "bpm": 140,
+  "musica": "cache/musica.wav",
+  "efectos": "material/efectos",
+  "graficos": {
+    "logo": "material/graficos/logo-fight-night.png",
+    "fecha": "material/graficos/doce-diciembre.png",
+    "patrocinadores": "material/graficos/patrocinadores-vortex.png"
+  },
+  "lugar": "Boulevard Plaza",
+  "secciones": [
+    {
+      "id": "gancho",
+      "pulsos": 16
+    },
+    {
+      "id": "preparacion",
+      "pulsos": 24
+    },
+    {
+      "id": "entradas",
+      "pulsos": 28
+    },
+    {
+      "id": "drop1",
+      "pulsos": 28
+    },
+    {
+      "id": "quiebre",
+      "pulsos": 16
+    },
+    {
+      "id": "drop2",
+      "pulsos": 24
+    },
+    {
+      "id": "cierre",
+      "pulsos": 20
+    }
+  ],
+  "tomas": [
+    {
+      "id": "6537",
+      "in_s": 1.0,
+      "out_s": 1.5,
+      "pulsos": 1,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "golpe": true,
+      "nota": "gancho: intercambio de golpes"
+    },
+    {
+      "id": "6529",
+      "in_s": 3.4,
+      "out_s": 3.9,
+      "pulsos": 1,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "golpe": true,
+      "nota": "gancho: golpe"
+    },
+    {
+      "id": "6532",
+      "in_s": 5.3,
+      "out_s": 5.8,
+      "pulsos": 1,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "golpe": true,
+      "nota": "gancho: patada"
+    },
+    {
+      "id": "6531",
+      "in_s": 3.4,
+      "out_s": 4.9,
+      "pulsos": 6,
+      "rampa": "frena",
+      "fin": 1,
+      "zoom": "in",
+      "lenta": 0.35,
+      "golpe": true,
+      "nota": "gancho: patada alta y derribo en camara lenta"
+    },
+    {
+      "id": "6457",
+      "in_s": 7.5,
+      "out_s": 10.0,
+      "pulsos": 7,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "logo": true,
+      "nota": "peleadora con los guantes arriba a contraluz; entra el logo de Fight Night"
+    },
+    {
+      "id": "6496",
+      "in_s": 1.5,
+      "out_s": 2.4,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "golpe": true,
+      "nota": "preparacion: vendaje de las manos"
+    },
+    {
+      "id": "6399",
+      "in_s": 10.0,
+      "out_s": 10.9,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "nota": "vaselina en la cara"
+    },
+    {
+      "id": "6456",
+      "in_s": 4.0,
+      "out_s": 4.9,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "nota": "peleadora, vaselina"
+    },
+    {
+      "id": "6389",
+      "in_s": 3.5,
+      "out_s": 4.4,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "nota": "agua en la esquina, a traves de la reja"
+    },
+    {
+      "id": "6473",
+      "in_s": 4.0,
+      "out_s": 4.9,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "nota": "toalla en la cabeza, tatuaje en el pecho"
+    },
+    {
+      "id": "6417",
+      "in_s": 4.0,
+      "out_s": 4.9,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "nota": "respira con la cabeza atras"
+    },
+    {
+      "id": "6524",
+      "in_s": 7.0,
+      "out_s": 7.9,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "nota": "cara, mirada fija"
+    },
+    {
+      "id": "6497",
+      "in_s": 6.8,
+      "out_s": 7.7,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "nota": "cara de cerca"
+    },
+    {
+      "id": "6413",
+      "in_s": 0.0,
+      "out_s": 0.9,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "nota": "le ponen el protector bucal, grita"
+    },
+    {
+      "id": "6452",
+      "in_s": 10.3,
+      "out_s": 11.6,
+      "pulsos": 3,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "nota": "peleadora sonrie y levanta el brazo"
+    },
+    {
+      "id": "6525",
+      "in_s": 5.0,
+      "out_s": 6.3,
+      "pulsos": 3,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "nota": "peleador tatuado levanta la cabeza"
+    },
+    {
+      "id": "6506",
+      "in_s": 2.5,
+      "out_s": 3.5,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "golpe": true,
+      "nota": "entradas: peleadora con poncho"
+    },
+    {
+      "id": "6471",
+      "in_s": 6.5,
+      "out_s": 7.5,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "nota": "bandera de Gracie Barra"
+    },
+    {
+      "id": "6490",
+      "in_s": 4.0,
+      "out_s": 5.0,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "nota": "camina entre el publico con su equipo"
+    },
+    {
+      "id": "6460",
+      "in_s": 4.5,
+      "out_s": 5.5,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "nota": "el anunciador"
+    },
+    {
+      "id": "6408",
+      "in_s": 4.2,
+      "out_s": 5.2,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "nota": "round 1"
+    },
+    {
+      "id": "6516",
+      "in_s": 2.0,
+      "out_s": 3.0,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "nota": "peleadora con los brazos arriba en la jaula"
+    },
+    {
+      "id": "6446",
+      "in_s": 2.2,
+      "out_s": 3.2,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "nota": "peleador levanta el guante"
+    },
+    {
+      "id": "6479",
+      "in_s": 8.5,
+      "out_s": 10.5,
+      "pulsos": 6,
+      "rampa": "frena",
+      "fin": 1,
+      "zoom": "in",
+      "lenta": 0.5,
+      "golpe": true,
+      "nota": "espalda tatuada entra a la jaula, camara lenta"
+    },
+    {
+      "id": "6491",
+      "in_s": 6.6,
+      "out_s": 7.6,
+      "pulsos": 4,
+      "rampa": "frena",
+      "fin": 1,
+      "zoom": "out",
+      "lenta": 0.5,
+      "nota": "saca pecho y brazos, camara lenta"
+    },
+    {
+      "id": "6410",
+      "in_s": 2.0,
+      "out_s": 3.0,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "nota": "cara a cara con el arbitro"
+    },
+    {
+      "id": "6528",
+      "in_s": 12.0,
+      "out_s": 13.0,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "nota": "cara a cara"
+    },
+    {
+      "id": "6514",
+      "in_s": 1.8,
+      "out_s": 2.3,
+      "pulsos": 1,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "golpe": true,
+      "nota": "drop: clinch de las peleadoras"
+    },
+    {
+      "id": "6538",
+      "in_s": 3.7,
+      "out_s": 4.2,
+      "pulsos": 1,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "golpe": true,
+      "nota": "patada"
+    },
+    {
+      "id": "6425",
+      "in_s": 2.3,
+      "out_s": 3.3,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "nota": "publico: levanta el puno"
+    },
+    {
+      "id": "6459",
+      "in_s": 7.5,
+      "out_s": 8.0,
+      "pulsos": 1,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "golpe": true,
+      "nota": "intercambio de las peleadoras"
+    },
+    {
+      "id": "6533",
+      "in_s": 2.6,
+      "out_s": 3.1,
+      "pulsos": 1,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "golpe": true,
+      "nota": "golpe"
+    },
+    {
+      "id": "6422",
+      "in_s": 3.0,
+      "out_s": 4.0,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "nota": "publico pegado a la reja"
+    },
+    {
+      "id": "6476",
+      "in_s": 8.6,
+      "out_s": 9.6,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "golpe": true,
+      "nota": "derribo"
+    },
+    {
+      "id": "6499",
+      "in_s": 10.0,
+      "out_s": 10.5,
+      "pulsos": 1,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "golpe": true,
+      "nota": "golpes en el suelo"
+    },
+    {
+      "id": "6477",
+      "in_s": 8.0,
+      "out_s": 8.5,
+      "pulsos": 1,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "golpe": true,
+      "nota": "golpes en el suelo"
+    },
+    {
+      "id": "6445",
+      "in_s": 10.0,
+      "out_s": 11.0,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "nota": "publico: grita con los brazos arriba"
+    },
+    {
+      "id": "6512",
+      "in_s": 3.0,
+      "out_s": 3.5,
+      "pulsos": 1,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "golpe": true,
+      "nota": "peleadoras"
+    },
+    {
+      "id": "6530",
+      "in_s": 1.5,
+      "out_s": 2.0,
+      "pulsos": 1,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "golpe": true,
+      "nota": "clinch a traves de la reja"
+    },
+    {
+      "id": "6513",
+      "in_s": 3.2,
+      "out_s": 3.7,
+      "pulsos": 1,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "golpe": true,
+      "nota": "peleadoras"
+    },
+    {
+      "id": "6439",
+      "in_s": 1.6,
+      "out_s": 2.1,
+      "pulsos": 1,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "golpe": true,
+      "nota": "pelea a traves de la reja, con el publico adelante"
+    },
+    {
+      "id": "6428",
+      "in_s": 4.0,
+      "out_s": 4.5,
+      "pulsos": 1,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "golpe": true,
+      "nota": "golpe, detras de la reja"
+    },
+    {
+      "id": "6463",
+      "in_s": 0.0,
+      "out_s": 1.0,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "nota": "publico: saltan de la silla"
+    },
+    {
+      "id": "6400",
+      "in_s": 9.5,
+      "out_s": 11.0,
+      "pulsos": 3,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "nota": "plano general: la jaula y el publico"
+    },
+    {
+      "id": "6528",
+      "in_s": 2.0,
+      "out_s": 3.0,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "nota": "en guardia, contrapicado"
+    },
+    {
+      "id": "6464",
+      "in_s": 1.0,
+      "out_s": 2.0,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "nota": "publico celebra"
+    },
+    {
+      "id": "6539",
+      "in_s": 9.0,
+      "out_s": 10.4,
+      "pulsos": 6,
+      "rampa": "frena",
+      "fin": 1,
+      "zoom": "in",
+      "lenta": 0.4,
+      "bn": true,
+      "golpe": true,
+      "nota": "quiebre: derribo contra la reja en camara lenta"
+    },
+    {
+      "id": "6480",
+      "in_s": 1.0,
+      "out_s": 2.0,
+      "pulsos": 4,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "lenta": 0.5,
+      "bn": true,
+      "nota": "en guardia, camara lenta"
+    },
+    {
+      "id": "6458",
+      "in_s": 1.0,
+      "out_s": 2.2,
+      "pulsos": 6,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "lenta": 0.5,
+      "bn": true,
+      "nota": "publico tenso, camara lenta"
+    },
+    {
+      "id": "6533",
+      "in_s": 5.2,
+      "out_s": 5.7,
+      "pulsos": 1,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "golpe": true,
+      "nota": "drop 2: derribo"
+    },
+    {
+      "id": "6500",
+      "in_s": 0.0,
+      "out_s": 0.5,
+      "pulsos": 1,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "golpe": true,
+      "nota": "en el suelo"
+    },
+    {
+      "id": "6501",
+      "in_s": 2.5,
+      "out_s": 3.0,
+      "pulsos": 1,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "golpe": true,
+      "nota": "el arbitro entra"
+    },
+    {
+      "id": "6442",
+      "in_s": 2.8,
+      "out_s": 3.8,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "nota": "publico: grita"
+    },
+    {
+      "id": "6482",
+      "in_s": 2.0,
+      "out_s": 3.0,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "nota": "espalda tatuada"
+    },
+    {
+      "id": "6484",
+      "in_s": 1.5,
+      "out_s": 2.5,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "nota": "en su esquina, mira al rival"
+    },
+    {
+      "id": "6435",
+      "in_s": 4.0,
+      "out_s": 5.0,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "nota": "publico: plano abierto"
+    },
+    {
+      "id": "6467",
+      "in_s": 2.3,
+      "out_s": 3.3,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "golpe": true,
+      "nota": "ganadora celebra"
+    },
+    {
+      "id": "6465",
+      "in_s": 2.0,
+      "out_s": 3.0,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "nota": "brazos arriba"
+    },
+    {
+      "id": "6418",
+      "in_s": 4.0,
+      "out_s": 5.0,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "nota": "brazos arriba"
+    },
+    {
+      "id": "6503",
+      "in_s": 12.0,
+      "out_s": 14.6,
+      "pulsos": 7,
+      "rampa": "frena",
+      "fin": 1,
+      "zoom": "out",
+      "lenta": 0.6,
+      "golpe": true,
+      "nota": "se trepa a la jaula, camara lenta"
+    },
+    {
+      "id": "6542",
+      "in_s": 4.0,
+      "out_s": 5.8,
+      "pulsos": 4,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "golpe": true,
+      "nota": "cierre: los ganadores con sus cinturones"
+    },
+    {
+      "id": "6544",
+      "in_s": 4.0,
+      "out_s": 5.0,
+      "pulsos": 2,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "nota": "campeon con el cinturon"
+    },
+    {
+      "id": "6545",
+      "in_s": 12.5,
+      "out_s": 15.6,
+      "pulsos": 14,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "in",
+      "lenta": 0.5,
+      "cierre": true,
+      "nota": "campeon con el cinturon en camara lenta; tarjeta con logo, fecha y patrocinadores"
+    }
+  ]
+}
