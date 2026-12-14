@@ -27,21 +27,18 @@ PULSO = 0.6
 BLOQUES = [
     # --- gancho: Monica. "Si no ejecutamos, nos quedamos como al 50 %"
     ("voz", "5637", 36.72, 40.75, [("sync", None)]),
-    # --- golpe + montaje de la charla (2 compases): Julissa en tarima de frente, pantalla, notas, sala
-    ("abierto", [("5631", 6.0, 1.2), ("5616", 1.0, 0.6), ("5624", 3.4, 0.6), ("5617", 3.8, 1.2),
-                 ("5630", 13.0, 0.6), ("5626", 0.4, 0.6)], True),
-    # --- Julissa abre las presentaciones (su voz; la imagen es la sala que se presenta):
-    #     "Como este es un espacio para hacer networking, me interesaria que todos conozcamos quienes estamos aqui"
-    ("voz", "5601", 69.15, 77.75, [("sync", 1.8), ("5619", 2.0, 1.6), ("5610", 0.5, 1.6), ("5605", 22.0, 1.6),
-                                   ("5609", 20.0, None)]),
+    # --- golpe + montaje de la charla (2 compases): asistentes, pantalla, notas. Sin Julissa (Mauricio 14-dic:
+    #     solo testimonios, que no salga Julissa hablando; antes 5631/5630 en tarima y su voz 5601)
+    ("abierto", [("5603", 5.0, 1.2), ("5616", 1.0, 0.6), ("5624", 3.4, 0.6), ("5617", 3.8, 1.2),
+                 ("5614", 5.0, 0.6), ("5626", 0.4, 0.6)], True),
     # --- presentacion: "De profesion soy ingeniera agroindustrial y con alma muy creativa"
     ("voz", "5604", 0.05, 5.80, [("sync", None)]),
     # --- PAOLA (pedido): "Me llevo una expectativa grandisima por el importante aprendizaje tan valioso
-    #     que nos compartiste, Julissa, en el tema de marketing digital" (Julissa en tarima cuando la nombra)
-    ("voz", "5636", 60.95, 73.65, [("sync", 4.6), ("5632", 14.0, 1.6), ("sync", 2.4), ("5615", 40.0, 2.0),
+    #     que nos compartiste, Julissa, en el tema de marketing digital"
+    ("voz", "5636", 60.95, 73.65, [("sync", 4.6), ("5632", 14.0, 1.6), ("sync", 2.4), ("5609", 45.0, 2.0),
                                    ("sync", None)]),
     # --- montaje de la sala (2 compases; una toma de dos pulsos al medio y otra al final: R2)
-    ("abierto", [("5629", 14.0, 0.6), ("5611", 2.0, 0.6), ("5594", 3.0, 1.2), ("5608", 20.0, 0.6),
+    ("abierto", [("5605", 40.0, 0.6), ("5611", 2.0, 0.6), ("5619", 12.0, 1.2), ("5608", 20.0, 0.6),
                  ("5618", 12.0, 0.6), ("5612", 20.0, 1.2)], True),
     # --- Laurita: "Me gusto mucho aprender sobre marketing digital, aprendi muchos tips, muchos trucos"
     ("voz", "5596", 7.75, 13.70, [("sync", None)]),
@@ -50,7 +47,7 @@ BLOQUES = [
     ("voz", "5613", 34.75, 43.40, [("sync", 3.6), ("5606", 2.0, 1.6), ("sync", None)]),
     # --- PAOLA: "Un espacio muy importante, muy valioso, porque hacemos este networking con todos los
     #     empresarios para generar las alianzas estrategicas"
-    ("voz", "5636", 96.05, 107.35, [("sync", 4.0), ("5620", 9.0, 1.6), ("sync", 2.6), ("5628", 9.0, 1.4),
+    ("voz", "5636", 96.05, 107.35, [("sync", 4.0), ("5620", 9.0, 1.6), ("sync", 2.6), ("5634", 5.0, 1.4),
                                     ("sync", None)]),
     # --- cierre, Karen: "Hemos tenido charlas muy valiosas, me he beneficiado mucho y quiero que eso siga
     #     ... y yo se que con esta comunidad lo vamos a hacer"
@@ -158,10 +155,10 @@ def fx(nombre, en, vol):
 
 
 fx("cinematic", impactos[0], 0.3)                       # primer golpe, despues del gancho
-fx("woosh", abiertos[0][1], 0.28)                        # vuelve a la voz (Julissa)
+fx("woosh", abiertos[0][1], 0.28)                        # vuelve a la voz (ingeniera)
 fx("woosh-2", impactos[1], 0.3)                          # segundo montaje
 fx("woosh", abiertos[1][1], 0.28)                        # vuelve a la voz (Laurita)
-fx("slow-woosh", impactos[2], 0.3)                       # entra la camara lenta final
+fx("slow-woosh", impactos[2], 0.22)                      # entra la camara lenta final
 fx("cinematic", t_logo, 0.3)                             # entra el logo
 
 manifest = {
