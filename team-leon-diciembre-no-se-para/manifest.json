@@ -11,19 +11,47 @@
     "El export trae musica mezclada: material/voz-limpia.wav es la voz sola (limpiar-voz.py --musica_db -60 --eco 0 --ruido 0.5). Las tomas van mudas y la voz como pista (19,35-23,1 del material).",
     "El mueble (0-2,39 s) va a 0,35x (6,82 s) para que el chat se alcance a leer. La ultima toma (23,05-23,79) va a 0,25x debajo del llamado a la accion (R4: no corta a negro).",
     "Musica: hace-un-mes-ambiente.wav = la cancion con pasa bajos y un eco corto (suena en el cuarto, no en primer plano). Mirostar: su golpe del 11,88 s cae en el corte al entrenamiento (6,816). Al final 'Hace un mes' sigue desde el 7,0 bajo la voz y sube en el llamado.",
-    "Logo: material/graficos/logo-team-leon.png es el leon.png de las piezas del Fight Night (380x410, recortado del poster, fondo negro). Pedir a JD el logo en alta."
+    "Logo: material/graficos/logo-team-leon.png es el leon.png de las piezas del Fight Night (380x410, recortado del poster, fondo negro). Pedir a JD el logo en alta.",
+    "Borrador 2 (correcciones de Mauricio, 16 dic): intro con la toma completa material/C20261207_6117.MP4 (4K HEVC girada, color igualado al export con color/mueble.cube de color-referencia.py): 3,0-13,0 con el chat como pantalla del celular (sale del celular y vuelve), 13,0-15,4 a 1,5x se acuesta a dormir. Entreno con cronometro 'PRIMER ENTRENO DE ENERO' que corre de 00:00 a 05:00 y pita en el corte a las flexiones (13,31 del export). Letrero FINISH HIM sobre el joven tirado boca arriba (17,47-19,67 a 0,7x), la musica se corta en el golpe del letrero. Falta la voz de 'Finish him': ver con Mauricio/JD (no se usa el audio del juego sin decision de ellos)."
   ],
   "clips": [
     {
-      "archivo": "material/team-leon-05.mp4",
-      "in_s": 0,
-      "out_s": 2.385717,
-      "velocidad": 0.35,
-      "volumen": 0
+      "archivo": "material/C20261207_6117.MP4",
+      "in_s": 3.0,
+      "out_s": 13.0,
+      "volumen": 0,
+      "filtro": "lut3d=color/mueble.cube"
+    },
+    {
+      "archivo": "material/C20261207_6117.MP4",
+      "in_s": 13.0,
+      "out_s": 15.4,
+      "velocidad": 1.5,
+      "volumen": 0,
+      "filtro": "lut3d=color/mueble.cube"
     },
     {
       "archivo": "material/team-leon-05.mp4",
       "in_s": 2.385717,
+      "out_s": 13.3133,
+      "volumen": 0
+    },
+    {
+      "archivo": "material/team-leon-05.mp4",
+      "in_s": 13.3133,
+      "out_s": 17.46745,
+      "volumen": 0
+    },
+    {
+      "archivo": "material/team-leon-05.mp4",
+      "in_s": 17.46745,
+      "out_s": 19.66965,
+      "velocidad": 0.7,
+      "volumen": 0
+    },
+    {
+      "archivo": "material/team-leon-05.mp4",
+      "in_s": 19.66965,
       "out_s": 23.05,
       "volumen": 0
     },
@@ -39,42 +67,42 @@
     {
       "archivo": "material/musica/hace-un-mes-ambiente.wav",
       "in_s": 0.3,
-      "out_s": 7.0,
+      "out_s": 11.9,
       "en_s": 0,
       "limpiar": false,
       "ganancia_db": -6,
       "volumen": 0.45,
       "fundido_s": [
-        0.3,
-        0.12
+        0.5,
+        0.1
       ]
     },
     {
       "archivo": "material/musica/mirostar-entreno.mp3",
       "in_s": 11.4,
-      "out_s": 29.56,
-      "en_s": 6.336,
+      "out_s": 27.23,
+      "en_s": 11.12,
       "limpiar": false,
       "ganancia_db": -5,
       "volumen": 0.95,
       "fundido_s": [
         0.3,
-        1.0
+        0.05
       ]
     },
     {
       "archivo": "material/voz-limpia.wav",
-      "in_s": 19.35,
+      "in_s": 19.55,
       "out_s": 23.1,
-      "en_s": 23.78,
+      "en_s": 29.708,
       "limpiar": false,
       "ganancia_db": 3.0
     },
     {
       "archivo": "material/musica/hace-un-mes.mp3",
-      "in_s": 7.0,
-      "out_s": 11.1,
-      "en_s": 23.3,
+      "in_s": 11.9,
+      "out_s": 15.86,
+      "en_s": 29.4,
       "limpiar": false,
       "ganancia_db": -7,
       "volumen": 0.3,
@@ -85,9 +113,9 @@
     },
     {
       "archivo": "material/musica/hace-un-mes.mp3",
-      "in_s": 11.1,
-      "out_s": 14.2,
-      "en_s": 27.4,
+      "in_s": 15.86,
+      "out_s": 18.7,
+      "en_s": 33.36,
       "limpiar": false,
       "ganancia_db": -7,
       "volumen": 0.55,
@@ -100,85 +128,158 @@
   "efectos": [
     {
       "archivo": "material/efectos/pop.wav",
-      "en_s": 0.3,
+      "en_s": 0.6,
       "volumen": 0.3
     },
     {
       "archivo": "material/efectos/pop.wav",
-      "en_s": 1.2,
+      "en_s": 1.8,
       "volumen": 0.3
     },
     {
       "archivo": "material/efectos/pop.wav",
-      "en_s": 2.9,
+      "en_s": 2.8,
       "volumen": 0.3
     },
     {
       "archivo": "material/efectos/pop.wav",
-      "en_s": 3.8,
+      "en_s": 3.5,
       "volumen": 0.3
     },
     {
       "archivo": "material/efectos/pop.wav",
-      "en_s": 5.0,
+      "en_s": 5.2,
       "volumen": 0.3
+    },
+    {
+      "archivo": "material/efectos/pop.wav",
+      "en_s": 6.0,
+      "volumen": 0.3
+    },
+    {
+      "archivo": "material/efectos/pop.wav",
+      "en_s": 7.3,
+      "volumen": 0.3
+    },
+    {
+      "archivo": "material/efectos/pop.wav",
+      "en_s": 8.6,
+      "volumen": 0.3
+    },
+    {
+      "archivo": "material/efectos/pitido.wav",
+      "en_s": 22.528,
+      "volumen": 0.5
+    },
+    {
+      "archivo": "material/efectos/boom.wav",
+      "en_s": 26.95,
+      "volumen": 0.45
     },
     {
       "archivo": "material/efectos/golpe.wav",
-      "en_s": 27.83,
+      "en_s": 33.64,
       "volumen": 0.4
     }
   ],
   "textos": [],
   "cine": {
     "chat": {
-      "hasta_s": 6.816,
-      "nombre": "Profe · Team Leon",
+      "hasta_s": 10.0,
+      "grupo": "Team Leon · Entrenos",
+      "nombre": "Profe",
+      "avatar": "material/graficos/logo-team-leon.png",
+      "origen": {
+        "x": 200,
+        "y": 580
+      },
       "mensajes": [
         {
           "de": "fecha",
-          "texto": "7 de diciembre",
-          "en_s": 0.2
+          "texto": "1 de diciembre",
+          "en_s": 0.5
         },
         {
           "de": "profe",
-          "texto": "¡Muchachos, hoy hay entreno a las 6! ¿Quién va? 🥊",
-          "en_s": 0.3,
+          "texto": "Muchachos, en diciembre no se para: entreno todos los días a las 6 pm 🥊",
+          "en_s": 0.6,
+          "hora": "9:02 a. m."
+        },
+        {
+          "de": "yo",
+          "texto": "Listo profe, ahí estaré 💪",
+          "en_s": 1.8,
+          "hora": "9:10 a. m."
+        },
+        {
+          "de": "fecha",
+          "texto": "7 de diciembre",
+          "en_s": 2.7
+        },
+        {
+          "de": "profe",
+          "texto": "¿Hoy sí vienes?",
+          "en_s": 2.8,
           "hora": "4:30 p. m."
         },
         {
           "de": "yo",
           "texto": "Hoy me queda difícil asistir, tengo que prender velitas con mi novia 🕯️",
-          "en_s": 1.2,
+          "en_s": 3.5,
           "hora": "5:48 p. m."
         },
         {
           "de": "fecha",
           "texto": "16 de diciembre",
-          "en_s": 2.8
+          "en_s": 5.1
         },
         {
           "de": "profe",
-          "texto": "Hoy entrenamos a las 6, los espero 💪",
-          "en_s": 2.9,
+          "texto": "Hoy hay entreno, ¿vienes? 🥊",
+          "en_s": 5.2,
           "hora": "4:15 p. m."
         },
         {
           "de": "yo",
           "texto": "Hoy no puedo, tengo la novena 🙏",
-          "en_s": 3.8,
+          "en_s": 6.0,
           "hora": "5:52 p. m."
         },
         {
+          "de": "fecha",
+          "texto": "24 de diciembre",
+          "en_s": 7.2
+        },
+        {
           "de": "yo",
-          "texto": "Pero en enero sí arranco, profe",
-          "en_s": 5.0,
-          "hora": "5:52 p. m."
+          "texto": "Profe, en enero sí arranco, se lo prometo",
+          "en_s": 7.3,
+          "hora": "11:40 p. m."
+        },
+        {
+          "de": "profe",
+          "texto": "Ahí te espero 😏",
+          "en_s": 8.6,
+          "hora": "11:41 p. m."
         }
       ]
     },
+    "reloj": {
+      "desde_s": 11.6,
+      "cinco_s": 22.528,
+      "hasta_s": 23.9,
+      "rotulo": "Primer entreno de enero"
+    },
+    "finish": {
+      "desde_s": 26.68,
+      "hasta_s": 29.7,
+      "texto": [
+        "Finish",
+        "him"
+      ]
+    },
     "cta": {
-      "en_s": 27.55,
+      "en_s": 33.36,
       "frase": [
         "En diciembre",
         "no se para"
