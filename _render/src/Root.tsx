@@ -17,6 +17,7 @@ import { VortexIntro, VortexIntroProps, framesVortexIntro } from "./VortexIntro"
 import { TeamLeonFightNight, FightNightProps, framesFightNight } from "./TeamLeonFightNight";
 import { PeleaEstelar, PeleaEstelarProps, framesPeleaEstelar } from "./PeleaEstelar";
 import { TeamLeonSketch, SketchProps, framesSketch } from "./TeamLeonSketch";
+import { TeamLeonDiciembre, DiciembreProps, framesDiciembre } from "./TeamLeonDiciembre";
 import { TeamLeonCaraACara, CaraACaraProps, framesCaraACara } from "./TeamLeonCaraACara";
 import { TradicionAbuela, framesTradicion } from "./TradicionAbuela";
 import { JulissaKTips, FPS_JKT, DURACION_JKT_S } from "./JulissaKTips";
@@ -48,6 +49,12 @@ const calcularTLC: CalculateMetadataFunction<CaraACaraProps> = ({ props }) => ({
 const calcularTLS: CalculateMetadataFunction<SketchProps> = ({ props }) => ({
   fps: props.fps ?? FPS,
   durationInFrames: Math.max(1, framesSketch(props)),
+});
+
+// Team Leon 05 «En diciembre no se para» (team-leon-diciembre-no-se-para): Reel + chat + llamado (estudio.mjs, `cine`).
+const calcularTLD: CalculateMetadataFunction<DiciembreProps> = ({ props }) => ({
+  fps: props.fps ?? FPS,
+  durationInFrames: Math.max(1, framesDiciembre(props)),
 });
 
 // Empanadas Majo (empanadas-majo-logo): todo sale del manifest (--props).
@@ -157,6 +164,8 @@ export const RemotionRoot: React.FC = () => (
       calculateMetadata={calcularPE} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="TeamLeonSketch9x16" component={TeamLeonSketch} defaultProps={vacio as SketchProps}
       calculateMetadata={calcularTLS} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="TeamLeonDiciembre9x16" component={TeamLeonDiciembre} defaultProps={vacio as DiciembreProps}
+      calculateMetadata={calcularTLD} durationInFrames={30} fps={30} width={1080} height={1920} />
     {/* Empanadas Majo con transiciones, resplandor y el logo de Tradicion de mi Abuela al final.
         Render directo: --props=../empanadas-majo-logo/manifest.json --public-dir=../empanadas-majo-logo */}
     <Composition id="EmpanadasMajo9x16" component={EmpanadasMajo} defaultProps={{} as EmpanadasMajoProps}

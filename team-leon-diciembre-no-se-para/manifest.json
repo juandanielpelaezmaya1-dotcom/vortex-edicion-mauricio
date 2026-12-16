@@ -1,0 +1,189 @@
+{
+  "slug": "team-leon-diciembre-no-se-para",
+  "composicion": "TeamLeonDiciembre",
+  "fps": 59.94,
+  "formatos": [
+    "9x16"
+  ],
+  "acento": "#E8772E",
+  "_notas": [
+    "Team Leon 05: que pasa si no vas a entrenar. Material: material/team-leon-05.mp4 = E:/CREALAB 2023/FOTOGRAFÍA/Daniel Pelaez/Team Leon/Team Leon 05/Team Leon 05.mp4, el montaje de Mauricio ya armado (23,8 s, 59,94 fps, SDR). Pedido de Mauricio (16 dic): chat de excusas de diciembre en el mueble, 'Hace un mes que no te miro' de ambiente al inicio, mirostar en el entrenamiento, 'Hace un mes' de fondo cuando habla el peleador, y cierre 'En diciembre no se para' + logo.",
+    "El export trae musica mezclada: material/voz-limpia.wav es la voz sola (limpiar-voz.py --musica_db -60 --eco 0 --ruido 0.5). Las tomas van mudas y la voz como pista (19,35-23,1 del material).",
+    "El mueble (0-2,39 s) va a 0,35x (6,82 s) para que el chat se alcance a leer. La ultima toma (23,05-23,79) va a 0,25x debajo del llamado a la accion (R4: no corta a negro).",
+    "Musica: hace-un-mes-ambiente.wav = la cancion con pasa bajos y un eco corto (suena en el cuarto, no en primer plano). Mirostar: su golpe del 11,88 s cae en el corte al entrenamiento (6,816). Al final 'Hace un mes' sigue desde el 7,0 bajo la voz y sube en el llamado.",
+    "Logo: material/graficos/logo-team-leon.png es el leon.png de las piezas del Fight Night (380x410, recortado del poster, fondo negro). Pedir a JD el logo en alta."
+  ],
+  "clips": [
+    {
+      "archivo": "material/team-leon-05.mp4",
+      "in_s": 0,
+      "out_s": 2.385717,
+      "velocidad": 0.35,
+      "volumen": 0
+    },
+    {
+      "archivo": "material/team-leon-05.mp4",
+      "in_s": 2.385717,
+      "out_s": 23.05,
+      "volumen": 0
+    },
+    {
+      "archivo": "material/team-leon-05.mp4",
+      "in_s": 23.05,
+      "out_s": 23.79,
+      "velocidad": 0.25,
+      "volumen": 0
+    }
+  ],
+  "pistas": [
+    {
+      "archivo": "material/musica/hace-un-mes-ambiente.wav",
+      "in_s": 0.3,
+      "out_s": 7.0,
+      "en_s": 0,
+      "limpiar": false,
+      "ganancia_db": -6,
+      "volumen": 0.45,
+      "fundido_s": [
+        0.3,
+        0.12
+      ]
+    },
+    {
+      "archivo": "material/musica/mirostar-entreno.mp3",
+      "in_s": 11.4,
+      "out_s": 29.56,
+      "en_s": 6.336,
+      "limpiar": false,
+      "ganancia_db": -5,
+      "volumen": 0.95,
+      "fundido_s": [
+        0.3,
+        1.0
+      ]
+    },
+    {
+      "archivo": "material/voz-limpia.wav",
+      "in_s": 19.35,
+      "out_s": 23.1,
+      "en_s": 23.78,
+      "limpiar": false,
+      "ganancia_db": 3.0
+    },
+    {
+      "archivo": "material/musica/hace-un-mes.mp3",
+      "in_s": 7.0,
+      "out_s": 11.1,
+      "en_s": 23.3,
+      "limpiar": false,
+      "ganancia_db": -7,
+      "volumen": 0.3,
+      "fundido_s": [
+        1.0,
+        0.06
+      ]
+    },
+    {
+      "archivo": "material/musica/hace-un-mes.mp3",
+      "in_s": 11.1,
+      "out_s": 14.2,
+      "en_s": 27.4,
+      "limpiar": false,
+      "ganancia_db": -7,
+      "volumen": 0.55,
+      "fundido_s": [
+        0.06,
+        0.8
+      ]
+    }
+  ],
+  "efectos": [
+    {
+      "archivo": "material/efectos/pop.wav",
+      "en_s": 0.3,
+      "volumen": 0.3
+    },
+    {
+      "archivo": "material/efectos/pop.wav",
+      "en_s": 1.2,
+      "volumen": 0.3
+    },
+    {
+      "archivo": "material/efectos/pop.wav",
+      "en_s": 2.9,
+      "volumen": 0.3
+    },
+    {
+      "archivo": "material/efectos/pop.wav",
+      "en_s": 3.8,
+      "volumen": 0.3
+    },
+    {
+      "archivo": "material/efectos/pop.wav",
+      "en_s": 5.0,
+      "volumen": 0.3
+    },
+    {
+      "archivo": "material/efectos/golpe.wav",
+      "en_s": 27.83,
+      "volumen": 0.4
+    }
+  ],
+  "textos": [],
+  "cine": {
+    "chat": {
+      "hasta_s": 6.816,
+      "nombre": "Profe · Team Leon",
+      "mensajes": [
+        {
+          "de": "fecha",
+          "texto": "7 de diciembre",
+          "en_s": 0.2
+        },
+        {
+          "de": "profe",
+          "texto": "¡Muchachos, hoy hay entreno a las 6! ¿Quién va? 🥊",
+          "en_s": 0.3,
+          "hora": "4:30 p. m."
+        },
+        {
+          "de": "yo",
+          "texto": "Hoy me queda difícil asistir, tengo que prender velitas con mi novia 🕯️",
+          "en_s": 1.2,
+          "hora": "5:48 p. m."
+        },
+        {
+          "de": "fecha",
+          "texto": "16 de diciembre",
+          "en_s": 2.8
+        },
+        {
+          "de": "profe",
+          "texto": "Hoy entrenamos a las 6, los espero 💪",
+          "en_s": 2.9,
+          "hora": "4:15 p. m."
+        },
+        {
+          "de": "yo",
+          "texto": "Hoy no puedo, tengo la novena 🙏",
+          "en_s": 3.8,
+          "hora": "5:52 p. m."
+        },
+        {
+          "de": "yo",
+          "texto": "Pero en enero sí arranco, profe",
+          "en_s": 5.0,
+          "hora": "5:52 p. m."
+        }
+      ]
+    },
+    "cta": {
+      "en_s": 27.55,
+      "frase": [
+        "En diciembre",
+        "no se para"
+      ],
+      "logo": "material/graficos/logo-team-leon.png"
+    }
+  }
+}
