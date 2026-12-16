@@ -1,0 +1,403 @@
+{
+  "slug": "team-leon-06-entrevista",
+  "fps": 59.94,
+  "formatos": [
+    "9x16"
+  ],
+  "acento": "#E8772E",
+  "_notas": [
+    "Team Leon 06: entrevista a Angela (peleadora del Fight Night 12 dic). Material: material/entrevista.mp4 = E:/CREALAB 2023/FOTOGRAFÍA/Daniel Pelaez/Team Leon/Team Leon 06/Team Leon 06.mp4 (4:06, montaje multicamara de Mauricio en After Effects, 59,94 fps, SDR, sin musica ni textos).",
+    "Pedido de Mauricio (16 dic): resumen de 1:40 sin espacios muertos, musica de fondo de accion deportiva, efectos del paquete nuevo (Premium Sound Effects) en las transiciones importantes. Sin guion: el orden es el de la entrevista con el gancho al frente. Fuera el bloque 'que te dijeron en tu casa'.",
+    "Este manifest lo escribe montaje/armar.py: los cortes se cambian ahi (TRAMOS) y se vuelve a correr.",
+    "Musica: material/musica/cama.wav, armada por montaje/armar.py desde kulakovka-boxing-283968.mp3 (Pixabay): tramo del inicio y salto en el mismo pulso a la seccion de 2:03,6 para que el golpe final caiga despues de la ultima palabra; baja bajo la voz y sube cuando Angela termina (S1)."
+  ],
+  "clips": [
+    {
+      "archivo": "material/entrevista.mp4",
+      "in_s": 185.9358,
+      "out_s": 189.3558,
+      "volumen": 0.65,
+      "_texto": "este deporte me ha salvado de muchisimas formas",
+      "zoom": {
+        "tipo": "fijo",
+        "intensidad": 1.35,
+        "hacia": {
+          "x": 72,
+          "y": 50
+        }
+      }
+    },
+    {
+      "archivo": "material/entrevista.mp4",
+      "in_s": 0.0,
+      "out_s": 4.0541,
+      "volumen": 0.65,
+      "_texto": "Hola, hoy estamos en Team Leon. Buenas tardes Angelita.",
+      "zoom": {
+        "tipo": "fijo",
+        "intensidad": 1.1
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/entrevista.mp4",
+      "in_s": 5.956,
+      "out_s": 9.5429,
+      "volumen": 0.65,
+      "_texto": "Buenas tardes, mi nombre es Angela Patricia...",
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.1
+      }
+    },
+    {
+      "archivo": "material/entrevista.mp4",
+      "in_s": 9.5929,
+      "out_s": 13.7971,
+      "volumen": 0.65,
+      "_texto": "Cuentame, como era un dia para ti antes de entrar a Team Leon?",
+      "zoom": {
+        "tipo": "fijo",
+        "intensidad": 1.1
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/entrevista.mp4",
+      "in_s": 29.7797,
+      "out_s": 31.3647,
+      "volumen": 0.65,
+      "_texto": "no hacia ningun deporte,",
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.1
+      }
+    },
+    {
+      "archivo": "material/entrevista.mp4",
+      "in_s": 32.9329,
+      "out_s": 37.3373,
+      "volumen": 0.65,
+      "_texto": "pero no tenia como la disciplina que tengo pues hoy en dia.",
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.1
+      }
+    },
+    {
+      "archivo": "material/entrevista.mp4",
+      "in_s": 37.2539,
+      "out_s": 41.9419,
+      "volumen": 0.65,
+      "_texto": "Angela, que pensaste la primera vez que entraste? Que te dio miedo?",
+      "zoom": {
+        "tipo": "fijo",
+        "intensidad": 1.1
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/entrevista.mp4",
+      "in_s": 51.1011,
+      "out_s": 56.1561,
+      "volumen": 0.65,
+      "_texto": "y yo dije yo quiero, pero tambien estaba como el miedo que yo decia y si me pegan? y si me rompen la nariz?",
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.1
+      }
+    },
+    {
+      "archivo": "material/entrevista.mp4",
+      "in_s": 64.4644,
+      "out_s": 68.5185,
+      "volumen": 0.65,
+      "_texto": "cuando llegue yo miraba a todos como super fuertes y dije ay Dios mio,",
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.1
+      }
+    },
+    {
+      "archivo": "material/entrevista.mp4",
+      "in_s": 68.4517,
+      "out_s": 70.1367,
+      "volumen": 0.65,
+      "_texto": "me van a golpear",
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.1
+      }
+    },
+    {
+      "archivo": "material/entrevista.mp4",
+      "in_s": 70.07,
+      "out_s": 72.1387,
+      "volumen": 0.65,
+      "_texto": "pero pues me di cuenta que no era asi.",
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.1
+      }
+    },
+    {
+      "archivo": "material/entrevista.mp4",
+      "in_s": 97.8811,
+      "out_s": 103.787,
+      "volumen": 0.65,
+      "_texto": "Angela, cuando te dijeron que el 12 de diciembre ibas a competir en Team Leon Fight Night, que pensaste?",
+      "zoom": {
+        "tipo": "fijo",
+        "intensidad": 1.1
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/entrevista.mp4",
+      "in_s": 110.744,
+      "out_s": 115.0983,
+      "volumen": 0.65,
+      "_texto": "yo le escribi al propio profe uno se puede inscribir? y me dijo no, yo los escojo",
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.1
+      }
+    },
+    {
+      "archivo": "material/entrevista.mp4",
+      "in_s": 136.4029,
+      "out_s": 140.4737,
+      "volumen": 0.65,
+      "_texto": "yo dije ya no me escoge ya que, y me dijo ya le tengo pelea, y yo como asi que ya tengo pelea?",
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.1
+      }
+    },
+    {
+      "archivo": "material/entrevista.mp4",
+      "in_s": 150.2334,
+      "out_s": 154.3542,
+      "volumen": 0.65,
+      "_texto": "y ya yo contenta mami, mami, voy a competir y mama, que bien y yo ay",
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.1
+      }
+    },
+    {
+      "archivo": "material/entrevista.mp4",
+      "in_s": 154.6545,
+      "out_s": 156.7232,
+      "volumen": 0.65,
+      "_texto": "y contentisima estaba ese dia",
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.1
+      }
+    },
+    {
+      "archivo": "material/entrevista.mp4",
+      "in_s": 156.6899,
+      "out_s": 159.9932,
+      "volumen": 0.65,
+      "_texto": "Angela, que tienes hoy que no tenias hace un ano?",
+      "zoom": {
+        "tipo": "fijo",
+        "intensidad": 1.1
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/entrevista.mp4",
+      "in_s": 161.9284,
+      "out_s": 171.0876,
+      "volumen": 0.65,
+      "_texto": "algo que yo siento que obtuve gracias a este deporte fue una mentalidad totalmente diferente y mas disciplina porque este deporte no es",
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.1
+      }
+    },
+    {
+      "archivo": "material/entrevista.mp4",
+      "in_s": 171.0042,
+      "out_s": 173.6735,
+      "volumen": 0.65,
+      "_texto": "solamente golpes, patadas, derribos,",
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.1
+      }
+    },
+    {
+      "archivo": "material/entrevista.mp4",
+      "in_s": 173.6068,
+      "out_s": 175.8423,
+      "volumen": 0.65,
+      "_texto": "sino que detras de todo eso",
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.1
+      }
+    },
+    {
+      "archivo": "material/entrevista.mp4",
+      "in_s": 176.0926,
+      "out_s": 178.0779,
+      "volumen": 0.65,
+      "_texto": "vienen sacrificios que uno hace,",
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.1
+      }
+    },
+    {
+      "archivo": "material/entrevista.mp4",
+      "in_s": 206.3395,
+      "out_s": 214.5643,
+      "volumen": 0.65,
+      "_texto": "yo antes era muy pesimista y este deporte me ha ensenado que si no nos sale hoy pues manana nos puede salir y si no lo seguimos intentando hasta que salga",
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.08
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.1
+      }
+    },
+    {
+      "archivo": "material/entrevista.mp4",
+      "in_s": 235.1349,
+      "out_s": 243.5266,
+      "volumen": 0.65,
+      "_texto": "quiero hacerles una invitacion para que a partir de hoy todo diciembre y todo enero estaran disponibles las inscripciones y los esperamos con el mayor gusto",
+      "zoom": {
+        "tipo": "fijo",
+        "intensidad": 1.1
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/entrevista.mp4",
+      "in_s": 243.59335000000002,
+      "out_s": 245.57866666666666,
+      "velocidad": 0.4,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.06
+      },
+      "_texto": "(cola muda en camara lenta)"
+    }
+  ],
+  "musica": {
+    "archivo": "material/musica/cama.wav",
+    "volumen": 1
+  },
+  "efectos": [
+    {
+      "archivo": "material/efectos/transition.wav",
+      "en_s": 2.42,
+      "volumen": 0.4,
+      "_capitulo": "intro"
+    },
+    {
+      "archivo": "material/efectos/woosh.wav",
+      "en_s": 10.571,
+      "volumen": 0.4,
+      "_capitulo": "antes"
+    },
+    {
+      "archivo": "material/efectos/woosh-2.wav",
+      "en_s": 20.575,
+      "volumen": 0.4,
+      "_capitulo": "miedo"
+    },
+    {
+      "archivo": "material/efectos/cinematic.wav",
+      "en_s": 38.495,
+      "volumen": 0.4,
+      "_capitulo": "pelea"
+    },
+    {
+      "archivo": "material/efectos/slow-woosh.wav",
+      "en_s": 58.556,
+      "volumen": 0.4,
+      "_capitulo": "hoy"
+    },
+    {
+      "archivo": "material/efectos/woosh.wav",
+      "en_s": 86.413,
+      "volumen": 0.35,
+      "_capitulo": "cierre"
+    }
+  ]
+}
