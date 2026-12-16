@@ -1,0 +1,478 @@
+[
+  {
+    "text": " Mi",
+    "startMs": 100,
+    "endMs": 360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " nombre",
+    "startMs": 500,
+    "endMs": 780,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " es",
+    "startMs": 780,
+    "endMs": 980,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Julissa",
+    "startMs": 980,
+    "endMs": 1460,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Quintero,",
+    "startMs": 1460,
+    "endMs": 2040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " estratega",
+    "startMs": 2040,
+    "endMs": 2560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 2560,
+    "endMs": 2820,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " marketing",
+    "startMs": 3060,
+    "endMs": 3660,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " digital.",
+    "startMs": 3660,
+    "endMs": 4340,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Mi",
+    "startMs": 4540,
+    "endMs": 4800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " propósito",
+    "startMs": 4820,
+    "endMs": 5570,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " principal",
+    "startMs": 5820,
+    "endMs": 6260,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " es",
+    "startMs": 6260,
+    "endMs": 6520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " impulsar",
+    "startMs": 6640,
+    "endMs": 7040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 7040,
+    "endMs": 7230,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 7320,
+    "endMs": 7650,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " empresas",
+    "startMs": 7860,
+    "endMs": 8420,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 8420,
+    "endMs": 8640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 8640,
+    "endMs": 8880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " mundo",
+    "startMs": 8880,
+    "endMs": 9140,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " del",
+    "startMs": 9140,
+    "endMs": 9470,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " marketing",
+    "startMs": 9600,
+    "endMs": 10120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " digital.",
+    "startMs": 10120,
+    "endMs": 10660,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Es",
+    "startMs": 10660,
+    "endMs": 10920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hora",
+    "startMs": 10920,
+    "endMs": 11060,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 11060,
+    "endMs": 11160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 11160,
+    "endMs": 11440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 11440,
+    "endMs": 11700,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " marketing",
+    "startMs": 12020,
+    "endMs": 12300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 12300,
+    "endMs": 12480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tu",
+    "startMs": 12480,
+    "endMs": 12740,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " empresa",
+    "startMs": 13060,
+    "endMs": 13580,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ya",
+    "startMs": 13580,
+    "endMs": 13740,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " deje",
+    "startMs": 13740,
+    "endMs": 14020,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 14020,
+    "endMs": 14260,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ser",
+    "startMs": 14260,
+    "endMs": 14590,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " improvisado",
+    "startMs": 14740,
+    "endMs": 15400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 15400,
+    "endMs": 15590,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " comience",
+    "startMs": 15600,
+    "endMs": 16120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 16120,
+    "endMs": 16310,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " estructurar",
+    "startMs": 16380,
+    "endMs": 17270,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 17480,
+    "endMs": 17810,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " estrategia",
+    "startMs": 17860,
+    "endMs": 18680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " digital",
+    "startMs": 18680,
+    "endMs": 19290,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " completa.",
+    "startMs": 19300,
+    "endMs": 20050,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Es",
+    "startMs": 20060,
+    "endMs": 20200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " por",
+    "startMs": 20200,
+    "endMs": 20320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " eso",
+    "startMs": 20320,
+    "endMs": 20500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 20500,
+    "endMs": 20760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " estoy",
+    "startMs": 20760,
+    "endMs": 21230,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " dispuesta",
+    "startMs": 21240,
+    "endMs": 21990,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 22000,
+    "endMs": 22180,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " apoyarte",
+    "startMs": 22180,
+    "endMs": 22620,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 22620,
+    "endMs": 22900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 22900,
+    "endMs": 23200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " consultoría",
+    "startMs": 23200,
+    "endMs": 24090,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " totalmente",
+    "startMs": 24320,
+    "endMs": 24680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " gratis",
+    "startMs": 24680,
+    "endMs": 25100,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 25100,
+    "endMs": 25340,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 25340,
+    "endMs": 25440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " resuelvas",
+    "startMs": 25440,
+    "endMs": 26180,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " todas",
+    "startMs": 26180,
+    "endMs": 26480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tus",
+    "startMs": 26480,
+    "endMs": 26760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " dudas",
+    "startMs": 26760,
+    "endMs": 27230,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " acerca",
+    "startMs": 27400,
+    "endMs": 27720,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 27720,
+    "endMs": 27980,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " marketing",
+    "startMs": 28220,
+    "endMs": 28660,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " digital.",
+    "startMs": 28660,
+    "endMs": 29340,
+    "timestampMs": null,
+    "confidence": null
+  }
+]
