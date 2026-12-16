@@ -1,0 +1,8 @@
+{
+  "slug": "julissa-k-video-03-tips",
+  "fps": 59.94,
+  "formatos": ["9x16"],
+  "clips": [
+    { "archivo": "material/video-03-tips.mp4", "in_s": 0, "out_s": 50.05 }
+  ]
+}
