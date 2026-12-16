@@ -17,7 +17,7 @@ import { ENTRA, Grano, NARANJA, clamp, sacudida } from "./TeamLeonFightNight";
 export type Mensaje = { de: "profe" | "yo" | "fecha"; texto: string; en_s: number; hora?: string };
 export type Diciembre = {
   chat: { desde_s?: number; hasta_s: number; grupo: string; nombre: string; avatar?: string; origen?: { x: number; y: number }; mensajes: Mensaje[] };
-  reloj?: { desde_s: number; cinco_s: number; hasta_s: number; rotulo: string };
+  reloj?: { desde_s: number; cinco_s: number; hasta_s: number; rotulo: string; /** borde de arriba en px */ y?: number };
   finish?: { desde_s: number; hasta_s: number; texto: string[] };
   cta: { en_s: number; frase: string[]; logo: string };
 };
@@ -163,7 +163,7 @@ const Reloj: React.FC<{ r: NonNullable<Diciembre["reloj"]> }> = ({ r }) => {
   return (
     <AbsoluteFill style={{ pointerEvents: "none" }}>
       <div style={{
-        position: "absolute", top: 200, width: 560, left: (width - 560) / 2, opacity: entra * sale,
+        position: "absolute", top: r.y ?? 200, width: 560, left: (width - 560) / 2, opacity: entra * sale,
         transform: `translate(${sac.x}px, ${sac.y + (1 - entra) * -40}px) scale(${golpe})`,
         background: "rgba(8,8,8,0.86)", borderRadius: 26, padding: "18px 0 24px", textAlign: "center",
         border: `3px solid ${llego ? "#ff2b1c" : "rgba(255,255,255,0.12)"}`, boxShadow: llego ? "0 0 50px rgba(255,40,20,0.55)" : "0 16px 40px rgba(0,0,0,0.5)",
