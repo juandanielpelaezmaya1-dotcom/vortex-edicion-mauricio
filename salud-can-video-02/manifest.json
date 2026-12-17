@@ -39,7 +39,7 @@
       "in_s": 5.0,
       "out_s": 9.7,
       "volumen": 0,
-      "filtro": "lut3d=color/apoyo.cube",
+      "filtro": "lut3d=color/apoyo.cube,curves=all='0/0 0.12/0.14 0.35/0.53 0.7/0.86 1/1',eq=saturation=1.1",
       "transicion": {
         "tipo": "desenfoque",
         "duracion_s": 0.13
@@ -190,7 +190,7 @@
       "in_s": 0.5,
       "out_s": 4.73,
       "volumen": 0,
-      "filtro": "lut3d=color/apoyo.cube",
+      "filtro": "lut3d=color/apoyo.cube,eq=contrast=1.12:gamma=0.88:saturation=1.1",
       "transicion": {
         "tipo": "desenfoque",
         "duracion_s": 0.13
@@ -215,7 +215,7 @@
       "in_s": 3.5,
       "out_s": 8.73,
       "volumen": 0,
-      "filtro": "lut3d=color/apoyo.cube",
+      "filtro": "lut3d=color/apoyo.cube,eq=contrast=1.12:gamma=0.88:saturation=1.1",
       "transicion": {
         "tipo": "desenfoque",
         "duracion_s": 0.13
@@ -267,7 +267,7 @@
     {
       "archivo": "material/video-salud-can-02.mp4",
       "in_s": 48.21,
-      "out_s": 51.68,
+      "out_s": 51.2,
       "volumen": 0,
       "zoom": {
         "tipo": "out",
@@ -462,7 +462,7 @@
     {
       "archivo": "material/video-salud-can-02.mp4",
       "in_s": 46.3,
-      "out_s": 51.46,
+      "out_s": 51.199999999999996,
       "en_s": 69.985,
       "limpiar": false,
       "ganancia_db": -4.9,
@@ -475,7 +475,7 @@
       "archivo": "material/video-salud-can-02.mp4",
       "in_s": 95.98,
       "out_s": 106.17,
-      "en_s": 75.365,
+      "en_s": 74.885,
       "limpiar": false,
       "ganancia_db": -4.9,
       "fundido_s": [
@@ -516,7 +516,7 @@
     },
     {
       "archivo": "material/efectos/slow-woosh.wav",
-      "en_s": 74.595,
+      "en_s": 74.115,
       "volumen": 0.4
     },
     {
@@ -531,12 +531,12 @@
     },
     {
       "archivo": "material/efectos/woosh.wav",
-      "en_s": 86.025,
+      "en_s": 85.545,
       "volumen": 0.48
     },
     {
       "archivo": "material/efectos/cinematic.wav",
-      "en_s": 87.245,
+      "en_s": 86.765,
       "volumen": 0.42
     }
   ],
@@ -672,7 +672,7 @@
       {
         "texto": "de venir a / **SaludCan**",
         "palabras": 5,
-        "hasta_s": 75.245
+        "hasta_s": 74.845
       },
       {
         "texto": "Recomendado / siempre que puedo"
@@ -688,7 +688,7 @@
       },
       {
         "texto": "digo que / *vengan acá*",
-        "hasta_s": 86.455
+        "hasta_s": 85.975
       }
     ]
   },
@@ -749,7 +749,7 @@
     },
     {
       "archivo": "material/motion/cierre.webm",
-      "en_s": 86.155,
+      "en_s": 85.675,
       "duracion_s": 3.0,
       "mezcla": "normal",
       "encima": true

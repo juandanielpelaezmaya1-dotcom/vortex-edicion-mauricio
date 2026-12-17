@@ -88,6 +88,10 @@ def corte_out(i):
 # vis: [(palabra desde la que entra, fuente)]; fuente "A" = el testimonio en sincronia,
 # o (toma, in_s en la toma, opciones). motion: (pieza, props extra, palabras marca).
 A = "A"
+# Color por toma, despues de la LUT comun (notas de Mauricio, borrador 2)
+ACLARAR = "curves=all='0/0 0.12/0.14 0.35/0.53 0.7/0.86 1/1',eq=saturation=1.1"  # Burbuja (6578), oscura
+DENSIDAD = "eq=contrast=1.12:gamma=0.88:saturation=1.1"  # 6595 y 6604, muy claras
+CAMBIO_TESTIMONIO = 51.22  # en el Video 02: Fernando hasta aqui, Alejandra desde aqui
 TRAMOS = [
     dict(nom="gancho tatuaje", p=(163, 175), vis=[(163, ("6592", 3.0, {"zoom": {"tipo": "in", "intensidad": 1.08}}))],
          frases=["mis _tres perritos_", "que ahorita pues / ya me acompañan", "desde otro / *plano astral*"],
@@ -95,7 +99,7 @@ TRAMOS = [
     dict(nom="alejandra se presenta", p=(126, 132), vis=[(126, A)],
          frases=[{"ocultar": True, "palabras": 7}],
          motion=[("credencial", {"nombre": "Alejandra Romo", "sub": "y Burbuja", "dibujo": "17"}, [126, 131])]),
-    dict(nom="burbuja", p=(138, 146), vis=[(138, ("6578", 5.0, {}))],
+    dict(nom="burbuja", p=(138, 146), vis=[(138, ("6578", 5.0, {"extra": ACLARAR}))],
          frases=["con _Burbuja_", "que es la perrita / de la _familia_"]),
     dict(nom="fernando se presenta", p=(0, 9), vis=[(0, A)], cambio=True,
          frases=[{"ocultar": True, "palabras": 10}],
@@ -106,19 +110,19 @@ TRAMOS = [
          frases=[{"texto": "y siempre hemos sido / pacientes de **SaludCan**", "palabras": 8}, "con el doctor / _Alexander_"]),
     dict(nom="alejandra 10 años", p=(147, 159), vis=[(147, A), (156, ("6596", 13.0, {}))], cambio=True,
          frases=[{"ocultar": True, "palabras": 6}, {"texto": "conozco / **SaludCan**", "palabras": 3}, "confío en ellos / _plenamente_"],
-         motion=[("diez", {"x": 0.74, "y": 0.5}, [147, 151, 152, 153], 153)]),
+         motion=[("diez", {"x": 0.76, "y": 0.5}, [147, 151, 152, 153], 153)]),
     dict(nom="kika 10 años", p=(32, 42), vis=[(32, ("6573", 3.5, {"zoom": {"tipo": "in", "intensidad": 1.06}}))], cambio=True,
          frases=[{"ocultar": True, "palabras": 6}, "ha venido / a sus _controles_"],
-         motion=[("diez", {"x": 0.74, "y": 0.5}, [32, 36, 37, 38], 38)]),
+         motion=[("diez", {"x": 0.76, "y": 0.5}, [32, 36, 37, 38], 38)]),
     dict(nom="patologias", p=(69, 86), vis=[(69, A), (76, ("6572", 2.0, {"zoom": {"tipo": "in", "intensidad": 1.06}})), (81, ("6566", 5.0, {}))],
          frases=["a pesar de que / por su edad", "pues ya tiene", {"ocultar": True, "palabras": 8}],
          motion=[("fichas", {"titulo": "Patologías", "items": ["Tiroides", "Cadera"]}, [79, 82, 86])]),
     dict(nom="recomendaciones", p=(87, 96), vis=[(87, A)],
          frases=["pero las / _recomendaciones_", "del doctor siempre / han sido _las mejores_"]),
-    dict(nom="bruno", p=(176, 191), vis=[(176, ("6595", 0.5, {})), (183, A)], cambio=True,
+    dict(nom="bruno", p=(176, 191), vis=[(176, ("6595", 0.5, {"extra": DENSIDAD})), (183, A)], cambio=True,
          frases=["atendieron todas / sus _dolencias_", "el mayor era", "*Bruno*", "que a sus 15 años / lo dio _todo_"],
          motion=[("corazon", {}, [189, 191])]),
-    dict(nom="cachorro + confianza", p=(192, 215), vis=[(192, ("6604", 3.5, {})), (200, ("6601", 0.5, {})), (206, ("6607", 1.0, {"zoom": {"tipo": "in", "intensidad": 1.06}})), (210, A)],
+    dict(nom="cachorro + confianza", p=(192, 215), vis=[(192, ("6604", 3.5, {"extra": DENSIDAD})), (200, ("6601", 0.5, {})), (206, ("6607", 1.0, {"zoom": {"tipo": "in", "intensidad": 1.06}})), (210, A)],
          frases=["y desde que era / muy _cachorro_", "estuvo aquí", "le atendieron una", {"ocultar": True, "palabras": 7},
                  "mi *total* / *confianza*", {"texto": "con **SaludCan**", "palabras": 3}],
          motion=[("fichas", {"items": ["Displasia de cadera", "2 pancreatitis"]}, [203, 206], 210), ("confianza", {}, [211, 212], 214)]),
@@ -138,8 +142,11 @@ na = 0
 for k, T in enumerate(TRAMOS):
     a, b = T["p"]
     s_in, s_out = corte_in(a), corte_out(b)
+    # El tramo (con su aire) no puede pasar al otro testimonio: se le quita el aire que cruce.
+    tope = CAMBIO_TESTIMONIO - 0.02 if s_in < CAMBIO_TESTIMONIO else 1e9
+    s_out = min(s_out, tope)
     dur = s_out - s_in
-    largo = dur + HUECO  # lo que ocupa en la linea de tiempo (el aire queda al final)
+    largo = min(dur + HUECO, tope - s_in)  # lo que ocupa en la linea de tiempo (el aire queda al final)
     pistas.append({"archivo": FUENTE, "in_s": s_in, "out_s": s_out, "en_s": round(t, 3), "limpiar": False,
                    "ganancia_db": GANANCIA, "fundido_s": [0.03, 0.06]})
     if T.get("cambio"):
@@ -159,7 +166,7 @@ for k, T in enumerate(TRAMOS):
         if j + 1 < len(fr) and fr[j + 1].get("ocultar"):
             f["hasta_s"] = round(tl(w) - 0.3, 3)
         elif j + 1 == len(fr):
-            f["hasta_s"] = round(t + dur + 0.1, 3) if k + 1 < len(TRAMOS) else "CORTINA"
+            f["hasta_s"] = round(t + min(dur + 0.1, largo - 0.04), 3) if k + 1 < len(TRAMOS) else "CORTINA"
     assert w == b + 1, f"tramo {k + 1}: las frases cubren {w - a} palabras y el tramo tiene {b - a + 1}"
     frases += fr
     # lo que se ve
@@ -173,9 +180,11 @@ for k, T in enumerate(TRAMOS):
             na += 1
         else:
             toma, cin, op = fuente
+            op = dict(op)
+            extra = op.pop("extra", None)
             c = {"archivo": f"material/apoyo/C20261214_{toma}.MP4", "in_s": cin, "out_s": round(cin + v1 - v0, 3), "volumen": 0, **op}
             if toma != "6600":
-                c["filtro"] = LUT
+                c["filtro"] = LUT + (f",{extra}" if extra else "")
         if j == 0 and k > 0:
             c["transicion"] = {"tipo": "desenfoque", "duracion_s": 0.13}
         clips.append(c)

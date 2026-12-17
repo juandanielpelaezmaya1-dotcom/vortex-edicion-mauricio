@@ -143,7 +143,7 @@ const Corazones: React.FC<{ r: Reloj; en: number; x: number; y: number; n: numbe
 
 // ---------- piezas ----------
 
-/** Gancho del tatuaje: «mis tres perritos» = tres huellas; «plano astral» = suben y se vuelven estrellas. */
+/** Gancho del tatuaje: «mis tres perritos» = tres huellas; en «plano astral» suben y se desvanecen. */
 const Astral: React.FC<SaludCan02Props> = ({ dur, marcas }) => {
   const r = useReloj(dur);
   const { width, height } = useVideoConfig();
@@ -155,37 +155,17 @@ const Astral: React.FC<SaludCan02Props> = ({ dur, marcas }) => {
     <AbsoluteFill style={{ opacity: fuera }}>
       {POS.map(([px, py], i) => {
         const en = tres + i * 0.17;
-        const vuelve = rango(r.t, astral - 0.1 + i * 0.08, astral + 0.35 + i * 0.08, SUAVE); // huella -> estrella
+        const vuelve = rango(r.t, astral - 0.1 + i * 0.08, astral + 0.6 + i * 0.08, SUAVE); // se desvanece subiendo
         const x = width * px;
         const y = height * py - sube * (170 + i * 40);
         return (
           <React.Fragment key={i}>
             <div style={{ opacity: 1 - vuelve }}>
-              <Insignia r={r} en={en} x={x} y={y} d={150} escala={1 - vuelve * 0.5}>
+              <Insignia r={r} en={en} x={x} y={y} d={150} escala={1 - vuelve * 0.25}>
                 <Huella size={92} color={AZUL} />
               </Insignia>
             </div>
-            <Estrella size={110} color={i === 1 ? AMBAR : "#FFFFFF"}
-              style={{
-                position: "absolute", left: x - 55, top: y - 55,
-                transform: `scale(${vuelve * (0.85 + 0.15 * Math.sin(r.t * 7 + i))}) rotate(${vuelve * 90}deg)`,
-                filter: "drop-shadow(0 0 18px rgba(255,255,255,0.85))",
-              }} />
           </React.Fragment>
-        );
-      })}
-      {/* polvo de estrellas que sube desde el brazo en «plano astral» */}
-      {Array.from({ length: 16 }, (_, i) => {
-        const en = plano + random(`ae${i}`) * 0.9;
-        const dt = r.t - en;
-        if (dt < 0) return null;
-        const x = width * (0.2 + random(`ax${i}`) * 0.6) + Math.sin(dt * 2 + i) * 20;
-        const y = height * (0.5 - random(`ay${i}`) * 0.12) - dt * (260 + random(`av${i}`) * 200);
-        const tam = 18 + random(`at${i}`) * 26;
-        const brillo = 0.55 + 0.45 * Math.sin(dt * 9 + i);
-        return (
-          <Estrella key={i} size={tam} color={i % 3 ? "#FFFFFF" : AMBAR}
-            style={{ position: "absolute", left: x, top: y, opacity: Math.min(1, dt * 4) * brillo, filter: "drop-shadow(0 0 10px rgba(255,255,255,0.9))" }} />
         );
       })}
     </AbsoluteFill>
@@ -204,28 +184,28 @@ const Credencial: React.FC<SaludCan02Props> = ({ dur, marcas, nombre = "", sub =
   const n = rango(r.t, enNombre - 0.1, enNombre + 0.35);
   const s = rango(r.t, enSub - 0.1, enSub + 0.35);
   const raya = rango(r.t, enSub, enSub + 0.5);
-  const W = 700, H = 210, Y = height * 0.6;
+  const W = 660, H = 140, Y = height * 0.6;
   return (
     <AbsoluteFill style={{ opacity: Math.min(1, e * 2) * fuera }}>
       <div style={{
-        position: "absolute", left: (width - W) / 2, top: Y - H / 2, width: W, height: H, borderRadius: 105,
+        position: "absolute", left: (width - W) / 2, top: Y - H / 2, width: W, height: H, borderRadius: H / 2,
         background: "#FFFFFF", boxShadow: SOMBRA, transform: `translateY(${(1 - e) * 120}px) scale(${0.88 + e * 0.12})`,
         display: "flex", alignItems: "center", fontFamily: FUENTE, overflow: "hidden",
       }}>
-        <div style={{ width: H - 30, height: H - 30, margin: 15, borderRadius: "50%", background: AZUL, flexShrink: 0, display: "flex", alignItems: "center", justifyContent: "center" }}>
-          <Dibujo f={dibujo} w={128} blanco />
+        <div style={{ width: H - 28, height: H - 28, margin: 14, borderRadius: "50%", background: AZUL, flexShrink: 0, display: "flex", alignItems: "center", justifyContent: "center" }}>
+          <Dibujo f={dibujo} w={84} blanco />
         </div>
         <div style={{ paddingLeft: 22 }}>
-          <div style={{ fontWeight: 700, fontSize: 58, color: MARINO, lineHeight: 1.05, opacity: n, transform: `translateX(${(1 - n) * 30}px)`, whiteSpace: "nowrap" }}>{nombre}</div>
-          <div style={{ fontWeight: 500, fontSize: 42, color: AZUL, marginTop: 6, opacity: s, transform: `translateX(${(1 - s) * 30}px)`, whiteSpace: "nowrap" }}>{sub}</div>
-          <div style={{ height: 7, width: 150 * raya, background: AMBAR, borderRadius: 4, marginTop: 10 }} />
+          <div style={{ fontWeight: 700, fontSize: 54, color: MARINO, lineHeight: 1.0, opacity: n, transform: `translateX(${(1 - n) * 30}px)`, whiteSpace: "nowrap" }}>{nombre}</div>
+          <div style={{ fontWeight: 500, fontSize: 38, color: AZUL, marginTop: 2, opacity: s, transform: `translateX(${(1 - s) * 30}px)`, whiteSpace: "nowrap" }}>{sub}</div>
+          <div style={{ height: 5, width: 130 * raya, background: AMBAR, borderRadius: 3, marginTop: 6 }} />
         </div>
       </div>
     </AbsoluteFill>
   );
 };
 
-/** «más de 10 años»: el numero rueda de 0 a 10 adentro de una insignia y salen chispas. */
+/** «más de 10 años»: «+10 años» en bold grande, el numero rueda de 0 a 10 y salen chispas. */
 const Diez: React.FC<SaludCan02Props> = ({ dur, marcas, x = 0.5, y = 0.47 }) => {
   useCausten();
   const r = useReloj(dur);
@@ -235,17 +215,20 @@ const Diez: React.FC<SaludCan02Props> = ({ dur, marcas, x = 0.5, y = 0.47 }) => 
   const cuenta = Math.round(interpolate(r.t, [en + 0.15, diez + 0.1], [0, 10], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.bezier(0.3, 0, 0.2, 1) }));
   const golpe = resorte(r, diez + 0.1, 7, 220, 0.5);
   const a = rango(r.t, anios - 0.12, anios + 0.25);
-  const X = width * x, Y = height * y, D = 270;
+  const entra = resorte(r, en, 11, 150, 0.7);
+  const X = width * x, Y = height * y, D = 300;
   return (
     <AbsoluteFill style={{ opacity: fuera, transform: `scale(${0.9 + fuera * 0.1})`, transformOrigin: `${X}px ${Y}px` }}>
-      <Insignia r={r} en={en} x={X} y={Y} d={D}>
-        <div style={{ fontFamily: FUENTE, textAlign: "center", color: MARINO, marginTop: -6 }}>
-          <div style={{ fontWeight: 700, fontSize: 112, color: AZUL, lineHeight: 1, transform: `scale(${r.t > diez ? 1 + (1 - golpe) * 0.25 : 1})` }}>
-            <span style={{ fontSize: 70, verticalAlign: "top", color: AMBAR }}>+</span>{cuenta}
-          </div>
-          <div style={{ fontWeight: 500, fontSize: 46, opacity: a, transform: `translateY(${(1 - a) * 14}px)` }}>años</div>
+      <div style={{
+        position: "absolute", left: X - 300, top: Y - 170, width: 600, height: 340, fontFamily: FUENTE, textAlign: "center",
+        color: "#FFFFFF", textShadow: "0 4px 22px rgba(6,36,74,0.7), 0 2px 6px rgba(6,36,74,0.55)",
+        transform: `scale(${entra})`, opacity: Math.min(1, entra * 2),
+      }}>
+        <div style={{ fontWeight: 700, fontSize: 210, lineHeight: 0.95, transform: `scale(${r.t > diez ? 1 + (1 - golpe) * 0.2 : 1})` }}>
+          <span style={{ fontSize: 130, verticalAlign: "top", color: AMBAR }}>+</span>{cuenta}
         </div>
-      </Insignia>
+        <div style={{ fontWeight: 700, fontSize: 92, lineHeight: 1, opacity: a, transform: `translateY(${(1 - a) * 18}px)` }}>años</div>
+      </div>
       {Array.from({ length: 10 }, (_, i) => {
         const dt = r.t - (diez + 0.1);
         if (dt < 0) return null;
