@@ -24,6 +24,7 @@ import { JulissaKTips, FPS_JKT, DURACION_JKT_S } from "./JulissaKTips";
 import { SaludCanCierre, DURACION_SC_S } from "./SaludCanCierre";
 import { SaludCanTransicion, DURACION_SCT_S } from "./SaludCanTransicion";
 import { SaludCanMotion, SaludCanMotionProps, framesPiezaSC } from "./SaludCanMotion";
+import { SaludCan02Motion, SaludCan02Props, framesSC2 } from "./SaludCan02Motion";
 import { AmbrosiaReel, AmbrosiaProps, framesAmbrosia } from "./AmbrosiaReel";
 import { EmpanadasMajo, EmpanadasMajoProps, framesEmpanadasMajo } from "./EmpanadasMajo";
 
@@ -178,6 +179,11 @@ export const RemotionRoot: React.FC = () => (
     {/* Salud Can video 01: una pieza de motion por render (--props='{"pieza":"horario"}'), con alfa. */}
     <Composition id="SaludCanMotion9x16" component={SaludCanMotion} defaultProps={{ pieza: "horario" } as SaludCanMotionProps}
       calculateMetadata={({ props }) => ({ durationInFrames: framesPiezaSC(props, 59.94) })}
+      durationInFrames={60} fps={59.94} width={1080} height={1920} />
+    {/* Salud Can video 02: piezas de motion con tiempos de montaje/motion.json (--props=archivo, --public-dir=../salud-can-video-02). */}
+    <Composition id="SaludCan02Motion9x16" component={SaludCan02Motion}
+      defaultProps={{ pieza: "diez", dur: 2.2, marcas: [0.25, 1.3, 1.7, 2.2] } as SaludCan02Props}
+      calculateMetadata={({ props }) => ({ durationInFrames: framesSC2(props, 59.94) })}
       durationInFrames={60} fps={59.94} width={1080} height={1920} />
     {/* Salud Can: transicion del logo viejo al nuevo (--public-dir=../salud-can-transicion-logo). */}
     <Composition id="SaludCanTransicion9x16" component={SaludCanTransicion} durationInFrames={DURACION_SCT_S * 30} fps={30} width={1080} height={1920} />

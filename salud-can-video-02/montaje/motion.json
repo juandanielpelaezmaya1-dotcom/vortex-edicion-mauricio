@@ -1,0 +1,110 @@
+{
+  "astral-01": {
+    "pieza": "astral",
+    "dur": 5.125,
+    "marcas": [
+      0.24,
+      0.46,
+      3.68,
+      4.02
+    ],
+    "_en_s": 0.0
+  },
+  "credencial-02": {
+    "pieza": "credencial",
+    "dur": 2.46,
+    "marcas": [
+      0.25,
+      1.25
+    ],
+    "nombre": "Alejandra Romo",
+    "sub": "y Burbuja",
+    "dibujo": "17",
+    "_en_s": 5.185
+  },
+  "credencial-04": {
+    "pieza": "credencial",
+    "dur": 4.52,
+    "marcas": [
+      0.25,
+      1.83,
+      3.27
+    ],
+    "nombre": "Fernando",
+    "sub": "y Kika María",
+    "dibujo": "21",
+    "_en_s": 12.335
+  },
+  "diez-07": {
+    "pieza": "diez",
+    "dur": 2.18,
+    "marcas": [
+      0.25,
+      1.31,
+      1.73,
+      2.23
+    ],
+    "x": 0.74,
+    "y": 0.5,
+    "_en_s": 25.59
+  },
+  "diez-08": {
+    "pieza": "diez",
+    "dur": 2.26,
+    "marcas": [
+      0.25,
+      1.11,
+      1.75,
+      2.31
+    ],
+    "x": 0.74,
+    "y": 0.5,
+    "_en_s": 31.585
+  },
+  "fichas-09": {
+    "pieza": "fichas",
+    "dur": 4.41,
+    "marcas": [
+      0.25,
+      2.75,
+      3.75
+    ],
+    "titulo": "Patologías",
+    "items": [
+      "Tiroides",
+      "Cadera"
+    ],
+    "_en_s": 39.165
+  },
+  "corazon-11": {
+    "pieza": "corazon",
+    "dur": 1.83,
+    "marcas": [
+      0.25,
+      0.93
+    ],
+    "_en_s": 53.715
+  },
+  "fichas-12": {
+    "pieza": "fichas",
+    "dur": 4.76,
+    "marcas": [
+      0.25,
+      1.97
+    ],
+    "items": [
+      "Displasia de cadera",
+      "2 pancreatitis"
+    ],
+    "_en_s": 61.355
+  },
+  "confianza-12": {
+    "pieza": "confianza",
+    "dur": 2.72,
+    "marcas": [
+      0.25,
+      0.65
+    ],
+    "_en_s": 66.235
+  }
+}

@@ -1,1681 +1,1338 @@
 [
   {
-    "text": " Hola,",
-    "startMs": 1080,
-    "endMs": 1500,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " mi",
-    "startMs": 1500,
-    "endMs": 1760,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " nombre",
-    "startMs": 1880,
-    "endMs": 2160,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " es",
-    "startMs": 2160,
-    "endMs": 2420,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Fernando",
-    "startMs": 2660,
-    "endMs": 3340,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " y",
-    "startMs": 3480,
-    "endMs": 3670,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " ella",
-    "startMs": 3780,
-    "endMs": 4000,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " es",
-    "startMs": 4000,
-    "endMs": 4100,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Kika",
-    "startMs": 4100,
-    "endMs": 4500,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " María,",
-    "startMs": 4560,
-    "endMs": 5100,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " es",
-    "startMs": 5440,
-    "endMs": 5640,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " una",
-    "startMs": 5640,
-    "endMs": 5970,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " pastor",
-    "startMs": 6020,
-    "endMs": 6560,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " que",
-    "startMs": 7120,
-    "endMs": 7260,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " ya",
-    "startMs": 7260,
-    "endMs": 7420,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " va",
-    "startMs": 7420,
-    "endMs": 7640,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " a",
-    "startMs": 7640,
-    "endMs": 7720,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " cumplir",
-    "startMs": 7720,
-    "endMs": 8140,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " 12",
-    "startMs": 8140,
-    "endMs": 8400,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " años",
-    "startMs": 8840,
-    "endMs": 9240,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " y",
-    "startMs": 10120,
-    "endMs": 10310,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " siempre",
-    "startMs": 10340,
-    "endMs": 10580,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " hemos",
-    "startMs": 10580,
-    "endMs": 10860,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " sido",
-    "startMs": 10860,
-    "endMs": 11180,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " pacientes",
-    "startMs": 11180,
-    "endMs": 11760,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " de",
-    "startMs": 11760,
-    "endMs": 11940,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Salud",
-    "startMs": 11940,
-    "endMs": 12120,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Khan",
-    "startMs": 12120,
-    "endMs": 12340,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " con",
-    "startMs": 12340,
-    "endMs": 12500,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " el",
-    "startMs": 12500,
-    "endMs": 12760,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " doctor",
-    "startMs": 13220,
-    "endMs": 13760,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Alexander.",
-    "startMs": 13940,
-    "endMs": 14760,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Kika",
-    "startMs": 14800,
-    "endMs": 15100,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " hace",
-    "startMs": 15100,
-    "endMs": 15320,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " más",
-    "startMs": 15320,
-    "endMs": 15480,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " de",
-    "startMs": 15480,
-    "endMs": 15660,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " 10",
-    "startMs": 15660,
-    "endMs": 15920,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " años",
-    "startMs": 16300,
-    "endMs": 16700,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " ha",
-    "startMs": 16860,
-    "endMs": 17020,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " venido",
-    "startMs": 17020,
-    "endMs": 17180,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " a",
-    "startMs": 17180,
-    "endMs": 17370,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " sus",
-    "startMs": 17500,
-    "endMs": 17830,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " controles,",
-    "startMs": 17980,
-    "endMs": 18800,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " tuvo",
-    "startMs": 18960,
-    "endMs": 19200,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " su",
-    "startMs": 19200,
-    "endMs": 19360,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " esterilización",
-    "startMs": 19360,
-    "endMs": 20080,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " aquí",
-    "startMs": 20080,
-    "endMs": 20240,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " en",
-    "startMs": 20240,
-    "endMs": 20400,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " la",
-    "startMs": 20400,
-    "endMs": 20480,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " clínica",
-    "startMs": 20480,
-    "endMs": 20960,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Salud",
-    "startMs": 20960,
-    "endMs": 21380,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Khan",
-    "startMs": 21380,
-    "endMs": 21780,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " y",
-    "startMs": 22020,
-    "endMs": 22140,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " nos",
-    "startMs": 22140,
-    "endMs": 22280,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " ha",
-    "startMs": 22280,
-    "endMs": 22420,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " ido",
-    "startMs": 22420,
-    "endMs": 22740,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " muy",
-    "startMs": 22740,
-    "endMs": 23070,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " bien.",
-    "startMs": 23200,
-    "endMs": 23670,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Alexander",
-    "startMs": 24100,
-    "endMs": 24420,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " siempre",
-    "startMs": 24420,
-    "endMs": 24500,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " ha",
-    "startMs": 24500,
-    "endMs": 24640,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " sido",
-    "startMs": 24640,
-    "endMs": 24860,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " muy",
-    "startMs": 24860,
-    "endMs": 25120,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " paciente",
-    "startMs": 25120,
-    "endMs": 25680,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " con",
-    "startMs": 25680,
-    "endMs": 26010,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " ella",
-    "startMs": 26180,
-    "endMs": 26580,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " y",
-    "startMs": 27220,
-    "endMs": 27410,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " ella",
-    "startMs": 27520,
-    "endMs": 27920,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " también,",
-    "startMs": 28080,
-    "endMs": 28700,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " a",
-    "startMs": 28700,
-    "endMs": 28890,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " pesar",
-    "startMs": 28900,
-    "endMs": 29220,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " de",
-    "startMs": 29220,
-    "endMs": 29380,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " que",
-    "startMs": 29380,
-    "endMs": 29400,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " por",
-    "startMs": 29400,
-    "endMs": 29730,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " su",
-    "startMs": 30540,
-    "endMs": 30720,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " edad",
-    "startMs": 30720,
-    "endMs": 31000,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " pues",
-    "startMs": 31000,
-    "endMs": 31200,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " ya",
-    "startMs": 31200,
-    "endMs": 31460,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " tiene",
-    "startMs": 31840,
-    "endMs": 32200,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " ciertas",
-    "startMs": 32200,
-    "endMs": 32680,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " patologías",
-    "startMs": 32680,
-    "endMs": 33500,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " de",
-    "startMs": 34420,
-    "endMs": 34680,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " tiroides",
-    "startMs": 34700,
-    "endMs": 35260,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " y",
-    "startMs": 35260,
-    "endMs": 35360,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " de",
-    "startMs": 35360,
-    "endMs": 35560,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " su",
-    "startMs": 35560,
-    "endMs": 35700,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " cadera",
-    "startMs": 35700,
-    "endMs": 36240,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " pero",
-    "startMs": 36980,
-    "endMs": 37320,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " las",
-    "startMs": 37320,
-    "endMs": 37650,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " recomendaciones",
-    "startMs": 37740,
-    "endMs": 38260,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " del",
-    "startMs": 38260,
-    "endMs": 38540,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " doctor",
-    "startMs": 38540,
-    "endMs": 38880,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " siempre",
-    "startMs": 38880,
-    "endMs": 39020,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " han",
-    "startMs": 39020,
-    "endMs": 39180,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " sido",
-    "startMs": 39180,
-    "endMs": 39440,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " las",
-    "startMs": 39440,
-    "endMs": 39770,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " mejores",
-    "startMs": 39880,
-    "endMs": 40490,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " y",
-    "startMs": 40560,
-    "endMs": 40620,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " el",
-    "startMs": 40620,
-    "endMs": 40740,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " día",
-    "startMs": 40740,
-    "endMs": 40860,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " de",
-    "startMs": 40860,
-    "endMs": 40960,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " hoy",
-    "startMs": 40960,
-    "endMs": 41280,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " estamos",
-    "startMs": 41280,
-    "endMs": 41540,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " aquí",
-    "startMs": 41540,
-    "endMs": 41920,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " en",
-    "startMs": 41920,
-    "endMs": 42180,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " control",
-    "startMs": 42360,
-    "endMs": 42970,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " como",
-    "startMs": 43020,
-    "endMs": 43420,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " siempre",
-    "startMs": 43540,
-    "endMs": 43900,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " y",
-    "startMs": 43900,
-    "endMs": 43980,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " está",
-    "startMs": 43980,
-    "endMs": 44280,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " muy",
-    "startMs": 44280,
-    "endMs": 44610,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " tranquila",
-    "startMs": 44620,
-    "endMs": 45370,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " y",
-    "startMs": 46440,
-    "endMs": 46620,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " ella",
-    "startMs": 46620,
-    "endMs": 46780,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " está",
-    "startMs": 46780,
-    "endMs": 47060,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " muy",
-    "startMs": 47060,
-    "endMs": 47390,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " bien",
-    "startMs": 47400,
-    "endMs": 47800,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " y",
-    "startMs": 48060,
-    "endMs": 48220,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " estamos",
-    "startMs": 48220,
-    "endMs": 48520,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " muy",
-    "startMs": 48520,
-    "endMs": 48850,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " contentos",
-    "startMs": 48940,
-    "endMs": 49480,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " de",
-    "startMs": 49480,
-    "endMs": 49660,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " venir",
-    "startMs": 49660,
-    "endMs": 49820,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " a",
-    "startMs": 49820,
-    "endMs": 49960,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Salud",
-    "startMs": 49960,
-    "endMs": 50430,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Khan.",
-    "startMs": 50720,
-    "endMs": 51190,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Buenos",
-    "startMs": 51740,
-    "endMs": 51980,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " días,",
-    "startMs": 51980,
-    "endMs": 52200,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " mi",
-    "startMs": 52200,
-    "endMs": 52440,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " nombre",
-    "startMs": 52440,
-    "endMs": 52500,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " es",
-    "startMs": 52500,
-    "endMs": 52740,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Alejandra",
-    "startMs": 52740,
-    "endMs": 53420,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Romo,",
-    "startMs": 53420,
-    "endMs": 53890,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " estoy",
-    "startMs": 54400,
-    "endMs": 54870,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " aquí",
-    "startMs": 55300,
-    "endMs": 55700,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " en",
-    "startMs": 55740,
-    "endMs": 55940,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Salud",
-    "startMs": 55940,
-    "endMs": 56340,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Khan",
-    "startMs": 56340,
-    "endMs": 56740,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " con",
-    "startMs": 57480,
-    "endMs": 57810,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Burbuja",
-    "startMs": 57820,
-    "endMs": 58430,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " que",
-    "startMs": 58960,
-    "endMs": 59240,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " es",
-    "startMs": 59240,
-    "endMs": 59360,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " la",
-    "startMs": 59360,
-    "endMs": 59480,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " perrita",
-    "startMs": 59480,
-    "endMs": 59800,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " de",
-    "startMs": 59800,
-    "endMs": 59980,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " la",
-    "startMs": 59980,
-    "endMs": 60240,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " familia.",
-    "startMs": 60600,
-    "endMs": 61280,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Desde",
-    "startMs": 61580,
-    "endMs": 61940,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " hace",
-    "startMs": 61940,
-    "endMs": 62200,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " más",
-    "startMs": 62200,
-    "endMs": 62400,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " de",
-    "startMs": 62400,
-    "endMs": 62640,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " 10",
-    "startMs": 62640,
-    "endMs": 62900,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " años",
-    "startMs": 63060,
-    "endMs": 63460,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " conozco",
-    "startMs": 63560,
-    "endMs": 64120,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Salud",
-    "startMs": 64120,
-    "endMs": 64590,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Khan,",
-    "startMs": 64980,
-    "endMs": 65450,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " confío",
-    "startMs": 65640,
-    "endMs": 65960,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " en",
-    "startMs": 65960,
-    "endMs": 66200,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " ellos",
-    "startMs": 66200,
-    "endMs": 66500,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " plenamente",
-    "startMs": 66500,
-    "endMs": 67320,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " porque",
-    "startMs": 67420,
-    "endMs": 67760,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " atendieron",
-    "startMs": 67760,
-    "endMs": 68200,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " a",
-    "startMs": 68200,
-    "endMs": 68390,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
     "text": " mis",
-    "startMs": 68400,
-    "endMs": 68660,
+    "startMs": -20,
+    "endMs": 240,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " tres",
-    "startMs": 68660,
-    "endMs": 68880,
+    "startMs": 240,
+    "endMs": 460,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " perritos",
-    "startMs": 68880,
-    "endMs": 69560,
+    "startMs": 460,
+    "endMs": 1140,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " que",
-    "startMs": 69640,
-    "endMs": 69860,
+    "startMs": 1220,
+    "endMs": 1440,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " ahorita",
-    "startMs": 69860,
-    "endMs": 70240,
+    "startMs": 1440,
+    "endMs": 1820,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " pues",
-    "startMs": 70240,
-    "endMs": 70440,
+    "startMs": 1820,
+    "endMs": 2020,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " ya",
-    "startMs": 70440,
-    "endMs": 70680,
+    "startMs": 2020,
+    "endMs": 2260,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " me",
-    "startMs": 70680,
-    "endMs": 70940,
+    "startMs": 2260,
+    "endMs": 2520,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " acompañan",
-    "startMs": 71060,
-    "endMs": 71540,
+    "startMs": 2640,
+    "endMs": 3120,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " desde",
-    "startMs": 71540,
-    "endMs": 71800,
+    "startMs": 3120,
+    "endMs": 3380,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " otro",
-    "startMs": 71800,
-    "endMs": 72100,
+    "startMs": 3380,
+    "endMs": 3680,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " plano",
-    "startMs": 72100,
-    "endMs": 72440,
+    "startMs": 3680,
+    "endMs": 4020,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " astral,",
-    "startMs": 72440,
-    "endMs": 73050,
+    "startMs": 4020,
+    "endMs": 4630,
     "timestampMs": null,
     "confidence": null
   },
   {
-    "text": " atendieron",
-    "startMs": 74320,
-    "endMs": 74840,
+    "text": " Buenos",
+    "startMs": 5435,
+    "endMs": 5675,
     "timestampMs": null,
     "confidence": null
   },
   {
-    "text": " todas",
-    "startMs": 74840,
-    "endMs": 75100,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " sus",
-    "startMs": 75100,
-    "endMs": 75340,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " dolencias,",
-    "startMs": 75340,
-    "endMs": 76160,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " el",
-    "startMs": 76360,
-    "endMs": 76540,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " mayor",
-    "startMs": 76540,
-    "endMs": 76920,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " era",
-    "startMs": 76920,
-    "endMs": 77250,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Bruno",
-    "startMs": 77460,
-    "endMs": 77930,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " que",
-    "startMs": 78340,
-    "endMs": 78500,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " a",
-    "startMs": 78500,
-    "endMs": 78680,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " sus",
-    "startMs": 78680,
-    "endMs": 79010,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " 15",
-    "startMs": 79080,
-    "endMs": 79340,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " años",
-    "startMs": 79760,
-    "endMs": 80040,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " lo",
-    "startMs": 80040,
-    "endMs": 80220,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " dio",
-    "startMs": 80220,
-    "endMs": 80550,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " todo",
-    "startMs": 80720,
-    "endMs": 81120,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " y",
-    "startMs": 81660,
-    "endMs": 81850,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " desde",
-    "startMs": 82380,
-    "endMs": 82850,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " que",
-    "startMs": 83200,
-    "endMs": 83400,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " era",
-    "startMs": 83400,
-    "endMs": 83730,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " muy",
-    "startMs": 83860,
-    "endMs": 84160,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " cachorro",
-    "startMs": 84160,
-    "endMs": 84840,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " estuvo",
-    "startMs": 85400,
-    "endMs": 85940,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " aquí",
-    "startMs": 86060,
-    "endMs": 86460,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " le",
-    "startMs": 86520,
-    "endMs": 86700,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " atendieron",
-    "startMs": 86700,
-    "endMs": 87120,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " una",
-    "startMs": 87120,
-    "endMs": 87450,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " displacia",
-    "startMs": 87460,
-    "endMs": 87960,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " de",
-    "startMs": 87960,
-    "endMs": 88140,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " cadera,",
-    "startMs": 88140,
-    "endMs": 88750,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " dos",
-    "startMs": 89180,
-    "endMs": 89500,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " pancreatitis",
-    "startMs": 89500,
-    "endMs": 90400,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " o",
-    "startMs": 90400,
-    "endMs": 90590,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " sea",
-    "startMs": 91080,
-    "endMs": 91410,
+    "text": " días,",
+    "startMs": 5675,
+    "endMs": 5895,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " mi",
-    "startMs": 92020,
-    "endMs": 92280,
+    "startMs": 5895,
+    "endMs": 6135,
     "timestampMs": null,
     "confidence": null
   },
   {
-    "text": " total",
-    "startMs": 92340,
-    "endMs": 92740,
+    "text": " nombre",
+    "startMs": 6135,
+    "endMs": 6195,
     "timestampMs": null,
     "confidence": null
   },
   {
-    "text": " confianza",
-    "startMs": 92740,
-    "endMs": 93490,
+    "text": " es",
+    "startMs": 6195,
+    "endMs": 6435,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Alejandra",
+    "startMs": 6435,
+    "endMs": 7115,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Romo,",
+    "startMs": 7115,
+    "endMs": 7585,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " con",
-    "startMs": 94560,
-    "endMs": 94860,
+    "startMs": 8565,
+    "endMs": 8895,
     "timestampMs": null,
     "confidence": null
   },
   {
-    "text": " Salud",
-    "startMs": 94860,
-    "endMs": 95330,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Khan.",
-    "startMs": 95400,
-    "endMs": 95870,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Recomendado",
-    "startMs": 96140,
-    "endMs": 97030,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " siempre",
-    "startMs": 97600,
-    "endMs": 98180,
+    "text": " Burbuja",
+    "startMs": 8905,
+    "endMs": 9515,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " que",
-    "startMs": 98180,
-    "endMs": 98510,
+    "startMs": 10045,
+    "endMs": 10325,
     "timestampMs": null,
     "confidence": null
   },
   {
-    "text": " puedo",
-    "startMs": 98620,
-    "endMs": 98900,
+    "text": " es",
+    "startMs": 10325,
+    "endMs": 10445,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 10445,
+    "endMs": 10565,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " perrita",
+    "startMs": 10565,
+    "endMs": 10885,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 10885,
+    "endMs": 11065,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 11065,
+    "endMs": 11325,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " familia.",
+    "startMs": 11685,
+    "endMs": 12365,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Hola,",
+    "startMs": 12585,
+    "endMs": 13005,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " mi",
+    "startMs": 13005,
+    "endMs": 13265,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " nombre",
+    "startMs": 13385,
+    "endMs": 13665,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " es",
+    "startMs": 13665,
+    "endMs": 13925,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Fernando",
+    "startMs": 14165,
+    "endMs": 14845,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " y",
-    "startMs": 98900,
-    "endMs": 99060,
+    "startMs": 14985,
+    "endMs": 15175,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ella",
+    "startMs": 15285,
+    "endMs": 15505,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " es",
+    "startMs": 15505,
+    "endMs": 15605,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Kika",
+    "startMs": 15605,
+    "endMs": 16005,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " María,",
+    "startMs": 16065,
+    "endMs": 16605,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " es",
+    "startMs": 16985,
+    "endMs": 17185,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 17185,
+    "endMs": 17515,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " pastor",
+    "startMs": 17565,
+    "endMs": 18105,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " que",
-    "startMs": 99060,
-    "endMs": 99280,
+    "startMs": 18665,
+    "endMs": 18805,
     "timestampMs": null,
     "confidence": null
   },
   {
-    "text": " alguien",
-    "startMs": 99280,
-    "endMs": 99680,
+    "text": " ya",
+    "startMs": 18805,
+    "endMs": 18965,
     "timestampMs": null,
     "confidence": null
   },
   {
-    "text": " me",
-    "startMs": 99680,
-    "endMs": 99940,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " pregunta",
-    "startMs": 100060,
-    "endMs": 100440,
+    "text": " va",
+    "startMs": 18965,
+    "endMs": 19185,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " a",
-    "startMs": 100440,
-    "endMs": 100630,
+    "startMs": 19185,
+    "endMs": 19265,
     "timestampMs": null,
     "confidence": null
   },
   {
-    "text": " quién",
-    "startMs": 101020,
-    "endMs": 101490,
+    "text": " cumplir",
+    "startMs": 19265,
+    "endMs": 19685,
     "timestampMs": null,
     "confidence": null
   },
   {
-    "text": " o",
-    "startMs": 101720,
-    "endMs": 101880,
+    "text": " 12",
+    "startMs": 19685,
+    "endMs": 19945,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " años",
+    "startMs": 20385,
+    "endMs": 20785,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 20870,
+    "endMs": 21060,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " siempre",
+    "startMs": 21090,
+    "endMs": 21330,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hemos",
+    "startMs": 21330,
+    "endMs": 21610,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sido",
+    "startMs": 21610,
+    "endMs": 21930,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " pacientes",
+    "startMs": 21930,
+    "endMs": 22510,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 22510,
+    "endMs": 22690,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Salud",
+    "startMs": 22690,
+    "endMs": 22870,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Khan",
+    "startMs": 22870,
+    "endMs": 23090,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 23090,
+    "endMs": 23250,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 23250,
+    "endMs": 23510,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " doctor",
+    "startMs": 23970,
+    "endMs": 24510,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Alexander.",
+    "startMs": 24690,
+    "endMs": 25510,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Desde",
+    "startMs": 25840,
+    "endMs": 26200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hace",
+    "startMs": 26200,
+    "endMs": 26460,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " más",
+    "startMs": 26460,
+    "endMs": 26660,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 26660,
+    "endMs": 26900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " 10",
+    "startMs": 26900,
+    "endMs": 27160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " años",
+    "startMs": 27320,
+    "endMs": 27720,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " conozco",
+    "startMs": 27820,
+    "endMs": 28380,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Salud",
+    "startMs": 28380,
+    "endMs": 28850,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Khan,",
+    "startMs": 29240,
+    "endMs": 29710,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " confío",
+    "startMs": 29900,
+    "endMs": 30220,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 30220,
+    "endMs": 30460,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ellos",
+    "startMs": 30460,
+    "endMs": 30760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " plenamente",
+    "startMs": 30760,
+    "endMs": 31580,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Kika",
+    "startMs": 31835,
+    "endMs": 32135,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hace",
+    "startMs": 32135,
+    "endMs": 32355,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " más",
+    "startMs": 32355,
+    "endMs": 32515,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 32515,
+    "endMs": 32695,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " 10",
+    "startMs": 32695,
+    "endMs": 32955,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " años",
+    "startMs": 33335,
+    "endMs": 33735,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ha",
+    "startMs": 33895,
+    "endMs": 34055,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " venido",
+    "startMs": 34055,
+    "endMs": 34215,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " a",
-    "startMs": 101880,
-    "endMs": 102070,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " dónde",
-    "startMs": 102100,
-    "endMs": 102480,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " dirigir",
-    "startMs": 102480,
-    "endMs": 102820,
+    "startMs": 34215,
+    "endMs": 34405,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " sus",
-    "startMs": 102820,
-    "endMs": 103150,
+    "startMs": 34535,
+    "endMs": 34865,
     "timestampMs": null,
     "confidence": null
   },
   {
-    "text": " mascotas,",
-    "startMs": 103280,
-    "endMs": 104030,
+    "text": " controles,",
+    "startMs": 35015,
+    "endMs": 35835,
     "timestampMs": null,
     "confidence": null
   },
   {
-    "text": " sin",
-    "startMs": 104260,
-    "endMs": 104540,
+    "text": " a",
+    "startMs": 35915,
+    "endMs": 36105,
     "timestampMs": null,
     "confidence": null
   },
   {
-    "text": " duda",
-    "startMs": 104540,
-    "endMs": 104900,
+    "text": " pesar",
+    "startMs": 36115,
+    "endMs": 36435,
     "timestampMs": null,
     "confidence": null
   },
   {
-    "text": " alguna",
-    "startMs": 104900,
-    "endMs": 105140,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " digo",
-    "startMs": 105140,
-    "endMs": 105380,
+    "text": " de",
+    "startMs": 36435,
+    "endMs": 36595,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " que",
-    "startMs": 105380,
-    "endMs": 105540,
+    "startMs": 36595,
+    "endMs": 36615,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " por",
+    "startMs": 36615,
+    "endMs": 36945,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " su",
+    "startMs": 37755,
+    "endMs": 37935,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " edad",
+    "startMs": 37935,
+    "endMs": 38215,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " pues",
+    "startMs": 38215,
+    "endMs": 38415,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ya",
+    "startMs": 38415,
+    "endMs": 38675,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tiene",
+    "startMs": 39055,
+    "endMs": 39415,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ciertas",
+    "startMs": 39415,
+    "endMs": 39895,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " patologías",
+    "startMs": 39895,
+    "endMs": 40715,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 41635,
+    "endMs": 41895,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tiroides",
+    "startMs": 41915,
+    "endMs": 42475,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 42475,
+    "endMs": 42575,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 42575,
+    "endMs": 42775,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " su",
+    "startMs": 42775,
+    "endMs": 42915,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " cadera",
+    "startMs": 42915,
+    "endMs": 43455,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " pero",
+    "startMs": 43775,
+    "endMs": 44115,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 44115,
+    "endMs": 44445,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " recomendaciones",
+    "startMs": 44535,
+    "endMs": 45055,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " del",
+    "startMs": 45055,
+    "endMs": 45335,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " doctor",
+    "startMs": 45335,
+    "endMs": 45675,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " siempre",
+    "startMs": 45675,
+    "endMs": 45815,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " han",
+    "startMs": 45815,
+    "endMs": 45975,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sido",
+    "startMs": 45975,
+    "endMs": 46235,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 46235,
+    "endMs": 46565,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " mejores",
+    "startMs": 46675,
+    "endMs": 47285,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " atendieron",
+    "startMs": 48245,
+    "endMs": 48765,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " todas",
+    "startMs": 48765,
+    "endMs": 49025,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sus",
+    "startMs": 49025,
+    "endMs": 49265,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " dolencias,",
+    "startMs": 49265,
+    "endMs": 50085,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 50285,
+    "endMs": 50465,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " mayor",
+    "startMs": 50465,
+    "endMs": 50845,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " era",
+    "startMs": 50845,
+    "endMs": 51175,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Bruno",
+    "startMs": 51385,
+    "endMs": 51855,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 52265,
+    "endMs": 52425,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 52425,
+    "endMs": 52605,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sus",
+    "startMs": 52605,
+    "endMs": 52935,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " 15",
+    "startMs": 53005,
+    "endMs": 53265,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " años",
+    "startMs": 53685,
+    "endMs": 53965,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " lo",
+    "startMs": 53965,
+    "endMs": 54145,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " dio",
+    "startMs": 54145,
+    "endMs": 54475,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " todo",
+    "startMs": 54645,
+    "endMs": 55045,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 55805,
+    "endMs": 55995,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " desde",
+    "startMs": 56525,
+    "endMs": 56995,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 57345,
+    "endMs": 57545,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " era",
+    "startMs": 57545,
+    "endMs": 57875,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " muy",
+    "startMs": 58005,
+    "endMs": 58305,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " cachorro",
+    "startMs": 58305,
+    "endMs": 58985,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " estuvo",
+    "startMs": 59545,
+    "endMs": 60085,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " aquí",
+    "startMs": 60205,
+    "endMs": 60605,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " le",
+    "startMs": 60665,
+    "endMs": 60845,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " atendieron",
+    "startMs": 60845,
+    "endMs": 61265,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 61265,
+    "endMs": 61595,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " displacia",
+    "startMs": 61605,
+    "endMs": 62105,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 62105,
+    "endMs": 62285,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " cadera,",
+    "startMs": 62285,
+    "endMs": 62895,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " dos",
+    "startMs": 63325,
+    "endMs": 63645,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " pancreatitis",
+    "startMs": 63645,
+    "endMs": 64545,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 64545,
+    "endMs": 64735,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sea",
+    "startMs": 65225,
+    "endMs": 65555,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " mi",
+    "startMs": 66165,
+    "endMs": 66425,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " total",
+    "startMs": 66485,
+    "endMs": 66885,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " confianza",
+    "startMs": 66885,
+    "endMs": 67635,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 68705,
+    "endMs": 69005,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Salud",
+    "startMs": 69005,
+    "endMs": 69475,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Khan.",
+    "startMs": 69545,
+    "endMs": 70015,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 70125,
+    "endMs": 70305,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ella",
+    "startMs": 70305,
+    "endMs": 70465,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " está",
+    "startMs": 70465,
+    "endMs": 70745,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " muy",
+    "startMs": 70745,
+    "endMs": 71075,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " bien",
+    "startMs": 71085,
+    "endMs": 71485,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 71745,
+    "endMs": 71905,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " estamos",
+    "startMs": 71905,
+    "endMs": 72205,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " muy",
+    "startMs": 72205,
+    "endMs": 72535,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " contentos",
+    "startMs": 72625,
+    "endMs": 73165,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 73165,
+    "endMs": 73345,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " venir",
+    "startMs": 73345,
+    "endMs": 73505,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 73505,
+    "endMs": 73645,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Salud",
+    "startMs": 73645,
+    "endMs": 74115,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Khan.",
+    "startMs": 74405,
+    "endMs": 74875,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Recomendado",
+    "startMs": 75525,
+    "endMs": 76415,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " siempre",
+    "startMs": 76985,
+    "endMs": 77565,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 77565,
+    "endMs": 77895,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " puedo",
+    "startMs": 78005,
+    "endMs": 78285,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 78285,
+    "endMs": 78445,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 78445,
+    "endMs": 78665,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " alguien",
+    "startMs": 78665,
+    "endMs": 79065,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " me",
+    "startMs": 79065,
+    "endMs": 79325,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " pregunta",
+    "startMs": 79445,
+    "endMs": 79825,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 79825,
+    "endMs": 80015,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " quién",
+    "startMs": 80405,
+    "endMs": 80875,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 81105,
+    "endMs": 81265,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 81265,
+    "endMs": 81455,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " dónde",
+    "startMs": 81485,
+    "endMs": 81865,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " dirigir",
+    "startMs": 81865,
+    "endMs": 82205,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sus",
+    "startMs": 82205,
+    "endMs": 82535,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " mascotas,",
+    "startMs": 82665,
+    "endMs": 83415,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sin",
+    "startMs": 83645,
+    "endMs": 83925,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " duda",
+    "startMs": 83925,
+    "endMs": 84285,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " alguna",
+    "startMs": 84285,
+    "endMs": 84525,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " digo",
+    "startMs": 84525,
+    "endMs": 84765,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 84765,
+    "endMs": 84925,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " vengan",
-    "startMs": 105420,
-    "endMs": 105880,
+    "startMs": 84805,
+    "endMs": 85265,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " acá.",
-    "startMs": 105880,
-    "endMs": 106210,
+    "startMs": 85265,
+    "endMs": 85595,
     "timestampMs": null,
     "confidence": null
   }

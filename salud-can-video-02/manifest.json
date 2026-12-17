@@ -6,158 +6,20 @@
   ],
   "clips": [
     {
-      "archivo": "material/video-salud-can-02.mp4",
-      "in_s": 0,
-      "out_s": 5.4,
+      "archivo": "material/apoyo/C20261214_6592.MP4",
+      "in_s": 3.0,
+      "out_s": 8.165,
       "volumen": 0,
       "zoom": {
         "tipo": "in",
-        "intensidad": 1.06,
-        "hacia": {
-          "x": 50,
-          "y": 25
-        }
-      }
-    },
-    {
-      "archivo": "material/apoyo/C20261214_6565.MP4",
-      "in_s": 1,
-      "out_s": 5.1,
-      "volumen": 0,
-      "filtro": "lut3d=color/apoyo.cube",
-      "transicion": {
-        "tipo": "desenfoque",
-        "duracion_s": 0.13
-      }
-    },
-    {
-      "archivo": "material/video-salud-can-02.mp4",
-      "in_s": 9.5,
-      "out_s": 12.95,
-      "volumen": 0,
-      "zoom": {
-        "tipo": "fijo",
-        "intensidad": 1.12,
-        "hacia": {
-          "x": 50,
-          "y": 22
-        }
-      }
-    },
-    {
-      "archivo": "material/apoyo/C20261214_6574.MP4",
-      "in_s": 0.5,
-      "out_s": 2.3,
-      "volumen": 0,
-      "filtro": "lut3d=color/apoyo.cube"
-    },
-    {
-      "archivo": "material/apoyo/C20261214_6573.MP4",
-      "in_s": 4,
-      "out_s": 8.15,
-      "volumen": 0,
-      "filtro": "lut3d=color/apoyo.cube",
-      "zoom": {
-        "tipo": "in",
-        "intensidad": 1.06
-      }
-    },
-    {
-      "archivo": "material/video-salud-can-02.mp4",
-      "in_s": 18.9,
-      "out_s": 23.95,
-      "volumen": 0,
-      "zoom": {
-        "tipo": "out",
-        "intensidad": 1.06
-      }
-    },
-    {
-      "archivo": "material/apoyo/C20261214_6564.MP4",
-      "in_s": 13,
-      "out_s": 16.15,
-      "volumen": 0,
-      "filtro": "lut3d=color/apoyo.cube",
-      "transicion": {
-        "tipo": "desenfoque",
-        "duracion_s": 0.13
-      }
-    },
-    {
-      "archivo": "material/apoyo/C20261214_6568.MP4",
-      "in_s": 18,
-      "out_s": 21.3,
-      "volumen": 0,
-      "filtro": "lut3d=color/apoyo.cube"
-    },
-    {
-      "archivo": "material/apoyo/C20261214_6572.MP4",
-      "in_s": 2,
-      "out_s": 5.9,
-      "volumen": 0,
-      "filtro": "lut3d=color/apoyo.cube",
-      "zoom": {
-        "tipo": "in",
-        "intensidad": 1.06
-      }
-    },
-    {
-      "archivo": "material/apoyo/C20261214_6566.MP4",
-      "in_s": 5,
-      "out_s": 7.5,
-      "volumen": 0,
+        "intensidad": 1.08
+      },
       "filtro": "lut3d=color/apoyo.cube"
     },
     {
       "archivo": "material/video-salud-can-02.mp4",
-      "in_s": 36.8,
-      "out_s": 40.55,
-      "volumen": 0,
-      "zoom": {
-        "tipo": "in",
-        "intensidad": 1.06,
-        "hacia": {
-          "x": 50,
-          "y": 25
-        }
-      }
-    },
-    {
-      "archivo": "material/apoyo/C20261214_6575.MP4",
-      "in_s": 14,
-      "out_s": 16.45,
-      "volumen": 0,
-      "filtro": "lut3d=color/apoyo.cube"
-    },
-    {
-      "archivo": "material/apoyo/C20261214_6576.MP4",
-      "in_s": 9,
-      "out_s": 11.9,
-      "volumen": 0,
-      "filtro": "lut3d=color/apoyo.cube",
-      "zoom": {
-        "tipo": "in",
-        "intensidad": 1.06
-      }
-    },
-    {
-      "archivo": "material/video-salud-can-02.mp4",
-      "in_s": 45.9,
-      "out_s": 51.22,
-      "volumen": 0,
-      "zoom": {
-        "tipo": "fijo",
-        "intensidad": 1.12,
-        "hacia": {
-          "x": 50,
-          "y": 22
-        }
-      }
-    },
-    {
-      "archivo": "material/video-salud-can-02.mp4",
-      "in_s": 51.22,
-      "out_s": 57.3,
+      "in_s": 51.47,
+      "out_s": 53.99,
       "volumen": 0,
       "zoom": {
         "tipo": "in",
@@ -174,8 +36,8 @@
     },
     {
       "archivo": "material/apoyo/C20261214_6578.MP4",
-      "in_s": 5,
-      "out_s": 9.15,
+      "in_s": 5.0,
+      "out_s": 9.7,
       "volumen": 0,
       "filtro": "lut3d=color/apoyo.cube",
       "transicion": {
@@ -185,57 +47,148 @@
     },
     {
       "archivo": "material/video-salud-can-02.mp4",
-      "in_s": 61.45,
-      "out_s": 65.55,
+      "in_s": 0.88,
+      "out_s": 5.39,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "fijo",
+        "intensidad": 1.1,
+        "hacia": {
+          "x": 50,
+          "y": 22
+        }
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/apoyo/C20261214_6565.MP4",
+      "in_s": 1.0,
+      "out_s": 4.91,
+      "volumen": 0,
+      "filtro": "lut3d=color/apoyo.cube",
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/video-salud-can-02.mp4",
+      "in_s": 10.055,
+      "out_s": 12.49,
       "volumen": 0,
       "zoom": {
         "tipo": "out",
         "intensidad": 1.06
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
       }
     },
     {
-      "archivo": "material/apoyo/C20261214_6596.MP4",
-      "in_s": 13,
-      "out_s": 17,
+      "archivo": "material/apoyo/C20261214_6574.MP4",
+      "in_s": 0.5,
+      "out_s": 2.79,
       "volumen": 0,
       "filtro": "lut3d=color/apoyo.cube"
     },
     {
-      "archivo": "material/apoyo/C20261214_6592.MP4",
-      "in_s": 3,
-      "out_s": 7.05,
+      "archivo": "material/video-salud-can-02.mp4",
+      "in_s": 61.27,
+      "out_s": 65.79,
       "volumen": 0,
-      "filtro": "lut3d=color/apoyo.cube",
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.06,
+        "hacia": {
+          "x": 50,
+          "y": 25
+        }
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/apoyo/C20261214_6596.MP4",
+      "in_s": 13.0,
+      "out_s": 14.67,
+      "volumen": 0,
+      "filtro": "lut3d=color/apoyo.cube"
+    },
+    {
+      "archivo": "material/apoyo/C20261214_6573.MP4",
+      "in_s": 3.5,
+      "out_s": 7.635,
+      "volumen": 0,
       "zoom": {
         "tipo": "in",
         "intensidad": 1.06
+      },
+      "filtro": "lut3d=color/apoyo.cube",
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/video-salud-can-02.mp4",
+      "in_s": 28.64,
+      "out_s": 31.15,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "fijo",
+        "intensidad": 1.1,
+        "hacia": {
+          "x": 50,
+          "y": 22
+        }
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/apoyo/C20261214_6572.MP4",
+      "in_s": 2.0,
+      "out_s": 5.42,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.06
+      },
+      "filtro": "lut3d=color/apoyo.cube"
+    },
+    {
+      "archivo": "material/apoyo/C20261214_6566.MP4",
+      "in_s": 5.0,
+      "out_s": 6.83,
+      "volumen": 0,
+      "filtro": "lut3d=color/apoyo.cube"
+    },
+    {
+      "archivo": "material/video-salud-can-02.mp4",
+      "in_s": 36.82,
+      "out_s": 40.51,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.06
+      },
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
       }
     },
     {
       "archivo": "material/apoyo/C20261214_6595.MP4",
       "in_s": 0.5,
-      "out_s": 4.2,
-      "volumen": 0,
-      "filtro": "lut3d=color/apoyo.cube"
-    },
-    {
-      "archivo": "material/video-salud-can-02.mp4",
-      "in_s": 77.3,
-      "out_s": 82.2,
-      "volumen": 0,
-      "zoom": {
-        "tipo": "fijo",
-        "intensidad": 1.12,
-        "hacia": {
-          "x": 50,
-          "y": 22
-        }
-      }
-    },
-    {
-      "archivo": "material/apoyo/C20261214_6604.MP4",
-      "in_s": 4,
-      "out_s": 8,
+      "out_s": 4.73,
       "volumen": 0,
       "filtro": "lut3d=color/apoyo.cube",
       "transicion": {
@@ -244,27 +197,9 @@
       }
     },
     {
-      "archivo": "material/apoyo/C20261214_6601.MP4",
-      "in_s": 0.5,
-      "out_s": 3.4,
-      "volumen": 0,
-      "filtro": "lut3d=color/apoyo.cube"
-    },
-    {
-      "archivo": "material/apoyo/C20261214_6607.MP4",
-      "in_s": 1,
-      "out_s": 5.8,
-      "volumen": 0,
-      "filtro": "lut3d=color/apoyo.cube",
-      "zoom": {
-        "tipo": "in",
-        "intensidad": 1.06
-      }
-    },
-    {
       "archivo": "material/video-salud-can-02.mp4",
-      "in_s": 93.9,
-      "out_s": 96,
+      "in_s": 77.61,
+      "out_s": 81.66,
       "volumen": 0,
       "zoom": {
         "tipo": "in",
@@ -276,9 +211,73 @@
       }
     },
     {
+      "archivo": "material/apoyo/C20261214_6604.MP4",
+      "in_s": 3.5,
+      "out_s": 8.73,
+      "volumen": 0,
+      "filtro": "lut3d=color/apoyo.cube",
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/apoyo/C20261214_6601.MP4",
+      "in_s": 0.5,
+      "out_s": 3.16,
+      "volumen": 0,
+      "filtro": "lut3d=color/apoyo.cube"
+    },
+    {
+      "archivo": "material/apoyo/C20261214_6607.MP4",
+      "in_s": 1.0,
+      "out_s": 3.84,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "in",
+        "intensidad": 1.06
+      },
+      "filtro": "lut3d=color/apoyo.cube"
+    },
+    {
+      "archivo": "material/video-salud-can-02.mp4",
+      "in_s": 92.17,
+      "out_s": 95.84,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "fijo",
+        "intensidad": 1.1,
+        "hacia": {
+          "x": 50,
+          "y": 22
+        }
+      }
+    },
+    {
+      "archivo": "material/apoyo/C20261214_6576.MP4",
+      "in_s": 9.0,
+      "out_s": 10.91,
+      "volumen": 0,
+      "filtro": "lut3d=color/apoyo.cube",
+      "transicion": {
+        "tipo": "desenfoque",
+        "duracion_s": 0.13
+      }
+    },
+    {
+      "archivo": "material/video-salud-can-02.mp4",
+      "in_s": 48.21,
+      "out_s": 51.68,
+      "volumen": 0,
+      "zoom": {
+        "tipo": "out",
+        "intensidad": 1.06
+      }
+    },
+    {
       "archivo": "material/apoyo/C20261214_6609.MP4",
-      "in_s": 1,
-      "out_s": 5.9,
+      "in_s": 1.0,
+      "out_s": 5.61,
       "volumen": 0,
       "filtro": "lut3d=color/apoyo.cube",
       "transicion": {
@@ -289,24 +288,28 @@
     {
       "archivo": "material/apoyo/C20261214_6594.MP4",
       "in_s": 0.5,
-      "out_s": 2.9,
+      "out_s": 4.32,
       "volumen": 0,
       "filtro": "lut3d=color/apoyo.cube"
     },
     {
       "archivo": "material/video-salud-can-02.mp4",
-      "in_s": 103.3,
-      "out_s": 106.74,
+      "in_s": 104.41,
+      "out_s": 106.39,
       "volumen": 0,
       "zoom": {
-        "tipo": "out",
-        "intensidad": 1.06
+        "tipo": "in",
+        "intensidad": 1.06,
+        "hacia": {
+          "x": 50,
+          "y": 25
+        }
       }
     },
     {
       "archivo": "material/video-salud-can-02.mp4",
-      "in_s": 106.74,
-      "out_s": 107.54,
+      "in_s": 106.39,
+      "out_s": 107.235,
       "volumen": 0,
       "velocidad": 0.25
     }
@@ -314,12 +317,171 @@
   "pistas": [
     {
       "archivo": "material/video-salud-can-02.mp4",
-      "in_s": 0,
-      "out_s": 107.54,
-      "en_s": 0,
+      "in_s": 68.42,
+      "out_s": 73.365,
+      "en_s": 0.0,
       "limpiar": false,
-      "volumen": 1,
-      "nivel_lufs": -14
+      "ganancia_db": -4.9,
+      "fundido_s": [
+        0.03,
+        0.06
+      ]
+    },
+    {
+      "archivo": "material/video-salud-can-02.mp4",
+      "in_s": 51.47,
+      "out_s": 53.77,
+      "en_s": 5.165,
+      "limpiar": false,
+      "ganancia_db": -4.9,
+      "fundido_s": [
+        0.03,
+        0.06
+      ]
+    },
+    {
+      "archivo": "material/video-salud-can-02.mp4",
+      "in_s": 56.6,
+      "out_s": 61.08,
+      "en_s": 7.685,
+      "limpiar": false,
+      "ganancia_db": -4.9,
+      "fundido_s": [
+        0.03,
+        0.06
+      ]
+    },
+    {
+      "archivo": "material/video-salud-can-02.mp4",
+      "in_s": 0.88,
+      "out_s": 5.17,
+      "en_s": 12.385,
+      "limpiar": false,
+      "ganancia_db": -4.9,
+      "fundido_s": [
+        0.03,
+        0.06
+      ]
+    },
+    {
+      "archivo": "material/video-salud-can-02.mp4",
+      "in_s": 5.35,
+      "out_s": 9.04,
+      "en_s": 16.895,
+      "limpiar": false,
+      "ganancia_db": -4.9,
+      "fundido_s": [
+        0.03,
+        0.06
+      ]
+    },
+    {
+      "archivo": "material/video-salud-can-02.mp4",
+      "in_s": 10.055,
+      "out_s": 14.56,
+      "en_s": 20.805,
+      "limpiar": false,
+      "ganancia_db": -4.9,
+      "fundido_s": [
+        0.03,
+        0.06
+      ]
+    },
+    {
+      "archivo": "material/video-salud-can-02.mp4",
+      "in_s": 61.27,
+      "out_s": 67.24,
+      "en_s": 25.53,
+      "limpiar": false,
+      "ganancia_db": -4.9,
+      "fundido_s": [
+        0.03,
+        0.06
+      ]
+    },
+    {
+      "archivo": "material/video-salud-can-02.mp4",
+      "in_s": 14.685,
+      "out_s": 18.6,
+      "en_s": 31.72,
+      "limpiar": false,
+      "ganancia_db": -4.9,
+      "fundido_s": [
+        0.03,
+        0.06
+      ]
+    },
+    {
+      "archivo": "material/video-salud-can-02.mp4",
+      "in_s": 28.64,
+      "out_s": 36.18,
+      "en_s": 35.855,
+      "limpiar": false,
+      "ganancia_db": -4.9,
+      "fundido_s": [
+        0.03,
+        0.06
+      ]
+    },
+    {
+      "archivo": "material/video-salud-can-02.mp4",
+      "in_s": 36.82,
+      "out_s": 40.29,
+      "en_s": 43.615,
+      "limpiar": false,
+      "ganancia_db": -4.9,
+      "fundido_s": [
+        0.03,
+        0.06
+      ]
+    },
+    {
+      "archivo": "material/video-salud-can-02.mp4",
+      "in_s": 73.38,
+      "out_s": 81.44,
+      "en_s": 47.305,
+      "limpiar": false,
+      "ganancia_db": -4.9,
+      "fundido_s": [
+        0.03,
+        0.06
+      ]
+    },
+    {
+      "archivo": "material/video-salud-can-02.mp4",
+      "in_s": 81.44,
+      "out_s": 95.62,
+      "en_s": 55.585,
+      "limpiar": false,
+      "ganancia_db": -4.9,
+      "fundido_s": [
+        0.03,
+        0.06
+      ]
+    },
+    {
+      "archivo": "material/video-salud-can-02.mp4",
+      "in_s": 46.3,
+      "out_s": 51.46,
+      "en_s": 69.985,
+      "limpiar": false,
+      "ganancia_db": -4.9,
+      "fundido_s": [
+        0.03,
+        0.06
+      ]
+    },
+    {
+      "archivo": "material/video-salud-can-02.mp4",
+      "in_s": 95.98,
+      "out_s": 106.17,
+      "en_s": 75.365,
+      "limpiar": false,
+      "ganancia_db": -4.9,
+      "fundido_s": [
+        0.03,
+        0.06
+      ]
     }
   ],
   "musica": {
@@ -329,42 +491,52 @@
   "efectos": [
     {
       "archivo": "material/efectos/woosh.wav",
-      "en_s": 4.91,
-      "volumen": 0.42
+      "en_s": 11.895,
+      "volumen": 0.4
     },
     {
       "archivo": "material/efectos/woosh-2.wav",
-      "en_s": 23.26,
-      "volumen": 0.42
+      "en_s": 24.84,
+      "volumen": 0.4
     },
     {
       "archivo": "material/efectos/slow-woosh.wav",
-      "en_s": 50.45,
-      "volumen": 0.42
+      "en_s": 30.95,
+      "volumen": 0.4
     },
     {
       "archivo": "material/efectos/woosh.wav",
-      "en_s": 56.81,
-      "volumen": 0.42
+      "en_s": 46.815,
+      "volumen": 0.4
     },
     {
       "archivo": "material/efectos/woosh-2.wav",
-      "en_s": 81.51,
-      "volumen": 0.42
+      "en_s": 69.295,
+      "volumen": 0.4
+    },
+    {
+      "archivo": "material/efectos/slow-woosh.wav",
+      "en_s": 74.595,
+      "volumen": 0.4
+    },
+    {
+      "archivo": "material/efectos/digital-text.wav",
+      "en_s": 26.8,
+      "volumen": 0.5
+    },
+    {
+      "archivo": "material/efectos/digital-text.wav",
+      "en_s": 32.595,
+      "volumen": 0.5
     },
     {
       "archivo": "material/efectos/woosh.wav",
-      "en_s": 95.51,
-      "volumen": 0.42
-    },
-    {
-      "archivo": "material/efectos/woosh.wav",
-      "en_s": 106.86,
+      "en_s": 86.025,
       "volumen": 0.48
     },
     {
       "archivo": "material/efectos/cinematic.wav",
-      "en_s": 107.9,
+      "en_s": 87.245,
       "volumen": 0.42
     }
   ],
@@ -378,84 +550,207 @@
       "y": 66
     },
     "frases": [
-      "Hola, mi nombre / es _Fernando_",
-      "y ella es / _Kika María_",
-      "es una pastor / que ya va a cumplir",
-      "*12 años*",
+      {
+        "texto": "mis _tres perritos_"
+      },
+      {
+        "texto": "que ahorita pues / ya me acompañan"
+      },
+      {
+        "texto": "desde otro / *plano astral*",
+        "hasta_s": 5.045
+      },
+      {
+        "ocultar": true,
+        "palabras": 7
+      },
+      {
+        "texto": "con _Burbuja_"
+      },
+      {
+        "texto": "que es la perrita / de la _familia_",
+        "hasta_s": 12.265
+      },
+      {
+        "ocultar": true,
+        "palabras": 10
+      },
+      {
+        "texto": "es una pastor / que ya va a cumplir"
+      },
+      {
+        "texto": "*12 años*",
+        "hasta_s": 20.685
+      },
       {
         "texto": "y siempre hemos sido / pacientes de **SaludCan**",
         "palabras": 8
       },
-      "con el doctor / _Alexander_",
-      "Kika hace / más de _10 años_",
-      "ha venido / a sus _controles_",
-      "tuvo su / _esterilización_ / aquí",
       {
-        "texto": "en la clínica / **SaludCan**",
-        "palabras": 5
+        "texto": "con el doctor / _Alexander_",
+        "hasta_s": 25.41
       },
-      "y nos ha ido / _muy bien_",
-      "Alexander siempre / ha sido muy _paciente_",
-      "con ella / y ella también",
-      "a pesar de que / por su edad",
-      "pues ya tiene / ciertas _patologías_",
-      "de _tiroides_ / y de su _cadera_",
-      "pero las / _recomendaciones_",
-      "del doctor siempre / han sido _las mejores_",
-      "y el día de hoy / estamos aquí",
-      "en _control_ / como siempre",
-      "y está muy / _tranquila_",
-      "y ella está / _muy bien_",
-      "y estamos muy / *contentos*",
       {
-        "texto": "de venir a / **SaludCan**",
-        "palabras": 5
+        "ocultar": true,
+        "palabras": 6
       },
-      "Buenos días, / mi nombre es",
-      "_Alejandra Romo_",
-      {
-        "texto": "estoy aquí en / **SaludCan**",
-        "palabras": 5
-      },
-      "con _Burbuja_",
-      "que es la perrita / de la _familia_",
-      "Desde hace / más de _10 años_",
       {
         "texto": "conozco / **SaludCan**",
         "palabras": 3
       },
-      "confío en ellos / _plenamente_",
-      "porque atendieron / a mis _tres perritos_",
-      "que ahorita pues / ya me acompañan",
-      "desde otro / _plano astral_",
-      "atendieron todas / sus _dolencias_",
-      "el mayor era",
-      "*Bruno*",
-      "que a sus 15 años / lo dio _todo_",
-      "y desde que era / muy _cachorro_",
-      "estuvo aquí",
       {
-        "texto": "le atendieron una / _displasia de cadera_",
+        "texto": "confío en ellos / _plenamente_",
+        "hasta_s": 31.6
+      },
+      {
+        "ocultar": true,
         "palabras": 6
       },
-      "dos _pancreatitis_",
-      "o sea mi / *total* / *confianza*",
+      {
+        "texto": "ha venido / a sus _controles_",
+        "hasta_s": 35.735
+      },
+      {
+        "texto": "a pesar de que / por su edad"
+      },
+      {
+        "texto": "pues ya tiene",
+        "hasta_s": 39.115
+      },
+      {
+        "ocultar": true,
+        "palabras": 8
+      },
+      {
+        "texto": "pero las / _recomendaciones_"
+      },
+      {
+        "texto": "del doctor siempre / han sido _las mejores_",
+        "hasta_s": 47.185
+      },
+      {
+        "texto": "atendieron todas / sus _dolencias_"
+      },
+      {
+        "texto": "el mayor era"
+      },
+      {
+        "texto": "*Bruno*"
+      },
+      {
+        "texto": "que a sus 15 años / lo dio _todo_",
+        "hasta_s": 55.465
+      },
+      {
+        "texto": "y desde que era / muy _cachorro_"
+      },
+      {
+        "texto": "estuvo aquí"
+      },
+      {
+        "texto": "le atendieron una",
+        "hasta_s": 61.305
+      },
+      {
+        "ocultar": true,
+        "palabras": 7
+      },
+      {
+        "texto": "mi *total* / *confianza*"
+      },
       {
         "texto": "con **SaludCan**",
-        "palabras": 3
+        "palabras": 3,
+        "hasta_s": 69.865
       },
-      "Recomendado / siempre que puedo",
-      "y que alguien / me pregunta",
-      "a quién o a dónde / dirigir sus _mascotas_",
-      "sin duda alguna",
-      "digo que / *vengan acá*"
+      {
+        "texto": "y ella está / _muy bien_"
+      },
+      {
+        "texto": "y estamos muy / *contentos*"
+      },
+      {
+        "texto": "de venir a / **SaludCan**",
+        "palabras": 5,
+        "hasta_s": 75.245
+      },
+      {
+        "texto": "Recomendado / siempre que puedo"
+      },
+      {
+        "texto": "y que alguien / me pregunta"
+      },
+      {
+        "texto": "a quién o a dónde / dirigir sus _mascotas_"
+      },
+      {
+        "texto": "sin duda alguna"
+      },
+      {
+        "texto": "digo que / *vengan acá*",
+        "hasta_s": 86.455
+      }
     ]
   },
   "overlays": [
     {
+      "archivo": "material/motion/astral-01.webm",
+      "en_s": 0.0,
+      "mezcla": "normal",
+      "encima": true
+    },
+    {
+      "archivo": "material/motion/credencial-02.webm",
+      "en_s": 5.185,
+      "mezcla": "normal",
+      "encima": true
+    },
+    {
+      "archivo": "material/motion/credencial-04.webm",
+      "en_s": 12.335,
+      "mezcla": "normal",
+      "encima": true
+    },
+    {
+      "archivo": "material/motion/diez-07.webm",
+      "en_s": 25.59,
+      "mezcla": "normal",
+      "encima": true
+    },
+    {
+      "archivo": "material/motion/diez-08.webm",
+      "en_s": 31.585,
+      "mezcla": "normal",
+      "encima": true
+    },
+    {
+      "archivo": "material/motion/fichas-09.webm",
+      "en_s": 39.165,
+      "mezcla": "normal",
+      "encima": true
+    },
+    {
+      "archivo": "material/motion/corazon-11.webm",
+      "en_s": 53.715,
+      "mezcla": "normal",
+      "encima": true
+    },
+    {
+      "archivo": "material/motion/fichas-12.webm",
+      "en_s": 61.355,
+      "mezcla": "normal",
+      "encima": true
+    },
+    {
+      "archivo": "material/motion/confianza-12.webm",
+      "en_s": 66.235,
+      "mezcla": "normal",
+      "encima": true
+    },
+    {
       "archivo": "material/motion/cierre.webm",
-      "en_s": 107,
-      "duracion_s": 2.94,
+      "en_s": 86.155,
+      "duracion_s": 3.0,
       "mezcla": "normal",
       "encima": true
     }
