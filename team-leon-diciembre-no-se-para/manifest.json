@@ -13,7 +13,8 @@
     "Musica: hace-un-mes-ambiente.wav = la cancion con pasa bajos y un eco corto (suena en el cuarto, no en primer plano). Mirostar: su golpe del 11,88 s cae en el corte al entrenamiento (6,816). Al final 'Hace un mes' sigue desde el 7,0 bajo la voz y sube en el llamado.",
     "Logo: material/graficos/logo-team-leon.png es el leon.png de las piezas del Fight Night (380x410, recortado del poster, fondo negro). Pedir a JD el logo en alta.",
     "Borrador 2 (correcciones de Mauricio, 16 dic): intro con la toma completa material/C20261207_6117.MP4 (4K HEVC girada, color igualado al export con color/mueble.cube de color-referencia.py): 3,0-13,0 con el chat como pantalla del celular (sale del celular y vuelve), 13,0-15,4 a 1,5x se acuesta a dormir. Entreno con cronometro 'PRIMER ENTRENO DE ENERO' que corre de 00:00 a 05:00 y pita en el corte a las flexiones (13,31 del export). Letrero FINISH HIM sobre el joven tirado boca arriba (17,47-19,67 a 0,7x), la musica se corta en el golpe del letrero. Falta la voz de 'Finish him': ver con Mauricio/JD (no se usa el audio del juego sin decision de ellos).",
-    "Borrador 3 (Mauricio, 16 dic): el chat no se alcanzaba a leer: dura 19 s (de 1,5 s a 3,5 s por mensaje segun lo largo), con la toma del mueble 1,0-13,0 a 0,63x. Todo lo demas corrido 9,05 s. El cronometro va a la mitad de la pantalla (y 860): arriba tapaba la cara de los peleadores."
+    "Borrador 3 (Mauricio, 16 dic): el chat no se alcanzaba a leer: dura 19 s (de 1,5 s a 3,5 s por mensaje segun lo largo), con la toma del mueble 1,0-13,0 a 0,63x. Todo lo demas corrido 9,05 s. El cronometro va a la mitad de la pantalla (y 860): arriba tapaba la cara de los peleadores.",
+    "Mauricio (17 dic): fuera el FINISH HIM (letrero, velo rojo y boom); la toma del joven tirado (17,47-19,67 del export) va en blanco y negro y la musica del entreno se apaga sobre ella. Subtitulos de la frase final con tiempo a mano (perfil team-leon-centrado); el texto lo confirmo Mauricio: 'Entrenar, siempre se entrena tambien. Tienes que venir a entrenar, ¿listo?'."
   ],
   "clips": [
     {
@@ -49,7 +50,8 @@
       "in_s": 17.46745,
       "out_s": 19.66965,
       "velocidad": 0.7,
-      "volumen": 0
+      "volumen": 0,
+      "filtro": "hue=s=0,eq=contrast=1.12"
     },
     {
       "archivo": "material/team-leon-05.mp4",
@@ -82,14 +84,14 @@
     {
       "archivo": "material/musica/mirostar-entreno.mp3",
       "in_s": 11.4,
-      "out_s": 27.23,
+      "out_s": 28.232,
       "en_s": 20.168,
       "limpiar": false,
       "ganancia_db": -5,
       "volumen": 0.95,
       "fundido_s": [
         0.3,
-        0.05
+        1.2
       ]
     },
     {
@@ -172,11 +174,6 @@
       "archivo": "material/efectos/pitido.wav",
       "en_s": 31.576,
       "volumen": 0.5
-    },
-    {
-      "archivo": "material/efectos/boom.wav",
-      "en_s": 35.998,
-      "volumen": 0.45
     },
     {
       "archivo": "material/efectos/golpe.wav",
@@ -273,14 +270,6 @@
       "rotulo": "Primer entreno de enero",
       "y": 860
     },
-    "finish": {
-      "desde_s": 35.728,
-      "hasta_s": 38.748,
-      "texto": [
-        "Finish",
-        "him"
-      ]
-    },
     "cta": {
       "en_s": 42.408,
       "frase": [
@@ -289,5 +278,25 @@
       ],
       "logo": "material/graficos/logo-team-leon.png"
     }
+  },
+  "subtitulos": {
+    "activo": true,
+    "estilo": "editorial",
+    "marca": "team-leon-centrado",
+    "pos": {
+      "y": 73
+    },
+    "frases": [
+      {
+        "texto": "Entrenar, siempre / se entrena *también.*",
+        "desde_s": 38.806,
+        "hasta_s": 40.856
+      },
+      {
+        "texto": "Tienes que venir / a entrenar, ¿listo?",
+        "desde_s": 40.906,
+        "hasta_s": 42.256
+      }
+    ]
   }
 }
