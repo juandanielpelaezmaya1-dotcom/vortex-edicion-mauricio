@@ -16,7 +16,7 @@
       "archivo": "material/entrevista.mp4",
       "in_s": 185.9358,
       "out_s": 189.3558,
-      "volumen": 0.65,
+      "volumen": 0,
       "_texto": "este deporte me ha salvado de muchisimas formas",
       "zoom": {
         "tipo": "fijo",
@@ -25,7 +25,8 @@
           "x": 72,
           "y": 50
         }
-      }
+      },
+      "filtro": "hue=s=0,eq=contrast=1.12:brightness=-0.02"
     },
     {
       "archivo": "material/entrevista.mp4",
@@ -358,6 +359,21 @@
       "_texto": "(cola muda en camara lenta)"
     }
   ],
+  "pistas": [
+    {
+      "archivo": "material/voz/gancho-eco.wav",
+      "in_s": 0,
+      "out_s": 4.02,
+      "en_s": 0,
+      "limpiar": false,
+      "ganancia_db": -3.74,
+      "volumen": 1,
+      "fundido_s": [
+        0.02,
+        0.3
+      ]
+    }
+  ],
   "musica": {
     "archivo": "material/musica/cama.wav",
     "volumen": 1
@@ -399,5 +415,87 @@
       "volumen": 0.35,
       "_capitulo": "cierre"
     }
-  ]
+  ],
+  "subtitulos": {
+    "activo": true,
+    "estilo": "editorial",
+    "marca": "team-leon-centrado",
+    "sombra": true,
+    "pos": {
+      "y": 68
+    },
+    "frases": [
+      "Este deporte / me ha **salvado**",
+      "de muchísimas / *formas*",
+      {
+        "ocultar": true,
+        "palabras": 1
+      },
+      "Hola, hoy / estamos en / **Team León**",
+      "Buenas tardes, / Angelita.",
+      "Buenas tardes, / mi nombre es",
+      {
+        "texto": "**Angela Patricia**",
+        "palabras": 3
+      },
+      "Cuéntame, ¿cómo / era un día para ti",
+      "normalmente / antes de entrar / a Team León?",
+      "No hacía / ningún deporte,",
+      "pero no tenía / como la *disciplina*",
+      "que tengo, / pues hoy en día.",
+      "Angela, / ¿qué pensaste",
+      "la primera vez / que entraste?",
+      "¿Qué te dio / *miedo?*",
+      "Y yo dije, / «yo quiero».",
+      "Pero también / estaba como / el miedo",
+      "que yo decía,",
+      "«¿Y si me / pegan?",
+      "¿Y si me rompen / la _nariz?»_",
+      "Cuando llegué / yo miraba / a todos",
+      "como súper / fuertes / y yo dije,",
+      "«¡Ay, Dios mío!",
+      "Me van a / *golpear».*",
+      "Pero pues / me di cuenta / que no era así.",
+      "Angela, cuando / te dijeron",
+      "que el / **12 de diciembre**",
+      "ibas a competir / en Team León / Fight Night,",
+      "¿qué pensaste?",
+      "Yo le escribí / al propio profe:",
+      "«¿Uno se puede / inscribir?»",
+      "Y me dijo: / «No, yo / los escojo».",
+      "Yo dije: «Ya no / me escoge, / ¿ya qué?»",
+      "Y me dijo: / «Ya le tengo / *pelea»,*",
+      "y yo: «¿Cómo así / que ya tengo / pelea?»",
+      "Y ya yo / contenta:",
+      "«Mami, mami, / voy a competir»",
+      "y «Mamá, / qué bien», / y yo: «¡Ay!».",
+      "_Contentísima_ / estaba ese día.",
+      "Angela, ¿qué / tienes hoy",
+      "que no tenías / hace un año?",
+      "Algo que / yo siento",
+      "que obtuve / gracias a / este deporte",
+      "fue una / mentalidad",
+      "totalmente / *diferente*",
+      "y más / **disciplina,**",
+      "porque este / deporte no es / solamente",
+      "golpes, patadas, / derribos,",
+      "sino que detrás / de todo eso",
+      "vienen / **sacrificios** / que uno hace.",
+      "Yo antes era / muy _pesimista_",
+      "y este deporte / me ha enseñado",
+      "a que si no nos / sale hoy,",
+      "pues mañana / nos puede salir",
+      "y si no, / lo seguimos / intentando",
+      "hasta que / *salga.*",
+      "Quiero hacerles / una invitación",
+      "para que / a partir de hoy,",
+      "todo **diciembre** / y todo **enero**",
+      "estarán / disponibles las / inscripciones",
+      "y los esperamos / con el mayor gusto.",
+      {
+        "ocultar": true,
+        "palabras": 1
+      }
+    ]
+  }
 }

@@ -117,6 +117,9 @@ def main():
         clip = {"archivo": MAT, "in_s": round(i, 4), "out_s": round(o, 4), "volumen": VOZ, "_texto": texto}
         if cap_prev is None:
             clip["zoom"] = ZOOM_GANCHO
+            clip["filtro"] = FILTRO_GANCHO
+            clip["volumen"] = 0          # su voz va con eco en `pistas` (gancho_eco)
+            gancho = (i, o)
         nuevo = cap != cap_prev
         if nuevo:
             k = 0
@@ -158,11 +161,35 @@ def main():
             "Musica: material/musica/cama.wav, armada por montaje/armar.py desde kulakovka-boxing-283968.mp3 (Pixabay): tramo del inicio y salto en el mismo pulso a la seccion de 2:03,6 para que el golpe final caiga despues de la ultima palabra; baja bajo la voz y sube cuando Angela termina (S1).",
         ],
         "clips": clips,
+        "pistas": [{"archivo": "material/voz/gancho-eco.wav", "in_s": 0, "out_s": round(gancho[1] - gancho[0] + ECO_COLA, 3),
+                    "en_s": 0, "limpiar": False, "ganancia_db": round(20 * np.log10(VOZ), 2), "volumen": 1,
+                    "fundido_s": [0.02, 0.3]}],
         "musica": {"archivo": "material/musica/cama.wav", "volumen": 1},
         "efectos": efectos,
     }
+    # Subtitulos: las frases viven en montaje/frases.json (las escribe el editor sobre whisper).
+    try:
+        frases = json.load(open("montaje/frases.json", encoding="utf8"))
+        manifest["subtitulos"] = {"activo": True, "estilo": "editorial", "marca": "team-leon-centrado",
+                                  "sombra": True, "pos": {"y": 68}, "frases": frases}
+    except FileNotFoundError:
+        pass
     json.dump(manifest, open("manifest.json", "w", encoding="utf8"), ensure_ascii=False, indent=2)
+    gancho_eco(*gancho)
     cama(t, fin_voz)
+
+
+# --- Gancho en blanco y negro con eco (Mauricio, 17 dic) ---------------------------------
+FILTRO_GANCHO = "hue=s=0,eq=contrast=1.12:brightness=-0.02"
+ECO_COLA = 0.6   # el eco de "formas" se deja sonar un poco sobre la entrada de la presentacion
+
+
+def gancho_eco(i, o):
+    # Voz del gancho del audio original + dos rebotes cortos (180 y 360 ms), bajos: "un poco de eco".
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{i:.4f}", "-t", f"{o - i:.4f}", "-i", MAT, "-vn",
+                    "-af", f"apad=pad_dur={ECO_COLA},aecho=0.9:0.85:180|360:0.32|0.16,afade=t=out:st={o - i:.3f}:d={ECO_COLA}",
+                    "-ar", "48000", "-ac", "2", "material/voz/gancho-eco.wav"], check=True)
+    print("  -> material/voz/gancho-eco.wav")
 
 
 # --- Cama de musica ---------------------------------------------------------------------
