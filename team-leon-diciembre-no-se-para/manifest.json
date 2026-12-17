@@ -14,7 +14,8 @@
     "Logo: material/graficos/logo-team-leon.png es el leon.png de las piezas del Fight Night (380x410, recortado del poster, fondo negro). Pedir a JD el logo en alta.",
     "Borrador 2 (correcciones de Mauricio, 16 dic): intro con la toma completa material/C20261207_6117.MP4 (4K HEVC girada, color igualado al export con color/mueble.cube de color-referencia.py): 3,0-13,0 con el chat como pantalla del celular (sale del celular y vuelve), 13,0-15,4 a 1,5x se acuesta a dormir. Entreno con cronometro 'PRIMER ENTRENO DE ENERO' que corre de 00:00 a 05:00 y pita en el corte a las flexiones (13,31 del export). Letrero FINISH HIM sobre el joven tirado boca arriba (17,47-19,67 a 0,7x), la musica se corta en el golpe del letrero. Falta la voz de 'Finish him': ver con Mauricio/JD (no se usa el audio del juego sin decision de ellos).",
     "Borrador 3 (Mauricio, 16 dic): el chat no se alcanzaba a leer: dura 19 s (de 1,5 s a 3,5 s por mensaje segun lo largo), con la toma del mueble 1,0-13,0 a 0,63x. Todo lo demas corrido 9,05 s. El cronometro va a la mitad de la pantalla (y 860): arriba tapaba la cara de los peleadores.",
-    "Mauricio (17 dic): fuera el FINISH HIM (letrero, velo rojo y boom); la toma del joven tirado (17,47-19,67 del export) va en blanco y negro y la musica del entreno se apaga sobre ella. Subtitulos de la frase final con tiempo a mano (perfil team-leon-centrado); el texto lo confirmo Mauricio: 'Entrenar, siempre se entrena tambien. Tienes que venir a entrenar, ¿listo?'."
+    "Mauricio (17 dic): fuera el FINISH HIM (letrero, velo rojo y boom); la toma del joven tirado (17,47-19,67 del export) va en blanco y negro y la musica del entreno se apaga sobre ella. Subtitulos de la frase final con tiempo a mano (perfil team-leon-centrado); el texto lo confirmo Mauricio: 'Entrenar, siempre se entrena tambien. Tienes que venir a entrenar, ¿listo?'.",
+    "Mauricio (17 dic, despues del final): en el subtitulo final 'siempre' -> 'diciembre'."
   ],
   "clips": [
     {
@@ -288,7 +289,7 @@
     },
     "frases": [
       {
-        "texto": "Entrenar, siempre / se entrena *también.*",
+        "texto": "Entrenar, diciembre / se entrena *también.*",
         "desde_s": 38.806,
         "hasta_s": 40.856
       },
