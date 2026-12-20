@@ -20,7 +20,7 @@ import arimo from "./fuentes/arimo.ttf";
 /**
  * Cubanitos Express Las Cuadras — «Caravana navideña» (julissa-k-cubanitos).
  * Pedido de Mauricio (2026-12-19): motion graphics de navidad + subtitulos, optimizado para IG.
- * Fuente: export de After Effects (34,13 s, voz + musica mezcladas). La voz manda (G1).
+ * Fuente: export de After Effects de Mauricio (voz + musica mezcladas). La voz manda (G1).
  *
  * Identidad (logo del cliente, material/logo/logo-cubanitos.jpg): letras de burbuja rojas con la
  * C amarilla y contorno blanco, «Las Cuadras» en palo seco. Medidos: rojo #E00F1C, fondo #C2000B,
@@ -28,23 +28,40 @@ import arimo from "./fuentes/arimo.ttf";
  * Baloo 2 ExtraBold (redonda, inflada) para la palabra grande, amarilla con contorno rojo.
  *
  * Motion (cada uno es lo que se dice, M1):
- *  - nieve en todo el video (mas en el gancho y el cierre) y destellos en las luces del Papa Noel
- *  - «juguetes, ropa y alimentos» (1.a vez): tres insignias rojas con su icono, al decir cada una
+ *  - nieve en todo el video (mas con las presentadoras) y destellos en las luces del Papa Noel
+ *  - «Este 26 de diciembre»: un «26» gigante de baston de caramelo DETRAS de las tres presentadoras
+ *    (mascara: motion/mascara.py + motion/persona.sh), con «DICIEMBRE» arriba; en vez de subtitulo
+ *  - «Nexus Comunidad Empresarial»: brillo que cruza el logo de Nexus de la esquina
+ *  - «realizaremos nuestra caravana anual»: guirnalda de luces que se enciende por palabra
+ *  - «juguetes, ropa y alimentos»: tres insignias rojas con su icono, al decir cada una
  *  - «sumarse… con sus donaciones»: caja de regalo que se dibuja y se abre en «donaciones»
  *  - «cada aporte cuenta… hacer feliz a un niño»: corazon que se dibuja y se llena en «feliz»
- *  - la caravana (2.a vez, otro grafico, R3): guirnalda de luces que se enciende por palabra
- *  - «el punto de recoleccion es en Cubanitos Express Las Cuadras»: pin que cae y, en la fachada,
- *    la tarjeta del logo en lugar del subtitulo (T1: una sola capa de texto)
- *  - cierre: destellos dorados en «magia / Navidad» y 1,8 s de tarjeta con el logo (R4)
+ *  - «el punto de recoleccion es en Cubanitos Express Las Cuadras»: pin sobre la fachada y la
+ *    tarjeta del logo de Cubanitos en lugar del subtitulo (T1: una sola capa de texto)
+ *  - cierre: lluvia dorada en «magia / Navidad» y 1,85 s de cola con SOLO el logo de Nexus (R4)
+ *  - logo de Nexus (organizador) vectorizado en blanco (motion/nexus.py) arriba a la izquierda
+ *  - estrellas y luces pequenas y sutiles (pedido de Mauricio)
+ *
+ * Version 2 (2026-12-19): Mauricio rehizo el montaje en AE (material/nexus-regalos.mp4, 35,2 s):
+ * ya trae a las presentadoras en sincronia y un texto nuevo con la fecha. No se reordena nada.
+ * Tomas: gancho 0-3,59 | las tres 3,59-~7,05 (transicion) | dos con micro ~7,05-11,46 |
+ * dos 11,70-12,60 | caravana y entregas | fachada 26,66-28,38 | Plaza 28,38-29,75 | las tres 29,75-35,24.
  */
 
 export const FPS_CUB = 59.94;
-const FIN_VIDEO = 34.13;
+const FIN_VIDEO = 35.235; // fin del export de AE
 const COLA = 1.85;
-export const DURACION_CUB_S = FIN_VIDEO + COLA;
+export const DURACION_CUB_S = FIN_VIDEO + COLA; // 37,085
+// tramos con las presentadoras frente al Papa Noel de luces (titileo y mas nieve)
+const CON_LUCES: [number, number][] = [[0, 7.0], [29.75, FIN_VIDEO]];
+// toma de las tres (mascara para el «26» detras de ellas)
+const TRES_DESDE = 3.5871;
+const PERSONA = "material/persona-tres.webm";
 
-const VIDEO = "material/cubanitos.mp4";
+const VIDEO = "material/nexus-regalos.mp4";
 const LOGO = "material/logo/logo-cubanitos.jpg";
+const NEXUS = "material/logo/nexus-blanco.svg"; // 1140x315, blanco
+const NEXUS_PROP = 315 / 1140;
 
 const ROJO = "#E00F1C";
 const ROJO_OSC = "#C2000B";
@@ -64,42 +81,42 @@ const rnd = (i: number) => {
 
 // --- tiempos de la voz (whisper, captions.json) --------------------------------------------------
 const T = {
-  navidad: 0.58,
-  juguetes: 6.48, ropa: 7.24, alimentos: 8.02, finIconos: 9.45,
-  invitamos: 10.76, iniciativa: 13.66, donaciones: 14.66, finRegalo: 15.55,
-  aporte: 15.98, feliz: 17.7, finCorazon: 18.7,
-  caravana2: 18.78, juguetes2: 21.2, ropa2: 21.92, alimentos2: 22.82, finGuirnalda: 26.15,
-  punto: 26.72, fachada: 28.75, cubanitos: 27.92, finPin: 30.15,
-  magia: 30.88, navidad2: 31.42, compartir: 33.22,
+  navidad: 0.6,
+  este: 4.04, veintiseis: 4.62, diciembre: 5.06, cubanitosDice: 5.72, nexusDice: 7.44,
+  // guirnalda en «realizaremos nuestra caravana anual»: se prende con caravana / anual / para
+  caravana2: 11.84, juguetes2: 12.76, ropa2: 13.16, alimentos2: 13.58, finGuirnalda: 14.08,
+  juguetes: 14.2, ropa: 14.92, alimentos: 15.8, finIconos: 17.6,
+  invitamos: 19.24, iniciativa: 22.2, donaciones: 23.2, finRegalo: 24.1,
+  aporte: 24.54, feliz: 26.24, finCorazon: 27.3,
+  punto: 27.52, tienda: 28.4, cubanitos: 29.32, finPin: 31.45,
+  magia: 31.98, navidad2: 32.54, compartir: 34.3,
 };
 
 // --- subtitulos: [primera palabra, ultima palabra] (1 = primera de captions.json) -------------
-// *x* = Baloo grande · / parte la linea. 77-80 («Cubanitos Express Las Cuadras») no se
-// subtitulan: en ese momento entra la tarjeta del logo.
-type Frase = { texto: string; de: number; a: number };
+// *x* = Baloo grande · / parte la linea. Sin subtitulo: 9-12 («Este 26 de diciembre», lo dice el
+// numero grande) y 74-77 («Cubanitos Express Las Cuadras», lo dice la tarjeta del logo).
+type Frase = { texto: string; de: number; a: number; hasta?: number };
 const FRASES: Frase[] = [
   { texto: "Esta *Navidad*", de: 1, a: 2 },
   { texto: "queremos llenar / de sonrisas", de: 3, a: 6 },
-  { texto: "muchos corazones", de: 7, a: 8 },
-  { texto: "realizaremos / nuestra caravana anual", de: 9, a: 12 },
-  { texto: "para llevar / juguetes,", de: 13, a: 15 },
-  { texto: "ropa y alimentos", de: 16, a: 18 },
-  { texto: "a los niños", de: 19, a: 21 },
-  { texto: "de nuestra ciudad / de Pasto", de: 22, a: 26 },
-  { texto: "Invitamos / a toda la comunidad", de: 27, a: 31 },
-  { texto: "a sumarse a esta / hermosa iniciativa", de: 32, a: 37 },
-  { texto: "con sus / *donaciones*", de: 38, a: 40 },
-  { texto: "Cada aporte cuenta", de: 41, a: 43 },
+  { texto: "muchos corazones", de: 7, a: 8, hasta: 3.98 },
+  { texto: "Cubanitos Express,", de: 13, a: 14 },
+  { texto: "Nexus / Comunidad Empresarial,", de: 15, a: 17 },
+  { texto: "Navidad Celeste / y muchas marcas más,", de: 18, a: 23 },
+  { texto: "realizaremos / nuestra caravana anual", de: 24, a: 27 },
+  { texto: "para llevar / juguetes,", de: 28, a: 30 },
+  { texto: "ropa y alimentos", de: 31, a: 33 },
+  { texto: "a quienes más / lo necesitan", de: 34, a: 38 },
+  { texto: "en nuestra ciudad / de Pasto", de: 39, a: 43 },
+  { texto: "Invitamos / a toda la comunidad", de: 44, a: 48 },
+  { texto: "a sumarse a esta / hermosa iniciativa", de: 49, a: 54 },
+  { texto: "con sus / *donaciones*", de: 55, a: 57 },
+  { texto: "Cada aporte cuenta", de: 58, a: 60 },
   // whisper oye «ser»; Mauricio confirmo «hacer» (2026-12-19)
-  { texto: "y puede hacer / *feliz* a un niño", de: 44, a: 50 },
-  { texto: "realizaremos / nuestra caravana anual", de: 51, a: 54 },
-  { texto: "para llevar / juguetes,", de: 55, a: 57 },
-  { texto: "ropa y alimentos", de: 58, a: 60 },
-  { texto: "a quienes más / lo necesitan", de: 61, a: 65 },
-  { texto: "en nuestra ciudad / de Pasto", de: 66, a: 70 },
-  { texto: "El punto de / recolección es en", de: 71, a: 76 },
-  { texto: "porque la magia / de la Navidad", de: 81, a: 86 },
-  { texto: "está en / *compartir*", de: 87, a: 89 },
+  { texto: "y puede hacer / *feliz* a un niño", de: 61, a: 67 },
+  { texto: "El punto de / recolección es en", de: 68, a: 73, hasta: 29.3 },
+  { texto: "porque la magia / de la Navidad", de: 78, a: 83 },
+  { texto: "está en / *compartir*", de: 84, a: 86 },
 ];
 const SUB_Y = 68; // % del alto: sobre ropa / piso en todas las tomas, lejos de las caras
 
@@ -143,7 +160,7 @@ const Subtitulos: React.FC<{ palabras: Palabra[]; t: number }> = ({ palabras, t 
   const fin = (i: number) => {
     const f = FRASES[i];
     const sig = FRASES[i + 1];
-    return Math.min(palabras[f.a - 1].endMs / 1000 + 0.4, sig ? ini(sig) : 99, f.a === 76 ? T.cubanitos : 99);
+    return Math.min(palabras[f.a - 1].endMs / 1000 + 0.4, sig ? ini(sig) : 99, f.hasta ?? 99);
   };
   const idx = FRASES.findIndex((f, i) => t >= ini(f) && t < fin(i));
   if (idx < 0) return null;
@@ -199,7 +216,7 @@ const Subtitulos: React.FC<{ palabras: Palabra[]; t: number }> = ({ palabras, t 
 // Nieve: copos en tres planos (los grandes, desenfocados y rapidos), nunca quieta
 // ---------------------------------------------------------------------------------------------
 const intensidadNieve = (t: number) =>
-  interpolate(t, [0, 3.4, 4.2, 29.8, 30.6, DURACION_CUB_S], [1, 1, 0.5, 0.5, 1, 1], clamp);
+  interpolate(t, [0, 6.8, 7.6, 29.4, 30.1, DURACION_CUB_S], [1, 1, 0.5, 0.5, 1, 1], clamp);
 
 const Nieve: React.FC<{ t: number }> = ({ t }) => {
   const { width: W, height: H } = useVideoConfig();
@@ -234,12 +251,17 @@ const Nieve: React.FC<{ t: number }> = ({ t }) => {
 // ---------------------------------------------------------------------------------------------
 // Destello de cuatro puntas (luces navidenas). Se mezcla en screen.
 // ---------------------------------------------------------------------------------------------
-const Estrella: React.FC<{ x: number; y: number; r: number; op: number; color?: string; giro?: number }> = ({ x, y, r, op, color = "#FFF6D8", giro = 0 }) => {
+// Mauricio (2026-12-19): estrellas y luces mas pequenas y sutiles -> todas a 55 % del tamano y 65 % de opacidad
+const ESTRELLA_TAM = 0.55;
+const ESTRELLA_OP = 0.65;
+const Estrella: React.FC<{ x: number; y: number; r: number; op: number; color?: string; giro?: number }> = ({ x, y, r: r0, op: op0, color = "#FFF6D8", giro = 0 }) => {
+  const r = r0 * ESTRELLA_TAM;
+  const op = op0 * ESTRELLA_OP;
   if (op <= 0.01 || r <= 0.5) return null;
   const a = r * 0.16;
   const d = `M ${x} ${y - r} Q ${x + a} ${y - a} ${x + r} ${y} Q ${x + a} ${y + a} ${x} ${y + r} Q ${x - a} ${y + a} ${x - r} ${y} Q ${x - a} ${y - a} ${x} ${y - r} Z`;
   return (
-    <g opacity={op} transform={`rotate(${giro} ${x} ${y})`} style={{ filter: `drop-shadow(0 0 ${r * 0.35}px ${color})` }}>
+    <g opacity={op} transform={`rotate(${giro} ${x} ${y})`} style={{ filter: `drop-shadow(0 0 ${r * 0.25}px ${color})` }}>
       <circle cx={x} cy={y} r={r * 0.9} fill={color} opacity={0.18} />
       <path d={d} fill={color} />
       <circle cx={x} cy={y} r={r * 0.12} fill="#FFFFFF" />
@@ -247,26 +269,26 @@ const Estrella: React.FC<{ x: number; y: number; r: number; op: number; color?: 
   );
 };
 
-// titilan sobre el Papa Noel de luces (gancho y cierre). Puntos sobre las luces, no sobre caras.
+// titilan sobre el Papa Noel de luces (gancho y las tres, que ahora van seguidas). Puntos sobre
+// las luces, no sobre caras ni sobre el logo de Nexus (arriba a la izquierda).
 const PUNTOS_LUCES = [
-  [0.12, 0.08], [0.3, 0.05], [0.72, 0.06], [0.88, 0.12], [0.08, 0.22], [0.93, 0.27], [0.06, 0.38], [0.9, 0.4], [0.2, 0.15], [0.8, 0.18],
+  [0.72, 0.06], [0.88, 0.12], [0.08, 0.22], [0.93, 0.27], [0.06, 0.38], [0.9, 0.4], [0.24, 0.19], [0.8, 0.18], [0.55, 0.05],
 ];
 const Titileo: React.FC<{ t: number }> = ({ t }) => {
   const { width: W, height: H } = useVideoConfig();
-  const enGancho = t < 3.6;
-  const enCierre = t > 30.12;
-  if (!enGancho && !enCierre) return null;
-  const ent = enGancho ? 1 - tramo(t, 3.3, 3.55) : tramo(t, 30.12, 30.5);
-  // golpe en «Navidad» (gancho) y en «magia»/«Navidad» (cierre)
+  const tr = CON_LUCES.find(([a, b]) => t >= a && t <= b);
+  if (!tr) return null;
+  const ent = tramo(t, tr[0], tr[0] + 0.3) * (1 - tramo(t, tr[1] - 0.3, tr[1]));
+  // golpe en «Navidad» (gancho) y en «magia»/«Navidad» (las tres)
   const golpe = (x: number) => Math.exp(-Math.pow((t - x - 0.2) / 0.35, 2));
-  const g = enGancho ? golpe(T.navidad) : Math.max(golpe(T.magia), golpe(T.navidad2));
+  const g = Math.max(golpe(T.navidad), golpe(T.magia), golpe(T.navidad2));
   return (
     <svg width={W} height={H} style={{ position: "absolute", inset: 0, mixBlendMode: "screen" }}>
       {PUNTOS_LUCES.map(([px, py], i) => {
         const fase = rnd(i + 40) * 6.28;
         const tw = Math.max(0, Math.sin(t * (2.2 + rnd(i) * 1.8) + fase));
-        const r = W * (0.018 + 0.022 * tw + 0.03 * g * rnd(i + 2));
-        return <Estrella key={i} x={W * px} y={H * py} r={r} op={Math.min(1, (0.55 + 0.45 * tw) * ent + g * 0.4 * ent)} giro={t * 20 + i * 30} />;
+        const r = W * (0.018 + 0.014 * tw + 0.015 * g * rnd(i + 2));
+        return <Estrella key={i} x={W * px} y={H * py} r={r} op={Math.min(1, (0.4 + 0.4 * tw) * ent + g * 0.25 * ent)} giro={t * 20 + i * 30} />;
       })}
     </svg>
   );
@@ -335,12 +357,12 @@ const Entregas: React.FC<{ t: number }> = ({ t }) => {
         const lt = t - it.at;
         return (
           <g key={i}>
-            <Insignia x={W * it.x} y={H * 0.17} size={s} e={e} t={t} dibujo={dib}>{it.ico}</Insignia>
+            <Insignia x={W * it.x} y={H * 0.205} size={s} e={e} t={t} dibujo={dib}>{it.ico}</Insignia>
             {lt > 0 && lt < 0.7 && Array.from({ length: 8 }, (_, j) => {
               const an = (j / 8) * Math.PI * 2 + i;
               const k = tramo(lt, 0, 0.7);
               const d = s * (0.55 + 0.45 * k);
-              return <Estrella key={j} x={W * it.x + Math.cos(an) * d} y={H * 0.17 + Math.sin(an) * d} r={W * 0.014 * (1 - k)} op={1 - k} color={j % 2 ? AMARILLO : "#FFFFFF"} />;
+              return <Estrella key={j} x={W * it.x + Math.cos(an) * d} y={H * 0.205 + Math.sin(an) * d} r={W * 0.014 * (1 - k)} op={1 - k} color={j % 2 ? AMARILLO : "#FFFFFF"} />;
             })}
           </g>
         );
@@ -473,8 +495,9 @@ const Guirnalda: React.FC<{ t: number }> = ({ t }) => {
   const sube = tramo(t, T.finGuirnalda - 0.45, T.finGuirnalda, Easing.in(Easing.cubic));
   // dos guirnaldas que cuelgan (catenaria aproximada con una cuadratica)
   const tiras = [
-    { y0: 0.115, y1: 0.1, caida: 0.05, n: 11, fase: 0 },
-    { y0: 0.1, y1: 0.13, caida: 0.04, n: 9, fase: 3 },
+    // mas abajo que antes: arriba a la izquierda va el logo de Nexus
+    { y0: 0.165, y1: 0.15, caida: 0.05, n: 11, fase: 0 },
+    { y0: 0.15, y1: 0.18, caida: 0.04, n: 9, fase: 3 },
   ];
   const ola = (x: number, at: number) => Math.exp(-Math.pow((t - at - x * 0.5) / 0.18, 2)); // la luz corre de izq. a der.
   return (
@@ -507,10 +530,10 @@ const Guirnalda: React.FC<{ t: number }> = ({ t }) => {
               const parpadeo = 0.75 + 0.25 * Math.sin(t * 5 + i * 1.7 + ti);
               const golpe = Math.max(ola(u, T.juguetes2), ola(u, T.ropa2), ola(u, T.alimentos2));
               const luz = enc * Math.min(1, parpadeo + golpe);
-              const r = W * 0.017;
+              const r = W * 0.012;
               return (
                 <g key={i} transform={`rotate(${Math.sin(t * 2 + i) * 6} ${p.x} ${p.y})`}>
-                  <circle cx={p.x} cy={p.y + r * 1.4} r={r * (1.8 + 1.2 * golpe)} fill={col} opacity={0.18 * luz + 0.3 * golpe} style={{ mixBlendMode: "screen" }} />
+                  <circle cx={p.x} cy={p.y + r * 1.4} r={r * (1.5 + 0.7 * golpe)} fill={col} opacity={0.12 * luz + 0.18 * golpe} style={{ mixBlendMode: "screen" }} />
                   <rect x={p.x - r * 0.45} y={p.y - r * 0.2} width={r * 0.9} height={r * 0.7} rx={2} fill="#3A3A3A" />
                   <ellipse cx={p.x} cy={p.y + r * 1.4} rx={r * 0.75} ry={r * 1.05} fill={col} opacity={0.35 + 0.65 * luz} />
                   <ellipse cx={p.x - r * 0.22} cy={p.y + r * 1.05} rx={r * 0.18} ry={r * 0.3} fill="#FFFFFF" opacity={0.7 * luz} />
@@ -529,16 +552,15 @@ const Guirnalda: React.FC<{ t: number }> = ({ t }) => {
 // ---------------------------------------------------------------------------------------------
 const Pin: React.FC<{ t: number }> = ({ t }) => {
   const { width: W, height: H } = useVideoConfig();
-  if (t < T.punto - 0.05 || t > T.finPin + 0.1) return null;
-  const cae = tramo(t, T.punto, T.punto + 0.55, Easing.bounce);
+  if (t < T.tienda - 0.05 || t > T.finPin + 0.1) return null;
+  const cae = tramo(t, T.tienda, T.tienda + 0.55, Easing.bounce);
   const sale = tramo(t, T.finPin - 0.3, T.finPin, Easing.in(Easing.quad));
-  // en la caja de ropa va al centro; en la fachada se para sobre el letrero
-  const muda = tramo(t, T.fachada - 0.05, T.fachada + 0.45, Easing.inOut(Easing.cubic));
-  const x = W * interpolate(muda, [0, 1], [0.5, 0.62]);
-  const yBase = H * interpolate(muda, [0, 1], [0.2, 0.16]);
+  // cae sobre el letrero de la fachada (28,4-29,0 s) y se queda marcando el punto con la tarjeta
+  const x = W * 0.5;
+  const yBase = H * 0.18;
   const y = yBase - (1 - cae) * H * 0.25;
   const S = W * 0.16;
-  const lt = t - T.punto - 0.4;
+  const lt = t - T.tienda - 0.4;
   return (
     <svg width={W} height={H} style={{ position: "absolute", inset: 0, opacity: 1 - sale }}>
       {/* ondas en el piso del pin */}
@@ -576,19 +598,22 @@ const TarjetaLogo: React.FC<{ e: number; ancho: number; cx: number; cy: number; 
   );
 };
 
+// la tarjeta entra en «Cubanitos» y se va antes de «porque»
 const LogoPunto: React.FC<{ t: number }> = ({ t }) => {
   const { width: W, height: H } = useVideoConfig();
-  if (t < T.cubanitos - 0.05 || t > T.finPin + 0.1) return null;
+  if (t < T.cubanitos - 0.05) return null;
   const e = pop(t, T.cubanitos, 0.55);
-  const sale = tramo(t, T.finPin - 0.3, T.finPin, Easing.in(Easing.quad));
   const flota = Math.sin((t - T.cubanitos) * 2.2) * 6;
   const lt = t - T.cubanitos;
+  // se va antes de «porque» (ahi vuelven los subtitulos); al final solo va Nexus
+  const sale = tramo(t, T.finPin - 0.25, T.finPin + 0.1, Easing.in(Easing.quad));
+  if (sale >= 1) return null;
   return (
     <>
-      <div style={{ position: "absolute", inset: 0, transform: `translateY(${flota}px)`, opacity: 1 - sale }}>
+      <div style={{ position: "absolute", inset: 0, transform: `translateY(${flota + sale * 40}px)`, opacity: 1 - sale }}>
         <TarjetaLogo e={e} ancho={W * 0.78} cx={W * 0.5} cy={H * 0.68} giro={-3 + 1.5 * Math.sin(lt * 1.5)} />
       </div>
-      <svg width={W} height={H} style={{ position: "absolute", inset: 0, mixBlendMode: "screen", opacity: 1 - sale }}>
+      <svg width={W} height={H} style={{ position: "absolute", inset: 0, mixBlendMode: "screen" }}>
         {lt > 0 && lt < 0.9 && Array.from({ length: 10 }, (_, j) => {
           const k = tramo(lt, 0, 0.9);
           const an = (j / 10) * Math.PI * 2;
@@ -620,16 +645,16 @@ const LluviaDorada: React.FC<{ t: number }> = ({ t }) => {
 };
 
 // ---------------------------------------------------------------------------------------------
-// Cola (R4): el ultimo cuadro se congela, se acerca y se desenfoca; entra el logo entero
+// Cola (R4): el ultimo cuadro se congela, se acerca y se desenfoca; entra solo el logo de Nexus (organizador)
 // ---------------------------------------------------------------------------------------------
 const Cola: React.FC<{ t: number }> = ({ t }) => {
   const { fps, width: W, height: H } = useVideoConfig();
   const lt = t - FIN_VIDEO;
-  const ultimo = Math.round(FIN_VIDEO * fps) - 2;
+  const ultimo = Math.round(FIN_VIDEO * fps) - 2; // ultimo cuadro: las tres presentadoras
   const acerca = 1 + 0.06 * tramo(lt, 0, COLA, Easing.out(Easing.quad));
   const blur = 14 * tramo(lt, 0, 0.5);
   const oscuro = 0.35 * tramo(lt, 0, 0.5);
-  const e = pop(t, FIN_VIDEO + 0.08, 0.6);
+  const e = pop(t, FIN_VIDEO + 0.15, 0.6);
   const flota = Math.sin(lt * 2) * 6;
   return (
     <AbsoluteFill>
@@ -640,9 +665,131 @@ const Cola: React.FC<{ t: number }> = ({ t }) => {
       </AbsoluteFill>
       <AbsoluteFill style={{ background: "#000", opacity: oscuro }} />
       <div style={{ position: "absolute", inset: 0, transform: `translateY(${flota}px)` }}>
-        <TarjetaLogo e={e} ancho={W * 0.62} cx={W * 0.5} cy={H * 0.43} recorte={false} giro={-2} />
+        <Img src={staticFile(NEXUS)} style={{
+          position: "absolute", width: W * 0.8, left: W * 0.1, top: H * 0.45 - (W * 0.8 * NEXUS_PROP) / 2,
+          opacity: Math.min(1, e * 1.4), transform: `scale(${0.85 + 0.15 * e})`,
+          filter: `drop-shadow(0 4px 14px rgba(0,0,0,0.45))${e < 0.99 ? ` blur(${(1 - e) * 6}px)` : ""}`,
+        }} />
       </div>
     </AbsoluteFill>
+  );
+};
+
+// Nexus, organizador: arriba a la izquierda todo el video (zona segura: desde el 8,5 % del alto).
+// Se esconde mientras esta el «26» (ocupa la parte de arriba) y le cruza un brillo en «Nexus».
+const NexusMarca: React.FC<{ t: number }> = ({ t }) => {
+  const { width: W, height: H } = useVideoConfig();
+  const oculto = tramo(t, T.veintiseis - 0.25, T.veintiseis + 0.05) * (1 - tramo(t, 6.75, 7.15));
+  const e = tramo(t, 0.15, 0.75) * (1 - tramo(t, FIN_VIDEO - 0.15, FIN_VIDEO + 0.15)) * (1 - oculto);
+  if (e <= 0.001) return null;
+  const ancho = W * 0.3;
+  const brillo = tramo(t, T.nexusDice - 0.05, T.nexusDice + 0.75, Easing.inOut(Easing.quad));
+  const hayBrillo = brillo > 0 && brillo < 1;
+  const mascara = { WebkitMaskImage: `url(${staticFile(NEXUS)})`, maskImage: `url(${staticFile(NEXUS)})`, WebkitMaskSize: "100% 100%", maskSize: "100% 100%" };
+  return (
+    <div style={{
+      position: "absolute", left: W * 0.06, top: H * 0.085, width: ancho, height: ancho * NEXUS_PROP,
+      opacity: e * 0.95, transform: `translateY(${(1 - e) * -10}px)`,
+    }}>
+      <Img src={staticFile(NEXUS)} style={{ width: "100%", height: "100%", filter: "drop-shadow(0 1px 2px rgba(0,0,0,0.5)) drop-shadow(0 2px 10px rgba(0,0,0,0.35))" }} />
+      {hayBrillo && (
+        <div style={{
+          position: "absolute", inset: 0, ...mascara,
+          background: `linear-gradient(105deg, rgba(255,255,255,0) ${brillo * 160 - 45}%, rgba(255,236,170,0.95) ${brillo * 160 - 30}%, rgba(255,255,255,0) ${brillo * 160 - 15}%)`,
+        }} />
+      )}
+    </div>
+  );
+};
+
+// ---------------------------------------------------------------------------------------------
+// «Este 26 de diciembre»: «26» gigante de baston de caramelo DETRAS de las tres presentadoras.
+// Cae con rebote digito a digito, las rayas corren sin parar (M1), brillo dorado atras y destellos
+// chicos. Cuando empiezan los subtitulos («Cubanitos Express») se retira a fantasma (T1).
+// ---------------------------------------------------------------------------------------------
+const Fecha26: React.FC<{ t: number }> = ({ t }) => {
+  const { width: W, height: H } = useVideoConfig();
+  if (t < T.veintiseis - 0.2 || t > 7.0) return null;
+  const fs = W * 0.56; // tamano de letra del numero
+  const base = H * 0.115 + fs * 0.68; // linea base: el tope de los digitos queda en ~11,5 % del alto
+  const cae = (a: number) => tramo(t, a, a + 0.55, Easing.out(Easing.back(1.6)));
+  const c2 = cae(T.veintiseis - 0.12);
+  const c6 = cae(T.veintiseis + 0.02);
+  const retira = tramo(t, T.cubanitosDice - 0.1, T.cubanitosDice + 0.5, Easing.inOut(Easing.cubic));
+  const sale = tramo(t, 6.55, 6.95, Easing.in(Easing.quad));
+  const op = (1 - 0.62 * retira) * (1 - sale);
+  const esc = 1 - 0.06 * retira;
+  const corre = (t * 90) % 64; // las rayas del caramelo corren
+  const brillo = Math.exp(-Math.pow((t - T.veintiseis - 0.45) / 0.35, 2));
+  const dic = tramo(t, T.diciembre - 0.05, T.diciembre + 0.5);
+  const letras = "DICIEMBRE".split("");
+  const digito = (txt: string, dx: number, e: number) => (
+    <g transform={`translate(${W / 2 + dx} ${base - (1 - e) * H * 0.22}) rotate(${(1 - e) * (dx < 0 ? -8 : 8)})`} opacity={Math.min(1, e * 2)}>
+      {/* sombra roja oscura abajo (volumen) */}
+      <text x={0} y={fs * 0.03} textAnchor="middle" fontFamily={GRANDE} fontWeight={800} fontSize={fs} fill={ROJO_OSC}
+        stroke={ROJO_OSC} strokeWidth={fs * 0.05} strokeLinejoin="round">{txt}</text>
+      {/* borde blanco + relleno de caramelo */}
+      <text x={0} y={0} textAnchor="middle" fontFamily={GRANDE} fontWeight={800} fontSize={fs} fill="url(#caramelo)"
+        stroke="#FFFFFF" strokeWidth={fs * 0.035} strokeLinejoin="round" style={{ paintOrder: "stroke fill" }}>{txt}</text>
+      {/* brillo de dulce arriba */}
+      <text x={0} y={0} textAnchor="middle" fontFamily={GRANDE} fontWeight={800} fontSize={fs} fill="url(#lustre)">{txt}</text>
+    </g>
+  );
+  return (
+    <AbsoluteFill style={{ opacity: op, transform: `scale(${esc})`, transformOrigin: "50% 22%" }}>
+      <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
+        <defs>
+          <pattern id="caramelo" patternUnits="userSpaceOnUse" width={64} height={64} patternTransform={`rotate(-35) translate(${corre} 0)`}>
+            <rect width={64} height={64} fill="#FFFFFF" />
+            <rect width={30} height={64} fill={ROJO} />
+            <rect x={30} width={4} height={64} fill="#F6C9C9" />
+          </pattern>
+          <linearGradient id="lustre" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stopColor="#FFFFFF" stopOpacity={0.55} />
+            <stop offset="35%" stopColor="#FFFFFF" stopOpacity={0.08} />
+            <stop offset="100%" stopColor="#FFFFFF" stopOpacity={0} />
+          </linearGradient>
+          <radialGradient id="aura">
+            <stop offset="0%" stopColor="#FFD98A" stopOpacity={0.55} />
+            <stop offset="100%" stopColor="#FFD98A" stopOpacity={0} />
+          </radialGradient>
+        </defs>
+        {/* aura dorada detras del numero */}
+        <ellipse cx={W / 2} cy={base - fs * 0.33} rx={W * (0.48 + 0.04 * brillo)} ry={fs * 0.55} fill="url(#aura)"
+          opacity={Math.max(c2, c6) * (0.55 + 0.45 * brillo)} style={{ mixBlendMode: "screen" }} />
+        {digito("2", -fs * 0.29, c2)}
+        {digito("6", fs * 0.29, c6)}
+        {/* destellos chicos sobre el borde de los digitos */}
+        {[[-0.52, -0.55], [-0.08, -0.72], [0.47, -0.62], [0.55, -0.15], [-0.6, -0.1]].map(([px, py], i) => {
+          const tw = Math.max(0, Math.sin(t * 3.2 + i * 1.7));
+          return <Estrella key={i} x={W / 2 + fs * px} y={base + fs * py} r={W * (0.03 + 0.02 * tw)} op={Math.max(c2, c6) * (0.5 + 0.5 * tw)} giro={t * 25 + i * 20} />;
+        })}
+      </svg>
+      {/* DICIEMBRE, letra a letra, arriba del numero */}
+      <div style={{
+        position: "absolute", left: 0, right: 0, top: H * 0.088, display: "flex", justifyContent: "center",
+        fontFamily: BASE, fontWeight: 700, fontSize: W * 0.058, letterSpacing: "0.32em", color: "#FFFFFF",
+        textShadow: `0 2px 0 ${ROJO_OSC}, 0 3px 12px rgba(0,0,0,0.45)`, paddingLeft: "0.32em",
+      }}>
+        {letras.map((l, i) => {
+          const e = tramo(dic, i / letras.length * 0.6, i / letras.length * 0.6 + 0.4);
+          return <span key={i} style={{ opacity: e, display: "inline-block", transform: `translateY(${(1 - e) * 12}px)` }}>{l}</span>;
+        })}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+// las tres recortadas (alfa), encima del «26»
+const PersonaTres: React.FC = () => {
+  const { fps } = useVideoConfig();
+  const ini = Math.round(TRES_DESDE * fps);
+  return (
+    <Sequence from={ini} durationInFrames={Math.round(7.0 * fps) - ini}>
+      <AbsoluteFill>
+        <OffthreadVideo src={staticFile(PERSONA)} transparent muted />
+      </AbsoluteFill>
+    </Sequence>
   );
 };
 
@@ -657,7 +804,10 @@ export const CubanitosNavidad: React.FC = () => {
       <Sequence durationInFrames={Math.round(FIN_VIDEO * fps)}>
         <OffthreadVideo src={staticFile(VIDEO)} muted />
       </Sequence>
+      <Fecha26 t={t} />
+      <PersonaTres />
       {enCola && <Cola t={t} />}
+      <NexusMarca t={t} />
       <Titileo t={t} />
       <Guirnalda t={t} />
       <Entregas t={t} />

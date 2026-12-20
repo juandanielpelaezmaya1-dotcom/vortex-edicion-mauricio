@@ -1,14 +1,14 @@
 [
   {
     "text": " Esta",
-    "startMs": 360,
-    "endMs": 580,
+    "startMs": 380,
+    "endMs": 600,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " Navidad",
-    "startMs": 580,
+    "startMs": 600,
     "endMs": 1180,
     "timestampMs": null,
     "confidence": null
@@ -36,589 +36,568 @@
   },
   {
     "text": " sonrisas",
-    "startMs": 1920,
-    "endMs": 2600,
+    "startMs": 1940,
+    "endMs": 2620,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " muchos",
     "startMs": 2660,
-    "endMs": 3080,
+    "endMs": 3060,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " corazones.",
-    "startMs": 3080,
+    "startMs": 3060,
     "endMs": 3880,
     "timestampMs": null,
     "confidence": null
   },
   {
-    "text": " Realizaremos",
-    "startMs": 3880,
-    "endMs": 4640,
+    "text": " Este",
+    "startMs": 4040,
+    "endMs": 4440,
     "timestampMs": null,
     "confidence": null
   },
   {
-    "text": " nuestra",
-    "startMs": 4640,
-    "endMs": 4900,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " caravana",
-    "startMs": 4900,
-    "endMs": 5340,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " anual",
-    "startMs": 5340,
-    "endMs": 5810,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " para",
-    "startMs": 5820,
-    "endMs": 6220,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " llevar",
-    "startMs": 6220,
-    "endMs": 6480,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " juguetes,",
-    "startMs": 6480,
-    "endMs": 7230,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " ropa",
-    "startMs": 7240,
-    "endMs": 7580,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " y",
-    "startMs": 7580,
-    "endMs": 7770,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " alimentos",
-    "startMs": 8020,
-    "endMs": 8260,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " a",
-    "startMs": 8260,
-    "endMs": 8420,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " los",
-    "startMs": 8420,
-    "endMs": 8620,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " niños",
-    "startMs": 8620,
-    "endMs": 8880,
+    "text": " 26",
+    "startMs": 4620,
+    "endMs": 4860,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " de",
-    "startMs": 8880,
-    "endMs": 9140,
+    "startMs": 4860,
+    "endMs": 5060,
     "timestampMs": null,
     "confidence": null
   },
   {
-    "text": " nuestra",
-    "startMs": 9200,
-    "endMs": 9500,
+    "text": " diciembre,",
+    "startMs": 5060,
+    "endMs": 5720,
     "timestampMs": null,
     "confidence": null
   },
   {
-    "text": " ciudad",
-    "startMs": 9500,
-    "endMs": 9760,
+    "text": " Cubanitos",
+    "startMs": 5720,
+    "endMs": 6470,
     "timestampMs": null,
     "confidence": null
   },
   {
-    "text": " de",
-    "startMs": 9760,
-    "endMs": 9960,
+    "text": " Express,",
+    "startMs": 6580,
+    "endMs": 7260,
     "timestampMs": null,
     "confidence": null
   },
   {
-    "text": " Pasto.",
-    "startMs": 9960,
-    "endMs": 10500,
+    "text": " Nexus",
+    "startMs": 7440,
+    "endMs": 7760,
     "timestampMs": null,
     "confidence": null
   },
   {
-    "text": " Invitamos",
-    "startMs": 10760,
-    "endMs": 11260,
+    "text": " Comunidad",
+    "startMs": 7760,
+    "endMs": 8340,
     "timestampMs": null,
     "confidence": null
   },
   {
-    "text": " a",
-    "startMs": 11260,
-    "endMs": 11420,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " toda",
-    "startMs": 11420,
-    "endMs": 11680,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " la",
-    "startMs": 11680,
-    "endMs": 11940,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " comunidad",
-    "startMs": 12100,
-    "endMs": 12300,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " a",
-    "startMs": 12300,
-    "endMs": 12480,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " sumarse",
-    "startMs": 12480,
-    "endMs": 12840,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " a",
-    "startMs": 12840,
-    "endMs": 13000,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " esta",
-    "startMs": 13000,
-    "endMs": 13160,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " hermosa",
-    "startMs": 13160,
-    "endMs": 13660,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " iniciativa",
-    "startMs": 13660,
-    "endMs": 14200,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " con",
-    "startMs": 14200,
-    "endMs": 14420,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " sus",
-    "startMs": 14420,
-    "endMs": 14660,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " donaciones.",
-    "startMs": 14660,
-    "endMs": 15550,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Cada",
-    "startMs": 15620,
-    "endMs": 15980,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " aporte",
-    "startMs": 15980,
-    "endMs": 16520,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " cuenta",
-    "startMs": 16560,
-    "endMs": 16900,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " y",
-    "startMs": 16900,
-    "endMs": 17090,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " puede",
-    "startMs": 17200,
-    "endMs": 17460,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " ser",
-    "startMs": 17460,
-    "endMs": 17700,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " feliz",
-    "startMs": 17700,
-    "endMs": 17880,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " a",
-    "startMs": 17880,
-    "endMs": 18020,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " un",
-    "startMs": 18020,
-    "endMs": 18280,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " niño.",
-    "startMs": 18280,
-    "endMs": 18750,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Realizaremos",
-    "startMs": 18780,
-    "endMs": 19480,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " nuestra",
-    "startMs": 19480,
-    "endMs": 19800,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " caravana",
-    "startMs": 19800,
-    "endMs": 20200,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " anual",
-    "startMs": 20200,
-    "endMs": 20580,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " para",
-    "startMs": 20580,
-    "endMs": 20900,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " llevar",
-    "startMs": 20900,
-    "endMs": 21200,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " juguetes,",
-    "startMs": 21200,
-    "endMs": 21920,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " ropa",
-    "startMs": 21920,
-    "endMs": 22240,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " y",
-    "startMs": 22240,
-    "endMs": 22430,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " alimentos",
-    "startMs": 22820,
-    "endMs": 23080,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " a",
-    "startMs": 23080,
-    "endMs": 23270,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " quienes",
-    "startMs": 23320,
-    "endMs": 23520,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " más",
-    "startMs": 23520,
-    "endMs": 23850,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " lo",
-    "startMs": 23860,
-    "endMs": 24120,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " necesitan",
-    "startMs": 24140,
-    "endMs": 24540,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " en",
-    "startMs": 24540,
-    "endMs": 24760,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " nuestra",
-    "startMs": 24760,
-    "endMs": 25120,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " ciudad",
-    "startMs": 25120,
-    "endMs": 25380,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " de",
-    "startMs": 25380,
-    "endMs": 25600,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Pasto.",
-    "startMs": 25600,
-    "endMs": 26140,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " El",
-    "startMs": 26420,
-    "endMs": 26680,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " punto",
-    "startMs": 26720,
-    "endMs": 26940,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " de",
-    "startMs": 26940,
-    "endMs": 27120,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " recolección",
-    "startMs": 27120,
-    "endMs": 27760,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " es",
-    "startMs": 27760,
-    "endMs": 27920,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " en",
-    "startMs": 27920,
-    "endMs": 27920,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " \"Cubanitos",
-    "startMs": 27920,
-    "endMs": 28740,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Express",
-    "startMs": 28880,
-    "endMs": 29180,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Las",
-    "startMs": 29180,
-    "endMs": 29380,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " Cuadras\",",
-    "startMs": 29380,
-    "endMs": 30130,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " porque",
-    "startMs": 30540,
-    "endMs": 30740,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " la",
-    "startMs": 30740,
-    "endMs": 30880,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " magia",
-    "startMs": 30880,
-    "endMs": 31140,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " de",
-    "startMs": 31140,
-    "endMs": 31280,
-    "timestampMs": null,
-    "confidence": null
-  },
-  {
-    "text": " la",
-    "startMs": 31280,
-    "endMs": 31420,
+    "text": " Empresarial,",
+    "startMs": 8340,
+    "endMs": 9300,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " Navidad",
-    "startMs": 31420,
-    "endMs": 32030,
+    "startMs": 9320,
+    "endMs": 9720,
     "timestampMs": null,
     "confidence": null
   },
   {
-    "text": " está",
-    "startMs": 32380,
-    "endMs": 32640,
+    "text": " Celeste",
+    "startMs": 9720,
+    "endMs": 10260,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 10260,
+    "endMs": 10450,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " muchas",
+    "startMs": 10600,
+    "endMs": 10840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " marcas",
+    "startMs": 10840,
+    "endMs": 11380,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " más,",
+    "startMs": 11440,
+    "endMs": 11840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " realizaremos",
+    "startMs": 11880,
+    "endMs": 12500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " nuestra",
+    "startMs": 12500,
+    "endMs": 12760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " caravana",
+    "startMs": 12760,
+    "endMs": 13160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " anual",
+    "startMs": 13160,
+    "endMs": 13580,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 13580,
+    "endMs": 13920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " llevar",
+    "startMs": 13920,
+    "endMs": 14200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " juguetes,",
+    "startMs": 14200,
+    "endMs": 14920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ropa",
+    "startMs": 14920,
+    "endMs": 15240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 15240,
+    "endMs": 15430,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " alimentos",
+    "startMs": 15800,
+    "endMs": 16080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 16080,
+    "endMs": 16270,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " quienes",
+    "startMs": 16300,
+    "endMs": 16540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " más",
+    "startMs": 16540,
+    "endMs": 16840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " lo",
+    "startMs": 16840,
+    "endMs": 17100,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " necesitan",
+    "startMs": 17140,
+    "endMs": 17580,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " en",
-    "startMs": 32640,
-    "endMs": 32900,
+    "startMs": 17580,
+    "endMs": 17760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " nuestra",
+    "startMs": 17760,
+    "endMs": 18100,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ciudad",
+    "startMs": 18100,
+    "endMs": 18380,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 18380,
+    "endMs": 18580,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " pasto.",
+    "startMs": 18580,
+    "endMs": 19120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Invitamos",
+    "startMs": 19240,
+    "endMs": 19820,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 19820,
+    "endMs": 19960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " toda",
+    "startMs": 19960,
+    "endMs": 20240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 20240,
+    "endMs": 20500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " comunidad",
+    "startMs": 20640,
+    "endMs": 20840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 20840,
+    "endMs": 21030,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sumarse",
+    "startMs": 21040,
+    "endMs": 21400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 21400,
+    "endMs": 21520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " esta",
+    "startMs": 21520,
+    "endMs": 21700,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hermosa",
+    "startMs": 21700,
+    "endMs": 22200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " iniciativa",
+    "startMs": 22200,
+    "endMs": 22740,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 22740,
+    "endMs": 22980,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sus",
+    "startMs": 22980,
+    "endMs": 23200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " donaciones.",
+    "startMs": 23200,
+    "endMs": 24090,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Cada",
+    "startMs": 24160,
+    "endMs": 24540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " aporte",
+    "startMs": 24540,
+    "endMs": 25080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " cuenta",
+    "startMs": 25100,
+    "endMs": 25460,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 25460,
+    "endMs": 25650,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " puede",
+    "startMs": 25740,
+    "endMs": 25980,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ser",
+    "startMs": 25980,
+    "endMs": 26240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " feliz",
+    "startMs": 26240,
+    "endMs": 26420,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 26420,
+    "endMs": 26560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 26560,
+    "endMs": 26820,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " niño.",
+    "startMs": 26840,
+    "endMs": 27310,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " El",
+    "startMs": 27520,
+    "endMs": 27780,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " punto",
+    "startMs": 27820,
+    "endMs": 28040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 28040,
+    "endMs": 28220,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " recolección",
+    "startMs": 28220,
+    "endMs": 28860,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " es",
+    "startMs": 28860,
+    "endMs": 29040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 29040,
+    "endMs": 29300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Cubanitos",
+    "startMs": 29320,
+    "endMs": 30000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Express",
+    "startMs": 30000,
+    "endMs": 30280,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Las",
+    "startMs": 30280,
+    "endMs": 30480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Cuadras,",
+    "startMs": 30480,
+    "endMs": 31160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " porque",
+    "startMs": 31640,
+    "endMs": 31860,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 31860,
+    "endMs": 31980,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " magia",
+    "startMs": 31980,
+    "endMs": 32240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 32240,
+    "endMs": 32380,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 32380,
+    "endMs": 32540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Navidad",
+    "startMs": 32540,
+    "endMs": 33150,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " está",
+    "startMs": 33480,
+    "endMs": 33740,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 33740,
+    "endMs": 34000,
     "timestampMs": null,
     "confidence": null
   },
   {
     "text": " compartir.",
-    "startMs": 33220,
-    "endMs": 34040,
+    "startMs": 34300,
+    "endMs": 35120,
     "timestampMs": null,
     "confidence": null
   }
