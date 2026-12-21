@@ -1,0 +1,681 @@
+[
+  {
+    "text": " En",
+    "startMs": 300,
+    "endMs": 560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " esta",
+    "startMs": 580,
+    "endMs": 800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " navidad,",
+    "startMs": 800,
+    "endMs": 1320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Salud",
+    "startMs": 1320,
+    "endMs": 1640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Khan",
+    "startMs": 1640,
+    "endMs": 1960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " quiere",
+    "startMs": 1960,
+    "endMs": 2280,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " decirte",
+    "startMs": 2280,
+    "endMs": 2890,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " gracias.",
+    "startMs": 3180,
+    "endMs": 3800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Durante",
+    "startMs": 3800,
+    "endMs": 4410,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " 24",
+    "startMs": 4560,
+    "endMs": 4820,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " años",
+    "startMs": 4980,
+    "endMs": 5260,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hemos",
+    "startMs": 5260,
+    "endMs": 5580,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " visto",
+    "startMs": 5580,
+    "endMs": 5960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " crecer.",
+    "startMs": 5960,
+    "endMs": 6570,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Historias,",
+    "startMs": 6920,
+    "endMs": 7740,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " abrazos",
+    "startMs": 7740,
+    "endMs": 8120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 8120,
+    "endMs": 8310,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " silencios",
+    "startMs": 8480,
+    "endMs": 9140,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 9140,
+    "endMs": 9360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " solo",
+    "startMs": 9360,
+    "endMs": 9600,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 9600,
+    "endMs": 9840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " entienden",
+    "startMs": 9840,
+    "endMs": 10160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 10160,
+    "endMs": 10380,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 10380,
+    "endMs": 10640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " corazón.",
+    "startMs": 10780,
+    "endMs": 11460,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Acompañar",
+    "startMs": 11480,
+    "endMs": 11900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 11900,
+    "endMs": 12000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " vida",
+    "startMs": 12000,
+    "endMs": 12200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 12200,
+    "endMs": 12360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tus",
+    "startMs": 12360,
+    "endMs": 12680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " mascotas",
+    "startMs": 12680,
+    "endMs": 13000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ha",
+    "startMs": 13000,
+    "endMs": 13140,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sido",
+    "startMs": 13140,
+    "endMs": 13320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 13320,
+    "endMs": 13580,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " privilegio",
+    "startMs": 13620,
+    "endMs": 13960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 13960,
+    "endMs": 14160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " nunca",
+    "startMs": 14160,
+    "endMs": 14300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " damos",
+    "startMs": 14300,
+    "endMs": 14620,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " por",
+    "startMs": 14620,
+    "endMs": 14860,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sentado.",
+    "startMs": 14860,
+    "endMs": 15540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Que",
+    "startMs": 15900,
+    "endMs": 16060,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sepas",
+    "startMs": 16060,
+    "endMs": 16340,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 16340,
+    "endMs": 16480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hoy",
+    "startMs": 16480,
+    "endMs": 16680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " están",
+    "startMs": 16680,
+    "endMs": 16900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 16900,
+    "endMs": 17100,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " buenas",
+    "startMs": 17100,
+    "endMs": 17540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " manos.",
+    "startMs": 17540,
+    "endMs": 18040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Cuidados",
+    "startMs": 18040,
+    "endMs": 18680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 18680,
+    "endMs": 18920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " cariño,",
+    "startMs": 18920,
+    "endMs": 19530,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " respeto",
+    "startMs": 19840,
+    "endMs": 20450,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 20660,
+    "endMs": 20840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " vocación.",
+    "startMs": 20840,
+    "endMs": 21590,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Deseamos",
+    "startMs": 22260,
+    "endMs": 22680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 22680,
+    "endMs": 22880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " esta",
+    "startMs": 22880,
+    "endMs": 23120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Navidad",
+    "startMs": 23120,
+    "endMs": 23460,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 23460,
+    "endMs": 23540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Año",
+    "startMs": 23540,
+    "endMs": 23870,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Nuevo",
+    "startMs": 23880,
+    "endMs": 24180,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " esté",
+    "startMs": 24180,
+    "endMs": 24420,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " lleno",
+    "startMs": 24420,
+    "endMs": 24780,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 24780,
+    "endMs": 25020,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " paz,",
+    "startMs": 25020,
+    "endMs": 25420,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " amor",
+    "startMs": 25540,
+    "endMs": 25740,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 25740,
+    "endMs": 25930,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " muchos",
+    "startMs": 26120,
+    "endMs": 26540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " momentos",
+    "startMs": 26540,
+    "endMs": 26800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 26800,
+    "endMs": 26920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " abriguen",
+    "startMs": 26920,
+    "endMs": 27380,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tu",
+    "startMs": 27380,
+    "endMs": 27640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " alma,",
+    "startMs": 27700,
+    "endMs": 27980,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 27980,
+    "endMs": 28080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 28080,
+    "endMs": 28220,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tu",
+    "startMs": 28220,
+    "endMs": 28480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " familia",
+    "startMs": 28540,
+    "endMs": 28660,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 28660,
+    "endMs": 28800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 28800,
+    "endMs": 28960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 28960,
+    "endMs": 29020,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tu",
+    "startMs": 29020,
+    "endMs": 29280,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " mascota.",
+    "startMs": 29280,
+    "endMs": 29960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " De",
+    "startMs": 30120,
+    "endMs": 30380,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " corazón",
+    "startMs": 30700,
+    "endMs": 30920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 30920,
+    "endMs": 31110,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " corazón,",
+    "startMs": 31520,
+    "endMs": 32060,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " feliz",
+    "startMs": 32060,
+    "endMs": 32280,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Navidad",
+    "startMs": 32280,
+    "endMs": 32890,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 32940,
+    "endMs": 33100,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " próspero",
+    "startMs": 33100,
+    "endMs": 33620,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Año",
+    "startMs": 33620,
+    "endMs": 33940,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Nuevo,",
+    "startMs": 33940,
+    "endMs": 34480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " les",
+    "startMs": 34520,
+    "endMs": 34700,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " deseamos",
+    "startMs": 34700,
+    "endMs": 35180,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Salud",
+    "startMs": 35180,
+    "endMs": 35620,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Khan.",
+    "startMs": 35620,
+    "endMs": 35980,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ¡Woo!",
+    "startMs": 35980,
+    "endMs": 36450,
+    "timestampMs": null,
+    "confidence": null
+  }
+]
