@@ -35,7 +35,7 @@ body{font-family:M,sans-serif;color:#fff;position:relative}
 
 /* ---------- piezas comunes ---------- */
 .post{position:absolute;top:0;width:1080px;height:1350px;overflow:hidden}
-.velo{position:absolute;inset:0;background:linear-gradient(90deg,rgba(19,25,55,.85) 0,rgba(19,25,55,.68) 50%,transparent 72%)}
+.velo{position:absolute;top:0;bottom:0;left:0;width:1080px;background:linear-gradient(90deg,rgba(19,25,55,.85) 0,rgba(19,25,55,.68) 50%,transparent 72%)}
 .desliza{position:absolute;right:64px;bottom:58px;font-weight:700;font-size:18px;letter-spacing:.3em;color:var(--lila);display:flex;align-items:center;gap:14px}
 .logo{position:absolute;left:64px;top:52px;width:168px}
 .pill{position:absolute;right:64px;top:74px;height:52px;padding:0 30px;border:2px solid rgba(187,195,225,.55);
@@ -80,7 +80,7 @@ body{font-family:M,sans-serif;color:#fff;position:relative}
 .nota b{color:#fff;font-weight:700}
 
 /* ---------- post 3: lista ---------- */
-.item{position:absolute;left:64px;width:600px;display:flex;gap:26px;align-items:flex-start}
+.item{position:absolute;left:64px;width:550px;display:flex;gap:26px;align-items:flex-start}
 .item .n{flex:none;width:62px;height:62px;border-radius:50%;border:2px solid var(--azul);display:flex;align-items:center;
   justify-content:center;font-weight:800;font-size:22px;background:rgba(57,126,191,.18)}
 .item p{font-size:27px;line-height:1.36;font-weight:400;padding-top:6px}
@@ -148,8 +148,8 @@ body{font-family:M,sans-serif;color:#fff;position:relative}
 </section>
 
 <!-- ===================== POST 3 · que tener en cuenta ===================== -->
-<section class="post" style="left:2160px">
-  <img class="persona" src="cache/recortes/DSC08658-ok.png" style="left:520px;top:500px;height:880px">
+<section class="post" style="left:2160px;overflow:visible;z-index:2">
+  <img class="persona" src="cache/recortes/DSC08658-ok.png" style="left:500px;top:540px;height:810px">
   <div class="velo"></div>
   <img class="logo" src="cache/piezas/logo-metal-completo.png">
   <div class="pill"><i></i>ACTUALIDAD LABORAL</div>
@@ -164,19 +164,18 @@ body{font-family:M,sans-serif;color:#fff;position:relative}
     <p>Los empleadores deberán <strong>actualizar sus nóminas</strong> y los conceptos laborales y de seguridad social que resulten afectados por el incremento.</p></div>
   <div class="item" style="top:1068px"><div class="n">04</div>
     <p>El <strong>auxilio de transporte</strong> se reconocerá a quienes devenguen hasta dos salarios mínimos y cumplan los demás requisitos legales.</p></div>
-  <div class="desliza">DESLIZA <svg width="34" height="14" viewBox="0 0 34 14"><path d="M1 7h30M25 1l6 6-6 6" stroke="#397EBF" stroke-width="2.5" fill="none"/></svg></div>
 </section>
 
 <!-- ===================== POST 4 · cierre ===================== -->
-<section class="post" style="left:3240px">
+<section class="post" style="left:3240px;overflow:visible">
   <img class="logo" src="cache/piezas/logo-metal-completo.png">
   <div class="pill"><i></i>ACTUALIDAD LABORAL</div>
   <div class="titulo" style="top:210px;font-size:58px">
     Los valores anunciados<br>están pendientes de<br>formalización<br><span class="resalta">mediante decreto.</span>
   </div>
-  <img class="persona" src="cache/recortes/DSC08794-ok.png" style="left:330px;top:560px;height:640px">
+  <img class="persona" src="cache/recortes/DSC08794-ok.png" style="left:420px;top:600px;height:590px">
   <div class="base"></div>
-  <div class="tarjeta" style="left:64px;top:860px;width:440px;transform:rotate(-1deg)">
+  <div class="tarjeta" style="left:150px;top:870px;width:430px;transform:rotate(-1deg)">
     <p style="font-size:26px">En Acción Jurídica – Bufete de Abogados te mantenemos informado sobre los cambios normativos que impactan
       <strong>tus derechos y obligaciones.</strong></p>
   </div>
