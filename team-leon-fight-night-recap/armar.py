@@ -146,7 +146,7 @@ assert total == 184, total
 claves = [(t["id"], t["in_s"]) for t in tomas]
 assert len(set(claves)) == len(claves), "toma repetida"
 m.update(
-    version="Borrador 3 (2 min). Recap del Team Leon Fight Night (12 dic 2026, Boulevard Plaza) al pulso de la cancion que mando Mauricio (Achievements in Sports, 92 BPM, alargada a 120 s). Tomas 6388-6547.",
+    version="FINAL aprobado por JD 20261222 (borrador 3, 2 min). Recap del Team Leon Fight Night (12 dic 2026, Boulevard Plaza) al pulso de la cancion que mando Mauricio (Achievements in Sports, 92 BPM, alargada a 120 s). Tomas 6388-6547.",
     bpm=92, musica="cache/musica.wav",
     secciones=[{"id": n, "pulsos": p} for n, p, _ in SECCIONES],
     tomas=tomas,
