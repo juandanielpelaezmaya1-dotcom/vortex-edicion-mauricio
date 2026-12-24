@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Audio, Freeze, Img, OffthreadVideo, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import { Antetitulo, Chispas, ENTRA, FUEGO, GRADO, Grano, Look, clamp, sacudida, useFuentes } from "./TeamLeonFightNight";
+import { Antetitulo, Chispas, ENTRA, FUEGO, GRADO, Grano, Look, Nombre, clamp, sacudida, useFuentes } from "./TeamLeonFightNight";
 
 /**
  * Recap del Team Leon Fight Night del 12 de diciembre (team-leon-fight-night-recap): tomas al
@@ -33,6 +33,8 @@ export type TomaRecap = {
   bn?: boolean;
   logo?: boolean;
   cierre?: boolean;
+  /** Rotulo del protagonista, como en la cartelera: antetitulo, nombre chico y apellido grande. */
+  rotulo?: { ante: string; nombre: string; apellido: string };
   nota?: string;
 };
 
@@ -211,6 +213,12 @@ export const TeamLeonRecap: React.FC<RecapProps> = (p) => {
       <Look />
       {t?.golpe ? <Destello f={fl} /> : null}
       {t?.logo ? <LogoGancho f={fl} dur={dur} logo={p.graficos.logo} /> : null}
+      {t?.rotulo ? (
+        <>
+          <AbsoluteFill style={{ background: "linear-gradient(180deg, transparent 50%, rgba(10,6,5,0.75) 80%, rgba(10,6,5,0.85) 100%)" }} />
+          <Nombre nombre={t.rotulo.nombre} apellido={t.rotulo.apellido} ante={t.rotulo.ante} f={fl} dur={dur} y={71} tam={170} />
+        </>
+      ) : null}
       {t?.cierre ? <Tarjeta f={fl} g={p.graficos} lugar={p.lugar} fps={fps} /> : null}
       <Grano />
       {p.musica ? <Audio src={staticFile(p.musica)} volume={(x) => interpolate(x, [durationInFrames - 6, durationInFrames], [1, 0], clamp)} /> : null}

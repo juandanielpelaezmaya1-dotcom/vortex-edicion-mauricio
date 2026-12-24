@@ -4,6 +4,7 @@
 
 Un proxy por tramo: cache/tomas/<id>_<in_s>_<out_s>.mp4 (como proxyRecap en TeamLeonRecap.tsx).
 El material es Sony 4K HEVC 23,976 vertical (metadato de giro 90): ffmpeg lo endereza solo.
+La toma `IMG0773` es la pelea estelar grabada con iPhone (material/IMG_0773-sdr.mp4, ya en SDR).
 
 Con `"lenta": k` (0,35-0,6) la toma se interpola por movimiento (minterpolate, mci) a 23,976/k
 cuadros por segundo y se reproduce a 23,976: sale k veces mas lenta y sin saltos. El proxy lleva
@@ -40,10 +41,17 @@ def proxy(t):
     dst = os.path.join(OUT, nombre(t))
     if os.path.exists(dst):
         return f"{t['id']} igual"
-    src = os.path.join(PROY, "material", f"C20261212_{t['id']}.MP4")
+    iphone = t["id"] == "IMG0773"
+    src = os.path.join(PROY, "material", "IMG_0773-sdr.mp4" if iphone else f"C20261212_{t['id']}.MP4")
     dur = t["out_s"] - t["in_s"] + 0.2
     vf = "scale=1080:1920:flags=lanczos"
-    if t.get("lenta"):
+    if iphone:
+        # La pelea estelar completa grabada con iPhone (HDR pasado a SDR, 60 fps). Va un poco mas
+        # oscura y contrastada para que case con la Sony. Con 60 fps la lenta es real hasta 0,4.
+        vf += ",eq=brightness=-0.05:contrast=1.08:saturation=1.05"
+        if t.get("lenta"):
+            vf += f",setpts=PTS/{t['lenta']}"
+    elif t.get("lenta"):
         k = t["lenta"]
         vf += (f",minterpolate=fps={FPS / k:.4f}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
                f",setpts=N/({FPS:.6f}*TB)")

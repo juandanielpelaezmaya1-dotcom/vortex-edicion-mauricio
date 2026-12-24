@@ -1,6 +1,6 @@
 {
   "slug": "team-leon-fight-night-recap",
-  "version": "FINAL aprobado por JD 20261222 (borrador 3, 2 min). Recap del Team Leon Fight Night (12 dic 2026, Boulevard Plaza) al pulso de la cancion que mando Mauricio (Achievements in Sports, 92 BPM, alargada a 120 s). Tomas 6388-6547.",
+  "version": "Borrador 4 (2 min): mas Nicolas Galviz, gancho con sus golpes de la estelar (iPhone). Recap del Team Leon Fight Night (12 dic 2026, Boulevard Plaza) al pulso de la cancion que mando Mauricio (Achievements in Sports, 92 BPM, alargada a 120 s). Tomas 6388-6547 + IMG_0773.",
   "fps": 23.976,
   "bpm": 92,
   "musica": "cache/musica.wav",
@@ -59,57 +59,62 @@
   ],
   "tomas": [
     {
-      "id": "6531",
-      "in_s": 3.4,
-      "out_s": 4.9,
+      "id": "IMG0773",
+      "in_s": 303.3,
+      "out_s": 304.9,
       "pulsos": 6,
       "rampa": "frena",
       "fin": 1,
       "zoom": "in",
-      "lenta": 0.35,
+      "lenta": 0.4,
       "golpe": true,
-      "nota": "gancho: patada alta y derribo en camara lenta"
+      "nota": "gancho: Nicolas tumba a su rival y lo deja sentado, camara lenta"
     },
     {
-      "id": "6388",
-      "in_s": 1.8,
-      "out_s": 3.1,
-      "pulsos": 2,
-      "rampa": "ninguna",
+      "id": "IMG0773",
+      "in_s": 293.75,
+      "out_s": 294.55,
+      "pulsos": 3,
+      "rampa": "frena",
       "fin": 1,
       "zoom": "out",
-      "nota": "la mesa de jueces y la campana"
+      "lenta": 0.4,
+      "golpe": true,
+      "nota": "Nicolas lo proyecta: el rival da la vuelta en el aire"
     },
     {
-      "id": "6407",
-      "in_s": 14.2,
-      "out_s": 15.6,
+      "id": "IMG0773",
+      "in_s": 215.85,
+      "out_s": 216.5,
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
       "zoom": "in",
-      "nota": "perfil concentrado"
+      "lenta": 0.5,
+      "golpe": true,
+      "nota": "mano de Nicolas a la cara"
     },
     {
-      "id": "6487",
-      "in_s": 6.0,
-      "out_s": 7.4,
-      "pulsos": 2,
+      "id": "IMG0773",
+      "in_s": 396.1,
+      "out_s": 396.7,
+      "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
       "zoom": "out",
-      "nota": "peleador tatuado mira a camara"
+      "golpe": true,
+      "nota": "rodillazo de Nicolas"
     },
     {
-      "id": "6457",
-      "in_s": 7.5,
-      "out_s": 10.0,
+      "id": "6525",
+      "in_s": 4.6,
+      "out_s": 7.2,
       "pulsos": 4,
       "rampa": "ninguna",
       "fin": 1,
       "zoom": "in",
       "logo": true,
-      "nota": "guantes arriba a contraluz; entra el logo"
+      "nota": "Nicolas mira arriba bajo las luces; entra el logo"
     },
     {
       "id": "6521",
@@ -193,14 +198,14 @@
       "nota": "peleadora estira la pierna"
     },
     {
-      "id": "6473",
-      "in_s": 4.0,
-      "out_s": 5.3,
+      "id": "IMG0773",
+      "in_s": 100.0,
+      "out_s": 101.3,
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
       "zoom": "out",
-      "nota": "toalla en la cabeza, tatuaje en el pecho"
+      "nota": "preparan a Nicolas antes de la estelar"
     },
     {
       "id": "6417",
@@ -254,14 +259,14 @@
       "nota": "camina entre el publico con su equipo"
     },
     {
-      "id": "6460",
-      "in_s": 4.5,
-      "out_s": 5.8,
+      "id": "IMG0773",
+      "in_s": 119.5,
+      "out_s": 120.8,
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
       "zoom": "out",
-      "nota": "el anunciador"
+      "nota": "Nicolas entra a la jaula"
     },
     {
       "id": "6479",
@@ -276,14 +281,14 @@
       "nota": "espalda tatuada entra a la jaula, camara lenta"
     },
     {
-      "id": "6408",
-      "in_s": 4.2,
-      "out_s": 5.5,
+      "id": "6388",
+      "in_s": 1.8,
+      "out_s": 3.1,
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
       "zoom": "out",
-      "nota": "round 1"
+      "nota": "la mesa de jueces y la campana"
     },
     {
       "id": "6410",
@@ -423,14 +428,14 @@
       "nota": "recupera el aire en la esquina"
     },
     {
-      "id": "6486",
-      "in_s": 1.0,
-      "out_s": 2.3,
+      "id": "IMG0773",
+      "in_s": 256.0,
+      "out_s": 257.3,
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
       "zoom": "out",
-      "nota": "lo atienden en la esquina"
+      "nota": "Nicolas en su esquina con el coach"
     },
     {
       "id": "6443",
@@ -473,14 +478,14 @@
       "nota": "tatuaje en el pecho, perfil"
     },
     {
-      "id": "6412",
-      "in_s": 8.0,
-      "out_s": 9.3,
+      "id": "6535",
+      "in_s": 0.0,
+      "out_s": 1.3,
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
       "zoom": "in",
-      "nota": "sentado en la esquina"
+      "nota": "Nicolas sentado en la esquina"
     },
     {
       "id": "6539",
@@ -800,15 +805,26 @@
       "nota": "el arbitro detiene"
     },
     {
-      "id": "6476",
-      "in_s": 7.0,
-      "out_s": 7.7,
+      "id": "IMG0773",
+      "in_s": 139.9,
+      "out_s": 140.6,
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
       "zoom": "in",
       "golpe": true,
-      "nota": "golpe de pie"
+      "nota": "estelar: patada alta de Nicolas"
+    },
+    {
+      "id": "IMG0773",
+      "in_s": 144.4,
+      "out_s": 145.1,
+      "pulsos": 1,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "golpe": true,
+      "nota": "patada de Nicolas"
     },
     {
       "id": "6529",
@@ -817,20 +833,20 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "golpe": true,
-      "nota": "intercambio"
+      "nota": "intercambio en la estelar"
     },
     {
-      "id": "6537",
-      "in_s": 4.4,
-      "out_s": 5.1,
+      "id": "IMG0773",
+      "in_s": 218.4,
+      "out_s": 219.1,
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "golpe": true,
-      "nota": "golpe"
+      "nota": "Nicolas en el clinch"
     },
     {
       "id": "6538",
@@ -839,9 +855,9 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "golpe": true,
-      "nota": "golpe, de espaldas"
+      "nota": "Nicolas golpea, de espaldas"
     },
     {
       "id": "6431",
@@ -850,41 +866,30 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "nota": "publico"
     },
     {
-      "id": "6477",
-      "in_s": 10.6,
-      "out_s": 11.3,
-      "pulsos": 1,
-      "rampa": "ninguna",
-      "fin": 1,
-      "zoom": "out",
-      "golpe": true,
-      "nota": "golpes en el suelo"
-    },
-    {
-      "id": "6532",
-      "in_s": 0.0,
-      "out_s": 0.7,
+      "id": "IMG0773",
+      "in_s": 301.2,
+      "out_s": 301.9,
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
       "zoom": "in",
       "golpe": true,
-      "nota": "patada"
+      "nota": "patada de Nicolas"
     },
     {
-      "id": "6477",
-      "in_s": 8.0,
-      "out_s": 8.7,
-      "pulsos": 1,
+      "id": "IMG0773",
+      "in_s": 293.5,
+      "out_s": 294.9,
+      "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
       "zoom": "out",
       "golpe": true,
-      "nota": "golpes en el suelo"
+      "nota": "la proyeccion, a velocidad real"
     },
     {
       "id": "6528",
@@ -894,18 +899,17 @@
       "rampa": "ninguna",
       "fin": 1,
       "zoom": "in",
-      "nota": "en guardia, contrapicado"
+      "nota": "Nicolas en guardia, contrapicado"
     },
     {
-      "id": "6476",
-      "in_s": 24.8,
-      "out_s": 25.5,
-      "pulsos": 1,
+      "id": "IMG0773",
+      "in_s": 304.0,
+      "out_s": 305.3,
+      "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
       "zoom": "out",
-      "golpe": true,
-      "nota": "golpes desde arriba"
+      "nota": "el rival en el piso, Nicolas de pie"
     },
     {
       "id": "6419",
@@ -918,23 +922,13 @@
       "nota": "publico a traves de la reja"
     },
     {
-      "id": "6435",
-      "in_s": 4.0,
-      "out_s": 5.3,
-      "pulsos": 2,
-      "rampa": "ninguna",
-      "fin": 1,
-      "zoom": "out",
-      "nota": "publico: plano abierto"
-    },
-    {
       "id": "6489",
       "in_s": 0.5,
       "out_s": 2.0,
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "golpe": true,
       "nota": "el arbitro levanta la mano del ganador"
     },
@@ -942,22 +936,12 @@
       "id": "6467",
       "in_s": 2.3,
       "out_s": 3.6,
-      "pulsos": 3,
-      "rampa": "ninguna",
-      "fin": 1,
-      "zoom": "out",
-      "golpe": true,
-      "nota": "ganadora celebra"
-    },
-    {
-      "id": "6465",
-      "in_s": 2.0,
-      "out_s": 3.3,
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
       "zoom": "in",
-      "nota": "brazos arriba"
+      "golpe": true,
+      "nota": "ganadora celebra"
     },
     {
       "id": "6418",
@@ -970,26 +954,32 @@
       "nota": "brazos arriba"
     },
     {
-      "id": "6492",
-      "in_s": 0.0,
-      "out_s": 0.9,
-      "pulsos": 1,
-      "rampa": "ninguna",
-      "fin": 1,
-      "zoom": "in",
-      "nota": "celebra con su equipo"
-    },
-    {
       "id": "6503",
       "in_s": 14.6,
       "out_s": 16.4,
       "pulsos": 6,
       "rampa": "frena",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "lenta": 0.5,
       "golpe": true,
       "nota": "ya arriba de la reja, camara lenta"
+    },
+    {
+      "id": "IMG0773",
+      "in_s": 430.4,
+      "out_s": 433.0,
+      "pulsos": 4,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "golpe": true,
+      "rotulo": {
+        "ante": "Campeón",
+        "nombre": "Nicolás",
+        "apellido": "Galviz"
+      },
+      "nota": "Nicolas con el cinturon y los brazos arriba; rotulo"
     },
     {
       "id": "6541",
@@ -1002,14 +992,14 @@
       "nota": "salida: el cinturon"
     },
     {
-      "id": "6542",
-      "in_s": 4.0,
-      "out_s": 5.8,
+      "id": "IMG0773",
+      "in_s": 433.6,
+      "out_s": 435.6,
       "pulsos": 3,
       "rampa": "ninguna",
       "fin": 1,
       "zoom": "out",
-      "nota": "los ganadores con sus cinturones"
+      "nota": "el cinturon de Nicolas de cerca"
     },
     {
       "id": "6540",

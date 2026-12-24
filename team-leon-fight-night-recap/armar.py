@@ -8,15 +8,16 @@ import json, os
 
 P = os.path.dirname(os.path.abspath(__file__))
 G = dict(golpe=True)
+I = "IMG0773"  # la pelea estelar completa, grabada con iPhone (Nicolas Galviz gana el cinturon)
 L = lambda k, **e: dict(lenta=k, rampa="frena", **e)
 
 SECCIONES = [
     ("intro", 16, [
-        ("6531", 3.4, 4.9, 6, L(0.35, golpe=True), "gancho: patada alta y derribo en camara lenta"),
-        ("6388", 1.8, 3.1, 2, {}, "la mesa de jueces y la campana"),
-        ("6407", 14.2, 15.6, 2, {}, "perfil concentrado"),
-        ("6487", 6.0, 7.4, 2, {}, "peleador tatuado mira a camara"),
-        ("6457", 7.5, 10.0, 4, dict(logo=True), "guantes arriba a contraluz; entra el logo"),
+        (I, 303.3, 304.9, 6, L(0.4, golpe=True), "gancho: Nicolas tumba a su rival y lo deja sentado, camara lenta"),
+        (I, 293.75, 294.55, 3, L(0.4, golpe=True), "Nicolas lo proyecta: el rival da la vuelta en el aire"),
+        (I, 215.85, 216.5, 2, dict(lenta=0.5, golpe=True), "mano de Nicolas a la cara"),
+        (I, 396.1, 396.7, 1, G, "rodillazo de Nicolas"),
+        ("6525", 4.6, 7.2, 4, dict(logo=True), "Nicolas mira arriba bajo las luces; entra el logo"),
     ]),
     ("drop-a-preparacion", 16, [
         ("6521", 0.0, 1.2, 2, G, "drop: peleador grita"),
@@ -27,7 +28,7 @@ SECCIONES = [
         ("6413", 0.0, 0.7, 1, {}, "protector bucal, grita"),
         ("6520", 0.2, 0.9, 1, {}, "grita, encendido"),
         ("6508", 7.0, 8.3, 2, {}, "peleadora estira la pierna"),
-        ("6473", 4.0, 5.3, 2, {}, "toalla en la cabeza, tatuaje en el pecho"),
+        (I, 100.0, 101.3, 2, {}, "preparan a Nicolas antes de la estelar"),
         ("6417", 4.0, 5.3, 2, {}, "respira con la cabeza atras"),
     ]),
     ("drop-a-entradas", 16, [
@@ -35,9 +36,9 @@ SECCIONES = [
         ("6507", 0.8, 2.1, 2, {}, "peleadora sale con su equipo"),
         ("6471", 6.5, 7.8, 2, {}, "bandera de Gracie Barra"),
         ("6490", 4.0, 5.3, 2, {}, "camina entre el publico con su equipo"),
-        ("6460", 4.5, 5.8, 2, {}, "el anunciador"),
+        (I, 119.5, 120.8, 2, {}, "Nicolas entra a la jaula"),
         ("6479", 8.5, 10.5, 4, L(0.5, golpe=True), "espalda tatuada entra a la jaula, camara lenta"),
-        ("6408", 4.2, 5.5, 2, {}, "round 1"),
+        ("6388", 1.8, 3.1, 2, {}, "la mesa de jueces y la campana"),
     ]),
     ("drop-a-repetido", 16, [
         ("6410", 2.0, 3.3, 2, {}, "cara a cara con el arbitro"),
@@ -55,12 +56,12 @@ SECCIONES = [
     ("puente", 16, [
         ("6534", 3.5, 4.9, 2, {}, "puente: en la esquina entre rounds, mira arriba"),
         ("6536", 1.0, 2.3, 2, {}, "recupera el aire en la esquina"),
-        ("6486", 1.0, 2.3, 2, {}, "lo atienden en la esquina"),
+        (I, 256.0, 257.3, 2, {}, "Nicolas en su esquina con el coach"),
         ("6443", 1.0, 2.3, 2, {}, "publico: la mano en la cara"),
         ("6437", 0.2, 1.5, 2, {}, "publico: graba con el celular"),
         ("6440", 5.4, 6.7, 2, {}, "publico: la fila mira la pelea"),
         ("6527", 0.0, 1.3, 2, {}, "tatuaje en el pecho, perfil"),
-        ("6412", 8.0, 9.3, 2, {}, "sentado en la esquina"),
+        ("6535", 0.0, 1.3, 2, {}, "Nicolas sentado en la esquina"),
     ]),
     ("puente-bn", 16, [
         ("6539", 9.0, 10.4, 6, L(0.4, bn=True, golpe=True), "quiebre: derribo contra la reja en camara lenta"),
@@ -98,30 +99,29 @@ SECCIONES = [
         ("6501", 3.0, 3.7, 1, G, "el arbitro detiene"),
     ]),
     ("drop-b-3", 16, [
-        ("6476", 7.0, 7.7, 1, G, "golpe de pie"),
-        ("6529", 5.0, 5.7, 1, G, "intercambio"),
-        ("6537", 4.4, 5.1, 1, G, "golpe"),
-        ("6538", 6.0, 6.7, 1, G, "golpe, de espaldas"),
+        (I, 139.9, 140.6, 1, G, "estelar: patada alta de Nicolas"),
+        (I, 144.4, 145.1, 1, G, "patada de Nicolas"),
+        ("6529", 5.0, 5.7, 1, G, "intercambio en la estelar"),
+        (I, 218.4, 219.1, 1, G, "Nicolas en el clinch"),
+        ("6538", 6.0, 6.7, 1, G, "Nicolas golpea, de espaldas"),
         ("6431", 1.0, 2.3, 2, {}, "publico"),
-        ("6477", 10.6, 11.3, 1, G, "golpes en el suelo"),
-        ("6532", 0.0, 0.7, 1, G, "patada"),
-        ("6477", 8.0, 8.7, 1, G, "golpes en el suelo"),
-        ("6528", 2.0, 3.3, 2, {}, "en guardia, contrapicado"),
-        ("6476", 24.8, 25.5, 1, G, "golpes desde arriba"),
+        (I, 301.2, 301.9, 1, G, "patada de Nicolas"),
+        (I, 293.5, 294.9, 2, G, "la proyeccion, a velocidad real"),
+        ("6528", 2.0, 3.3, 2, {}, "Nicolas en guardia, contrapicado"),
+        (I, 304.0, 305.3, 2, {}, "el rival en el piso, Nicolas de pie"),
         ("6419", 2.0, 3.3, 2, {}, "publico a traves de la reja"),
-        ("6435", 4.0, 5.3, 2, {}, "publico: plano abierto"),
     ]),
     ("drop-b-ganadores", 16, [
         ("6489", 0.5, 2.0, 2, G, "el arbitro levanta la mano del ganador"),
-        ("6467", 2.3, 3.6, 3, G, "ganadora celebra"),
-        ("6465", 2.0, 3.3, 2, {}, "brazos arriba"),
+        ("6467", 2.3, 3.6, 2, G, "ganadora celebra"),
         ("6418", 4.0, 5.3, 2, {}, "brazos arriba"),
-        ("6492", 0.0, 0.9, 1, {}, "celebra con su equipo"),
         ("6503", 14.6, 16.4, 6, L(0.5, golpe=True), "ya arriba de la reja, camara lenta"),
+        (I, 430.4, 433.0, 4, dict(golpe=True, rotulo=dict(ante="Campeón", nombre="Nicolás", apellido="Galviz")),
+         "Nicolas con el cinturon y los brazos arriba; rotulo"),
     ]),
     ("salida", 24, [
         ("6541", 0.3, 1.6, 2, {}, "salida: el cinturon"),
-        ("6542", 4.0, 5.8, 3, {}, "los ganadores con sus cinturones"),
+        (I, 433.6, 435.6, 3, {}, "el cinturon de Nicolas de cerca"),
         ("6540", 1.0, 2.3, 2, {}, "el coach abraza al ganador"),
         ("6544", 4.0, 5.3, 2, {}, "campeon con el cinturon"),
         ("6543", 1.0, 2.3, 2, {}, "abrazo entre el publico"),
@@ -131,6 +131,7 @@ SECCIONES = [
 
 dur = json.load(open(os.path.join(P, "cache", "hojas", "duraciones.json")))
 dur.setdefault("6388", 3.5035)
+dur.setdefault(I, 516.52)
 m = json.load(open(os.path.join(P, "montaje.json"), encoding="utf-8"))
 tomas, zoom, total = [], "in", 0
 for nombre, pul, lista in SECCIONES:
@@ -146,7 +147,7 @@ assert total == 184, total
 claves = [(t["id"], t["in_s"]) for t in tomas]
 assert len(set(claves)) == len(claves), "toma repetida"
 m.update(
-    version="FINAL aprobado por JD 20261222 (borrador 3, 2 min). Recap del Team Leon Fight Night (12 dic 2026, Boulevard Plaza) al pulso de la cancion que mando Mauricio (Achievements in Sports, 92 BPM, alargada a 120 s). Tomas 6388-6547.",
+    version="Borrador 4 (2 min): mas Nicolas Galviz, gancho con sus golpes de la estelar (iPhone). Recap del Team Leon Fight Night (12 dic 2026, Boulevard Plaza) al pulso de la cancion que mando Mauricio (Achievements in Sports, 92 BPM, alargada a 120 s). Tomas 6388-6547 + IMG_0773.",
     bpm=92, musica="cache/musica.wav",
     secciones=[{"id": n, "pulsos": p} for n, p, _ in SECCIONES],
     tomas=tomas,
