@@ -1,0 +1,35 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><style>
+@font-face{font-family:PF;src:url(material/fuentes/playfair-display-italic.woff2);font-style:italic}
+@font-face{font-family:MT;src:url(material/fuentes/montserrat.ttf);font-weight:100 900}
+:root{--cafe:#2b2019;--marfil:#f6efe4;--vino:#8c2f27}
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1350px;font-family:MT;color:var(--cafe);background:var(--marfil)}
+.l{position:absolute;top:0;width:1080px;height:1350px;overflow:hidden}
+.f{position:absolute;inset:-110px;background-size:cover;filter:blur(30px) sepia(.55) saturate(.6) contrast(.5) brightness(1.22)}
+.v{position:absolute;inset:0;background:linear-gradient(180deg,rgba(246,239,228,.9) 0,rgba(240,229,212,.6) 25%,rgba(228,212,190,.5) 100%)}
+.riel{position:absolute;left:-20px;right:-20px;height:15px;border-radius:8px;background:linear-gradient(180deg,#8d6a2c,#f3dc9d 28%,#c49a4a 55%,#6d4e1c);box-shadow:0 10px 16px rgba(40,25,10,.28)}
+.p{position:absolute;filter:drop-shadow(0 3px 3px rgba(40,25,12,.28)) drop-shadow(18px 26px 26px rgba(40,25,12,.42))}
+.pf{font-family:PF;font-style:italic;font-weight:500}
+.c{position:absolute}
+.et{position:absolute;background:#fffaf1;border-radius:10px;box-shadow:0 22px 44px rgba(40,25,12,.35);text-align:center}
+.et:before{content:"";position:absolute;top:22px;left:50%;margin-left:-13px;width:26px;height:26px;border-radius:50%;background:#cdbb9f;box-shadow:inset 0 2px 4px rgba(0,0,0,.35),0 0 0 5px #c49a4a}
+.tach{position:relative;display:inline-block;color:#7a6a5c}
+.tach:after{content:"";position:absolute;left:-6px;right:-6px;top:50%;height:4px;background:var(--vino);transform:rotate(-7deg)}
+.lente{position:absolute;width:290px;height:290px;border-radius:50%;border:7px solid #fffaf1;box-shadow:0 14px 30px rgba(40,25,12,.38);background-color:#b99a76;background-repeat:no-repeat}
+.rot{position:absolute;width:330px;text-align:center;font-weight:600;font-size:27px;color:var(--cafe)}
+.rot span{background:#fffaf1;padding:7px 18px;border-radius:22px;box-shadow:0 5px 12px rgba(40,25,12,.22)}
+li{list-style:none;font-size:34px;font-weight:500;padding:17px 0;border-bottom:2px solid #dccbb2}
+</style>
+<div class="l" style="left:0"><div class="f" style="background-image:url(material/boutique-03-cc0.jpg);background-position:4% 50%"></div><div class="v"></div>
+<div class="c" style="left:60px;top:38px;font-size:30px;font-weight:600">Stradivarius, nuevo, talla XS</div>
+<div class="c pf" style="left:56px;top:68px;font-size:96px;line-height:1.15">Trench beige clásico</div>
+<div class="riel" style="top:228px"></div>
+<img class="p" src="cache/reves.png" style="left:612px;top:221px;width:446px">
+<img class="p" src="cache/frente.png" style="left:22px;top:220px;width:582px">
+<div class="rot" style="left:670px;top:958px"><span>Así se ve por detrás</span></div>
+<div class="c" style="left:0;right:0;bottom:0;height:188px;background:#fffaf1;box-shadow:0 -10px 30px rgba(40,25,12,.25)">
+<div class="c" style="left:60px;top:42px"><div style="font-size:27px;font-weight:600">Antes</div><div class="tach d-antes" style="font-size:44px;font-weight:600;margin-top:4px"></div></div>
+<div class="c" style="left:318px;top:30px;color:var(--vino)"><div style="font-size:27px;font-weight:600">Ahora</div><div class="d-ahora" style="font-size:80px;font-weight:800;letter-spacing:-3px;line-height:1.1"></div></div>
+<div class="c" style="right:50px;top:44px;width:272px;background:var(--cafe);color:#fffaf1;font-size:29px;font-weight:700;line-height:1.2;text-align:center;padding:15px 10px;border-radius:50px">Escríbeme por<br>mensaje directo</div>
+</div></div>
+<script src="datos.js"></script><script>for(const k in DATOS)document.querySelectorAll('.d-'+k).forEach(e=>e.textContent=DATOS[k]);</script></html>

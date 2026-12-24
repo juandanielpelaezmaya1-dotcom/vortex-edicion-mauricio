@@ -1,0 +1,56 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><style>
+@font-face{font-family:PF;src:url(material/fuentes/playfair-display-italic.woff2);font-style:italic}
+@font-face{font-family:MT;src:url(material/fuentes/montserrat.ttf);font-weight:100 900}
+:root{--cafe:#2b2019;--marfil:#f6efe4;--vino:#8c2f27}
+*{box-sizing:border-box;margin:0}
+body{width:3240px;height:1350px;font-family:MT;color:var(--cafe);background:var(--marfil)}
+.l{position:absolute;top:0;width:1080px;height:1350px;overflow:hidden}
+.f{position:absolute;inset:-30px;background-size:cover;filter:blur(4.5px) sepia(.38) saturate(.75) brightness(1.04)}
+.v{position:absolute;inset:0;background:linear-gradient(180deg,rgba(246,239,228,.93) 0,rgba(246,239,228,.62) 17%,rgba(246,239,228,.12) 45%,rgba(60,42,28,.28) 100%)}
+.riel{position:absolute;left:-20px;right:-20px;height:15px;border-radius:8px;background:linear-gradient(180deg,#8d6a2c,#f3dc9d 28%,#c49a4a 55%,#6d4e1c);box-shadow:0 10px 16px rgba(40,25,10,.28)}
+.p{position:absolute;filter:drop-shadow(0 3px 3px rgba(40,25,12,.28)) drop-shadow(18px 26px 26px rgba(40,25,12,.42))}
+.pf{font-family:PF;font-style:italic;font-weight:500}
+.c{position:absolute}
+.et{position:absolute;background:#fffaf1;border-radius:10px;box-shadow:0 22px 44px rgba(40,25,12,.35);text-align:center}
+.et:before{content:"";position:absolute;top:22px;left:50%;margin-left:-13px;width:26px;height:26px;border-radius:50%;background:#cdbb9f;box-shadow:inset 0 2px 4px rgba(0,0,0,.35),0 0 0 5px #c49a4a}
+.tach{position:relative;display:inline-block;color:#7a6a5c}
+.tach:after{content:"";position:absolute;left:-6px;right:-6px;top:50%;height:4px;background:var(--vino);transform:rotate(-7deg)}
+.lente{position:absolute;width:290px;height:290px;border-radius:50%;border:7px solid #fffaf1;box-shadow:0 14px 30px rgba(40,25,12,.38);background-color:#b99a76;background-repeat:no-repeat}
+.rot{position:absolute;width:330px;text-align:center;font-weight:600;font-size:27px;color:var(--cafe)}
+.rot span{background:#fffaf1;padding:7px 18px;border-radius:22px;box-shadow:0 5px 12px rgba(40,25,12,.22)}
+li{list-style:none;font-size:34px;font-weight:500;padding:17px 0;border-bottom:2px solid #dccbb2}
+</style>
+<!-- 1 frente y precio -->
+<div class="l" style="left:0"><div class="f" style="background-image:url(material/boutique-03-cc0.jpg);background-position:4% 50%"></div><div class="v"></div>
+<div class="c" style="left:64px;top:50px;font-size:27px;font-weight:600;letter-spacing:.5px">Stradivarius, nuevo, talla XS</div>
+<div class="c pf" style="left:60px;top:80px;font-size:100px;line-height:1.15">Trench beige clásico</div>
+<div class="riel" style="top:252px"></div>
+<img class="p" src="cache/frente.png" style="left:36px;top:244px;width:660px">
+<div class="et" style="left:722px;top:560px;width:312px;padding:78px 16px 34px">
+<div style="font-size:27px;font-weight:600">Antes</div><div class="tach d-antes" style="font-size:44px;font-weight:600;margin:4px 0 22px"></div>
+<div style="font-size:27px;font-weight:600;color:var(--vino)">Ahora</div><div class="d-ahora" style="font-size:58px;font-weight:800;color:var(--vino);letter-spacing:-1.5px"></div></div>
+</div>
+<!-- 2 reves y detalles -->
+<div class="l" style="left:1080px"><div class="f" style="background-image:url(material/boutique-02-cc0.jpg);background-position:0 50%"></div><div class="v"></div>
+<div class="c pf" style="left:60px;top:66px;font-size:92px;line-height:1.15">Mira los detalles</div>
+<div class="riel" style="top:252px"></div>
+<img class="p" src="cache/reves.png" style="left:26px;top:244px;width:640px">
+<div class="lente" data-c="545,1205" style="left:738px;top:300px"></div><div class="rot" style="left:718px;top:572px"><span>Cinturón con hebilla</span></div>
+<div class="lente" data-c="712,823" data-z=".48" style="left:738px;top:645px"></div><div class="rot" style="left:718px;top:917px"><span>Doble botonadura</span></div>
+<div class="lente" data-c="735,1690" style="left:738px;top:990px"></div><div class="rot" style="left:718px;top:1262px"><span>Forro interior</span></div>
+</div>
+<!-- 3 compra -->
+<div class="l" style="left:2160px"><div class="c" style="left:0;top:0;width:1080px;height:610px;overflow:hidden"><div class="f" style="background-image:url(material/boutique-03-cc0.jpg);background-position:4% 50%"></div>
+<img class="p" src="cache/frente.png" style="left:-60px;top:-140px;width:1200px"></div>
+<div class="c" style="left:70px;right:70px;top:650px">
+<div class="pf" style="font-size:84px;line-height:1.1">Disponible en talla XS</div>
+<ul style="padding:0;margin-top:14px"><li>Stradivarius, producto nuevo</li><li>EUR XS, USA XS, MEX 24</li><li>Color beige, con cinturón</li></ul>
+<div style="display:flex;align-items:baseline;gap:34px;margin-top:30px"><div class="d-ahora" style="font-size:88px;font-weight:800;color:var(--vino);letter-spacing:-3px"></div><div class="tach d-antes" style="font-size:44px;font-weight:600"></div></div>
+</div>
+<div class="c d-comprar" style="left:70px;right:70px;bottom:62px;background:var(--cafe);color:#fffaf1;font-size:38px;font-weight:700;text-align:center;padding:28px;border-radius:60px"></div>
+</div>
+<script src="datos.js"></script><script>
+for(const k in DATOS)document.querySelectorAll('.d-'+k).forEach(e=>e.textContent=DATOS[k]);
+document.querySelectorAll('.lente').forEach(e=>{const[x,y]=e.dataset.c.split(',').map(Number),z=+(e.dataset.z||.62);
+e.style.backgroundImage='url(cache/frente.png)';e.style.backgroundSize=1439*z+'px auto';e.style.backgroundPosition=(138-x*z)+'px '+(138-y*z)+'px'});
+</script></html>
