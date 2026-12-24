@@ -1,0 +1,8 @@
+{
+  "slug": "khronox-video-01-navidad",
+  "fps": 59.94,
+  "formatos": ["9x16"],
+  "clips": [
+    { "archivo": "material/Video 01 Navidad.mp4" }
+  ]
+}

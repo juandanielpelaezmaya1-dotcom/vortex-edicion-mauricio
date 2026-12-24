@@ -22,6 +22,7 @@ import { TeamLeonCaraACara, CaraACaraProps, framesCaraACara } from "./TeamLeonCa
 import { TradicionAbuela, framesTradicion } from "./TradicionAbuela";
 import { JulissaKTips, FPS_JKT, DURACION_JKT_S } from "./JulissaKTips";
 import { CubanitosNavidad, FPS_CUB, DURACION_CUB_S } from "./CubanitosNavidad";
+import { KhronoxNavidad, FPS_KX, DURACION_KX_S } from "./KhronoxNavidad";
 import { SaludCanCierre, DURACION_SC_S } from "./SaludCanCierre";
 import { SaludCanTransicion, DURACION_SCT_S } from "./SaludCanTransicion";
 import { SaludCanMotion, SaludCanMotionProps, framesPiezaSC } from "./SaludCanMotion";
@@ -179,6 +180,7 @@ export const RemotionRoot: React.FC = () => (
     {/* Julissa K video 03 tips: subtitulos script, TIP detras de ella y motion por tip. Render con --public-dir=../julissa-k-video-03-tips */}
     <Composition id="JulissaKTips9x16" component={JulissaKTips} durationInFrames={Math.round(DURACION_JKT_S * FPS_JKT)} fps={FPS_JKT} width={1080} height={1920} />
     <Composition id="CubanitosNavidad9x16" component={CubanitosNavidad} durationInFrames={Math.round(DURACION_CUB_S * FPS_CUB)} fps={FPS_CUB} width={1080} height={1920} />
+    <Composition id="KhronoxNavidad9x16" component={KhronoxNavidad} durationInFrames={Math.round(DURACION_KX_S * FPS_KX)} fps={FPS_KX} width={1080} height={1920} />
     {/* Salud Can video 01: una pieza de motion por render (--props='{"pieza":"horario"}'), con alfa. */}
     <Composition id="SaludCanMotion9x16" component={SaludCanMotion} defaultProps={{ pieza: "horario" } as SaludCanMotionProps}
       calculateMetadata={({ props }) => ({ durationInFrames: framesPiezaSC(props, 59.94) })}
