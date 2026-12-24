@@ -4,7 +4,8 @@
 
 Un proxy por tramo: cache/tomas/<id>_<in_s>_<out_s>.mp4 (como proxyRecap en TeamLeonRecap.tsx).
 El material es Sony 4K HEVC 23,976 vertical (metadato de giro 90): ffmpeg lo endereza solo.
-La toma `IMG0773` es la pelea estelar grabada con iPhone (material/IMG_0773-sdr.mp4, ya en SDR).
+Las tomas `IMG07xx` son del iPhone (material/IMG_07xx-sdr.mp4, ya en SDR): 0773 la pelea estelar,
+0772 la pelea femenina de Muay Thai con el cinturon, 0775 otro peleador de MMA.
 
 Con `"lenta": k` (0,35-0,6) la toma se interpola por movimiento (minterpolate, mci) a 23,976/k
 cuadros por segundo y se reproduce a 23,976: sale k veces mas lenta y sin saltos. El proxy lleva
@@ -41,8 +42,8 @@ def proxy(t):
     dst = os.path.join(OUT, nombre(t))
     if os.path.exists(dst):
         return f"{t['id']} igual"
-    iphone = t["id"] == "IMG0773"
-    src = os.path.join(PROY, "material", "IMG_0773-sdr.mp4" if iphone else f"C20261212_{t['id']}.MP4")
+    iphone = t["id"].startswith("IMG")
+    src = os.path.join(PROY, "material", f"IMG_{t['id'][3:]}-sdr.mp4" if iphone else f"C20261212_{t['id']}.MP4")
     dur = t["out_s"] - t["in_s"] + 0.2
     vf = "scale=1080:1920:flags=lanczos"
     if iphone:

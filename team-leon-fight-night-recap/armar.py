@@ -9,14 +9,15 @@ import json, os
 P = os.path.dirname(os.path.abspath(__file__))
 G = dict(golpe=True)
 I = "IMG0773"  # la pelea estelar completa, grabada con iPhone (Nicolas Galviz gana el cinturon)
+I2 = "IMG0772"  # pelea femenina de Muay Thai con el cinturon (iPhone, 720x1280)
+I5 = "IMG0775"  # otro peleador de MMA: preparacion y pelea (iPhone)
 L = lambda k, **e: dict(lenta=k, rampa="frena", **e)
 
 SECCIONES = [
     ("intro", 16, [
-        (I, 303.3, 304.9, 6, L(0.4, golpe=True), "gancho: Nicolas tumba a su rival y lo deja sentado, camara lenta"),
-        (I, 293.75, 294.55, 3, L(0.4, golpe=True), "Nicolas lo proyecta: el rival da la vuelta en el aire"),
-        (I, 215.85, 216.5, 2, dict(lenta=0.5, golpe=True), "mano de Nicolas a la cara"),
-        (I, 396.1, 396.7, 1, G, "rodillazo de Nicolas"),
+        (I, 303.3, 305.15, 7, L(0.4, golpe=True), "gancho: Nicolas tumba a su rival y lo deja sentado, camara lenta"),
+        (I, 215.6, 216.6, 3, dict(lenta=0.5, golpe=True), "mano de Nicolas a la cara, camara lenta"),
+        (I, 396.1, 396.75, 2, dict(lenta=0.5, golpe=True), "rodillazo de Nicolas, camara lenta"),
         ("6525", 4.6, 7.2, 4, dict(logo=True), "Nicolas mira arriba bajo las luces; entra el logo"),
     ]),
     ("drop-a-preparacion", 16, [
@@ -29,13 +30,13 @@ SECCIONES = [
         ("6520", 0.2, 0.9, 1, {}, "grita, encendido"),
         ("6508", 7.0, 8.3, 2, {}, "peleadora estira la pierna"),
         (I, 100.0, 101.3, 2, {}, "preparan a Nicolas antes de la estelar"),
-        ("6417", 4.0, 5.3, 2, {}, "respira con la cabeza atras"),
+        (I5, 2.0, 3.3, 2, {}, "peleador con el protector, mira a camara (iPhone 0775)"),
     ]),
     ("drop-a-entradas", 16, [
         ("6506", 2.5, 3.8, 2, G, "entradas: peleadora con poncho"),
         ("6507", 0.8, 2.1, 2, {}, "peleadora sale con su equipo"),
         ("6471", 6.5, 7.8, 2, {}, "bandera de Gracie Barra"),
-        ("6490", 4.0, 5.3, 2, {}, "camina entre el publico con su equipo"),
+        (I5, 27.4, 28.7, 2, {}, "se quita la camiseta con los brazos arriba (iPhone 0775)"),
         (I, 119.5, 120.8, 2, {}, "Nicolas entra a la jaula"),
         ("6479", 8.5, 10.5, 4, L(0.5, golpe=True), "espalda tatuada entra a la jaula, camara lenta"),
         ("6388", 1.8, 3.1, 2, {}, "la mesa de jueces y la campana"),
@@ -64,7 +65,7 @@ SECCIONES = [
         ("6535", 0.0, 1.3, 2, {}, "Nicolas sentado en la esquina"),
     ]),
     ("puente-bn", 16, [
-        ("6539", 9.0, 10.4, 6, L(0.4, bn=True, golpe=True), "quiebre: derribo contra la reja en camara lenta"),
+        (I5, 79.4, 81.0, 6, L(0.4, bn=True, golpe=True), "quiebre: entra al clinch en camara lenta (iPhone 0775)"),
         ("6480", 1.0, 2.0, 4, dict(lenta=0.5, bn=True), "en guardia, camara lenta"),
         ("6458", 1.0, 2.2, 6, dict(lenta=0.5, bn=True), "publico tenso, camara lenta"),
     ]),
@@ -94,8 +95,8 @@ SECCIONES = [
         ("6512", 5.5, 6.2, 1, G, "intercambio de las peleadoras"),
         ("6464", 1.0, 2.3, 2, {}, "publico celebra"),
         ("6476", 12.5, 13.2, 1, G, "golpes en el suelo"),
-        ("6499", 12.0, 12.7, 1, G, "golpes en el suelo"),
-        ("6477", 12.0, 12.7, 1, G, "golpes en el suelo"),
+        (I2, 134.85, 135.5, 1, G, "patada alta de la peleadora (iPhone 0772)"),
+        (I2, 204.6, 205.25, 1, G, "rodilla de la peleadora (iPhone 0772)"),
         ("6501", 3.0, 3.7, 1, G, "el arbitro detiene"),
     ]),
     ("drop-b-3", 16, [
@@ -113,7 +114,7 @@ SECCIONES = [
     ]),
     ("drop-b-ganadores", 16, [
         ("6489", 0.5, 2.0, 2, G, "el arbitro levanta la mano del ganador"),
-        ("6467", 2.3, 3.6, 2, G, "ganadora celebra"),
+        (I2, 496.4, 497.7, 2, G, "la ganadora con el cinturon (iPhone 0772)"),
         ("6418", 4.0, 5.3, 2, {}, "brazos arriba"),
         ("6503", 14.6, 16.4, 6, L(0.5, golpe=True), "ya arriba de la reja, camara lenta"),
         (I, 430.4, 433.0, 4, dict(golpe=True, rotulo=dict(ante="Campeón", nombre="Nicolás", apellido="Galviz")),
@@ -132,6 +133,8 @@ SECCIONES = [
 dur = json.load(open(os.path.join(P, "cache", "hojas", "duraciones.json")))
 dur.setdefault("6388", 3.5035)
 dur.setdefault(I, 516.52)
+dur.setdefault(I2, 511.30)
+dur.setdefault(I5, 141.87)
 m = json.load(open(os.path.join(P, "montaje.json"), encoding="utf-8"))
 tomas, zoom, total = [], "in", 0
 for nombre, pul, lista in SECCIONES:
@@ -147,7 +150,7 @@ assert total == 184, total
 claves = [(t["id"], t["in_s"]) for t in tomas]
 assert len(set(claves)) == len(claves), "toma repetida"
 m.update(
-    version="Borrador 4 (2 min): mas Nicolas Galviz, gancho con sus golpes de la estelar (iPhone). Recap del Team Leon Fight Night (12 dic 2026, Boulevard Plaza) al pulso de la cancion que mando Mauricio (Achievements in Sports, 92 BPM, alargada a 120 s). Tomas 6388-6547 + IMG_0773.",
+    version="Borrador 5 (2 min): sin la proyeccion del gancho ni los golpes en el suelo de 1:22, quiebre y tomas nuevas de los iPhone 0772 y 0775. Recap del Team Leon Fight Night (12 dic 2026, Boulevard Plaza) al pulso de la cancion que mando Mauricio (Achievements in Sports, 92 BPM, alargada a 120 s). Tomas 6388-6547 + IMG_0772, IMG_0773 e IMG_0775.",
     bpm=92, musica="cache/musica.wav",
     secciones=[{"id": n, "pulsos": p} for n, p, _ in SECCIONES],
     tomas=tomas,

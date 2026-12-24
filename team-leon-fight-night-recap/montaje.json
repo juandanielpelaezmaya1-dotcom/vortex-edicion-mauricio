@@ -1,6 +1,6 @@
 {
   "slug": "team-leon-fight-night-recap",
-  "version": "Borrador 4 (2 min): mas Nicolas Galviz, gancho con sus golpes de la estelar (iPhone). Recap del Team Leon Fight Night (12 dic 2026, Boulevard Plaza) al pulso de la cancion que mando Mauricio (Achievements in Sports, 92 BPM, alargada a 120 s). Tomas 6388-6547 + IMG_0773.",
+  "version": "Borrador 5 (2 min): sin la proyeccion del gancho ni los golpes en el suelo de 1:22, quiebre y tomas nuevas de los iPhone 0772 y 0775. Recap del Team Leon Fight Night (12 dic 2026, Boulevard Plaza) al pulso de la cancion que mando Mauricio (Achievements in Sports, 92 BPM, alargada a 120 s). Tomas 6388-6547 + IMG_0772, IMG_0773 e IMG_0775.",
   "fps": 23.976,
   "bpm": 92,
   "musica": "cache/musica.wav",
@@ -61,8 +61,8 @@
     {
       "id": "IMG0773",
       "in_s": 303.3,
-      "out_s": 304.9,
-      "pulsos": 6,
+      "out_s": 305.15,
+      "pulsos": 7,
       "rampa": "frena",
       "fin": 1,
       "zoom": "in",
@@ -72,38 +72,27 @@
     },
     {
       "id": "IMG0773",
-      "in_s": 293.75,
-      "out_s": 294.55,
+      "in_s": 215.6,
+      "out_s": 216.6,
       "pulsos": 3,
-      "rampa": "frena",
+      "rampa": "ninguna",
       "fin": 1,
       "zoom": "out",
-      "lenta": 0.4,
+      "lenta": 0.5,
       "golpe": true,
-      "nota": "Nicolas lo proyecta: el rival da la vuelta en el aire"
+      "nota": "mano de Nicolas a la cara, camara lenta"
     },
     {
       "id": "IMG0773",
-      "in_s": 215.85,
-      "out_s": 216.5,
+      "in_s": 396.1,
+      "out_s": 396.75,
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
       "zoom": "in",
       "lenta": 0.5,
       "golpe": true,
-      "nota": "mano de Nicolas a la cara"
-    },
-    {
-      "id": "IMG0773",
-      "in_s": 396.1,
-      "out_s": 396.7,
-      "pulsos": 1,
-      "rampa": "ninguna",
-      "fin": 1,
-      "zoom": "out",
-      "golpe": true,
-      "nota": "rodillazo de Nicolas"
+      "nota": "rodillazo de Nicolas, camara lenta"
     },
     {
       "id": "6525",
@@ -112,7 +101,7 @@
       "pulsos": 4,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "logo": true,
       "nota": "Nicolas mira arriba bajo las luces; entra el logo"
     },
@@ -123,7 +112,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "golpe": true,
       "nota": "drop: peleador grita"
     },
@@ -134,7 +123,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "nota": "vendaje de las manos"
     },
     {
@@ -144,7 +133,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "nota": "vaselina a la peleadora"
     },
     {
@@ -154,7 +143,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "nota": "vaselina en la cara"
     },
     {
@@ -164,7 +153,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "nota": "peleadora de trenzas, perfil concentrada"
     },
     {
@@ -174,7 +163,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "nota": "protector bucal, grita"
     },
     {
@@ -184,7 +173,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "nota": "grita, encendido"
     },
     {
@@ -194,7 +183,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "nota": "peleadora estira la pierna"
     },
     {
@@ -204,18 +193,18 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "nota": "preparan a Nicolas antes de la estelar"
     },
     {
-      "id": "6417",
-      "in_s": 4.0,
-      "out_s": 5.3,
+      "id": "IMG0775",
+      "in_s": 2.0,
+      "out_s": 3.3,
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
-      "nota": "respira con la cabeza atras"
+      "zoom": "out",
+      "nota": "peleador con el protector, mira a camara (iPhone 0775)"
     },
     {
       "id": "6506",
@@ -224,7 +213,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "golpe": true,
       "nota": "entradas: peleadora con poncho"
     },
@@ -235,7 +224,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "nota": "peleadora sale con su equipo"
     },
     {
@@ -245,18 +234,18 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "nota": "bandera de Gracie Barra"
     },
     {
-      "id": "6490",
-      "in_s": 4.0,
-      "out_s": 5.3,
+      "id": "IMG0775",
+      "in_s": 27.4,
+      "out_s": 28.7,
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
-      "nota": "camina entre el publico con su equipo"
+      "zoom": "out",
+      "nota": "se quita la camiseta con los brazos arriba (iPhone 0775)"
     },
     {
       "id": "IMG0773",
@@ -265,7 +254,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "nota": "Nicolas entra a la jaula"
     },
     {
@@ -275,7 +264,7 @@
       "pulsos": 4,
       "rampa": "frena",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "lenta": 0.5,
       "golpe": true,
       "nota": "espalda tatuada entra a la jaula, camara lenta"
@@ -287,7 +276,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "nota": "la mesa de jueces y la campana"
     },
     {
@@ -297,7 +286,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "nota": "cara a cara con el arbitro"
     },
     {
@@ -307,7 +296,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "nota": "cara a cara"
     },
     {
@@ -317,7 +306,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "golpe": true,
       "nota": "arranca la pelea de las peleadoras"
     },
@@ -328,7 +317,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "golpe": true,
       "nota": "clinch de las peleadoras"
     },
@@ -339,7 +328,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "golpe": true,
       "nota": "patada"
     },
@@ -350,7 +339,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "nota": "publico: levanta el puno"
     },
     {
@@ -360,7 +349,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "golpe": true,
       "nota": "intercambio de las peleadoras"
     },
@@ -371,7 +360,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "golpe": true,
       "nota": "golpe"
     },
@@ -382,7 +371,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "nota": "publico pegado a la reja"
     },
     {
@@ -392,7 +381,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "golpe": true,
       "nota": "derribo"
     },
@@ -403,7 +392,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "golpe": true,
       "nota": "golpes en el suelo"
     },
@@ -414,7 +403,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "nota": "puente: en la esquina entre rounds, mira arriba"
     },
     {
@@ -424,7 +413,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "nota": "recupera el aire en la esquina"
     },
     {
@@ -434,7 +423,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "nota": "Nicolas en su esquina con el coach"
     },
     {
@@ -444,7 +433,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "nota": "publico: la mano en la cara"
     },
     {
@@ -454,7 +443,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "nota": "publico: graba con el celular"
     },
     {
@@ -464,7 +453,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "nota": "publico: la fila mira la pelea"
     },
     {
@@ -474,7 +463,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "nota": "tatuaje en el pecho, perfil"
     },
     {
@@ -484,21 +473,21 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "nota": "Nicolas sentado en la esquina"
     },
     {
-      "id": "6539",
-      "in_s": 9.0,
-      "out_s": 10.4,
+      "id": "IMG0775",
+      "in_s": 79.4,
+      "out_s": 81.0,
       "pulsos": 6,
       "rampa": "frena",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "lenta": 0.4,
       "bn": true,
       "golpe": true,
-      "nota": "quiebre: derribo contra la reja en camara lenta"
+      "nota": "quiebre: entra al clinch en camara lenta (iPhone 0775)"
     },
     {
       "id": "6480",
@@ -507,7 +496,7 @@
       "pulsos": 4,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "lenta": 0.5,
       "bn": true,
       "nota": "en guardia, camara lenta"
@@ -519,7 +508,7 @@
       "pulsos": 6,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "lenta": 0.5,
       "bn": true,
       "nota": "publico tenso, camara lenta"
@@ -531,7 +520,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "golpe": true,
       "nota": "drop 2: derribo"
     },
@@ -542,7 +531,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "golpe": true,
       "nota": "en el suelo"
     },
@@ -553,7 +542,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "golpe": true,
       "nota": "el arbitro entra"
     },
@@ -564,7 +553,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "nota": "publico: grita"
     },
     {
@@ -574,7 +563,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "golpe": true,
       "nota": "peleadoras"
     },
@@ -585,7 +574,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "golpe": true,
       "nota": "peleadoras"
     },
@@ -596,7 +585,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "golpe": true,
       "nota": "pelea a traves de la reja, con el publico adelante"
     },
@@ -607,7 +596,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "nota": "publico: saltan de la silla"
     },
     {
@@ -617,7 +606,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "golpe": true,
       "nota": "golpe, detras de la reja"
     },
@@ -628,7 +617,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "golpe": true,
       "nota": "intercambio de golpes"
     },
@@ -639,7 +628,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "golpe": true,
       "nota": "golpe"
     },
@@ -650,7 +639,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "nota": "publico: grita con los brazos arriba"
     },
     {
@@ -660,7 +649,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "golpe": true,
       "nota": "patada"
     },
@@ -671,7 +660,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "nota": "plano general: la jaula y el publico"
     },
     {
@@ -681,7 +670,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "golpe": true,
       "nota": "intercambio de pie"
     },
@@ -692,7 +681,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "golpe": true,
       "nota": "patada"
     },
@@ -703,7 +692,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "golpe": true,
       "nota": "golpe de la peleadora"
     },
@@ -714,7 +703,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "nota": "publico de pie, graban con el celular"
     },
     {
@@ -724,7 +713,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "golpe": true,
       "nota": "golpe"
     },
@@ -735,7 +724,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "golpe": true,
       "nota": "intercambio"
     },
@@ -746,7 +735,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "golpe": true,
       "nota": "intercambio de las peleadoras"
     },
@@ -757,7 +746,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "nota": "publico celebra"
     },
     {
@@ -767,31 +756,31 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
-      "golpe": true,
-      "nota": "golpes en el suelo"
-    },
-    {
-      "id": "6499",
-      "in_s": 12.0,
-      "out_s": 12.7,
-      "pulsos": 1,
-      "rampa": "ninguna",
-      "fin": 1,
       "zoom": "out",
       "golpe": true,
       "nota": "golpes en el suelo"
     },
     {
-      "id": "6477",
-      "in_s": 12.0,
-      "out_s": 12.7,
+      "id": "IMG0772",
+      "in_s": 134.85,
+      "out_s": 135.5,
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
       "zoom": "in",
       "golpe": true,
-      "nota": "golpes en el suelo"
+      "nota": "patada alta de la peleadora (iPhone 0772)"
+    },
+    {
+      "id": "IMG0772",
+      "in_s": 204.6,
+      "out_s": 205.25,
+      "pulsos": 1,
+      "rampa": "ninguna",
+      "fin": 1,
+      "zoom": "out",
+      "golpe": true,
+      "nota": "rodilla de la peleadora (iPhone 0772)"
     },
     {
       "id": "6501",
@@ -800,7 +789,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "golpe": true,
       "nota": "el arbitro detiene"
     },
@@ -811,7 +800,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "golpe": true,
       "nota": "estelar: patada alta de Nicolas"
     },
@@ -822,7 +811,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "golpe": true,
       "nota": "patada de Nicolas"
     },
@@ -833,7 +822,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "golpe": true,
       "nota": "intercambio en la estelar"
     },
@@ -844,7 +833,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "golpe": true,
       "nota": "Nicolas en el clinch"
     },
@@ -855,7 +844,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "golpe": true,
       "nota": "Nicolas golpea, de espaldas"
     },
@@ -866,7 +855,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "nota": "publico"
     },
     {
@@ -876,7 +865,7 @@
       "pulsos": 1,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "golpe": true,
       "nota": "patada de Nicolas"
     },
@@ -887,7 +876,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "golpe": true,
       "nota": "la proyeccion, a velocidad real"
     },
@@ -898,7 +887,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "nota": "Nicolas en guardia, contrapicado"
     },
     {
@@ -908,7 +897,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "nota": "el rival en el piso, Nicolas de pie"
     },
     {
@@ -918,7 +907,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "nota": "publico a traves de la reja"
     },
     {
@@ -928,20 +917,20 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "golpe": true,
       "nota": "el arbitro levanta la mano del ganador"
     },
     {
-      "id": "6467",
-      "in_s": 2.3,
-      "out_s": 3.6,
+      "id": "IMG0772",
+      "in_s": 496.4,
+      "out_s": 497.7,
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "golpe": true,
-      "nota": "ganadora celebra"
+      "nota": "la ganadora con el cinturon (iPhone 0772)"
     },
     {
       "id": "6418",
@@ -950,7 +939,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "nota": "brazos arriba"
     },
     {
@@ -960,7 +949,7 @@
       "pulsos": 6,
       "rampa": "frena",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "lenta": 0.5,
       "golpe": true,
       "nota": "ya arriba de la reja, camara lenta"
@@ -972,7 +961,7 @@
       "pulsos": 4,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "golpe": true,
       "rotulo": {
         "ante": "Campeón",
@@ -988,7 +977,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "nota": "salida: el cinturon"
     },
     {
@@ -998,7 +987,7 @@
       "pulsos": 3,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "nota": "el cinturon de Nicolas de cerca"
     },
     {
@@ -1008,7 +997,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "nota": "el coach abraza al ganador"
     },
     {
@@ -1018,7 +1007,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "nota": "campeon con el cinturon"
     },
     {
@@ -1028,7 +1017,7 @@
       "pulsos": 2,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "in",
+      "zoom": "out",
       "nota": "abrazo entre el publico"
     },
     {
@@ -1038,7 +1027,7 @@
       "pulsos": 13,
       "rampa": "ninguna",
       "fin": 1,
-      "zoom": "out",
+      "zoom": "in",
       "lenta": 0.35,
       "cierre": true,
       "nota": "campeon con el cinturon en camara lenta; tarjeta con logo, fecha y patrocinadores"
