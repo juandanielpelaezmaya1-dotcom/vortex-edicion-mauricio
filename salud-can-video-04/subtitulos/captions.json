@@ -1,0 +1,380 @@
+[
+  {
+    "text": " ¿Crees",
+    "startMs": 0,
+    "endMs": 480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 480,
+    "endMs": 640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tu",
+    "startMs": 640,
+    "endMs": 820,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " cachorro",
+    "startMs": 820,
+    "endMs": 1160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " está",
+    "startMs": 1160,
+    "endMs": 1560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " protegido",
+    "startMs": 1560,
+    "endMs": 1900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 1900,
+    "endMs": 2140,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 2140,
+    "endMs": 2360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sola",
+    "startMs": 2360,
+    "endMs": 2640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " vacuna?",
+    "startMs": 2640,
+    "endMs": 3250,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " No",
+    "startMs": 3260,
+    "endMs": 3520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " te",
+    "startMs": 3520,
+    "endMs": 3780,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " confías.",
+    "startMs": 3780,
+    "endMs": 4460,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Su",
+    "startMs": 4640,
+    "endMs": 4900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " esquema",
+    "startMs": 4900,
+    "endMs": 5300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 5300,
+    "endMs": 5460,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " primovacunación",
+    "startMs": 5460,
+    "endMs": 6320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 6320,
+    "endMs": 6580,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " realiza",
+    "startMs": 6660,
+    "endMs": 7040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 7040,
+    "endMs": 7300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tres",
+    "startMs": 7320,
+    "endMs": 7560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " dosis",
+    "startMs": 7560,
+    "endMs": 8000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " cada",
+    "startMs": 8000,
+    "endMs": 8360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " 15",
+    "startMs": 8360,
+    "endMs": 8620,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " días.",
+    "startMs": 8800,
+    "endMs": 9270,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Y",
+    "startMs": 9480,
+    "endMs": 9670,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " después",
+    "startMs": 9720,
+    "endMs": 9940,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 9940,
+    "endMs": 10080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " refuerzo",
+    "startMs": 10080,
+    "endMs": 10760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 10820,
+    "endMs": 11020,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " vez",
+    "startMs": 11020,
+    "endMs": 11200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " al",
+    "startMs": 11200,
+    "endMs": 11460,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " año,",
+    "startMs": 11500,
+    "endMs": 11900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " durante",
+    "startMs": 12180,
+    "endMs": 12500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " toda",
+    "startMs": 12500,
+    "endMs": 12740,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " su",
+    "startMs": 12740,
+    "endMs": 13000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " vida.",
+    "startMs": 13060,
+    "endMs": 13530,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Revisa",
+    "startMs": 13960,
+    "endMs": 14260,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " su",
+    "startMs": 14260,
+    "endMs": 14500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " carnet",
+    "startMs": 14500,
+    "endMs": 14900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 14900,
+    "endMs": 15000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tráelo",
+    "startMs": 15000,
+    "endMs": 15380,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 15380,
+    "endMs": 15520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " SaludCan.",
+    "startMs": 15520,
+    "endMs": 16270,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Tienes",
+    "startMs": 16280,
+    "endMs": 16580,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 16580,
+    "endMs": 16780,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " 10%",
+    "startMs": 16780,
+    "endMs": 17110,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 17440,
+    "endMs": 17580,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " descuento",
+    "startMs": 17580,
+    "endMs": 18040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 18040,
+    "endMs": 18180,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " cualquiera",
+    "startMs": 18180,
+    "endMs": 18540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 18540,
+    "endMs": 18720,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sus",
+    "startMs": 18720,
+    "endMs": 19020,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " vacunas.",
+    "startMs": 19020,
+    "endMs": 19700,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

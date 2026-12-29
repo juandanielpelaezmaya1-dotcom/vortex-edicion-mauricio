@@ -40,17 +40,17 @@ export type SaludCan03Props = { pieza: PiezaSC3 };
 export const framesSC3 = (p: SaludCan03Props, fps: number) =>
   Math.round((PIEZAS_SC3[p.pieza][1] - PIEZAS_SC3[p.pieza][0]) * fps);
 
-const AZUL = "#0068F0";
-const MARINO = "#0B3B6B";
-const AMBAR = "#F5A20A";
-const CELESTE = "#7FC0FF";
-const FUENTE = '"Causten Round", sans-serif';
-const ENTRA = Easing.bezier(0.16, 1, 0.3, 1);
-const SUAVE = Easing.bezier(0.45, 0, 0.25, 1);
-const SOMBRA = "0 18px 44px rgba(6,36,74,0.38)";
-const SOMBRA_TXT = "0 4px 22px rgba(6,36,74,0.7), 0 2px 6px rgba(6,36,74,0.55)";
+export const AZUL = "#0068F0";
+export const MARINO = "#0B3B6B";
+export const AMBAR = "#F5A20A";
+export const CELESTE = "#7FC0FF";
+export const FUENTE = '"Causten Round", sans-serif';
+export const ENTRA = Easing.bezier(0.16, 1, 0.3, 1);
+export const SUAVE = Easing.bezier(0.45, 0, 0.25, 1);
+export const SOMBRA = "0 18px 44px rgba(6,36,74,0.38)";
+export const SOMBRA_TXT = "0 4px 22px rgba(6,36,74,0.7), 0 2px 6px rgba(6,36,74,0.55)";
 
-const useCausten = () => {
+export const useCausten = () => {
   const [espera] = useState(() => delayRender("Causten Round"));
   useEffect(() => {
     const f = [
@@ -64,32 +64,32 @@ const useCausten = () => {
 };
 
 /** Reloj en segundos DEL VIDEO: r.t = desde + frame / fps. */
-type Reloj = { t: number; fps: number; fin: number };
+export type Reloj = { t: number; fps: number; fin: number };
 const useReloj = (pieza: PiezaSC3): Reloj => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const [desde, fin] = PIEZAS_SC3[pieza];
   return { t: desde + frame / fps, fps, fin };
 };
-const rango = (t: number, a: number, b: number, ease = ENTRA) =>
+export const rango = (t: number, a: number, b: number, ease = ENTRA) =>
   interpolate(t, [a, b], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: ease });
-const resorte = (r: Reloj, en: number, damping = 11, stiffness = 140, mass = 0.8) =>
+export const resorte = (r: Reloj, en: number, damping = 11, stiffness = 140, mass = 0.8) =>
   spring({ frame: Math.round((r.t - en) * r.fps), fps: r.fps, config: { damping, stiffness, mass } });
-const salida = (r: Reloj, d = 0.25) => 1 - rango(r.t, r.fin - d, r.fin - 0.02, SUAVE);
+export const salida = (r: Reloj, d = 0.25) => 1 - rango(r.t, r.fin - d, r.fin - 0.02, SUAVE);
 
 // ---------- formas ----------
 const D_CORAZON = "M12 21s-7.5-4.6-9.6-9.2C.9 8.6 2.7 4.5 6.6 4.5c2.2 0 3.9 1.3 5.4 3.2 1.5-1.9 3.2-3.2 5.4-3.2 3.9 0 5.7 4.1 4.2 7.3C19.5 16.4 12 21 12 21z";
-const Corazon: React.FC<{ size: number; color: string; style?: React.CSSProperties }> = ({ size, color, style }) => (
+export const Corazon: React.FC<{ size: number; color: string; style?: React.CSSProperties }> = ({ size, color, style }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" style={style}>
     <path d={D_CORAZON} fill={color} />
   </svg>
 );
-const Estrella: React.FC<{ size: number; color: string; style?: React.CSSProperties }> = ({ size, color, style }) => (
+export const Estrella: React.FC<{ size: number; color: string; style?: React.CSSProperties }> = ({ size, color, style }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" style={style}>
     <path d="M12 0c.6 6.2 5.8 11.4 12 12-6.2.6-11.4 5.8-12 12-.6-6.2-5.8-11.4-12-12C6.2 11.4 11.4 6.2 12 0z" fill={color} />
   </svg>
 );
-const Huella: React.FC<{ size: number; color: string; style?: React.CSSProperties }> = ({ size, color, style }) => (
+export const Huella: React.FC<{ size: number; color: string; style?: React.CSSProperties }> = ({ size, color, style }) => (
   <svg width={size} height={size} viewBox="0 0 100 100" style={style}>
     <ellipse cx="50" cy="66" rx="22" ry="19" fill={color} />
     <ellipse cx="24" cy="44" rx="9.5" ry="12.5" transform="rotate(-18 24 44)" fill={color} />
@@ -98,12 +98,12 @@ const Huella: React.FC<{ size: number; color: string; style?: React.CSSPropertie
     <ellipse cx="76" cy="44" rx="9.5" ry="12.5" transform="rotate(18 76 44)" fill={color} />
   </svg>
 );
-const Dibujo: React.FC<{ f: string; w: number }> = ({ f, w }) => (
+export const Dibujo: React.FC<{ f: string; w: number }> = ({ f, w }) => (
   <Img src={staticFile(`material/capas/dibujos/${f}.png`)} style={{ width: w, height: w, objectFit: "contain" }} />
 );
 /** Logo completo (las cuatro capas del lienzo 3556x3184; el logo ocupa x 163-3396, y 17-3165).
  *  Cada capa entra por su lado: simbolo de arriba baja, el de abajo sube, el nombre aparece. */
-const Logo: React.FC<{ r: Reloj; en: number; w: number; color?: string }> = ({ r, en, w, color }) => {
+export const Logo: React.FC<{ r: Reloj; en: number; w: number; color?: string }> = ({ r, en, w, color }) => {
   const esc = w / 3233;
   // Las capas son blancas; con `color` se pintan con la capa como mascara (logo azul sobre blanco).
   const capa = (n: string, k: number, dy: number) => {
@@ -127,7 +127,7 @@ const Logo: React.FC<{ r: Reloj; en: number; w: number; color?: string }> = ({ r
 };
 
 /** Insignia redonda: disco con resorte, aro ambar que se dibuja y lo que vaya adentro. */
-const Insignia: React.FC<{ r: Reloj; en: number; x: number; y: number; d: number; azul?: boolean; escala?: number; children: React.ReactNode }> = ({
+export const Insignia: React.FC<{ r: Reloj; en: number; x: number; y: number; d: number; azul?: boolean; escala?: number; children: React.ReactNode }> = ({
   r, en, x, y, d, azul, escala = 1, children,
 }) => {
   const e = resorte(r, en, 10, 150, 0.7);
@@ -149,7 +149,7 @@ const Insignia: React.FC<{ r: Reloj; en: number; x: number; y: number; d: number
 };
 
 /** Corazones chicos que suben desde un punto. */
-const Corazones: React.FC<{ r: Reloj; en: number; x: number; y: number; n: number; semilla: string; abanico?: number }> = ({ r, en, x, y, n, semilla, abanico = 260 }) => (
+export const Corazones: React.FC<{ r: Reloj; en: number; x: number; y: number; n: number; semilla: string; abanico?: number }> = ({ r, en, x, y, n, semilla, abanico = 260 }) => (
   <>
     {Array.from({ length: n }, (_, i) => {
       const e0 = en + i * 0.12;
@@ -167,7 +167,7 @@ const Corazones: React.FC<{ r: Reloj; en: number; x: number; y: number; n: numbe
 );
 
 /** Chispas en anillo (estrellas de cuatro puntas) que salen de un punto. */
-const Chispas: React.FC<{ r: Reloj; en: number; x: number; y: number; n: number; radio: number; tam?: number }> = ({ r, en, x, y, n, radio, tam = 30 }) => (
+export const Chispas: React.FC<{ r: Reloj; en: number; x: number; y: number; n: number; radio: number; tam?: number }> = ({ r, en, x, y, n, radio, tam = 30 }) => (
   <>
     {Array.from({ length: n }, (_, i) => {
       const dt = r.t - en;
@@ -184,7 +184,7 @@ const Chispas: React.FC<{ r: Reloj; en: number; x: number; y: number; n: number;
 );
 
 /** Confeti con fisica simple (el del video 01): sale de `origen` con un abanico de velocidades. */
-const Confeti: React.FC<{ r: Reloj; en: number; n: number; origen: { x: number; y: number }; angulo: number; abanico: number; vel: [number, number]; semilla: string }> = ({
+export const Confeti: React.FC<{ r: Reloj; en: number; n: number; origen: { x: number; y: number }; angulo: number; abanico: number; vel: [number, number]; semilla: string }> = ({
   r, en, n, origen, angulo, abanico, vel, semilla,
 }) => {
   const dt = r.t - en;

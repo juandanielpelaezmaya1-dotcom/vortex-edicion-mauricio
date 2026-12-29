@@ -28,6 +28,7 @@ import { SaludCanTransicion, DURACION_SCT_S } from "./SaludCanTransicion";
 import { SaludCanMotion, SaludCanMotionProps, framesPiezaSC } from "./SaludCanMotion";
 import { SaludCan02Motion, SaludCan02Props, framesSC2 } from "./SaludCan02Motion";
 import { SaludCan03Motion, SaludCan03Props, framesSC3 } from "./SaludCan03Motion";
+import { SaludCan04Motion, SaludCan04Props, framesSC4 } from "./SaludCan04Motion";
 import { AmbrosiaReel, AmbrosiaProps, framesAmbrosia } from "./AmbrosiaReel";
 import { EmpanadasMajo, EmpanadasMajoProps, framesEmpanadasMajo } from "./EmpanadasMajo";
 
@@ -193,6 +194,10 @@ export const RemotionRoot: React.FC = () => (
     {/* Salud Can video 03 (navidad): piezas con tiempos del video en PIEZAS_SC3 (--props='{"pieza":"..."}'). */}
     <Composition id="SaludCan03Motion9x16" component={SaludCan03Motion} defaultProps={{ pieza: "anios" } as SaludCan03Props}
       calculateMetadata={({ props }) => ({ durationInFrames: framesSC3(props, 59.94) })}
+      durationInFrames={60} fps={59.94} width={1080} height={1920} />
+    {/* Salud Can video 04 (vacunas): piezas con tiempos del video en PIEZAS_SC4 (--props='{"pieza":"..."}'). */}
+    <Composition id="SaludCan04Motion9x16" component={SaludCan04Motion} defaultProps={{ pieza: "gancho" } as SaludCan04Props}
+      calculateMetadata={({ props }) => ({ durationInFrames: framesSC4(props, 59.94) })}
       durationInFrames={60} fps={59.94} width={1080} height={1920} />
     {/* Salud Can: transicion del logo viejo al nuevo (--public-dir=../salud-can-transicion-logo). */}
     <Composition id="SaludCanTransicion9x16" component={SaludCanTransicion} durationInFrames={DURACION_SCT_S * 30} fps={30} width={1080} height={1920} />

@@ -1,0 +1,192 @@
+{
+  "slug": "salud-can-video-04",
+  "fps": 59.94,
+  "formatos": [
+    "9x16"
+  ],
+  "clips": [
+    {
+      "archivo": "material/video-04.mp4",
+      "in_s": 0,
+      "out_s": 21.3,
+      "volumen": 0
+    },
+    {
+      "archivo": "material/video-04.mp4",
+      "in_s": 21.3,
+      "out_s": 21.6,
+      "volumen": 0,
+      "velocidad": 0.25
+    },
+    {
+      "archivo": "material/video-04.mp4",
+      "in_s": 21.3,
+      "out_s": 21.6,
+      "volumen": 0,
+      "velocidad": 0.25
+    },
+    {
+      "archivo": "material/video-04.mp4",
+      "in_s": 21.3,
+      "out_s": 21.555,
+      "volumen": 0,
+      "velocidad": 0.25
+    }
+  ],
+  "pistas": [
+    {
+      "archivo": "material/voz/voz-mejorada.mp3",
+      "in_s": 0,
+      "out_s": 21.7,
+      "en_s": 0.021,
+      "limpiar": false,
+      "fundido_s": [
+        0.03,
+        0.25
+      ]
+    }
+  ],
+  "musica": {
+    "archivo": "material/musica-mezcla.wav",
+    "volumen": 0.38
+  },
+  "efectos": [
+    {
+      "archivo": "material/efectos/digital-text.wav",
+      "en_s": 7.3,
+      "volumen": 0.35
+    },
+    {
+      "archivo": "material/efectos/woosh.wav",
+      "en_s": 3.9,
+      "volumen": 0.38
+    },
+    {
+      "archivo": "material/efectos/slow-woosh.wav",
+      "en_s": 8.6,
+      "volumen": 0.38
+    },
+    {
+      "archivo": "material/efectos/woosh-2.wav",
+      "en_s": 13.2,
+      "volumen": 0.38
+    },
+    {
+      "archivo": "material/efectos/digital-text.wav",
+      "en_s": 16.7,
+      "volumen": 0.4
+    },
+    {
+      "archivo": "material/efectos/slow-woosh.wav",
+      "en_s": 19.25,
+      "volumen": 0.38
+    },
+    {
+      "archivo": "material/efectos/woosh-2.wav",
+      "en_s": 21.17,
+      "volumen": 0.45
+    },
+    {
+      "archivo": "material/efectos/cinematic.wav",
+      "en_s": 22.39,
+      "volumen": 0.42
+    }
+  ],
+  "subtitulos": {
+    "activo": true,
+    "estilo": "editorial",
+    "marca": "salud-can",
+    "sombra": true,
+    "cursiva_oro": true,
+    "pos": {
+      "y": 66
+    },
+    "frases": [
+      {
+        "texto": "¿Crees que / tu _cachorro_"
+      },
+      {
+        "texto": "está *protegido*"
+      },
+      {
+        "texto": "con una sola / _vacuna?_"
+      },
+      {
+        "texto": "No te / *confíes*",
+        "hasta_s": 4.2
+      },
+      {
+        "ocultar": true,
+        "palabras": 12
+      },
+      {
+        "texto": "Y después / el _refuerzo_"
+      },
+      {
+        "texto": "una vez / al *año*"
+      },
+      {
+        "texto": "durante / _toda su vida_",
+        "hasta_s": 13.5
+      },
+      {
+        "texto": "Revisa su / _carnet_",
+        "y": 70
+      },
+      {
+        "texto": "y tráelo / a **SaludCan**",
+        "y": 70,
+        "hasta_s": 16.45
+      },
+      {
+        "ocultar": true,
+        "palabras": 10
+      }
+    ]
+  },
+  "overlays": [
+    {
+      "archivo": "material/motion/gancho.webm",
+      "en_s": 1.4,
+      "mezcla": "normal",
+      "encima": true
+    },
+    {
+      "archivo": "material/motion/esquema.webm",
+      "en_s": 4.65,
+      "mezcla": "normal",
+      "encima": true
+    },
+    {
+      "archivo": "material/motion/refuerzo.webm",
+      "en_s": 10,
+      "mezcla": "normal",
+      "encima": true
+    },
+    {
+      "archivo": "material/motion/carnet.webm",
+      "en_s": 13.95,
+      "mezcla": "normal",
+      "encima": true
+    },
+    {
+      "archivo": "material/motion/cupon.webm",
+      "en_s": 16.5,
+      "mezcla": "normal",
+      "encima": true
+    },
+    {
+      "archivo": "material/motion/carino.webm",
+      "en_s": 20.2,
+      "mezcla": "normal",
+      "encima": true
+    },
+    {
+      "archivo": "material/motion/cierre.webm",
+      "en_s": 21.3,
+      "duracion_s": 3.43,
+      "mezcla": "normal",
+      "encima": true
+    }
+  ]
+}
