@@ -2,54 +2,35 @@
 <style>
 @font-face{font-family:CR;font-weight:500;src:url(material/fuentes/caustenround-medium.otf)}
 @font-face{font-family:CR;font-weight:700;src:url(material/fuentes/caustenround-bold.otf)}
-:root{--azul:#0068F0;--marino:#0B3B6B;--ambar:#F5A20A}
+@font-face{font-family:SC;src:url(material/fuentes/Sacramento-Regular.ttf)}
 *{margin:0;box-sizing:border-box}
-body{position:relative;overflow:hidden;background:var(--azul);font-family:CR;font-weight:500;color:var(--marino)}
-body.v{width:1080px;height:1350px} body.h{width:1350px;height:1080px}
+body{position:relative;overflow:hidden;width:1080px;height:1350px;background:#0068F0;font-family:CR;font-weight:500;color:#fff;text-align:center}
 body>*{position:absolute}
-.aro{border-radius:50%;background:#fff}
-.patron{inset:0;background:url(material/marca/patron-blanco.png);opacity:.10}
-.circulo{border-radius:50%;background:#fff;box-shadow:0 30px 80px #00286055}
-.bola{border-radius:50%}
-.bola.a{background:radial-gradient(circle at 34% 28%,#FFE3A6 0,#FFC043 20%,#F5A20A 52%,#C97700 100%);box-shadow:0 22px 40px #00235540}
-.bola.z{background:radial-gradient(circle at 34% 28%,#BFE0FF 0,#4C9CFF 22%,#0068F0 55%,#0B3B6B 100%);box-shadow:0 22px 40px #00235540}
-.foto{filter:brightness(1.1) saturate(1.06) drop-shadow(0 16px 30px #00235559)}
-.t{line-height:1.04;letter-spacing:-.02em}
-.t b{display:block;color:var(--azul);letter-spacing:-.045em;line-height:.95}
-.g{color:#fff;line-height:1.14;letter-spacing:-.01em} .g b{font-weight:700}
-svg{overflow:visible}
+.capa{inset:0}
+.foto{height:1120px;left:-30px;top:0;width:1120px}img[style*=contrast]{left:-60px!important;top:-30px!important;width:1200px!important;height:1200px!important}
+/* degradado de marca: ambar de luz arriba, azul que sube desde abajo */
+.tinte{background:linear-gradient(180deg,#0068F000 0,#0068F000 30%,#0068F03D 41%,#0066ECC4 53%,#0062E4F2 63%,#0068F0 80%)}
+.azul{background:radial-gradient(75% 60% at 0 0,#0068F0D0,#0068F000 100%);mix-blend-mode:multiply}
+.luz{background:radial-gradient(55% 32% at 100% 0,#F5A20AD0,#F5A20A00 100%);mix-blend-mode:multiply}
+.patron{inset:640px 0 0 0;background:url(material/marca/patron-blanco.png) center/900px;opacity:.07;-webkit-mask-image:linear-gradient(#0000,#000 45%)}
+.c{left:0;width:1080px}
+.l1{top:676px;font-size:58px;letter-spacing:-.015em;text-shadow:0 3px 18px #00307080}
+.l2{top:735px;font-family:SC;font-size:104px;line-height:1.1;-webkit-text-stroke:1.4px #fff;text-shadow:0 3px 16px #00307080}
+.m{top:800px;font-weight:700;font-size:282px;line-height:1;letter-spacing:-.05em;color:#F5A20A;text-shadow:0 12px 34px #00286073}
+.g{top:1074px;font-size:43px;line-height:1.2;letter-spacing:-.01em}.g b{color:#FFB52E}
+.logo{left:474px;top:1194px;width:132px}
+.cz{filter:drop-shadow(0 20px 26px #00285a66)}
 </style>
-<body><script>
-const v=location.hash!=='#h'; document.body.className=v?'v':'h';
-const W=v?1080:1350,H=v?1350:1080;
-const aro=(x,y,r,o)=>`<div class="aro" style="left:${x-r}px;top:${y-r}px;width:${2*r}px;height:${2*r}px;opacity:${o}"></div>`;
-const bola=(c,x,y,r,b=0)=>`<div class="bola ${c}" style="left:${x-r}px;top:${y-r}px;width:${2*r}px;height:${2*r}px;filter:blur(${b}px)"></div>`;
-const huella=(x,y,s,g,c,o=1)=>`<svg style="left:${x}px;top:${y}px;opacity:${o};transform:rotate(${g}deg)" width="${s}" height="${s}" viewBox="0 0 100 100" fill="${c}"><ellipse cx="14" cy="45" rx="10.5" ry="14" transform="rotate(-24 14 45)"/><ellipse cx="36" cy="21" rx="11.5" ry="16" transform="rotate(-7 36 21)"/><ellipse cx="64" cy="21" rx="11.5" ry="16" transform="rotate(7 64 21)"/><ellipse cx="86" cy="45" rx="10.5" ry="14" transform="rotate(24 86 45)"/><path d="M50 44C36 44 30 57 22 66C12 78 20 93 34 92C41 91 45 88 50 88C55 88 59 91 66 92C80 93 88 78 78 66C70 57 64 44 50 44Z"/></svg>`;
-const svg=d=>`<svg style="left:0;top:0" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${d}</svg>`;
-const foto=(x,y,w)=>`<img class="foto" src="cache/web.png" style="left:${x}px;top:${y}px;width:${w}px">`;
-const tituloV=(x,y,a,b)=>`<div class="t" style="left:${x}px;top:${y}px;font-size:${a}px">Hay familias que no hablan,<br>pero se entienden con una<b style="font-size:${b}px;margin-left:-.03em">mirada.</b></div>`;
-const titulo=(x,y,a,b)=>`<div class="t" style="left:${x}px;top:${y}px;font-size:${a}px">Hay familias<br>que no hablan,<br>pero se entienden<br>con una<b style="font-size:${b}px;margin-left:-.03em">mirada.</b></div>`;
-const gracias=(x,y,s)=>`<div class="g" style="left:${x}px;top:${y}px;font-size:${s}px">Gracias por dejarnos<br><b>cuidar a la tuya.</b></div>`;
-const logo=(x,y,w)=>`<img src="material/marca/logo-blanco.png" style="left:${x}px;top:${y}px;width:${w}px">`;
-document.body.innerHTML = v ? [
-  '<div class="patron"></div>', aro(560,820,760,.07), aro(560,820,590,.08),
-  svg('<path fill="#F5A20A" d="M0 640C70 560 170 590 250 560C360 520 455 560 475 670C495 790 470 900 420 980C380 1050 330 1120 330 1240L0 1240Z"/>'),
-  `<div class="circulo" style="left:-1120px;top:-2928px;width:3200px;height:3200px"></div>`,
-  huella(948,48,84,16,'#F5A20A'), huella(62,330,92,-16,'#F5A20A'), huella(140,452,46,14,'#fff',.9),
-  `<div class="t" style="left:72px;top:58px;font-size:72px">Hay familias que no hablan,<br>pero se entienden con una</div>`,
-  `<div class="t" style="left:572px;top:322px;font-size:147px"><b style="color:#fff">mirada.</b></div>`,
-  foto(-6,234,1056),
-  svg('<path fill="#F5A20A" d="M0 1130C250 1080 420 1185 640 1187C830 1189 950 1135 1080 1150V1350H0Z"/><path fill="#0068F0" d="M0 1148C250 1098 420 1203 640 1205C830 1207 950 1153 1080 1168V1350H0Z"/>'),
-  bola('a',1006,1078,52), bola('z',1066,610,46,3),
-  gracias(72,1226,43), logo(868,1184,140)
-].join('') : [
-  '<div class="patron"></div>', aro(930,600,760,.07), aro(930,600,580,.08),
-  svg('<path fill="#F5A20A" d="M1350 290C1280 180 1130 165 1050 250C980 325 890 320 830 440C770 560 770 760 790 960L1350 960Z"/>'),
-  `<div class="circulo" style="left:-172px;top:-182px;width:914px;height:914px"></div>`,
-  huella(1090,70,118,18,'#F5A20A'), huella(985,175,58,-14,'#fff',.9),
-  foto(562,45,788),
-  svg('<path fill="#F5A20A" d="M0 830C300 770 520 868 800 872C1030 875 1190 815 1350 832V1080H0Z"/><path fill="#0068F0" d="M0 848C300 788 520 886 800 890C1030 893 1190 833 1350 850V1080H0Z"/>'),
-  bola('a',500,775,56), bola('z',1010,36,44,4), bola('z',30,800,40,3),
-  titulo(84,134,64,162), gracias(84,928,50), logo(1094,890,172)
-].join('');
+<body>
+<img class="foto" style="filter:blur(14px) contrast(.45) brightness(1.32)" src="cache/fondo.jpg"><div class="capa azul"></div><div class="capa luz"></div>
+<img class="foto" src="cache/sujeto.png"><div class="capa tinte"></div><div class="patron"></div>
+<div class="c l2" id="s">pero se entienden con una</div>
+<div class="c m">mirada.</div>
+<div class="c l1">Hay familias que no hablan,</div>
+<div class="c g">Gracias por dejarnos<br><b>cuidar a la tuya.</b></div>
+<img class="logo" src="material/marca/logo-blanco.png">
+<script>
+const cz=(c,x,y,w,g,b)=>`<img class="cz" src="material/marca/corazon-${c}.png" style="left:${x}px;top:${y}px;width:${w}px;transform:rotate(${g}deg);filter:blur(${b}px) drop-shadow(0 20px 26px #00285a66)">`;
+document.body.insertAdjacentHTML('beforeend',[
+ cz('azul',910,560,220,18,3), cz('azul',28,1040,170,-16,0), cz('ambar',850,1120,330,14,5), cz('ambar',-50,560,150,-20,4)].join(''));
 </script>
