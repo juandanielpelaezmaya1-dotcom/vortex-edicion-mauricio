@@ -32,14 +32,16 @@ const titulo=(x,y,a,b)=>`<div class="t" style="left:${x}px;top:${y}px;font-size:
 const gracias=(x,y,s)=>`<div class="g" style="left:${x}px;top:${y}px;font-size:${s}px">Gracias por dejarnos<br><b>cuidar a la tuya.</b></div>`;
 const logo=(x,y,w)=>`<img src="material/marca/logo-blanco.png" style="left:${x}px;top:${y}px;width:${w}px">`;
 document.body.innerHTML = v ? [
-  '<div class="patron"></div>', aro(650,760,760,.07), aro(650,760,590,.08),
-  svg('<path fill="#F5A20A" d="M1080 560C1010 470 860 455 780 540C710 615 620 600 570 700C530 800 530 960 550 1200L1080 1200Z"/>'),
-  `<div class="circulo" style="left:-210px;top:-640px;width:1110px;height:1110px"></div>`,
-  huella(905,190,118,18,'#F5A20A'), huella(815,330,60,-14,'#fff',.9),
-  foto(324,343,756),
-  svg('<path fill="#F5A20A" d="M0 1085C250 1035 420 1140 640 1142C830 1144 950 1090 1080 1105V1350H0Z"/><path fill="#0068F0" d="M0 1103C250 1053 420 1158 640 1160C830 1162 950 1108 1080 1123V1350H0Z"/>'),
-  bola('a',170,1010,60), bola('z',1040,60,60,5), bola('z',70,700,46,3),
-  tituloV(76,72,56,168), gracias(76,1212,46), logo(836,1160,172)
+  '<div class="patron"></div>', aro(560,820,760,.07), aro(560,820,590,.08),
+  svg('<path fill="#F5A20A" d="M1080 545C1000 490 880 520 800 590C730 650 660 640 620 740C580 840 580 1000 600 1240L1080 1240Z"/>'),
+  `<div class="circulo" style="left:-1120px;top:-2928px;width:3200px;height:3200px"></div>`,
+  huella(948,48,84,16,'#F5A20A'), huella(48,640,92,-16,'#F5A20A'), huella(128,752,46,14,'#fff',.9),
+  `<div class="t" style="left:72px;top:58px;font-size:72px">Hay familias que no hablan,<br>pero se entienden con una</div>`,
+  `<div class="t" style="left:582px;top:292px;font-size:128px"><b style="color:#fff">mirada.</b></div>`,
+  foto(120,207,960),
+  svg('<path fill="#F5A20A" d="M0 1130C250 1080 420 1185 640 1187C830 1189 950 1135 1080 1150V1350H0Z"/><path fill="#0068F0" d="M0 1148C250 1098 420 1203 640 1205C830 1207 950 1153 1080 1168V1350H0Z"/>'),
+  bola('a',84,1064,56), bola('z',18,905,44,3),
+  gracias(72,1226,43), logo(868,1184,140)
 ].join('') : [
   '<div class="patron"></div>', aro(930,600,760,.07), aro(930,600,580,.08),
   svg('<path fill="#F5A20A" d="M1350 290C1280 180 1130 165 1050 250C980 325 890 320 830 440C770 560 770 760 790 960L1350 960Z"/>'),
