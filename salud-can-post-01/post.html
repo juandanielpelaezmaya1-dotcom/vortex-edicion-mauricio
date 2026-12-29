@@ -13,7 +13,7 @@ body>*{position:absolute}
 .bola{border-radius:50%}
 .bola.a{background:radial-gradient(circle at 34% 28%,#FFE3A6 0,#FFC043 20%,#F5A20A 52%,#C97700 100%);box-shadow:0 22px 40px #00235540}
 .bola.z{background:radial-gradient(circle at 34% 28%,#BFE0FF 0,#4C9CFF 22%,#0068F0 55%,#0B3B6B 100%);box-shadow:0 22px 40px #00235540}
-.foto{filter:drop-shadow(0 16px 30px #00235559)}
+.foto{filter:brightness(1.1) saturate(1.06) drop-shadow(0 16px 30px #00235559)}
 .t{line-height:1.04;letter-spacing:-.02em}
 .t b{display:block;color:var(--azul);letter-spacing:-.045em;line-height:.95}
 .g{color:#fff;line-height:1.14;letter-spacing:-.01em} .g b{font-weight:700}
@@ -26,21 +26,21 @@ const aro=(x,y,r,o)=>`<div class="aro" style="left:${x-r}px;top:${y-r}px;width:$
 const bola=(c,x,y,r,b=0)=>`<div class="bola ${c}" style="left:${x-r}px;top:${y-r}px;width:${2*r}px;height:${2*r}px;filter:blur(${b}px)"></div>`;
 const huella=(x,y,s,g,c,o=1)=>`<svg style="left:${x}px;top:${y}px;opacity:${o};transform:rotate(${g}deg)" width="${s}" height="${s}" viewBox="0 0 100 100" fill="${c}"><ellipse cx="14" cy="45" rx="10.5" ry="14" transform="rotate(-24 14 45)"/><ellipse cx="36" cy="21" rx="11.5" ry="16" transform="rotate(-7 36 21)"/><ellipse cx="64" cy="21" rx="11.5" ry="16" transform="rotate(7 64 21)"/><ellipse cx="86" cy="45" rx="10.5" ry="14" transform="rotate(24 86 45)"/><path d="M50 44C36 44 30 57 22 66C12 78 20 93 34 92C41 91 45 88 50 88C55 88 59 91 66 92C80 93 88 78 78 66C70 57 64 44 50 44Z"/></svg>`;
 const svg=d=>`<svg style="left:0;top:0" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${d}</svg>`;
-const foto=(x,y,w)=>`<img class="foto" src="cache/DSC09713-limpio.png" style="left:${x}px;top:${y}px;width:${w}px">`;
+const foto=(x,y,w)=>`<img class="foto" src="cache/web.png" style="left:${x}px;top:${y}px;width:${w}px">`;
 const tituloV=(x,y,a,b)=>`<div class="t" style="left:${x}px;top:${y}px;font-size:${a}px">Hay familias que no hablan,<br>pero se entienden con una<b style="font-size:${b}px;margin-left:-.03em">mirada.</b></div>`;
 const titulo=(x,y,a,b)=>`<div class="t" style="left:${x}px;top:${y}px;font-size:${a}px">Hay familias<br>que no hablan,<br>pero se entienden<br>con una<b style="font-size:${b}px;margin-left:-.03em">mirada.</b></div>`;
 const gracias=(x,y,s)=>`<div class="g" style="left:${x}px;top:${y}px;font-size:${s}px">Gracias por dejarnos<br><b>cuidar a la tuya.</b></div>`;
 const logo=(x,y,w)=>`<img src="material/marca/logo-blanco.png" style="left:${x}px;top:${y}px;width:${w}px">`;
 document.body.innerHTML = v ? [
   '<div class="patron"></div>', aro(560,820,760,.07), aro(560,820,590,.08),
-  svg('<path fill="#F5A20A" d="M1080 545C1000 490 880 520 800 590C730 650 660 640 620 740C580 840 580 1000 600 1240L1080 1240Z"/>'),
+  svg('<path fill="#F5A20A" d="M0 640C70 560 170 590 250 560C360 520 455 560 475 670C495 790 470 900 420 980C380 1050 330 1120 330 1240L0 1240Z"/>'),
   `<div class="circulo" style="left:-1120px;top:-2928px;width:3200px;height:3200px"></div>`,
-  huella(948,48,84,16,'#F5A20A'), huella(48,640,92,-16,'#F5A20A'), huella(128,752,46,14,'#fff',.9),
+  huella(948,48,84,16,'#F5A20A'), huella(62,330,92,-16,'#F5A20A'), huella(140,452,46,14,'#fff',.9),
   `<div class="t" style="left:72px;top:58px;font-size:72px">Hay familias que no hablan,<br>pero se entienden con una</div>`,
-  `<div class="t" style="left:582px;top:292px;font-size:128px"><b style="color:#fff">mirada.</b></div>`,
-  foto(120,207,960),
+  `<div class="t" style="left:572px;top:322px;font-size:147px"><b style="color:#fff">mirada.</b></div>`,
+  foto(-6,234,1056),
   svg('<path fill="#F5A20A" d="M0 1130C250 1080 420 1185 640 1187C830 1189 950 1135 1080 1150V1350H0Z"/><path fill="#0068F0" d="M0 1148C250 1098 420 1203 640 1205C830 1207 950 1153 1080 1168V1350H0Z"/>'),
-  bola('a',84,1064,56), bola('z',18,905,44,3),
+  bola('a',1006,1078,52), bola('z',1066,610,46,3),
   gracias(72,1226,43), logo(868,1184,140)
 ].join('') : [
   '<div class="patron"></div>', aro(930,600,760,.07), aro(930,600,580,.08),
