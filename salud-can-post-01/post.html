@@ -1,0 +1,52 @@
+<!doctype html><meta charset="utf-8">
+<style>
+@font-face{font-family:CR;font-weight:500;src:url(material/fuentes/caustenround-medium.otf)}
+@font-face{font-family:CR;font-weight:700;src:url(material/fuentes/caustenround-bold.otf)}
+:root{--azul:#0068F0;--marino:#0B3B6B;--ambar:#F5A20A}
+*{margin:0;box-sizing:border-box}
+body{position:relative;overflow:hidden;background:var(--azul);font-family:CR;font-weight:500;color:var(--marino)}
+body.v{width:1080px;height:1350px} body.h{width:1350px;height:1080px}
+body>*{position:absolute}
+.aro{border-radius:50%;background:#fff}
+.patron{inset:0;background:url(material/marca/patron-blanco.png);opacity:.10}
+.circulo{border-radius:50%;background:#fff;box-shadow:0 30px 80px #00286055}
+.bola{border-radius:50%}
+.bola.a{background:radial-gradient(circle at 34% 28%,#FFE3A6 0,#FFC043 20%,#F5A20A 52%,#C97700 100%);box-shadow:0 22px 40px #00235540}
+.bola.z{background:radial-gradient(circle at 34% 28%,#BFE0FF 0,#4C9CFF 22%,#0068F0 55%,#0B3B6B 100%);box-shadow:0 22px 40px #00235540}
+.foto{filter:drop-shadow(0 16px 30px #00235559)}
+.t{line-height:1.04;letter-spacing:-.02em}
+.t b{display:block;color:var(--azul);letter-spacing:-.045em;line-height:.95}
+.g{color:#fff;line-height:1.14;letter-spacing:-.01em} .g b{font-weight:700}
+svg{overflow:visible}
+</style>
+<body><script>
+const v=location.hash!=='#h'; document.body.className=v?'v':'h';
+const W=v?1080:1350,H=v?1350:1080;
+const aro=(x,y,r,o)=>`<div class="aro" style="left:${x-r}px;top:${y-r}px;width:${2*r}px;height:${2*r}px;opacity:${o}"></div>`;
+const bola=(c,x,y,r,b=0)=>`<div class="bola ${c}" style="left:${x-r}px;top:${y-r}px;width:${2*r}px;height:${2*r}px;filter:blur(${b}px)"></div>`;
+const huella=(x,y,s,g,c,o=1)=>`<svg style="left:${x}px;top:${y}px;opacity:${o};transform:rotate(${g}deg)" width="${s}" height="${s}" viewBox="0 0 100 100" fill="${c}"><ellipse cx="14" cy="45" rx="10.5" ry="14" transform="rotate(-24 14 45)"/><ellipse cx="36" cy="21" rx="11.5" ry="16" transform="rotate(-7 36 21)"/><ellipse cx="64" cy="21" rx="11.5" ry="16" transform="rotate(7 64 21)"/><ellipse cx="86" cy="45" rx="10.5" ry="14" transform="rotate(24 86 45)"/><path d="M50 44C36 44 30 57 22 66C12 78 20 93 34 92C41 91 45 88 50 88C55 88 59 91 66 92C80 93 88 78 78 66C70 57 64 44 50 44Z"/></svg>`;
+const svg=d=>`<svg style="left:0;top:0" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${d}</svg>`;
+const foto=(x,y,w)=>`<img class="foto" src="cache/DSC09622.png" style="left:${x}px;top:${y}px;width:${w}px">`;
+const titulo=(x,y,a,b)=>`<div class="t" style="left:${x}px;top:${y}px;font-size:${a}px">Hay familias<br>que no hablan,<br>pero se entienden<br>con una<b style="font-size:${b}px;margin-left:-.03em">mirada.</b></div>`;
+const gracias=(x,y,s)=>`<div class="g" style="left:${x}px;top:${y}px;font-size:${s}px">Gracias por dejarnos<br><b>cuidar a la tuya.</b></div>`;
+const logo=(x,y,w)=>`<img src="material/marca/logo-blanco.png" style="left:${x}px;top:${y}px;width:${w}px">`;
+document.body.innerHTML = v ? [
+  '<div class="patron"></div>', aro(650,760,760,.07), aro(650,760,590,.08),
+  svg('<path fill="#F5A20A" d="M1035 640C985 500 850 470 770 540C690 610 560 590 480 690C400 790 380 960 420 1200L1010 1200C1050 1040 1080 790 1035 640Z"/>'),
+  `<div class="circulo" style="left:-150px;top:-210px;width:860px;height:860px"></div>`,
+  huella(885,120,130,18,'#F5A20A'), huella(800,265,66,-14,'#fff',.9),
+  foto(235,300,870),
+  svg('<path fill="#F5A20A" d="M0 1085C250 1035 420 1140 640 1142C830 1144 950 1090 1080 1105V1350H0Z"/><path fill="#0068F0" d="M0 1103C250 1053 420 1158 640 1160C830 1162 950 1108 1080 1123V1350H0Z"/>'),
+  bola('a',226,1022,56), bola('z',1050,330,64,5), bola('z',70,800,46,3),
+  titulo(76,104,64,162), gracias(76,1212,46), logo(836,1160,172)
+].join('') : [
+  '<div class="patron"></div>', aro(930,600,760,.07), aro(930,600,580,.08),
+  svg('<path fill="#F5A20A" d="M1310 400C1270 240 1140 170 1050 250C970 330 830 330 740 440C640 560 620 760 680 960L1290 960C1330 780 1350 560 1310 400Z"/>'),
+  `<div class="circulo" style="left:-172px;top:-182px;width:914px;height:914px"></div>`,
+  huella(1215,170,104,18,'#F5A20A'), huella(840,70,60,-14,'#fff',.9),
+  foto(560,38,860),
+  svg('<path fill="#F5A20A" d="M0 830C300 770 520 868 800 872C1030 875 1190 815 1350 832V1080H0Z"/><path fill="#0068F0" d="M0 848C300 788 520 886 800 890C1030 893 1190 833 1350 850V1080H0Z"/>'),
+  bola('a',556,792,56), bola('z',1310,95,70,5), bola('z',30,800,40,3),
+  titulo(84,124,70,176), gracias(84,928,50), logo(1094,890,172)
+].join('');
+</script>
