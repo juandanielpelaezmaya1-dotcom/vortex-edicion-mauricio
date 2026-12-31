@@ -1,0 +1,541 @@
+[
+  {
+    "text": " El",
+    "startMs": 280,
+    "endMs": 520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " año",
+    "startMs": 520,
+    "endMs": 800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " 2026",
+    "startMs": 800,
+    "endMs": 1200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " fue",
+    "startMs": 1540,
+    "endMs": 1680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 1680,
+    "endMs": 1860,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " año",
+    "startMs": 1860,
+    "endMs": 2100,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 2100,
+    "endMs": 2360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " retos,",
+    "startMs": 2360,
+    "endMs": 2900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " pero",
+    "startMs": 3040,
+    "endMs": 3280,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " cuando",
+    "startMs": 3280,
+    "endMs": 3540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 3540,
+    "endMs": 3780,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " trabaja",
+    "startMs": 3780,
+    "endMs": 4060,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 4060,
+    "endMs": 4260,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " equipo",
+    "startMs": 4260,
+    "endMs": 4520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 4520,
+    "endMs": 4850,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " resultados",
+    "startMs": 5060,
+    "endMs": 5480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " llegan.",
+    "startMs": 5480,
+    "endMs": 6090,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Lleno",
+    "startMs": 6100,
+    "endMs": 6400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 6400,
+    "endMs": 6600,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " salud",
+    "startMs": 6600,
+    "endMs": 6860,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 6860,
+    "endMs": 7060,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sus",
+    "startMs": 7060,
+    "endMs": 7390,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " familias.",
+    "startMs": 7420,
+    "endMs": 8060,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Con",
+    "startMs": 8060,
+    "endMs": 8360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " jóvenes",
+    "startMs": 8360,
+    "endMs": 8680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 8680,
+    "endMs": 8840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " cumplen",
+    "startMs": 8840,
+    "endMs": 9120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sus",
+    "startMs": 9120,
+    "endMs": 9340,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sueños.",
+    "startMs": 9340,
+    "endMs": 9950,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Con",
+    "startMs": 10460,
+    "endMs": 10790,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " prosperidad",
+    "startMs": 10820,
+    "endMs": 11380,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 11380,
+    "endMs": 11500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " cada",
+    "startMs": 11500,
+    "endMs": 11800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hogar.",
+    "startMs": 11800,
+    "endMs": 12340,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Con",
+    "startMs": 12460,
+    "endMs": 12790,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " trabajo",
+    "startMs": 12960,
+    "endMs": 13160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 13160,
+    "endMs": 13350,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " oportunidades.",
+    "startMs": 13580,
+    "endMs": 14680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Con",
+    "startMs": 14760,
+    "endMs": 14860,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 14860,
+    "endMs": 15120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " campo",
+    "startMs": 15220,
+    "endMs": 15420,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 15420,
+    "endMs": 15520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " siga",
+    "startMs": 15520,
+    "endMs": 15880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " creciendo.",
+    "startMs": 15880,
+    "endMs": 16700,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Gracias",
+    "startMs": 17020,
+    "endMs": 17420,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 17420,
+    "endMs": 17600,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " todos",
+    "startMs": 17600,
+    "endMs": 17900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 17900,
+    "endMs": 18230,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " amigos,",
+    "startMs": 18320,
+    "endMs": 18930,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " líderes",
+    "startMs": 18940,
+    "endMs": 19550,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 19580,
+    "endMs": 19770,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " representantes",
+    "startMs": 20100,
+    "endMs": 20420,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 20420,
+    "endMs": 20660,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 20660,
+    "endMs": 20920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " comunidades",
+    "startMs": 20920,
+    "endMs": 21540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " porque",
+    "startMs": 21540,
+    "endMs": 21760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " nos",
+    "startMs": 21760,
+    "endMs": 21860,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " abrieron",
+    "startMs": 21860,
+    "endMs": 22240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 22240,
+    "endMs": 22400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " puertas",
+    "startMs": 22400,
+    "endMs": 22720,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 22720,
+    "endMs": 22900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sus",
+    "startMs": 22900,
+    "endMs": 23060,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hogares.",
+    "startMs": 23060,
+    "endMs": 23740,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Hoy",
+    "startMs": 24020,
+    "endMs": 24350,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " queremos",
+    "startMs": 24480,
+    "endMs": 24800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " decirles",
+    "startMs": 24800,
+    "endMs": 25160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 25160,
+    "endMs": 25480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " nuestro",
+    "startMs": 25480,
+    "endMs": 26090,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " equipo",
+    "startMs": 26100,
+    "endMs": 26500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 26500,
+    "endMs": 26760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " feliz",
+    "startMs": 26820,
+    "endMs": 27240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " año",
+    "startMs": 27240,
+    "endMs": 27570,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 27600,
+    "endMs": 27740,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 27740,
+    "endMs": 27900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " próspero",
+    "startMs": 27900,
+    "endMs": 28480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " año",
+    "startMs": 28480,
+    "endMs": 28780,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " 2027.",
+    "startMs": 28780,
+    "endMs": 29480,
+    "timestampMs": null,
+    "confidence": null
+  }
+]
