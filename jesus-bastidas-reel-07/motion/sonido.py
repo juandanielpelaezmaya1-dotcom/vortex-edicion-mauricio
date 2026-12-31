@@ -41,8 +41,8 @@ def archivo(f):
 
 m = json.load(open("montaje.json", encoding="utf8"))
 for en, x, _, r, _ in m["fuegos"] + m["fuegos_cierre"]:
-    vol = 0.13 if en < 26 else 0.2 if en < 30 else 0.22
-    poner(estallido(), en, vol * r / 250, (x - 50) / 70)
+    vol = 0.06 if en < 26 else 0.09 if en < 30 else 0.1
+    poner(estallido(), en, vol * min(r, 250) / 250, (x - 50) / 70)
 # pico del archivo sobre el momento de la animacion
 for f, en, vol in [("woosh", 5.8, 0.16), ("woosh-2", 16.6, 0.16), ("slow-woosh", 28.5, 0.16)]:
     x = archivo(f"material/efectos/{f}.wav"); poner(x, en - np.abs(x).argmax() / SR, vol)

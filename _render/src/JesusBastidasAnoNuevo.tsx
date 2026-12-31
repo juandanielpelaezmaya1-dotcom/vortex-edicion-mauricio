@@ -38,6 +38,8 @@ const useFuentes = () => {
   return ok;
 };
 
+/** Tamaño y presencia de los fuegos (nota del borrador 1: mucho mas pequeños y sutiles). */
+const ESCALA_F = 0.42, OPACIDAD_F = 0.62;
 /** Cohete que sube, estalla en tres anillos de rayos y cae un poco. */
 const Fuegos: React.FC<{ lista: Fuego[]; cohete?: boolean }> = ({ lista, cohete = true }) => {
   const t = useT();
@@ -45,27 +47,28 @@ const Fuegos: React.FC<{ lista: Fuego[]; cohete?: boolean }> = ({ lista, cohete 
   return (
     <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
       <defs><radialGradient id="halo"><stop offset="0" stopColor="#FFF3C0" stopOpacity="0.75" /><stop offset="0.5" stopColor={AMARILLO} stopOpacity="0.22" /><stop offset="1" stopColor={AMARILLO} stopOpacity="0" /></radialGradient></defs>
-      {lista.map(([en, px, py, R, c], k) => {
+      {lista.map(([en, px, py, R0, c], k) => {
+        const R = R0 * ESCALA_F;
         const e = t - en, x = (px / 100) * W, y = (py / 100) * H;
         if (e < -0.45 || e > 1.5) return null;
         if (e < 0) {
           if (!cohete) return null;
-          const p = r01(e, -0.45, 0), q = r01(e, -0.6, -0.15), y0 = y + 640;
-          return <line key={k} x1={x} x2={x} y1={y0 + (y - y0) * p} y2={y0 + (y - y0) * q} stroke={AMARILLO} strokeWidth={6} strokeLinecap="round" opacity={0.9} />;
+          const p = r01(e, -0.45, 0), q = r01(e, -0.6, -0.15), y0 = y + 240;
+          return <line key={k} x1={x} x2={x} y1={y0 + (y - y0) * p} y2={y0 + (y - y0) * q} stroke={AMARILLO} strokeWidth={2} strokeLinecap="round" opacity={0.4} />;
         }
-        const abre = 1 - Math.pow(1 - Math.min(1, e / 1.0), 4), cola = r01(e, 0.12, 1.45, Easing.inOut(Easing.quad)), vive = 1 - r01(e, 0.75, 1.5, Easing.linear), N = 26;
+        const abre = 1 - Math.pow(1 - Math.min(1, e / 1.0), 4), cola = r01(e, 0.12, 1.45, Easing.inOut(Easing.quad)), vive = 1 - r01(e, 0.75, 1.5, Easing.linear), N = 16;
         return (
-          <g key={k} opacity={vive}>
-            <circle cx={x} cy={y} r={R * (0.6 + abre * 0.6)} fill="url(#halo)" opacity={1 - r01(e, 0, 0.9)} />
+          <g key={k} opacity={vive * OPACIDAD_F}>
+            <circle cx={x} cy={y} r={R * (0.6 + abre * 0.6)} fill="url(#halo)" opacity={0.35 * (1 - r01(e, 0, 0.9))} />
             {[0.46, 0.73, 1].map((an, j) => Array.from({ length: N }, (_, i) => {
               const s = `${k}-${j}-${i}`, a = ((i + random(s) * 0.7) / N) * Math.PI * 2, L = R * an * (0.88 + random(s + "l") * 0.2);
-              const f = L * abre, d = L * (0.1 + 0.82 * cola) * Math.min(1, abre * 1.2), cae = 55 * e * e;
+              const f = L * abre, d = L * (0.1 + 0.82 * cola) * Math.min(1, abre * 1.2), cae = 24 * e * e;
               const x2 = x + Math.cos(a) * f, y2 = y + Math.sin(a) * f + cae;
               const br = e > 0.6 ? 0.45 + 0.55 * random(s + Math.floor(t * 12)) : 1;
               return (
                 <g key={s} opacity={br}>
-                  <line x1={x + Math.cos(a) * d} y1={y + Math.sin(a) * d + cae * 0.7} x2={x2} y2={y2} stroke={PALETA[c][j % 2]} strokeWidth={3.4} strokeLinecap="round" />
-                  <circle cx={x2} cy={y2} r={4.6} fill="#FFFFFF" />
+                  <line x1={x + Math.cos(a) * d} y1={y + Math.sin(a) * d + cae * 0.7} x2={x2} y2={y2} stroke={PALETA[c][j % 2]} strokeWidth={1.7} strokeLinecap="round" />
+                  <circle cx={x2} cy={y2} r={2.2} fill="#FFFFFF" />
                 </g>
               );
             }))}
