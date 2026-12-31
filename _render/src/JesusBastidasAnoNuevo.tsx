@@ -220,14 +220,15 @@ export const JesusBastidasAnoNuevo: React.FC<JBProps> = ({ frases, deseos, fuego
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       <AbsoluteFill style={{ transform: `translateY(${temblor}px) scale(${1 + Math.abs(temblor) * 0.0012})` }}>
+        {/* El 243 del original es un cuadro negro entre dos tomas: se repite el 242. */}
         {/* El original sale con una cortina a negro desde el 829: el cierre se congela ahi y termina en naranja. */}
-        <Freeze frame={828} active={cuadro > 828}><OffthreadVideo src={staticFile("material/reel-07.mp4")} muted /></Freeze>
+        <Freeze frame={cuadro === 243 ? 242 : 828} active={cuadro > 828 || cuadro === 243}><OffthreadVideo src={staticFile("material/reel-07.mp4")} muted /></Freeze>
         {vivo && <AbsoluteFill style={{ clipPath: recorte }}>
           <AbsoluteFill style={{ opacity: noche, background: "linear-gradient(#0B1230 0%,#1A1836 45%,rgba(60,28,20,.75) 75%,rgba(60,28,20,.5) 100%)" }} />
           <Fuegos lista={fuegos} />
           {/* el logo del video queda bajo el velo: se repone en el mismo sitio (motion/logo.py) */}
           <Img src={staticFile("material/marca/logo-chucho.png")} style={{ position: "absolute", left: 282, top: 184, width: 515, opacity: 0.86 * Math.min(1, noche / 0.2) }} />
-          {!sinPersona && cuadro < 739 && <OffthreadVideo src={staticFile("material/persona.webm")} transparent muted style={{ position: "absolute", inset: 0 }} />}
+          {!sinPersona && cuadro < 739 && <Freeze frame={242} active={cuadro === 243}><OffthreadVideo src={staticFile("material/persona.webm")} transparent muted style={{ position: "absolute", inset: 0 }} /></Freeze>}
         </AbsoluteFill>}
       </AbsoluteFill>
       {/* La cortina original deja una cuña negra abajo a la izquierda en estos cuadros. */}
